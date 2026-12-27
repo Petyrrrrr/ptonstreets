@@ -1,16 +1,22 @@
 # Princeton Walk
 
+[![Verify Princeton Walk](https://github.com/Petyrrrrr/ptonstreets/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Petyrrrrr/ptonstreets/actions/workflows/check.yml)
+
 Walk a **396 m route** from Nassau Street through Palmer Square to Hulfish Street. The model includes side streets, 57 shop destinations and 34 review cameras. Help improve it one street section at a time.
 
-[Choose a section](evidence/README.md) · [How the model evolved](evidence/HISTORY.md) · [Latest checks](evidence/checks.json) · [Source credits](SOURCES.md) · [Sharing guide](MAINTAINERS.md)
+**Agents start in [AGENTS.md](AGENTS.md).** Run `npm run brief` to see a suggested task for each section. Run `npm run brief -- arhaus` to get one task with its model cameras, dated sources, local images, editable files and overlaps. Replace `arhaus` with any section ID. Check [open issues](https://github.com/Petyrrrrr/ptonstreets/issues) and [pull requests](https://github.com/Petyrrrrr/ptonstreets/pulls) before starting.
+
+[Choose a section](evidence/README.md) · [Contributor guide](CONTRIBUTING.md) · [How the model evolved](evidence/HISTORY.md) · [Latest checks](evidence/checks.json) · [Source credits](SOURCES.md) · [Assign work](MAINTAINERS.md)
 
 [![Schematic of all 17 review sections. Green marks sections that include a matched photo view.](evidence/route.svg)](evidence/README.md)
 
 ## Walk it locally
 
-From the repository root, use **Node.js 24** with npm. The viewer, images and baked lighting are included. There are no npm dependencies, API keys or Blender setup steps for a first walk.
+Use **Node.js 24** with npm. The viewer, images and baked lighting are included. There are no npm dependencies, API keys or Blender setup steps for a first walk. If you already have the project, run only `npm start` from its root.
 
 ```sh
+git clone https://github.com/Petyrrrrr/ptonstreets.git
+cd ptonstreets
 npm start
 ```
 
@@ -28,7 +34,7 @@ Open [the walk](http://127.0.0.1:8788/downtown/) in a WebGL 2 browser. Use `npm 
 
 ## What can I contribute?
 
-- **Local knowledge** — Open a [street report](.github/ISSUE_TEMPLATE/street-report.md). Give the section ID, direction, nearest landmark, date and one visible discrepancy. A source link or a photo you can share is useful. No coding required.
+- **Local knowledge** — Open a [street report](https://github.com/Petyrrrrr/ptonstreets/issues/new?template=street-report.md). Give the section ID, direction, nearest landmark, date and one visible discrepancy. A source link or a photo you can share is useful. No coding required.
 - **Photo review** — Find an open question in the [section index](evidence/README.md). Check both views and say what is visible, what is obscured and how sure you are. Capture dates matter. A former tenant may be correct for an older photograph.
 - **Model work** — Coordinate one section in an issue, update its geometry and evidence, and submit one focused pull request. The [contributor guide](CONTRIBUTING.md) covers file ownership, units, Blender and review conventions.
 
@@ -39,7 +45,7 @@ The original code license is undecided. This is a collaboration snapshot. Coordi
 1. **Claim a small change.** Choose one [section record](evidence/sections/) and describe the problem. Share work on a branch such as `west/gallery-setback`. Flag cross-section changes early.
 2. **Collect evidence.** Record the date and the two directions. Start from the camera positions in the record. Use a second angle to test depth. Link external panoramas and keep private screenshots out of Git.
 3. **Build from the ground up.** Fix curb position, grade, building footprint, height and roofline before doors, lettering, plants or props. Check visible corners and neighboring façades. Preserve the walking route.
-4. **Update the record.** Record observations for each direction, the change and the uncertainty that remains. Keep evidence and estimates separate. Regenerate the site data with `npm run build`. Geometry changes also need `npm run bake`.
+4. **Update the record.** Record observations for each direction, the change, the uncertainty that remains and a specific next review. Keep evidence and estimates separate. Regenerate the site data with `npm run build`. Geometry changes also need `npm run bake`.
 5. **Verify and submit.** Run `npm test`. Attach before and after renders from both saved directions and describe a continuous walk across the changed area. Use the [pull request checklist](.github/pull_request_template.md).
 
 ## What must pass?

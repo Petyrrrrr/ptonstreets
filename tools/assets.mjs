@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {resolve,dirname,sep} from 'node:path';
+import {briefs} from './brief.mjs';
 const read=path=>JSON.parse(fs.readFileSync(path));
 const town=read('site/downtown/town.json'), areas=read('site/downtown/coverage.json').areas;
 const shops=read('site/downtown/directory.json');
@@ -10,6 +11,22 @@ const local=file=>{
   assert(fs.realpathSync(file).startsWith(root) && fs.statSync(file).size>0,'Missing local asset '+file);
 };
 const refs=new Set();
+const tasks=briefs(8790);
+assert.deepEqual(tasks.map(a=>a.id),areas.map(a=>a.id),'Review briefs must match the map order');
+for(const [i,task] of tasks.entries()){
+  const area=areas[i];
+  assert.equal(read(task.record).nextReview,task.nextReview);
+  for(const file of task.scene)local(file);
+  for(const photo of task.photos)local(photo.path);
+  assert.deepEqual(task.overlaps,areas.filter(a=>a.id!==area.id&&a.files.some(f=>area.files.includes(f))).map(a=>a.id));
+  assert.equal(task.views.length,2);
+  for(const [index,view] of task.views.entries()){
+    assert.equal(view.model,'http://127.0.0.1:8790/downtown/?review='+area.id+(index?'&reverse=1':''));
+    assert.equal(view.reference,area.pair[index].url);
+    assert.equal(view.direction,area.pair[index].dir);
+  }
+}
+console.log('Checked section briefs, shared files, local photos and paired review URLs.');
 for(const [lens,photos] of Object.entries(town.photos)){
   for(const [,,,index,id,date,source=lens] of photos){
     const key=source+index;

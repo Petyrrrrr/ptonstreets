@@ -4,8 +4,11 @@
   "private": true,
   "type": "module",
   "description": "Walk, review and improve a model of downtown Princeton, New Jersey.",
-  "engines": { "node": ">=22.12" },
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
+    "brief": "node tools/brief.mjs",
     "start": "node tools/serve.mjs",
     "build": "node tools/run.mjs build",
     "test": "node tools/run.mjs test",

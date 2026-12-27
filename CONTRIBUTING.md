@@ -4,10 +4,11 @@ Start with [the walk and the checks](README.md). New to the project? A useful fi
 
 ## Work one section at a time
 
-Open a street report before starting. Use the ID from the [index](evidence/README.md) in the title, for example `[west] Check the gallery setback at Highbar`. Mention the neighboring section if your work crosses a boundary. In an authorized checkout, branch from the latest main. Keep unrelated formatting, building and traffic changes in separate pull requests.
+Run `npm run brief` to see all suggested reviews. Check existing issues and PRs for work in progress. Use a [street report](https://github.com/Petyrrrrr/ptonstreets/issues/new?template=street-report.md) to coordinate or include a local report if you cannot post. Use the ID from the [index](evidence/README.md) in the title, for example `[west] Check the gallery setback at Highbar`. Mention the neighboring section if your work crosses a boundary. In an authorized checkout, branch from the latest main. Keep unrelated formatting, building and traffic changes in separate pull requests.
 
 ```sh
 git switch -c west/gallery-setback
+npm run brief -- west
 npm start
 ```
 
@@ -36,6 +37,7 @@ Use [west.json](evidence/sections/west.json) as a worked example. Keep existing 
 - `segments` follows local street centerlines. `radius` sets how far the map looks for a matching section. Place `marker` and a `pose` or numbered `stop` on that section. The map label `offset` uses display pixels.
 - `pair` holds two views from the same point, with opposite headings, a dated observation for each and stable panorama links. Use the existing local axes. The current checks support North, South, East and West. To add a diagonal, extend the viewer labels and heading checks together.
 - `photos` holds local review frames with a source link, date and label. Preserve capture IDs and explain any cropping. `changes` records what was modeled. `remaining` lists what a reviewer cannot confirm. Keep precise claims tied to a specific view.
+- `nextReview` names one concrete follow-up that a new contributor can check, such as a doorway depth with a useful second angle. Replace a completed task with a remaining question or a specific regression to recheck. The CLI and the generated index both read this field. The live task owner belongs in the issue.
 - `partial` means reviewed from photos. `audited` needs a real local image, a named stop and a reproducible camera in `views`. Include landmark checks when claiming a fit. A camera pair alone does not qualify. Use `base` for context. Do not promote a block just because its path tests passed.
 
 ## Modeling conventions
@@ -59,6 +61,7 @@ z     = 0.342 × east − 0.94 × north
 
 | Command | What it does |
 |---|---|
+| `npm run brief -- west` | Prints the task and cameras directly from the editable record. Use `node tools/brief.mjs west --json` for structured data. |
 | `npm start` | Serves only `site/` on loopback. Changes appear on refresh. |
 | `npm run build` | Compiles the survey, rebuilds evidence and the shop index, runs simulation and scene checks, and exports geometry. This step allows stale lighting while editing. |
 | `npm run bake` | Builds the model, runs Blender Cycles and refreshes the mesh and contact shading files. |

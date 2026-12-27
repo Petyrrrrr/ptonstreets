@@ -13,7 +13,7 @@ Use the same viewport and camera in each pair. Include an eye-level view for dep
 
 ## Checks
 
-- [ ] Updated the section record, including open questions and source credits.
+- [ ] Updated the section record, including open questions, source credits and the next review. Verified the brief for this section.
 - [ ] Ran `npm run build` and included regenerated data. Refreshed the bake or props if needed.
 - [ ] Ran `npm test`. Report any sample-count changes and add regression coverage for the fix.
 - [ ] Walked across both joins and tested nearby shop jumps, stairs and surfaces.

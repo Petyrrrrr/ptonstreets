@@ -108,5 +108,6 @@
     "nassau-edge.js",
     "campus-returns.js",
     "nassau.js"
-  ]
+  ],
+  "nextReview": "Count visible hotel dormers and compare their spacing to the window bays. Check the fire escape silhouette from the other approach."
 }
