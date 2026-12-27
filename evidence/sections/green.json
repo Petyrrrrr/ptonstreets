@@ -1,0 +1,99 @@
+{
+  "id": "green",
+  "name": "Palmer Green",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -95.5,
+        -10
+      ],
+      [
+        -95.5,
+        -66.5
+      ]
+    ]
+  ],
+  "radius": 14,
+  "stop": 2,
+  "marker": [
+    -95.5,
+    -36
+  ],
+  "offset": [
+    14,
+    11
+  ],
+  "label": "The Green",
+  "scope": "Compared the east drive, railing, tiger, paving, J.Crew sidewalk and corner near the post office. The western drive has its own record.",
+  "remaining": "The van obscures the base of the stairs. The courtyard is scenery and the tiger is an approximation.",
+  "photos": [
+    {
+      "label": "F1449",
+      "src": "../streets/img/F1449.jpg",
+      "source": "https://kartaview.org/details/9194681/1449",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1456",
+      "src": "../streets/img/F1456.jpg",
+      "source": "https://kartaview.org/details/9194681/1456",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1465",
+      "src": "../streets/img/F1465.jpg",
+      "source": "https://kartaview.org/details/9194681/1465",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1466",
+      "src": "../streets/img/B1466.jpg",
+      "source": "https://kartaview.org/details/9194649/1466",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1465",
+      "src": "../streets/img/R1465.jpg",
+      "source": "https://kartaview.org/details/9194665/1465",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1483",
+      "src": "../streets/img/B1483.jpg",
+      "source": "https://kartaview.org/details/9194649/1483",
+      "date": "2024-07"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -96.51,
+        -38.5,
+        0,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=88&pano=PIhwsvjjtF6LHBcj7bOfVg",
+      "observation": "The J.Crew sign fills an upper window above Winberie’s. Two sets of turn arrows lead past curb parking, a truck restriction and a yield sign.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -96.51,
+        -38.5,
+        -3.141592653589793,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=88&pano=PIhwsvjjtF6LHBcj7bOfVg",
+      "observation": "The steps and planted terrace sit beside the kiosk. Across the lane, the path and tiger pedestal are visible over the low hedge.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Moved J.Crew above the restaurant and added the stair plaza, railings and planters. Opened views across the lawn and shifted turn arrows clear of parking.",
+  "files": [
+    "green-drive.js",
+    "green-south.js"
+  ]
+}

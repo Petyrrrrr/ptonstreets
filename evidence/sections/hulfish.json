@@ -1,0 +1,126 @@
+{
+  "id": "hulfish",
+  "name": "Hulfish Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -125,
+        -180
+      ],
+      [
+        -90,
+        -180
+      ]
+    ],
+    [
+      [
+        -64,
+        -180
+      ],
+      [
+        -36,
+        -180
+      ]
+    ]
+  ],
+  "radius": 9,
+  "pose": [
+    -106,
+    -180,
+    3.14,
+    0.11
+  ],
+  "marker": [
+    -110,
+    -180
+  ],
+  "offset": [
+    0,
+    36
+  ],
+  "label": "Hulfish St",
+  "scope": "Checked the garage mouth, curb transitions, projecting signs, balconies and court paving. Tested both sidewalks and the crossing at Playa.",
+  "remaining": "The precise court depth and terrace boundaries are estimates. Interior displays and the obscured sides of the balconies are illustrative.",
+  "photos": [
+    {
+      "label": "F1637",
+      "src": "survey/F1637.jpg",
+      "source": "https://kartaview.org/details/9194681/1637",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1647",
+      "src": "survey/F1647.jpg",
+      "source": "https://kartaview.org/details/9194681/1647",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1660",
+      "src": "survey/F1660.jpg",
+      "source": "https://kartaview.org/details/9194681/1660",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1674",
+      "src": "survey/F1674.jpg",
+      "source": "https://kartaview.org/details/9194681/1674",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1645",
+      "src": "survey/R1645.jpg",
+      "source": "https://kartaview.org/details/9194665/1645",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1687",
+      "src": "survey/R1687.jpg",
+      "source": "https://kartaview.org/details/9194665/1687",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1698",
+      "src": "survey/B1698.jpg",
+      "source": "https://kartaview.org/details/9194649/1698",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1701",
+      "src": "survey/B1701.jpg",
+      "source": "https://kartaview.org/details/9194649/1701",
+      "date": "2024-07"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -111,
+        -180,
+        -1.5707963267948966,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=OhUByd3_4OlAQ0ED_YT7uA",
+      "observation": "The black Rhone awning adjoins a wide pale recessed Reformation entry. Across the road a stepped garden, white rails and projecting solid balcony fronts mark the inn courtyard.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -111,
+        -180,
+        -4.71238898038469,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=OhUByd3_4OlAQ0ED_YT7uA",
+      "observation": "Looking west, a projecting clapboard gable rises beyond a white fence. Pale shuttered walls, large braced balconies above the shops, street trees, hanging flowers and a brick curb strip stand out.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Cut a deep arched Reformation entrance and modeled its returns and doors. Narrowed and detailed the hotel balcony bays. Added shutters, braced balconies, railings, planting and hanging baskets and muted the road paint.",
+  "files": [
+    "hulfish.js",
+    "district.js"
+  ]
+}

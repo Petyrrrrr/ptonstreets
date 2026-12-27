@@ -1,0 +1,21 @@
+{
+  "innMaxPixels": {
+    "F1514": 9.97,
+    "F1522": 9.33
+  },
+  "innLimitPixels": 15,
+  "sections": 17,
+  "directions": 34,
+  "shops": 57,
+  "photoPairs": 362,
+  "patches": 34,
+  "localReviewLinks": 78,
+  "bakedLayers": 251,
+  "bakedVertices": 1288864,
+  "bakedTriangles": 644432,
+  "tested": 681507,
+  "spacing": 0.15,
+  "unsupported": 0,
+  "samples": 10861,
+  "failed": 0
+}

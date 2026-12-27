@@ -1,0 +1,103 @@
+{
+  "id": "arhaus",
+  "name": "Arhaus approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -95.5,
+        -66.5
+      ],
+      [
+        -64,
+        -66.5
+      ],
+      [
+        -64,
+        -77.7
+      ]
+    ]
+  ],
+  "radius": 9,
+  "stop": 3,
+  "marker": [
+    -73,
+    -66.5
+  ],
+  "offset": [
+    91,
+    0
+  ],
+  "label": "Arhaus",
+  "scope": "Checked the arch approach, Arhaus display bays, paired upper windows, brick return and the curve into Palmer East.",
+  "remaining": "The far end of the service lane is inferred. The 2021 works beside the post office are omitted using the July 2024 view.",
+  "photos": [
+    {
+      "label": "F1496",
+      "src": "../streets/img/F1496.jpg",
+      "source": "https://kartaview.org/details/9194681/1496",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1504",
+      "src": "../streets/img/F1504.jpg",
+      "source": "https://kartaview.org/details/9194681/1504",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1506",
+      "src": "../streets/img/B1506.jpg",
+      "source": "https://kartaview.org/details/9194649/1506",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1508",
+      "src": "../streets/img/B1508.jpg",
+      "source": "https://kartaview.org/details/9194649/1508",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1508",
+      "src": "../streets/img/R1508.jpg",
+      "source": "https://kartaview.org/details/9194665/1508",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1503",
+      "src": "../streets/img/R1503.jpg",
+      "source": "https://kartaview.org/details/9194665/1503",
+      "date": "2024-07"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -82.22,
+        -66.15,
+        -1.5707963267948966,
+        0.12
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=7&fov=88&pano=G3LGtP_LQIfptaxWRx1Z7Q",
+      "observation": "Two brick stacks flank a half-round window above Arhaus. The adjacent green roof has dormers, and a narrow service lane opens to the right.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -82.22,
+        -66.15,
+        -4.71238898038469,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=G3LGtP_LQIfptaxWRx1Z7Q",
+      "observation": "Wide piers separate the restaurant windows. A grating sits between curbside tree pits, and the post office has tall sashes above low basement windows.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Built the stepped gable and dormers, paved the service entrance and added recessed restaurant bays, a menu, window boxes and inset grates.",
+  "files": [
+    "green-south.js",
+    "build.js"
+  ]
+}

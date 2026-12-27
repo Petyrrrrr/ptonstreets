@@ -1,0 +1,1750 @@
+{
+  "version": 3,
+  "coordinates": "Local metres, positive east and south. Lines indicate street sections. A matched view applies only near its saved camera position and heading. Ground sampling measures support independently of photo coverage.",
+  "levels": {
+    "audited": "Matched view",
+    "partial": "Photo review",
+    "base": "Geometry only"
+  },
+  "credit": "© Grab and KartaView Contributors · CC BY-SA 4.0. Google Street View opens externally.",
+  "areas": [
+    {
+      "id": "inn",
+      "name": "Nassau Inn archway",
+      "level": "audited",
+      "segments": [
+        [
+          [
+            -64,
+            -77.7
+          ],
+          [
+            -64,
+            -116.5
+          ]
+        ]
+      ],
+      "radius": 7.3,
+      "stop": 4,
+      "marker": [
+        -64,
+        -102
+      ],
+      "offset": [
+        100,
+        0
+      ],
+      "label": "Nassau Inn",
+      "scope": "Matched eight points on the arch in each of two photos. Checked the hotel and Teresa Caffé entrances, both sidewalks and the lanterns in the June 2026 panorama.",
+      "remaining": "The approach is calibrated to the local July drive. The June panorama is higher and offset. Case graphics and hidden side returns are approximations.",
+      "photos": [
+        {
+          "label": "F1514",
+          "src": "../streets/img/F1514.jpg",
+          "source": "https://kartaview.org/details/9194681/1514",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1507",
+          "src": "../streets/img/F1507.jpg",
+          "source": "https://kartaview.org/details/9194681/1507",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1522",
+          "src": "../streets/img/F1522.jpg",
+          "source": "https://kartaview.org/details/9194681/1522",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1565",
+          "src": "../streets/img/B1565.jpg",
+          "source": "https://kartaview.org/details/9194649/1565",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1541",
+          "src": "../streets/img/F1541.jpg",
+          "source": "https://kartaview.org/details/9194681/1541",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1552",
+          "src": "../streets/img/F1552.jpg",
+          "source": "https://kartaview.org/details/9194681/1552",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1559",
+          "src": "../streets/img/B1559.jpg",
+          "source": "https://kartaview.org/details/9194649/1559",
+          "date": "2024-07"
+        }
+      ],
+      "views": [
+        [
+          -64.6815,
+          -78.096,
+          -0.00744,
+          -0.00332
+        ],
+        [
+          -63.962,
+          -82.01,
+          -0.00349,
+          -0.00512
+        ]
+      ],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            -64,
+            -109.1,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BOWCgRxeTa9TqkgJHivohg&heading=340&pitch=-2&fov=88",
+          "observation": "Looking north under the arch, the light fieldstone hotel has projecting white bays, a pedimented entrance, a notice case and a slender tree. Across the road, the high dark arched louvers sit below a white coping.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "South",
+          "pose": [
+            -64,
+            -109.1,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BOWCgRxeTa9TqkgJHivohg&heading=160&pitch=-2&fov=88",
+          "observation": "Looking south, the deep red soffit border wraps the pale underside. Paired downlights lead to stepped brick piers, a red circular restaurant sign and planted sidewalks beyond.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Deepened the soffit edge, lightened the fieldstone and built out the window returns, brackets, hood and lobby notice case. Adjusted the north tree and added utility guards at the pier.",
+      "files": [
+        "inn-bridge.js",
+        "inn-ground.js",
+        "inn-north.js",
+        "inn-street.js",
+        "inn-light.js",
+        "inn-trees.js",
+        "inn-coach.js"
+      ]
+    },
+    {
+      "id": "east",
+      "name": "Palmer Square East",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -64,
+            -116.5
+          ],
+          [
+            -64,
+            -159
+          ]
+        ]
+      ],
+      "radius": 9,
+      "pose": [
+        -64,
+        -138,
+        0,
+        0.115
+      ],
+      "marker": [
+        -64,
+        -138
+      ],
+      "offset": [
+        99,
+        0
+      ],
+      "label": "Palmer East",
+      "scope": "Side views and the directory guided the shop sequence, window bays and projecting signs north of the Inn. Both sidewalks were tested up to Hulfish.",
+      "remaining": "Parking occupancy and signs vary. The panorama snapped closer to the bridge than the original survey point. Dimensions and upper windows use visual estimates.",
+      "photos": [
+        {
+          "label": "B1594",
+          "src": "../streets/img/B1594.jpg",
+          "source": "https://kartaview.org/details/9194649/1594",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1597",
+          "src": "../streets/img/R1597.jpg",
+          "source": "https://kartaview.org/details/9194665/1597",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1619",
+          "src": "../streets/img/B1619.jpg",
+          "source": "https://kartaview.org/details/9194649/1619",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1614",
+          "src": "../streets/img/R1614.jpg",
+          "source": "https://kartaview.org/details/9194665/1614",
+          "date": "2024-07"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            -64,
+            -121.6,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=88&pano=v4-DfsIcOoc3BoY8neCGDw",
+          "observation": "Tall projecting bays flank the left curb, with a parking meter and tree nearby. Across the street the toy shop has dark arched heads, stone corner trim and an oval 1985 plaque above a continuous high brick parapet.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "South",
+          "pose": [
+            -64,
+            -121.6,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=88&pano=v4-DfsIcOoc3BoY8neCGDw",
+          "observation": "The hotel arch frames the view south. Visible details include copper-colored guards and a bicycle on the left, parking signs on the right and the warm soffit beneath the bridge.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Extended the parapet masonry, coping and corner stones above the toy shop. Raised the date plaque and detailed the display edge, service drain and fire sign. Added a curb meter and iron covers, and opened a gap between parked vehicles.",
+      "files": [
+        "inn-north.js",
+        "district.js",
+        "hulfish.js"
+      ]
+    },
+    {
+      "id": "soup",
+      "name": "Soup & Sandwich corner",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -64,
+            -159
+          ],
+          [
+            -64,
+            -180
+          ]
+        ],
+        [
+          [
+            -90,
+            -180
+          ],
+          [
+            -64,
+            -180
+          ]
+        ]
+      ],
+      "radius": 9,
+      "stop": 5,
+      "marker": [
+        -73,
+        -180
+      ],
+      "offset": [
+        109,
+        31
+      ],
+      "label": "Soup & Sandwich",
+      "scope": "Checked the twin arches, recessed café door, return windows, corner radius and the opposing Playa arcade. Moved seating off the walking line.",
+      "remaining": "Roof pitches and the hidden roof junction are inferred. The distant Witherspoon buildings are indicative scenery. Cafe furniture and vehicles are representative.",
+      "photos": [
+        {
+          "label": "B1691",
+          "src": "survey/B1691.jpg",
+          "source": "https://kartaview.org/details/9194649/1691",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1688",
+          "src": "survey/B1688.jpg",
+          "source": "https://kartaview.org/details/9194649/1688",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1685",
+          "src": "survey/B1685.jpg",
+          "source": "https://kartaview.org/details/9194649/1685",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1650",
+          "src": "survey/B1650.jpg",
+          "source": "https://kartaview.org/details/9194649/1650",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1634",
+          "src": "../streets/img/R1634.jpg",
+          "source": "https://kartaview.org/details/9194665/1634",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1628",
+          "src": "../streets/img/R1628.jpg",
+          "source": "https://kartaview.org/details/9194665/1628",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1648",
+          "src": "../streets/img/B1648.jpg",
+          "source": "https://kartaview.org/details/9194649/1648",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1622",
+          "src": "../streets/img/F1622.jpg",
+          "source": "https://kartaview.org/details/9194681/1622",
+          "date": "2024-07"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "East",
+          "pose": [
+            -73,
+            -180,
+            -1.5707963267948966,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=nUN6dcEAjDueXdD4ixaxTg",
+          "observation": "The garage has separate car and pedestrian approaches opposite the brick corner arcade. A white-trimmed vented gable breaks the metal roofline. Beyond the crossing the street leads toward a banded midrise seen through trees.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "West",
+          "pose": [
+            -73,
+            -180,
+            -4.71238898038469,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=nUN6dcEAjDueXdD4ixaxTg",
+          "observation": "The cafe has paired white arches beside its recessed porch and mottled tree trunks. Indigo awnings, residential terraces and large planters line the opposite side.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Lowered the arcade wing by a storey and modeled the cross gable, fan vents, roof seams and drainpipes. Added planting and planters, adjusted awnings and terraces and opened the sightline east past the crossing.",
+      "files": [
+        "hulfish.js",
+        "district.js"
+      ]
+    },
+    {
+      "id": "hulfish",
+      "name": "Hulfish Street",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -125,
+            -180
+          ],
+          [
+            -90,
+            -180
+          ]
+        ],
+        [
+          [
+            -64,
+            -180
+          ],
+          [
+            -36,
+            -180
+          ]
+        ]
+      ],
+      "radius": 9,
+      "pose": [
+        -106,
+        -180,
+        3.14,
+        0.11
+      ],
+      "marker": [
+        -110,
+        -180
+      ],
+      "offset": [
+        0,
+        36
+      ],
+      "label": "Hulfish St",
+      "scope": "Checked the garage mouth, curb transitions, projecting signs, balconies and court paving. Tested both sidewalks and the crossing at Playa.",
+      "remaining": "The precise court depth and terrace boundaries are estimates. Interior displays and the obscured sides of the balconies are illustrative.",
+      "photos": [
+        {
+          "label": "F1637",
+          "src": "survey/F1637.jpg",
+          "source": "https://kartaview.org/details/9194681/1637",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1647",
+          "src": "survey/F1647.jpg",
+          "source": "https://kartaview.org/details/9194681/1647",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1660",
+          "src": "survey/F1660.jpg",
+          "source": "https://kartaview.org/details/9194681/1660",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1674",
+          "src": "survey/F1674.jpg",
+          "source": "https://kartaview.org/details/9194681/1674",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1645",
+          "src": "survey/R1645.jpg",
+          "source": "https://kartaview.org/details/9194665/1645",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1687",
+          "src": "survey/R1687.jpg",
+          "source": "https://kartaview.org/details/9194665/1687",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1698",
+          "src": "survey/B1698.jpg",
+          "source": "https://kartaview.org/details/9194649/1698",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1701",
+          "src": "survey/B1701.jpg",
+          "source": "https://kartaview.org/details/9194649/1701",
+          "date": "2024-07"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "East",
+          "pose": [
+            -111,
+            -180,
+            -1.5707963267948966,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=OhUByd3_4OlAQ0ED_YT7uA",
+          "observation": "The black Rhone awning adjoins a wide pale recessed Reformation entry. Across the road a stepped garden, white rails and projecting solid balcony fronts mark the inn courtyard.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "West",
+          "pose": [
+            -111,
+            -180,
+            -4.71238898038469,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=OhUByd3_4OlAQ0ED_YT7uA",
+          "observation": "Looking west, a projecting clapboard gable rises beyond a white fence. Pale shuttered walls, large braced balconies above the shops, street trees, hanging flowers and a brick curb strip stand out.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Cut a deep arched Reformation entrance and modeled its returns and doors. Narrowed and detailed the hotel balcony bays. Added shutters, braced balconies, railings, planting and hanging baskets and muted the road paint.",
+      "files": [
+        "hulfish.js",
+        "district.js"
+      ]
+    },
+    {
+      "id": "hulfish-west",
+      "name": "West end of Hulfish",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -155,
+            -180
+          ],
+          [
+            -125,
+            -180
+          ]
+        ],
+        [
+          [
+            -144,
+            -180
+          ],
+          [
+            -144,
+            -153
+          ]
+        ]
+      ],
+      "radius": 9,
+      "pose": [
+        -141,
+        -180,
+        1.53,
+        0.097
+      ],
+      "marker": [
+        -141,
+        -180
+      ],
+      "offset": [
+        -101,
+        0
+      ],
+      "label": "West end",
+      "scope": "Rebuilt the gabled entrance and checked the western crosswalk, garage-side parking and the turn into Palmer West.",
+      "remaining": "The western approach continues beyond the walkable review section as simplified scenery. Tree positions and distant parking structures are approximate.",
+      "photos": [
+        {
+          "label": "F1686",
+          "src": "survey/F1686.jpg",
+          "source": "https://kartaview.org/details/9194681/1686",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1700",
+          "src": "survey/F1700.jpg",
+          "source": "https://kartaview.org/details/9194681/1700",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1705",
+          "src": "survey/F1705.jpg",
+          "source": "https://kartaview.org/details/9194681/1705",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1711",
+          "src": "survey/B1711.jpg",
+          "source": "https://kartaview.org/details/9194649/1711",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1719",
+          "src": "survey/B1719.jpg",
+          "source": "https://kartaview.org/details/9194649/1719",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1700",
+          "src": "survey/R1700.jpg",
+          "source": "https://kartaview.org/details/9194665/1700",
+          "date": "2024-07"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "East",
+          "pose": [
+            -140,
+            -180,
+            -1.5707963267948966,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=8myifg4cFts9Ateff7nLiQ",
+          "observation": "The white gable has a lattice clerestory, central rectangular vent and black awnings over multipane windows. Flower baskets hang from the lamps by the crossing.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "West",
+          "pose": [
+            -140,
+            -180,
+            -4.71238898038469,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=8myifg4cFts9Ateff7nLiQ",
+          "observation": "US 206 and 1 route shields mark the junction. The shuttered brick corner has a raised parapet rail. Beyond it the street continues through trees past brick offices and low deck openings.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Added route shields and flower baskets, built clerestory windows and a grille into the gable, and extended the curb, tree canopy, road and backdrop with individual buildings and a parking deck.",
+      "files": [
+        "hulfish.js",
+        "palmer-west.js"
+      ]
+    },
+    {
+      "id": "lindt",
+      "name": "Lindt & Tap Room garden",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -144,
+            -153
+          ],
+          [
+            -144,
+            -130
+          ]
+        ]
+      ],
+      "radius": 9,
+      "stop": 7,
+      "marker": [
+        -144,
+        -139
+      ],
+      "offset": [
+        -94,
+        0
+      ],
+      "label": "Lindt",
+      "scope": "The model retains nine calibration points from a previous comparison. The original screenshot is excluded.",
+      "remaining": "The original calibration screenshot is private. Check the canopy, parking, ridge heights and terrace planting with permissioned photos.",
+      "photos": [],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            -146.52,
+            -145.25,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=98&pano=1lfokpeHcyFl4k3iTOlV7Q",
+          "observation": "A mature tree shades the Bluemercury arch. Across the road the eaves change height at Barbour and Johnny Was, with white shutters and chimneys on the brick building.",
+          "date": "Jun 2026",
+          "horizontalFov": 98
+        },
+        {
+          "dir": "South",
+          "pose": [
+            -146.52,
+            -145.25,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=98&pano=1lfokpeHcyFl4k3iTOlV7Q",
+          "observation": "The raised Tap Room planting beds face an open white gallery. Parking runs along both sides toward the crossing at the steps.",
+          "date": "Jun 2026",
+          "horizontalFov": 98
+        }
+      ],
+      "changes": "Widened the tree crown, planted the strip beside the passage and refined the shutters, cornices, projecting shop trim and roofline opposite Lindt.",
+      "panoramas": [
+        {
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=40.3504149,-74.661965&heading=93.44&pitch=-1.93&fov=75",
+          "label": "Shopfront"
+        }
+      ],
+      "files": [
+        "palmer-west.js",
+        "west-garden.js"
+      ]
+    },
+    {
+      "id": "west",
+      "name": "Palmer Square West",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -144,
+            -130
+          ],
+          [
+            -144,
+            -66.5
+          ],
+          [
+            -121,
+            -66.5
+          ]
+        ]
+      ],
+      "radius": 12,
+      "stop": 6,
+      "marker": [
+        -144,
+        -92
+      ],
+      "offset": [
+        -98,
+        0
+      ],
+      "label": "Palmer West",
+      "scope": "Three June 2026 panoramas guide the cycle corrals, garden crossing, stair rails, stone passage, gallery and south bend. The sidewalk now connects the terrace to the corner.",
+      "remaining": "The passage depth, garden path grade, tree crowns and window displays are estimates. The view starts near the center of the road.",
+      "photos": [],
+      "panoramas": [
+        {
+          "label": "Crossing",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LmkcuK8UX2lMgidggmgVBw&heading=151&pitch=-6&fov=75"
+        },
+        {
+          "label": "Steps",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LmkcuK8UX2lMgidggmgVBw&heading=80&pitch=-6&fov=75"
+        },
+        {
+          "label": "Gallery",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=40aGglbZmDBdG4A8taPYow&heading=180&pitch=-6&fov=75"
+        },
+        {
+          "label": "Bend",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GCevSiU0ZEvN73tP_koaPw&heading=150.74&pitch=-6&fov=75"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            -146.73,
+            -102.24,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=103&pano=40aGglbZmDBdG4A8taPYow",
+          "observation": "Dandelion and Lace Silhouettes flank a segmental stone passage. A light brick upper floor and dormers continue above it. Across the road a low sign stands at the garden steps.",
+          "date": "Jun 2026",
+          "horizontalFov": 103
+        },
+        {
+          "dir": "South",
+          "pose": [
+            -146.73,
+            -102.24,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=103&pano=40aGglbZmDBdG4A8taPYow",
+          "observation": "A shared upstairs veranda runs above Lilly Pulitzer and Highbar. Three white rails, a pale ceiling and a recessed green door face the open lawn.",
+          "date": "Jun 2026",
+          "horizontalFov": 103
+        }
+      ],
+      "changes": "Brought the shops closer to the curb, rebuilt the gallery and passage, and corrected the direction of parked cars. Lowered the hedge and connected seven walkable steps to the garden path.",
+      "files": [
+        "west-garden.js",
+        "palmer-west.js"
+      ]
+    },
+    {
+      "id": "arhaus",
+      "name": "Arhaus approach",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -95.5,
+            -66.5
+          ],
+          [
+            -64,
+            -66.5
+          ],
+          [
+            -64,
+            -77.7
+          ]
+        ]
+      ],
+      "radius": 9,
+      "stop": 3,
+      "marker": [
+        -73,
+        -66.5
+      ],
+      "offset": [
+        91,
+        0
+      ],
+      "label": "Arhaus",
+      "scope": "Checked the arch approach, Arhaus display bays, paired upper windows, brick return and the curve into Palmer East.",
+      "remaining": "The far end of the service lane is inferred. The 2021 works beside the post office are omitted using the July 2024 view.",
+      "photos": [
+        {
+          "label": "F1496",
+          "src": "../streets/img/F1496.jpg",
+          "source": "https://kartaview.org/details/9194681/1496",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1504",
+          "src": "../streets/img/F1504.jpg",
+          "source": "https://kartaview.org/details/9194681/1504",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1506",
+          "src": "../streets/img/B1506.jpg",
+          "source": "https://kartaview.org/details/9194649/1506",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1508",
+          "src": "../streets/img/B1508.jpg",
+          "source": "https://kartaview.org/details/9194649/1508",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1508",
+          "src": "../streets/img/R1508.jpg",
+          "source": "https://kartaview.org/details/9194665/1508",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1503",
+          "src": "../streets/img/R1503.jpg",
+          "source": "https://kartaview.org/details/9194665/1503",
+          "date": "2024-07"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "East",
+          "pose": [
+            -82.22,
+            -66.15,
+            -1.5707963267948966,
+            0.12
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=7&fov=88&pano=G3LGtP_LQIfptaxWRx1Z7Q",
+          "observation": "Two brick stacks flank a half-round window above Arhaus. The adjacent green roof has dormers, and a narrow service lane opens to the right.",
+          "date": "Dec 2021"
+        },
+        {
+          "dir": "West",
+          "pose": [
+            -82.22,
+            -66.15,
+            -4.71238898038469,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=G3LGtP_LQIfptaxWRx1Z7Q",
+          "observation": "Wide piers separate the restaurant windows. A grating sits between curbside tree pits, and the post office has tall sashes above low basement windows.",
+          "date": "Dec 2021"
+        }
+      ],
+      "changes": "Built the stepped gable and dormers, paved the service entrance and added recessed restaurant bays, a menu, window boxes and inset grates.",
+      "files": [
+        "green-south.js",
+        "build.js"
+      ]
+    },
+    {
+      "id": "green",
+      "name": "Palmer Green",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -95.5,
+            -10
+          ],
+          [
+            -95.5,
+            -66.5
+          ]
+        ]
+      ],
+      "radius": 14,
+      "stop": 2,
+      "marker": [
+        -95.5,
+        -36
+      ],
+      "offset": [
+        14,
+        11
+      ],
+      "label": "The Green",
+      "scope": "Compared the east drive, railing, tiger, paving, J.Crew sidewalk and corner near the post office. The western drive has its own record.",
+      "remaining": "The van obscures the base of the stairs. The courtyard is scenery and the tiger is an approximation.",
+      "photos": [
+        {
+          "label": "F1449",
+          "src": "../streets/img/F1449.jpg",
+          "source": "https://kartaview.org/details/9194681/1449",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1456",
+          "src": "../streets/img/F1456.jpg",
+          "source": "https://kartaview.org/details/9194681/1456",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1465",
+          "src": "../streets/img/F1465.jpg",
+          "source": "https://kartaview.org/details/9194681/1465",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1466",
+          "src": "../streets/img/B1466.jpg",
+          "source": "https://kartaview.org/details/9194649/1466",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1465",
+          "src": "../streets/img/R1465.jpg",
+          "source": "https://kartaview.org/details/9194665/1465",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1483",
+          "src": "../streets/img/B1483.jpg",
+          "source": "https://kartaview.org/details/9194649/1483",
+          "date": "2024-07"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            -96.51,
+            -38.5,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=88&pano=PIhwsvjjtF6LHBcj7bOfVg",
+          "observation": "The J.Crew sign fills an upper window above Winberie’s. Two sets of turn arrows lead past curb parking, a truck restriction and a yield sign.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "South",
+          "pose": [
+            -96.51,
+            -38.5,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=88&pano=PIhwsvjjtF6LHBcj7bOfVg",
+          "observation": "The steps and planted terrace sit beside the kiosk. Across the lane, the path and tiger pedestal are visible over the low hedge.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Moved J.Crew above the restaurant and added the stair plaza, railings and planters. Opened views across the lawn and shifted turn arrows clear of parking.",
+      "files": [
+        "green-drive.js",
+        "green-south.js"
+      ]
+    },
+    {
+      "id": "chambers",
+      "name": "Chambers to John Street",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -288,
+            0
+          ],
+          [
+            -155,
+            0
+          ]
+        ]
+      ],
+      "radius": 14,
+      "stop": 1,
+      "marker": [
+        -230,
+        0
+      ],
+      "offset": [
+        0,
+        31
+      ],
+      "label": "Chambers St",
+      "scope": "Checked the Graduate roofline, alley opening, street crossings and campus edge in both directions. The signal farther west is at Bank Street. Chambers has a stop sign.",
+      "remaining": "The escape geometry, hotel dormer spacing and campus skyline are estimated. The camera is on the straightened street axis. Parked vehicles are representative.",
+      "photos": [
+        {
+          "label": "E17",
+          "src": "../streets/img/E17.jpg",
+          "source": "https://kartaview.org/details/2069430/17",
+          "date": "2020-01"
+        },
+        {
+          "label": "E18",
+          "src": "../streets/img/E18.jpg",
+          "source": "https://kartaview.org/details/2069430/18",
+          "date": "2020-01"
+        },
+        {
+          "label": "W621",
+          "src": "../streets/img/W621.jpg",
+          "source": "https://kartaview.org/details/2069550/621",
+          "date": "2020-01"
+        },
+        {
+          "label": "F1398",
+          "src": "../streets/img/F1398.jpg",
+          "source": "https://kartaview.org/details/9194681/1398",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1401",
+          "src": "../streets/img/B1401.jpg",
+          "source": "https://kartaview.org/details/9194649/1401",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1404",
+          "src": "../streets/img/B1404.jpg",
+          "source": "https://kartaview.org/details/9194649/1404",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1417",
+          "src": "../streets/img/B1417.jpg",
+          "source": "https://kartaview.org/details/9194649/1417",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1420",
+          "src": "../streets/img/B1420.jpg",
+          "source": "https://kartaview.org/details/9194649/1420",
+          "date": "2024-07"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "East",
+          "pose": [
+            -226,
+            3.5,
+            -1.5707963267948966,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=V-VeMN4PHxXC-fdp4AftFw",
+          "observation": "At 26 Nassau looking east, the painted median narrows near a shared-lane marking. A dark iron escape projects from the exposed ZOË return. A white bench and noticeboard sit back from the sidewalk. The model had bare windows here.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "West",
+          "pose": [
+            -226,
+            3.5,
+            -4.71238898038469,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=V-VeMN4PHxXC-fdp4AftFw",
+          "observation": "The Graduate blade is readable down the street, with plain upper windows and dormers against the roof. On the campus side, parked cars and broad tree crowns frame a lawn where the model showed a long stone wall.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Added the ZOË fire escape, bench and board, double-sided Graduate lettering, a tapered median border, campus parking and a deeper canopy. The false campus wall and hotel shutters were removed.",
+      "files": [
+        "nassau-edge.js",
+        "campus-returns.js",
+        "nassau.js"
+      ]
+    },
+    {
+      "id": "nassau",
+      "name": "Nassau at Palmer Square",
+      "level": "audited",
+      "segments": [
+        [
+          [
+            -155,
+            0
+          ],
+          [
+            -78,
+            0
+          ]
+        ],
+        [
+          [
+            -121,
+            0
+          ],
+          [
+            -121,
+            -10
+          ]
+        ],
+        [
+          [
+            -95.5,
+            0
+          ],
+          [
+            -95.5,
+            -10
+          ]
+        ]
+      ],
+      "radius": 14,
+      "stop": 8,
+      "marker": [
+        -115,
+        0
+      ],
+      "offset": [
+        0,
+        31
+      ],
+      "label": "Nassau St",
+      "scope": "Compared the turn pocket, crosswalks, curb uses, coach, pedestrian sign and banner lamps with capture 1415 and nearby frames.",
+      "remaining": "The road markings, pedestrian sign, shelter and coach still use the earlier drive sequence as well as this pair. The fanlight proportions, sign lettering and partially hidden campus buildings are approximate.",
+      "photos": [
+        {
+          "label": "F1415",
+          "src": "../streets/img/F1415.jpg",
+          "source": "https://kartaview.org/details/9194681/1415",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1420",
+          "src": "../streets/img/F1420.jpg",
+          "source": "https://kartaview.org/details/9194681/1420",
+          "date": "2024-07"
+        },
+        {
+          "label": "W609",
+          "src": "../streets/img/W609.jpg",
+          "source": "https://kartaview.org/details/2069550/609",
+          "date": "2020-01"
+        },
+        {
+          "label": "E24",
+          "src": "../streets/img/E24.jpg",
+          "source": "https://kartaview.org/details/2069430/24",
+          "date": "2020-01"
+        }
+      ],
+      "views": [
+        [
+          -134.6,
+          0.388,
+          -1.543,
+          -0.005
+        ]
+      ],
+      "pair": [
+        {
+          "dir": "East",
+          "pose": [
+            -117,
+            0,
+            -1.5707963267948966,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=BAXi9iS1JBSQ2LhNyIOhAg",
+          "observation": "The cream kiosk, clay-tile roof, pale beds along the Green and church stair rails are distinctive. Lamp brackets are bare at the Green in this June 2026 view. The staged coach sits on a different side of the model road.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "West",
+          "pose": [
+            -117,
+            0,
+            -4.71238898038469,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=BAXi9iS1JBSQ2LhNyIOhAg",
+          "observation": "The museum corner has pale projecting display frames and a pitched brick end with a fanlight. In the first pass the approach was a stock dark shopfront. Tree crowns hide much of the campus roofline.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Framed and re-glazed the Nassau museum storefront, connected the pediment and roof to the drive facade, added stair rails, ornamental grasses and layered campus trees. Left two banner brackets bare.",
+      "files": [
+        "nassau.js",
+        "nassau-edge.js",
+        "campus-returns.js"
+      ]
+    },
+    {
+      "id": "witherspoon",
+      "name": "Witherspoon approach",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -78,
+            0
+          ],
+          [
+            23.95,
+            0
+          ]
+        ]
+      ],
+      "radius": 14,
+      "pose": [
+        -37,
+        2.5,
+        -1.57,
+        0.02
+      ],
+      "marker": [
+        -26,
+        0
+      ],
+      "offset": [
+        0,
+        31
+      ],
+      "label": "Witherspoon",
+      "scope": "Checked the Hamilton gables, bank arches, campus gate and the signal arms with paired signs. Tested lanes and crossings through the intersection.",
+      "remaining": "The paired view does not resolve every sign, poster, interior or distance to the gate. Tree sizes and stationary traffic are staged.",
+      "photos": [
+        {
+          "label": "W606",
+          "src": "../streets/img/W606.jpg",
+          "source": "https://kartaview.org/details/2069550/606",
+          "date": "2020-01"
+        },
+        {
+          "label": "W603",
+          "src": "../streets/img/W603.jpg",
+          "source": "https://kartaview.org/details/2069550/603",
+          "date": "2020-01"
+        },
+        {
+          "label": "E26",
+          "src": "../streets/img/E26.jpg",
+          "source": "https://kartaview.org/details/2069430/26",
+          "date": "2020-01"
+        },
+        {
+          "label": "E28",
+          "src": "../streets/img/E28.jpg",
+          "source": "https://kartaview.org/details/2069430/28",
+          "date": "2020-01"
+        },
+        {
+          "label": "E30",
+          "src": "../streets/img/E30.jpg",
+          "source": "https://kartaview.org/details/2069430/30",
+          "date": "2020-01"
+        },
+        {
+          "label": "E31",
+          "src": "../streets/img/E31.jpg",
+          "source": "https://kartaview.org/details/2069430/31",
+          "date": "2020-01"
+        },
+        {
+          "label": "B1422",
+          "src": "../streets/img/B1422.jpg",
+          "source": "https://kartaview.org/details/9194649/1422",
+          "date": "2024-07"
+        },
+        {
+          "label": "W616",
+          "src": "../streets/img/W616.jpg",
+          "source": "https://kartaview.org/details/2069550/616",
+          "date": "2020-01"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "East",
+          "pose": [
+            -35,
+            3.5,
+            -1.5707963267948966,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=CuU2mE41_-TQ7z_DbyrBKA",
+          "observation": "At 84 Nassau the corner bank has three prominent pale arches, greenish fanlights and dark inset glazing. The Tudor corner shows beyond it. Curb fixtures include urns and a colorful posting cabinet. The render had four arches.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "West",
+          "pose": [
+            -35,
+            3.5,
+            -4.71238898038469,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=CuU2mE41_-TQ7z_DbyrBKA",
+          "observation": "The PNC frontage has square upper openings with blue reflections and a long dark ground floor. The render repeated retail shelving. The campus fence opens between two piers behind a broad canopy.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Corrected the bank arch count and side massing, added a wall of lobby glazing, gate piers, curb urns, poster cylinder and tree cover. Removed the extra ONLY legend in the turn lane.",
+      "files": [
+        "witherspoon.js",
+        "nassau.js",
+        "campus-returns.js"
+      ]
+    },
+    {
+      "id": "side",
+      "name": "Witherspoon Street",
+      "level": "partial",
+      "segments": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -34.4
+          ]
+        ]
+      ],
+      "radius": 7,
+      "pose": [
+        0,
+        -28.52,
+        -2.998,
+        -0.048
+      ],
+      "marker": [
+        0,
+        -28
+      ],
+      "offset": [
+        -54,
+        -43
+      ],
+      "label": "Witherspoon N",
+      "scope": "At 5 Witherspoon the June 2026 view shows one northbound lane, gray pavers, a bike corral, inset trees and the bank’s arched return.",
+      "remaining": "Only the immediate corner is walkable. Beyond it the street wall is visual context. Farther storefronts, heights, furniture spacing and the depth of the block are inferred.",
+      "photos": [
+        {
+          "label": "E31",
+          "src": "../streets/img/E31.jpg",
+          "source": "https://kartaview.org/details/2069430/31",
+          "date": "2020-01"
+        },
+        {
+          "label": "W603",
+          "src": "../streets/img/W603.jpg",
+          "source": "https://kartaview.org/details/2069550/603",
+          "date": "2020-01"
+        }
+      ],
+      "panoramas": [
+        {
+          "label": "South",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=151&pitch=-2&fov=83"
+        },
+        {
+          "label": "Bank",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=255.33&pitch=-2&fov=83"
+        },
+        {
+          "label": "North",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=333.38&pitch=-2&fov=83"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            0,
+            -28.52,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=340&pitch=-2&fov=88",
+          "observation": "From 5 Witherspoon the pavers and parked row continue north. Hamilton gives way to a light restaurant facade with shutters and a vertical sign on the right. A columned entrance is on the left. The model road and shop walls previously stopped in open space.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "South",
+          "pose": [
+            0,
+            -28.52,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=160&pitch=-2&fov=88",
+          "observation": "Looking to Nassau, the bicycle racks, amber wheel stop, 6097 sign and planted container face the white bank return. A hydrant and dark lamps flank the walk. The gate and mature trees close the sightline.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Extended the paving and parking vista, built the columned office, restaurant frontage, Rolex valances and raised displays, added metal stair rails, hydrant, cone, seating, young trees and planters. Corrected the bank's depth.",
+      "files": [
+        "witherspoon.js",
+        "campus-returns.js"
+      ]
+    },
+    {
+      "id": "south",
+      "name": "Palmer Square South",
+      "marker": [
+        -106,
+        -66.5
+      ],
+      "offset": [
+        0,
+        -40
+      ],
+      "pose": [
+        -106,
+        -66.5,
+        -2.92,
+        0.05
+      ],
+      "label": "South",
+      "segments": [
+        [
+          [
+            -121,
+            -66.5
+          ],
+          [
+            -95.5,
+            -66.5
+          ]
+        ]
+      ],
+      "radius": 8,
+      "level": "partial",
+      "photos": [
+        {
+          "label": "F1465",
+          "src": "../streets/img/F1465.jpg",
+          "source": "https://kartaview.org/details/9194681/1465",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1483",
+          "src": "../streets/img/B1483.jpg",
+          "source": "https://kartaview.org/details/9194649/1483",
+          "date": "2024-07"
+        },
+        {
+          "label": "F1482",
+          "src": "../streets/img/F1482.jpg",
+          "source": "https://kartaview.org/details/9194681/1482",
+          "date": "2024-07"
+        },
+        {
+          "label": "R1499",
+          "src": "../streets/img/R1499.jpg",
+          "source": "https://kartaview.org/details/9194665/1499",
+          "date": "2024-07"
+        }
+      ],
+      "scope": "Compared the old post office, Winberie’s frontage, parking and south edge of the lawn with the approach from the Green.",
+      "remaining": "The December 2021 panorama shows temporary construction. The model uses the later open sidewalk and summer foliage.",
+      "pair": [
+        {
+          "dir": "East",
+          "pose": [
+            -108,
+            -66.5,
+            -1.5707963267948966,
+            0.08
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=88&pano=N2BTz0vC9-sMM2_slX-dgA",
+          "observation": "A slim concrete island separates a short turn lane from the main street. Above the corner shop, a glazed top floor sits beneath a broad eave.",
+          "date": "Dec 2021"
+        },
+        {
+          "dir": "West",
+          "pose": [
+            -108,
+            -66.5,
+            -4.71238898038469,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=N2BTz0vC9-sMM2_slX-dgA",
+          "observation": "A brick crossing runs to the white shop windows on the corner. Benches face the street from the lawn side, behind parallel parking.",
+          "date": "Dec 2021"
+        }
+      ],
+      "changes": "Separated the rounded island from the Green and added its bypass, signs, paved crossings, lawn path, parking, benches and glazed roof band.",
+      "files": [
+        "green-south.js",
+        "west-garden.js"
+      ]
+    },
+    {
+      "id": "green-west",
+      "name": "Green · west drive",
+      "marker": [
+        -121,
+        -36
+      ],
+      "offset": [
+        -101,
+        -21
+      ],
+      "pose": [
+        -119.28,
+        -36.14,
+        -2.989,
+        -0.072
+      ],
+      "label": "West drive",
+      "segments": [
+        [
+          [
+            -121,
+            -10
+          ],
+          [
+            -121,
+            -66.5
+          ]
+        ]
+      ],
+      "radius": 10,
+      "scope": "The June 2026 panorama shows two outbound turn lanes, west-side parking, the iron fence, Faherty’s blue awnings and red shutters, and the low Veronica Beard storefront.",
+      "remaining": "Parked vehicles hide parts of the storefront bases. Exact window widths and roof setbacks are estimated.",
+      "level": "partial",
+      "photos": [],
+      "panoramas": [
+        {
+          "label": "Turns",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=151&pitch=-2&fov=83"
+        },
+        {
+          "label": "Shops",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=263.66&pitch=-2&fov=83"
+        },
+        {
+          "label": "North",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=325.03&pitch=-2&fov=83"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            -119.84,
+            -35.54,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=340&pitch=-2&fov=88",
+          "observation": "Blue awnings lead to a brick corner with two shutter patterns, a pediment and a white upper addition. The low railing reveals the lawn path.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "South",
+          "pose": [
+            -119.84,
+            -35.54,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=160&pitch=-2&fov=88",
+          "observation": "Two marked turn lanes approach Nassau beside a row of south-facing parked cars. The museum store has white shutters and a dark door under a fanlight.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Rebuilt the corner bays and rooftop addition, refined the museum door, lowered the hedge and turned the parked cars toward Nassau.",
+      "files": [
+        "green-drive.js",
+        "green-south.js"
+      ]
+    },
+    {
+      "id": "graduate",
+      "name": "Chambers Street",
+      "label": "Graduate",
+      "marker": [
+        -243.65,
+        -22
+      ],
+      "offset": [
+        -6,
+        -84
+      ],
+      "radius": 7,
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -243.65,
+            0
+          ],
+          [
+            -243.65,
+            -31
+          ]
+        ]
+      ],
+      "pose": [
+        -243.79,
+        -26.374,
+        -3.09,
+        0.005
+      ],
+      "scope": "The 2026 view shows the stop sign, double yellow lines, the crossing at the street mouth, globe lamps and Sakrid’s pair of broad windows.",
+      "remaining": "The church and hotel wings beyond the walk are approximate. The stained-glass pattern and distant tower details are illustrative. Hours on the restriction plate are unreadable.",
+      "photos": [
+        {
+          "label": "B1401",
+          "src": "../streets/img/B1401.jpg",
+          "source": "https://kartaview.org/details/9194649/1401",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1403",
+          "src": "../streets/img/B1403.jpg",
+          "source": "https://kartaview.org/details/9194649/1403",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1404",
+          "src": "../streets/img/B1404.jpg",
+          "source": "https://kartaview.org/details/9194649/1404",
+          "date": "2024-07"
+        }
+      ],
+      "panoramas": [
+        {
+          "label": "Chambers",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=157&pitch=-2&fov=83"
+        },
+        {
+          "label": "Sakrid",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=231.47&pitch=-2&fov=83"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            -243.65,
+            -22.4,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=340&pitch=-2&fov=88",
+          "observation": "From 2 Chambers the right side has tall pointed windows, stone buttresses, planting and a line of parked cars. Across the street the Sakrid windows lead to white-trimmed hotel openings and a lower red brick wing. The model showed a largely blank church flank.",
+          "date": "Jun 2026"
+        },
+        {
+          "dir": "South",
+          "pose": [
+            -243.65,
+            -22.4,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=160&pitch=-2&fov=88",
+          "observation": "The STOP and no-left-turn signs stand clear of Sakrid above a metal grate. A low hedge and small reddish tree mark the church corner. Beyond the zebra crossing the curb is lined with cars under trees, with Gothic campus windows above.",
+          "date": "Jun 2026"
+        }
+      ],
+      "changes": "Added leaded lancets, the gabled church return, planting, hotel wing, framed hotel openings and coffee-shop grilles. Widened the walk, moved the stop post and bar away from the wall, aligned the yellow lines and relocated parked vehicles.",
+      "files": [
+        "campus-returns.js",
+        "nassau-edge.js"
+      ]
+    },
+    {
+      "id": "alley",
+      "name": "John Street Alley",
+      "label": "John St",
+      "marker": [
+        -177.49,
+        -11.5
+      ],
+      "offset": [
+        -22,
+        -24
+      ],
+      "radius": 4.5,
+      "level": "partial",
+      "segments": [
+        [
+          [
+            -177.49,
+            0
+          ],
+          [
+            -177.49,
+            -13.32
+          ]
+        ]
+      ],
+      "pose": [
+        -177.49,
+        -9.77,
+        0.002,
+        0.048
+      ],
+      "scope": "The June 2026 views at the mouth of the alley supersede the older pavement treatment. The walking boundary stops just inside the buildings.",
+      "remaining": "The review looks in from Nassau. Only the first few meters of the alley are walkable. Its service doors, distant end, campus windows and roof heights are inferred.",
+      "photos": [
+        {
+          "label": "B1415",
+          "src": "../streets/img/B1415.jpg",
+          "source": "https://kartaview.org/details/9194649/1415",
+          "date": "2024-07"
+        },
+        {
+          "label": "B1416",
+          "src": "../streets/img/B1416.jpg",
+          "source": "https://kartaview.org/details/9194649/1416",
+          "date": "2024-07"
+        },
+        {
+          "label": "W615",
+          "src": "../streets/img/W615.jpg",
+          "source": "https://kartaview.org/details/2069550/615",
+          "date": "2020-01"
+        },
+        {
+          "label": "E21",
+          "src": "../streets/img/E21.jpg",
+          "source": "https://kartaview.org/details/2069430/21",
+          "date": "2020-01"
+        }
+      ],
+      "pair": [
+        {
+          "dir": "North",
+          "pose": [
+            -177.49,
+            -1.39,
+            0,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=101&pano=9dN1kTawkGcpbAedWQKguA",
+          "observation": "The entrance lies between Madewell’s two cream awnings and a fanlight at Urban Outfitters. Gray pavers run across the opening between two white bars.",
+          "date": "Jun 2026",
+          "horizontalFov": 101
+        },
+        {
+          "dir": "South",
+          "pose": [
+            -177.49,
+            -1.39,
+            -3.141592653589793,
+            -0.035
+          ],
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=101&pano=9dN1kTawkGcpbAedWQKguA",
+          "observation": "The gap in the yellow median points at the alley. Parked cars and mature trees frame grouped stone windows and roof dormers on the campus side.",
+          "date": "Jun 2026",
+          "horizontalFov": 101
+        }
+      ],
+      "changes": "Replaced both generic corner shops, extended the alley walls, rebuilt the paved apron and modeled a lower dormered campus wing across Nassau.",
+      "files": [
+        "john-street.js",
+        "nassau.js"
+      ]
+    }
+  ]
+}

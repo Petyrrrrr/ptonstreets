@@ -1,0 +1,15 @@
+{
+  "name": "princeton-walk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Walk, review and improve a model of downtown Princeton, New Jersey.",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build": "node tools/run.mjs build",
+    "test": "node tools/run.mjs test",
+    "bake": "node tools/run.mjs bake",
+    "props": "node tools/run.mjs props"
+  }
+}

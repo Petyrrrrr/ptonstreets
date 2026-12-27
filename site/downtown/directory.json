@@ -1,0 +1,563 @@
+[
+ {
+  "name": "Jammin’ Crepes",
+  "x": -281.9736842105263,
+  "z": -13.7,
+  "nx": 0,
+  "nz": 1,
+  "width": 10.000631578947365,
+  "address": "20 Nassau St"
+ },
+ {
+  "name": "MORNING GLORY",
+  "x": -273.42894736842106,
+  "z": -13.7,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.984842105263156,
+  "address": "20 Nassau St"
+ },
+ {
+  "name": "NASSAU BARBERS",
+  "x": -267.3973684210527,
+  "z": -13.7,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.974315789473683,
+  "address": "20 Nassau St"
+ },
+ {
+  "name": "MILK & COOKIES",
+  "x": -261.8684210526316,
+  "z": -13.7,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.979578947368419,
+  "address": "20 Nassau St"
+ },
+ {
+  "name": "SAKRID COFFEE",
+  "x": -253.82631578947374,
+  "z": -13.7,
+  "nx": 0,
+  "nz": 1,
+  "width": 10.000631578947365,
+  "address": "20 Nassau St"
+ },
+ {
+  "name": "GRADUATE PRINCETON",
+  "x": -248.8,
+  "z": -28.3,
+  "nx": 1,
+  "nz": 6.123233995736766e-17,
+  "width": 5.2,
+  "address": "10 Chambers St"
+ },
+ {
+  "name": "ZOË",
+  "x": -205.25,
+  "z": -12.3,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.448,
+  "address": "30 Nassau St"
+ },
+ {
+  "name": "lululemon",
+  "x": -195.4,
+  "z": -12.3,
+  "nx": 0,
+  "nz": 1,
+  "width": 12.147999999999989,
+  "address": "36 Nassau St"
+ },
+ {
+  "name": "WARBY PARKER",
+  "x": -153.45,
+  "z": -13,
+  "nx": 0,
+  "nz": 1,
+  "width": 12.848000000000006,
+  "address": "46 Nassau St"
+ },
+ {
+  "name": "POLO RALPH LAUREN",
+  "x": -142,
+  "z": -13,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.947999999999997,
+  "address": "54 Nassau St"
+ },
+ {
+  "name": "MUSEUM STORE",
+  "x": -133.2,
+  "z": -13,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.547999999999997,
+  "address": "56 Nassau St"
+ },
+ {
+  "name": "PNC BANK",
+  "x": -60.5,
+  "z": -14.4,
+  "nx": 0,
+  "nz": 1,
+  "width": 22.17,
+  "address": "76 Nassau St"
+ },
+ {
+  "name": "KUNG FU TEA",
+  "x": -44.65,
+  "z": -14.4,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.448,
+  "address": "80 Nassau St"
+ },
+ {
+  "name": "PROOF",
+  "x": -35,
+  "z": -14.4,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.747999999999998,
+  "address": "84 Nassau St"
+ },
+ {
+  "name": "MTea",
+  "x": -27.4,
+  "z": -14.4,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.3480000000000025,
+  "address": "86 Nassau St"
+ },
+ {
+  "name": "HAMILTON",
+  "x": 17.2,
+  "z": -14.6,
+  "nx": 0,
+  "nz": 1,
+  "width": 13.948,
+  "address": "92 Nassau St"
+ },
+ {
+  "name": "J.CREW",
+  "x": -90.5,
+  "z": -52.43,
+  "nx": -1,
+  "nz": 0,
+  "width": 21.36,
+  "address": "1 Palmer Square East"
+ },
+ {
+  "name": "ARHAUS",
+  "x": -56.7,
+  "z": -72.3,
+  "nx": -1,
+  "nz": 0,
+  "width": 22,
+  "address": "17 Palmer Square East"
+ },
+ {
+  "name": "Princeton Soup & Sandwich Company",
+  "x": -81.05000000000001,
+  "z": -170.8,
+  "nx": 0,
+  "nz": -1,
+  "width": 16.299999999999997,
+  "address": "30 Palmer Square East",
+  "view": [
+   -69.7,
+   -180.55,
+   2.535,
+   0.149
+  ]
+ },
+ {
+  "name": "FRAMEBRIDGE",
+  "x": -72.9,
+  "z": -152,
+  "nx": 1,
+  "nz": 0,
+  "width": 14,
+  "address": "28 Palmer Square East"
+ },
+ {
+  "name": "NASSAU INN",
+  "x": -71.9,
+  "z": -106.4,
+  "nx": 1,
+  "nz": 0,
+  "width": 11.96,
+  "address": "10 Palmer Square",
+  "view": [
+   -65.03,
+   -106.4,
+   1.5707963267948966,
+   0.057
+  ]
+ },
+ {
+  "name": "PLAYA BOWLS",
+  "x": -48.8,
+  "z": -170.8,
+  "nx": 0,
+  "nz": -1,
+  "width": 15.800000000000004,
+  "address": "10 Hulfish St",
+  "view": [
+   -63.65,
+   -179.9,
+   -2.405,
+   0.14
+  ]
+ },
+ {
+  "name": "Triumph Brewing Company",
+  "x": -71.12,
+  "z": -77.96,
+  "nx": 1,
+  "nz": 0,
+  "width": 12.46,
+  "address": "20 Palmer Square East"
+ },
+ {
+  "name": "jaZams",
+  "x": -56.7,
+  "z": -150.324,
+  "nx": -1,
+  "nz": 0,
+  "width": 42.45,
+  "address": "25 Palmer Square East"
+ },
+ {
+  "name": "TERESA CAFFÉ",
+  "x": -56.7,
+  "z": -106.4,
+  "nx": -1,
+  "nz": 0,
+  "width": 12,
+  "address": "23 Palmer Square East",
+  "view": [
+   -63.3,
+   -106.4,
+   -1.5707963267948966,
+   0.08
+  ]
+ },
+ {
+  "name": "alo",
+  "x": -115.4,
+  "z": -188.6,
+  "nx": 0,
+  "nz": 1,
+  "width": 17.200000000000003,
+  "address": "23 Hulfish St"
+ },
+ {
+  "name": "RHONE",
+  "x": -100.825,
+  "z": -186.85,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.650000000000006,
+  "address": "19 Hulfish St"
+ },
+ {
+  "name": "REFORMATION",
+  "x": -90.5,
+  "z": -186.85,
+  "nx": 0,
+  "nz": 1,
+  "width": 11,
+  "address": "15 Hulfish St"
+ },
+ {
+  "name": "BRANDY MELVILLE",
+  "x": -75.53,
+  "z": -186.85,
+  "nx": 0,
+  "nz": 1,
+  "width": 18.939999999999998,
+  "address": "11 Hulfish St"
+ },
+ {
+  "name": "HALO PUB",
+  "x": -45.835,
+  "z": -186.9,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.8700000000000045,
+  "address": "9 Hulfish St"
+ },
+ {
+  "name": "HALO FÊTE",
+  "x": -37.95,
+  "z": -186.9,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.899999999999999,
+  "address": "5 Hulfish St"
+ },
+ {
+  "name": "MEDITERRA",
+  "x": -143.5,
+  "z": -196,
+  "nx": 0,
+  "nz": 1,
+  "width": 27,
+  "address": "29 Hulfish St"
+ },
+ {
+  "name": "bluemercury",
+  "x": -138.36,
+  "z": -161.8,
+  "nx": -1,
+  "nz": 0,
+  "width": 14.200000000000017,
+  "address": "72 Palmer Square West",
+  "view": [
+   -146.55,
+   -160.81,
+   -1.521,
+   0.11
+  ]
+ },
+ {
+  "name": "Lindt Chocolate",
+  "x": -137.74,
+  "z": -144.3,
+  "nx": -1,
+  "nz": 0,
+  "width": 11.799999999999983,
+  "address": "68 Palmer Square West",
+  "view": [
+   -146.7,
+   -145.25,
+   -2.1608,
+   -0.06
+  ]
+ },
+ {
+  "name": "YANKEE DOODLE TAP ROOM",
+  "x": -129.14,
+  "z": -129.85,
+  "nx": -1,
+  "nz": 0,
+  "width": 17.10000000000001,
+  "address": "10B Palmer Square West",
+  "view": [
+   -140.36,
+   -137.04,
+   -1.62,
+   0.086
+  ]
+ },
+ {
+  "name": "LACE SILHOUETTES",
+  "x": -154.65,
+  "z": -123.56,
+  "nx": 1,
+  "nz": 0,
+  "width": 5.180000000000007,
+  "address": "51 Palmer Square West"
+ },
+ {
+  "name": "OLSSON’S FINE FOODS",
+  "x": -156.13,
+  "z": -129.255,
+  "nx": 1,
+  "nz": 0,
+  "width": 6.210000000000008,
+  "address": "53 Palmer Square West"
+ },
+ {
+  "name": "MORGENTHAL FREDERICS",
+  "x": -156.13,
+  "z": -136.17000000000002,
+  "nx": 1,
+  "nz": 0,
+  "width": 7.619999999999976,
+  "address": "57 Palmer Square West"
+ },
+ {
+  "name": "gorjana",
+  "x": -156.39,
+  "z": -142.345,
+  "nx": 1,
+  "nz": 0,
+  "width": 4.730000000000018,
+  "address": "59 Palmer Square West"
+ },
+ {
+  "name": "ROWAN",
+  "x": -156.39,
+  "z": -147.93,
+  "nx": 1,
+  "nz": 0,
+  "width": 6.439999999999998,
+  "address": "63 Palmer Square West",
+  "view": [
+   -145.44,
+   -146.24,
+   1.446,
+   0.103
+  ]
+ },
+ {
+  "name": "BARBOUR",
+  "x": -156.52,
+  "z": -154.54500000000002,
+  "nx": 1,
+  "nz": 0,
+  "width": 6.789999999999992,
+  "address": "67 Palmer Square West"
+ },
+ {
+  "name": "JOHNNY WAS",
+  "x": -156.65,
+  "z": -161.76999999999998,
+  "nx": 1,
+  "nz": 0,
+  "width": 7.659999999999997,
+  "address": "69 Palmer Square West"
+ },
+ {
+  "name": "NIC + ZOE",
+  "x": -156.65,
+  "z": -169.5,
+  "nx": 1,
+  "nz": 0,
+  "width": 7.800000000000011,
+  "address": "73 Palmer Square West"
+ },
+ {
+  "name": "Madewell",
+  "x": -184.52,
+  "z": -12.32,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.56,
+  "address": "38 Nassau St"
+ },
+ {
+  "name": "URBAN OUTFITTERS",
+  "x": -167.57,
+  "z": -13,
+  "nx": 0,
+  "nz": 1,
+  "width": 15.34,
+  "address": "42 Nassau St"
+ },
+ {
+  "name": "VERONICA BEARD",
+  "x": -129.4,
+  "z": -29.005,
+  "nx": 1,
+  "nz": 0,
+  "width": 7.009999999999998,
+  "address": "5 Palmer Square West"
+ },
+ {
+  "name": "FAHERTY",
+  "x": -129.4,
+  "z": -39.495,
+  "nx": 1,
+  "nz": 0,
+  "width": 13.969999999999999,
+  "address": "7 Palmer Square West"
+ },
+ {
+  "name": "HERMÈS",
+  "x": -129.4,
+  "z": -52.864999999999995,
+  "nx": 1,
+  "nz": 0,
+  "width": 12.770000000000003,
+  "address": "17 Palmer Square West"
+ },
+ {
+  "x": -154.66,
+  "z": -109.512,
+  "nx": 1,
+  "nz": 0,
+  "name": "DANDELION",
+  "width": 5.1839999999999975,
+  "address": "47 Palmer Square West"
+ },
+ {
+  "x": -155.12,
+  "z": -103.39,
+  "nx": 1,
+  "nz": 0,
+  "name": "LILLY PULITZER",
+  "width": 7.060000000000002,
+  "address": "45 Palmer Square West"
+ },
+ {
+  "x": -155.12,
+  "z": -94.975,
+  "nx": 1,
+  "nz": 0,
+  "name": "HIGHBAR BOUTIQUE",
+  "width": 9.769999999999996,
+  "address": "41 Palmer Square West"
+ },
+ {
+  "x": -155.9,
+  "z": -87.14,
+  "nx": 1,
+  "nz": 0,
+  "name": "LE LABO",
+  "width": 5.900000000000006,
+  "address": "39 Palmer Square West"
+ },
+ {
+  "x": -155.9,
+  "z": -81.02,
+  "nx": 1,
+  "nz": 0,
+  "name": "the bent spoon",
+  "width": 6.340000000000003,
+  "address": "35 Palmer Square West"
+ },
+ {
+  "x": -156.74,
+  "z": -73.205,
+  "nx": 1,
+  "nz": 0,
+  "name": "ROJO’S ROASTERY",
+  "width": 9.289999999999992,
+  "address": "33 Palmer Square West"
+ },
+ {
+  "x": -158.63,
+  "z": -63.94,
+  "nx": 1,
+  "nz": 0,
+  "name": "THOMAS SWEET",
+  "width": 9.240000000000002,
+  "address": "29 Palmer Square West"
+ },
+ {
+  "name": "MIYA TABLE & HOME",
+  "x": -150.57,
+  "z": -59.32,
+  "nx": 0,
+  "nz": -1,
+  "width": 16,
+  "address": "27 Palmer Square West"
+ },
+ {
+  "name": "Winberie’s",
+  "x": -74.35,
+  "z": -58.9,
+  "nx": 0,
+  "nz": -1,
+  "width": 24,
+  "address": "1 Palmer Square"
+ }
+]

@@ -1,0 +1,92 @@
+{
+  "id": "south",
+  "name": "Palmer Square South",
+  "marker": [
+    -106,
+    -66.5
+  ],
+  "offset": [
+    0,
+    -40
+  ],
+  "pose": [
+    -106,
+    -66.5,
+    -2.92,
+    0.05
+  ],
+  "label": "South",
+  "segments": [
+    [
+      [
+        -121,
+        -66.5
+      ],
+      [
+        -95.5,
+        -66.5
+      ]
+    ]
+  ],
+  "radius": 8,
+  "level": "partial",
+  "photos": [
+    {
+      "label": "F1465",
+      "src": "../streets/img/F1465.jpg",
+      "source": "https://kartaview.org/details/9194681/1465",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1483",
+      "src": "../streets/img/B1483.jpg",
+      "source": "https://kartaview.org/details/9194649/1483",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1482",
+      "src": "../streets/img/F1482.jpg",
+      "source": "https://kartaview.org/details/9194681/1482",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1499",
+      "src": "../streets/img/R1499.jpg",
+      "source": "https://kartaview.org/details/9194665/1499",
+      "date": "2024-07"
+    }
+  ],
+  "scope": "Compared the old post office, Winberie’s frontage, parking and south edge of the lawn with the approach from the Green.",
+  "remaining": "The December 2021 panorama shows temporary construction. The model uses the later open sidewalk and summer foliage.",
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -108,
+        -66.5,
+        -1.5707963267948966,
+        0.08
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=88&pano=N2BTz0vC9-sMM2_slX-dgA",
+      "observation": "A slim concrete island separates a short turn lane from the main street. Above the corner shop, a glazed top floor sits beneath a broad eave.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -108,
+        -66.5,
+        -4.71238898038469,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=N2BTz0vC9-sMM2_slX-dgA",
+      "observation": "A brick crossing runs to the white shop windows on the corner. Benches face the street from the lawn side, behind parallel parking.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Separated the rounded island from the Green and added its bypass, signs, paved crossings, lawn path, parking, benches and glazed roof band.",
+  "files": [
+    "green-south.js",
+    "west-garden.js"
+  ]
+}

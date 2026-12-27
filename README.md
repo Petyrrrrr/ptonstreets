@@ -1,0 +1,64 @@
+# Princeton Walk
+
+Walk a **396 m route** from Nassau Street through Palmer Square to Hulfish Street. The model includes side streets, 57 shop destinations and 34 review cameras. Help improve it one street section at a time.
+
+[Choose a section](evidence/README.md) · [How the model evolved](evidence/HISTORY.md) · [Latest checks](evidence/checks.json) · [Source credits](SOURCES.md) · [Sharing guide](MAINTAINERS.md)
+
+[![Schematic of all 17 review sections. Green marks sections that include a matched photo view.](evidence/route.svg)](evidence/README.md)
+
+## Walk it locally
+
+From the repository root, use **Node.js 24** with npm. The viewer, images and baked lighting are included. There are no npm dependencies, API keys or Blender setup steps for a first walk.
+
+```sh
+npm start
+```
+
+Open [the walk](http://127.0.0.1:8788/downtown/) in a WebGL 2 browser. Use `npm start -- 8790` if port 8788 is taken. Stop the server with `Ctrl+C`. These links point to your running copy. A ZIP recipient should extract the folder first.
+
+| To do this | Use |
+|---|---|
+| Move and look | WASD and drag. Shift runs. Arrow keys give finer control. |
+| Get oriented | Space follows the route. M finds a shop. Keys 1–8 jump to stops. |
+| Review a street | C opens the audit map. Choose a section and a direction. Expand **Field notes**. |
+| Check the other side | Switch direction. **Street View ↗** opens the linked panorama in a new tab. Esc resumes walking. |
+| Compare matched photos | Press 4 then P at the inn or 8 then P on Nassau. Drag the split or use the arrows. |
+
+**Try your first review** at [Palmer West facing north](http://127.0.0.1:8788/downtown/?review=west). Look for the arch opposite the garden steps. [Turn south](http://127.0.0.1:8788/downtown/?review=west&reverse=1) and follow the white gallery above the shops. Look again from the sidewalk. A sign can line up from the road while the whole storefront sits too far back.
+
+## What can I contribute?
+
+- **Local knowledge** — Open a [street report](.github/ISSUE_TEMPLATE/street-report.md). Give the section ID, direction, nearest landmark, date and one visible discrepancy. A source link or a photo you can share is useful. No coding required.
+- **Photo review** — Find an open question in the [section index](evidence/README.md). Check both views and say what is visible, what is obscured and how sure you are. Capture dates matter. A former tenant may be correct for an older photograph.
+- **Model work** — Coordinate one section in an issue, update its geometry and evidence, and submit one focused pull request. The [contributor guide](CONTRIBUTING.md) covers file ownership, units, Blender and review conventions.
+
+The original code license is undecided. This is a collaboration snapshot. Coordinate code contributions with the maintainer before redistributing or reusing the code. The [scene, photos, data and dependencies](SOURCES.md) have their own terms.
+
+## From observation to pull request
+
+1. **Claim a small change.** Choose one [section record](evidence/sections/) and describe the problem. Share work on a branch such as `west/gallery-setback`. Flag cross-section changes early.
+2. **Collect evidence.** Record the date and the two directions. Start from the camera positions in the record. Use a second angle to test depth. Link external panoramas and keep private screenshots out of Git.
+3. **Build from the ground up.** Fix curb position, grade, building footprint, height and roofline before doors, lettering, plants or props. Check visible corners and neighboring façades. Preserve the walking route.
+4. **Update the record.** Record observations for each direction, the change and the uncertainty that remains. Keep evidence and estimates separate. Regenerate the site data with `npm run build`. Geometry changes also need `npm run bake`.
+5. **Verify and submit.** Run `npm test`. Attach before and after renders from both saved directions and describe a continuous walk across the changed area. Use the [pull request checklist](.github/pull_request_template.md).
+
+## What must pass?
+
+Run `npm test` from a clean checkout. It works offline with the included assets. The same command is configured for [GitHub Actions](.github/workflows/check.yml). The test rebuilds in a temporary directory and leaves your checkout untouched.
+
+| Gate | Pass condition |
+|---|---|
+| [Coverage](tools/survey/coverage-check.mjs) and [assets](tools/assets.mjs) | Every section has two opposite walkable views, dated notes and valid reference metadata. Local assets resolve. Existing coverage stays at or above 17 sections, 57 destinations and 362 photo/depth pairs. |
+| [Movement](tools/survey/walking-check.mjs) and [access](tools/survey/checkshops.mjs) | Normal WASD covers 5.46 m in one simulated second. Sprint covers 14.2 m. No blocked route, loop or finder destinations. |
+| [Ground](tools/survey/surfaces.mjs) | Zero unsupported samples on a 15 cm grid, zero failed route samples, all seven west steps and the adjoining slope pass. |
+| [Architecture](tools/survey/inn-check.mjs) and [street walls](tools/survey/loop.mjs) | Inn landmarks stay within 15 px in each test frame. Doors, sign and overhead clearances pass. The Lindt regression stays within 25 px. No new unexplained long blank wall runs. |
+| [Traffic](tools/survey/traffic-check.mjs) | A 150-second simulation checks lane use, stopping, parking and reset. Following distance exceeds 6.6 m and pedestrian clearance exceeds 4 m in this scenario. |
+| [Build integrity](tools/run.mjs) | The generated files match a fresh build. The mesh and its shading match the saved fingerprints. Prop files and generators agree with their recorded versions. |
+
+**Maintain a separate visual review.** A reviewer should open both directions, compare the street edges, roofline, sign positions and planting, and walk into the next section. Check at eye height for hovering props, a missing curb, an exposed wall or a blocked path. A green test run cannot decide whether a building looks like Princeton.
+
+## How much is verified?
+
+Every section has two directional review records. The two green markers indicate specific photo matches on Nassau and at the inn. Orange markers indicate visual review. Unmarked scenery is approximate. A match applies only near the recorded camera and direction. Fifteen pairs use June 2026 panoramas. Arhaus and Palmer Square South use December 2021 views with newer supporting imagery. The route photos also include January 2020 and July 2024.
+
+See the [recorded baseline](evidence/checks.json) for the exact sample counts. The counts can change with the walkable area. Investigate a reduction even when tests still pass.

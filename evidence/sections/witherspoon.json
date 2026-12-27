@@ -1,0 +1,117 @@
+{
+  "id": "witherspoon",
+  "name": "Witherspoon approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -78,
+        0
+      ],
+      [
+        23.95,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    -37,
+    2.5,
+    -1.57,
+    0.02
+  ],
+  "marker": [
+    -26,
+    0
+  ],
+  "offset": [
+    0,
+    31
+  ],
+  "label": "Witherspoon",
+  "scope": "Checked the Hamilton gables, bank arches, campus gate and the signal arms with paired signs. Tested lanes and crossings through the intersection.",
+  "remaining": "The paired view does not resolve every sign, poster, interior or distance to the gate. Tree sizes and stationary traffic are staged.",
+  "photos": [
+    {
+      "label": "W606",
+      "src": "../streets/img/W606.jpg",
+      "source": "https://kartaview.org/details/2069550/606",
+      "date": "2020-01"
+    },
+    {
+      "label": "W603",
+      "src": "../streets/img/W603.jpg",
+      "source": "https://kartaview.org/details/2069550/603",
+      "date": "2020-01"
+    },
+    {
+      "label": "E26",
+      "src": "../streets/img/E26.jpg",
+      "source": "https://kartaview.org/details/2069430/26",
+      "date": "2020-01"
+    },
+    {
+      "label": "E28",
+      "src": "../streets/img/E28.jpg",
+      "source": "https://kartaview.org/details/2069430/28",
+      "date": "2020-01"
+    },
+    {
+      "label": "E30",
+      "src": "../streets/img/E30.jpg",
+      "source": "https://kartaview.org/details/2069430/30",
+      "date": "2020-01"
+    },
+    {
+      "label": "E31",
+      "src": "../streets/img/E31.jpg",
+      "source": "https://kartaview.org/details/2069430/31",
+      "date": "2020-01"
+    },
+    {
+      "label": "B1422",
+      "src": "../streets/img/B1422.jpg",
+      "source": "https://kartaview.org/details/9194649/1422",
+      "date": "2024-07"
+    },
+    {
+      "label": "W616",
+      "src": "../streets/img/W616.jpg",
+      "source": "https://kartaview.org/details/2069550/616",
+      "date": "2020-01"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -35,
+        3.5,
+        -1.5707963267948966,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=CuU2mE41_-TQ7z_DbyrBKA",
+      "observation": "At 84 Nassau the corner bank has three prominent pale arches, greenish fanlights and dark inset glazing. The Tudor corner shows beyond it. Curb fixtures include urns and a colorful posting cabinet. The render had four arches.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -35,
+        3.5,
+        -4.71238898038469,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=CuU2mE41_-TQ7z_DbyrBKA",
+      "observation": "The PNC frontage has square upper openings with blue reflections and a long dark ground floor. The render repeated retail shelving. The campus fence opens between two piers behind a broad canopy.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Corrected the bank arch count and side massing, added a wall of lobby glazing, gate piers, curb urns, poster cylinder and tree cover. Removed the extra ONLY legend in the turn lane.",
+  "files": [
+    "witherspoon.js",
+    "nassau.js",
+    "campus-returns.js"
+  ]
+}

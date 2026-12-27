@@ -1,0 +1,112 @@
+{
+  "id": "chambers",
+  "name": "Chambers to John Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -288,
+        0
+      ],
+      [
+        -155,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "stop": 1,
+  "marker": [
+    -230,
+    0
+  ],
+  "offset": [
+    0,
+    31
+  ],
+  "label": "Chambers St",
+  "scope": "Checked the Graduate roofline, alley opening, street crossings and campus edge in both directions. The signal farther west is at Bank Street. Chambers has a stop sign.",
+  "remaining": "The escape geometry, hotel dormer spacing and campus skyline are estimated. The camera is on the straightened street axis. Parked vehicles are representative.",
+  "photos": [
+    {
+      "label": "E17",
+      "src": "../streets/img/E17.jpg",
+      "source": "https://kartaview.org/details/2069430/17",
+      "date": "2020-01"
+    },
+    {
+      "label": "E18",
+      "src": "../streets/img/E18.jpg",
+      "source": "https://kartaview.org/details/2069430/18",
+      "date": "2020-01"
+    },
+    {
+      "label": "W621",
+      "src": "../streets/img/W621.jpg",
+      "source": "https://kartaview.org/details/2069550/621",
+      "date": "2020-01"
+    },
+    {
+      "label": "F1398",
+      "src": "../streets/img/F1398.jpg",
+      "source": "https://kartaview.org/details/9194681/1398",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1401",
+      "src": "../streets/img/B1401.jpg",
+      "source": "https://kartaview.org/details/9194649/1401",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1404",
+      "src": "../streets/img/B1404.jpg",
+      "source": "https://kartaview.org/details/9194649/1404",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1417",
+      "src": "../streets/img/B1417.jpg",
+      "source": "https://kartaview.org/details/9194649/1417",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1420",
+      "src": "../streets/img/B1420.jpg",
+      "source": "https://kartaview.org/details/9194649/1420",
+      "date": "2024-07"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -226,
+        3.5,
+        -1.5707963267948966,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=V-VeMN4PHxXC-fdp4AftFw",
+      "observation": "At 26 Nassau looking east, the painted median narrows near a shared-lane marking. A dark iron escape projects from the exposed ZOË return. A white bench and noticeboard sit back from the sidewalk. The model had bare windows here.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -226,
+        3.5,
+        -4.71238898038469,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=V-VeMN4PHxXC-fdp4AftFw",
+      "observation": "The Graduate blade is readable down the street, with plain upper windows and dormers against the roof. On the campus side, parked cars and broad tree crowns frame a lawn where the model showed a long stone wall.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the ZOË fire escape, bench and board, double-sided Graduate lettering, a tapered median border, campus parking and a deeper canopy. The false campus wall and hotel shutters were removed.",
+  "files": [
+    "nassau-edge.js",
+    "campus-returns.js",
+    "nassau.js"
+  ]
+}

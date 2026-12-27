@@ -1,0 +1,94 @@
+{
+  "id": "alley",
+  "name": "John Street Alley",
+  "label": "John St",
+  "marker": [
+    -177.49,
+    -11.5
+  ],
+  "offset": [
+    -22,
+    -24
+  ],
+  "radius": 4.5,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -177.49,
+        0
+      ],
+      [
+        -177.49,
+        -13.32
+      ]
+    ]
+  ],
+  "pose": [
+    -177.49,
+    -9.77,
+    0.002,
+    0.048
+  ],
+  "scope": "The June 2026 views at the mouth of the alley supersede the older pavement treatment. The walking boundary stops just inside the buildings.",
+  "remaining": "The review looks in from Nassau. Only the first few meters of the alley are walkable. Its service doors, distant end, campus windows and roof heights are inferred.",
+  "photos": [
+    {
+      "label": "B1415",
+      "src": "../streets/img/B1415.jpg",
+      "source": "https://kartaview.org/details/9194649/1415",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1416",
+      "src": "../streets/img/B1416.jpg",
+      "source": "https://kartaview.org/details/9194649/1416",
+      "date": "2024-07"
+    },
+    {
+      "label": "W615",
+      "src": "../streets/img/W615.jpg",
+      "source": "https://kartaview.org/details/2069550/615",
+      "date": "2020-01"
+    },
+    {
+      "label": "E21",
+      "src": "../streets/img/E21.jpg",
+      "source": "https://kartaview.org/details/2069430/21",
+      "date": "2020-01"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -177.49,
+        -1.39,
+        0,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=101&pano=9dN1kTawkGcpbAedWQKguA",
+      "observation": "The entrance lies between Madewell’s two cream awnings and a fanlight at Urban Outfitters. Gray pavers run across the opening between two white bars.",
+      "date": "Jun 2026",
+      "horizontalFov": 101
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -177.49,
+        -1.39,
+        -3.141592653589793,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=101&pano=9dN1kTawkGcpbAedWQKguA",
+      "observation": "The gap in the yellow median points at the alley. Parked cars and mature trees frame grouped stone windows and roof dormers on the campus side.",
+      "date": "Jun 2026",
+      "horizontalFov": 101
+    }
+  ],
+  "changes": "Replaced both generic corner shops, extended the alley walls, rebuilt the paved apron and modeled a lower dormered campus wing across Nassau.",
+  "files": [
+    "john-street.js",
+    "nassau.js"
+  ]
+}

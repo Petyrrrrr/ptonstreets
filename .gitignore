@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+*.blend*
+workbench/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.env*
+*.log
+*.zip
+*.onnx
+*.key
+*.pem
+**/lindt-reference.*
+private/

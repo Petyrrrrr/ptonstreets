@@ -1,0 +1,93 @@
+{
+  "id": "east",
+  "name": "Palmer Square East",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -64,
+        -116.5
+      ],
+      [
+        -64,
+        -159
+      ]
+    ]
+  ],
+  "radius": 9,
+  "pose": [
+    -64,
+    -138,
+    0,
+    0.115
+  ],
+  "marker": [
+    -64,
+    -138
+  ],
+  "offset": [
+    99,
+    0
+  ],
+  "label": "Palmer East",
+  "scope": "Side views and the directory guided the shop sequence, window bays and projecting signs north of the Inn. Both sidewalks were tested up to Hulfish.",
+  "remaining": "Parking occupancy and signs vary. The panorama snapped closer to the bridge than the original survey point. Dimensions and upper windows use visual estimates.",
+  "photos": [
+    {
+      "label": "B1594",
+      "src": "../streets/img/B1594.jpg",
+      "source": "https://kartaview.org/details/9194649/1594",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1597",
+      "src": "../streets/img/R1597.jpg",
+      "source": "https://kartaview.org/details/9194665/1597",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1619",
+      "src": "../streets/img/B1619.jpg",
+      "source": "https://kartaview.org/details/9194649/1619",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1614",
+      "src": "../streets/img/R1614.jpg",
+      "source": "https://kartaview.org/details/9194665/1614",
+      "date": "2024-07"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -64,
+        -121.6,
+        0,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=88&pano=v4-DfsIcOoc3BoY8neCGDw",
+      "observation": "Tall projecting bays flank the left curb, with a parking meter and tree nearby. Across the street the toy shop has dark arched heads, stone corner trim and an oval 1985 plaque above a continuous high brick parapet.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -64,
+        -121.6,
+        -3.141592653589793,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=88&pano=v4-DfsIcOoc3BoY8neCGDw",
+      "observation": "The hotel arch frames the view south. Visible details include copper-colored guards and a bicycle on the left, parking signs on the right and the warm soffit beneath the bridge.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Extended the parapet masonry, coping and corner stones above the toy shop. Raised the date plaque and detailed the display edge, service drain and fire sign. Added a curb meter and iron covers, and opened a gap between parked vehicles.",
+  "files": [
+    "inn-north.js",
+    "district.js",
+    "hulfish.js"
+  ]
+}

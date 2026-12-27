@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "coordinates": "Local metres, positive east and south. Lines indicate street sections. A matched view applies only near its saved camera position and heading. Ground sampling measures support independently of photo coverage.",
+  "levels": {
+    "audited": "Matched view",
+    "partial": "Photo review",
+    "base": "Geometry only"
+  },
+  "credit": "© Grab and KartaView Contributors · CC BY-SA 4.0. Google Street View opens externally.",
+  "order": [
+    "inn",
+    "east",
+    "soup",
+    "hulfish",
+    "hulfish-west",
+    "lindt",
+    "west",
+    "arhaus",
+    "green",
+    "chambers",
+    "nassau",
+    "witherspoon",
+    "side",
+    "south",
+    "green-west",
+    "graduate",
+    "alley"
+  ]
+}

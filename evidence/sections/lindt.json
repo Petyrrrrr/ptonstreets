@@ -1,0 +1,70 @@
+{
+  "id": "lindt",
+  "name": "Lindt & Tap Room garden",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -144,
+        -153
+      ],
+      [
+        -144,
+        -130
+      ]
+    ]
+  ],
+  "radius": 9,
+  "stop": 7,
+  "marker": [
+    -144,
+    -139
+  ],
+  "offset": [
+    -94,
+    0
+  ],
+  "label": "Lindt",
+  "scope": "The model retains nine calibration points from a previous comparison. The original screenshot is excluded.",
+  "remaining": "The original calibration screenshot is private. Check the canopy, parking, ridge heights and terrace planting with permissioned photos.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -146.52,
+        -145.25,
+        0,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=98&pano=1lfokpeHcyFl4k3iTOlV7Q",
+      "observation": "A mature tree shades the Bluemercury arch. Across the road the eaves change height at Barbour and Johnny Was, with white shutters and chimneys on the brick building.",
+      "date": "Jun 2026",
+      "horizontalFov": 98
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -146.52,
+        -145.25,
+        -3.141592653589793,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=98&pano=1lfokpeHcyFl4k3iTOlV7Q",
+      "observation": "The raised Tap Room planting beds face an open white gallery. Parking runs along both sides toward the crossing at the steps.",
+      "date": "Jun 2026",
+      "horizontalFov": 98
+    }
+  ],
+  "changes": "Widened the tree crown, planted the strip beside the passage and refined the shutters, cornices, projecting shop trim and roofline opposite Lindt.",
+  "panoramas": [
+    {
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=40.3504149,-74.661965&heading=93.44&pitch=-1.93&fov=75",
+      "label": "Shopfront"
+    }
+  ],
+  "files": [
+    "palmer-west.js",
+    "west-garden.js"
+  ]
+}

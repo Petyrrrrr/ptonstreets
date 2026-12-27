@@ -1,0 +1,8 @@
+{
+  "tools/scene/streetscape.py": "3e7315a1107627d86de7d1faf38d730e6ab38da99cd5720df999a171ec05ca56",
+  "tools/scene/people.py": "542b0f1b1469c5855b6bd621ce67f1f6aafc51c8ee404b7f3a1c8032a406bda4",
+  "site/downtown/models/street.bin": "266bbcaa0c341166ca98d8f30bf46fb3644480cc39bbab74232d5020a8a2923a",
+  "site/downtown/models/street.json": "d6821abe982982bbae9927f59e43a16c619a335e23da3bc5cfc4b95ceefd6a08",
+  "site/downtown/models/pedestrians.bin": "e73aeaed39cb62dc97a17350aa9ffed9714bc09463ff36aaf7d301c45cacc57f",
+  "site/downtown/models/pedestrians.json": "7fc86e73b6abf65bb32121d98afa097f2a668bd8d5e4d2992323969074ef1860"
+}

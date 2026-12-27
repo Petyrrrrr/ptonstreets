@@ -1,0 +1,96 @@
+{
+  "id": "graduate",
+  "name": "Chambers Street",
+  "label": "Graduate",
+  "marker": [
+    -243.65,
+    -22
+  ],
+  "offset": [
+    -6,
+    -84
+  ],
+  "radius": 7,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -243.65,
+        0
+      ],
+      [
+        -243.65,
+        -31
+      ]
+    ]
+  ],
+  "pose": [
+    -243.79,
+    -26.374,
+    -3.09,
+    0.005
+  ],
+  "scope": "The 2026 view shows the stop sign, double yellow lines, the crossing at the street mouth, globe lamps and Sakrid’s pair of broad windows.",
+  "remaining": "The church and hotel wings beyond the walk are approximate. The stained-glass pattern and distant tower details are illustrative. Hours on the restriction plate are unreadable.",
+  "photos": [
+    {
+      "label": "B1401",
+      "src": "../streets/img/B1401.jpg",
+      "source": "https://kartaview.org/details/9194649/1401",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1403",
+      "src": "../streets/img/B1403.jpg",
+      "source": "https://kartaview.org/details/9194649/1403",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1404",
+      "src": "../streets/img/B1404.jpg",
+      "source": "https://kartaview.org/details/9194649/1404",
+      "date": "2024-07"
+    }
+  ],
+  "panoramas": [
+    {
+      "label": "Chambers",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=157&pitch=-2&fov=83"
+    },
+    {
+      "label": "Sakrid",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=231.47&pitch=-2&fov=83"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -243.65,
+        -22.4,
+        0,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=340&pitch=-2&fov=88",
+      "observation": "From 2 Chambers the right side has tall pointed windows, stone buttresses, planting and a line of parked cars. Across the street the Sakrid windows lead to white-trimmed hotel openings and a lower red brick wing. The model showed a largely blank church flank.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -243.65,
+        -22.4,
+        -3.141592653589793,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=160&pitch=-2&fov=88",
+      "observation": "The STOP and no-left-turn signs stand clear of Sakrid above a metal grate. A low hedge and small reddish tree mark the church corner. Beyond the zebra crossing the curb is lined with cars under trees, with Gothic campus windows above.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added leaded lancets, the gabled church return, planting, hotel wing, framed hotel openings and coffee-shop grilles. Widened the walk, moved the stop post and bar away from the wall, aligned the yellow lines and relocated parked vehicles.",
+  "files": [
+    "campus-returns.js",
+    "nassau-edge.js"
+  ]
+}

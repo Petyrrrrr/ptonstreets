@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Princeton · Field notes and sources</title>
+<style>
+body{margin:6vh auto;max-width:765px;padding:0 6vw;color:#243c33;background:#faf8f0;font:16px/1.5 -apple-system,system-ui,sans-serif}h1,h2{font:normal 42px/1.2 Georgia,serif;letter-spacing:-.025em}h2{font-size:28px;margin:1.3em 0 .4em}
+p{margin:.8em 0}a{color:#256557;text-underline-offset:3px}details{padding:13px 0;border-bottom:1px solid #ced1c5}summary{cursor:pointer;font-weight:550}ul{padding-left:20px}li{margin:5px 0}li a{margin-right:10px}small{color:#56635b}body>a{font-size:14px}
+</style></head><body>
+<a href="../downtown/">← Walk through Palmer Square</a><h1>Field notes and sources</h1>
+<p>The main path runs about 396 metres from Nassau Street, past Palmer Green and through the covered passage to Hulfish Street. A second set of photographs continues east on Nassau to Witherspoon. Map distances describe the simplified route. Individual capture positions and camera orientations are approximate.</p>
+<h2>Street photography</h2>
+<p>© Grab and KartaView Contributors. The 362 photos, adapted photographic surfaces, relative depth maps and adapted 3D scene are available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. See the <a href="https://kartaview.org/terms">KartaView terms</a>.</p>
+<p>Original camera files retain the masking and image quality of the source. Some views include vehicles, reflections or motion blur. Selected façade patches were cropped, perspective-corrected, resampled, applied to 3D surfaces and lit in the scene. Incomplete coverage is filled with estimated details, repeated windows and modeled structures. The shop names and signs are illustrative and may be out of date.</p>
+<p>Each image is projected on its own mesh using an estimated relative depth map from <a href="https://huggingface.co/onnx-community/depth-anything-v2-small">Depth Anything V2 Small</a>. Leaning is deliberately limited. There is no continuous scanned geometry between images. The viewer follows the road through gaps and displays the closest available photo. Capture numbers below are sequence indices.</p>
+<h2>Map and rendering</h2>
+<ul>
+<li>Roads and buildings from <a href="https://overturemaps.org/attribution/">Overture Maps Foundation</a> and <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>. The local vector extract in <a href="town.json">town.json</a> uses rotated metre coordinates. The OpenStreetMap-derived database is available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>.</li>
+<li>Central building height estimates include 2015 DVRPC LiDAR via NJOGIS. Individual streets, modeled shop elevations, trees, vehicles and curbs have been adjusted by hand.</li>
+<li>Background vegetation uses samples of the <a href="https://registry.opendata.aws/dataforgood-fb-forests/">Meta and World Resources Institute canopy height map</a> converted into tree placements under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+<li>The street viewer uses <a href="https://threejs.org/">Three.js</a> under the <a href="LICENSES.txt">MIT license</a>. It draws on the local Princeton map prepared with <a href="https://github.com/pk-code-pk/flyaroundbkk">flyaroundbkk</a> (<a href="FLY-LICENSE.txt">MIT</a>).</li>
+</ul>
+<h2>Capture index</h2><p>Each entry links to the original KartaView capture, local photograph and depth map. The last section lists the photographic surfaces used to build the model.</p>
+<div id="index"></div>
+<script type="module">
+const [t,patches]=await Promise.all(['town.json','surfaces/sources.json'].map(f=>fetch(f).then(q=>q.json())));
+const names={F:'Forward',R:'Right rear',B:'Left rear',E:'Nassau eastbound',W:'Nassau westbound'};
+const source=(k,id)=>'https://kartaview.org/details/'+t.seq[k]+'/'+id;
+function list(title,html){
+ const d=document.createElement('details');d.innerHTML='<summary>'+title+'</summary><ul>'+html.join('')+'</ul>';document.getElementById('index').append(d)
+}
+for(const [k,rows] of Object.entries(t.photos)){
+ list(names[k]+' · '+rows[0][5]+' · '+rows.length+' photos',rows.map(([s,x,z,i,id])=>'<li><a href="'+source(k,i)+'">'+t.seq[k]+' / '+i+'</a> <a href="img/'+k+i+'.jpg">Photo</a> <a href="depth/'+k+i+'.png">Depth</a> <small>ID '+id+'</small></li>'))
+}
+list('Surface references',Object.entries(patches).map(([name,id])=>'<li><a href="surfaces/'+name+'.webp">'+name+'</a> <a href="'+source(id[0],id.slice(1))+'">'+t.seq[id[0]]+' / '+id.slice(1)+'</a></li>'))
+</script></body></html>

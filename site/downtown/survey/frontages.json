@@ -1,0 +1,1594 @@
+{
+  "units": "metres, X along Nassau toward Witherspoon, Z toward campus. Street faces use local compass directions.",
+  "method": "Rectified footprint edges from the map extract, frontage order from Palmer Square, details interpreted by eye from street images. Dimensions, relative heights, setbacks, unit boundaries and camera positions are estimates.",
+  "sources": {
+    "shops": "https://palmersquare.com/shop/",
+    "dining": "https://palmersquare.com/dine/",
+    "plan": "https://palmersquare.com/wp-content/uploads/2025/05/website_directory.pdf",
+    "cafe": "https://princetonsoupandsandwich.com/pages/princeton",
+    "bowls": "https://www.playabowls.com/location/princeton",
+    "frame": "https://www.framebridge.com/pages/princeton",
+    "images": "July 20 2024 © Grab and KartaView Contributors, CC BY-SA 4.0. Additional visual reference at 30 Palmer Square East from supplied Street View screenshot.",
+    "west": "Palmer Square West, June 2026. Visual interpretation of the user-provided image, a frontal storefront view and adjacent panoramas. The reference photograph is separate from the materials.",
+    "lindt": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=40.3504149,-74.661965&heading=93.44&pitch=-1.93&fov=75",
+    "teresa": "https://palmersquare.com/directory/teresa-caffe/",
+    "jazams": "https://palmersquare.com/directory/jazams/",
+    "local": "https://www.experienceprinceton.org/directory",
+    "hotel": "https://www.hilton.com/en/hotels/pctgpgu-graduate-princeton/hotel-location/",
+    "cookies": "https://www.experienceprinceton.org/post/experience-princeton-business-spotlight-on-milk-and-cookies",
+    "barber": "https://www.nassaubarbers.com/",
+    "sakrid": "https://sakridcoffeeroasters.square.site/",
+    "nassau": "Nassau Street includes historical tenants. Store numbers can be shared. Each bay is an estimated subdivision."
+  },
+  "plots": {
+    "78": [
+      [
+        -73.83,
+        -117.18
+      ],
+      [
+        -72.89,
+        -170.52
+      ],
+      [
+        -89.17,
+        -171.08
+      ],
+      [
+        -90.02,
+        -142.47
+      ],
+      [
+        -121.43,
+        -143.49
+      ],
+      [
+        -121.11,
+        -152.94
+      ],
+      [
+        -121.84,
+        -152.99
+      ],
+      [
+        -121.37,
+        -168.44
+      ],
+      [
+        -128.7,
+        -168.75
+      ],
+      [
+        -128.59,
+        -173.17
+      ],
+      [
+        -134.15,
+        -173.37
+      ],
+      [
+        -134.33,
+        -168.76
+      ],
+      [
+        -139.29,
+        -168.85
+      ],
+      [
+        -139.69,
+        -156.55
+      ],
+      [
+        -135.17,
+        -156.41
+      ],
+      [
+        -135.39,
+        -148.41
+      ],
+      [
+        -139.19,
+        -148.5
+      ],
+      [
+        -139.53,
+        -134.28
+      ],
+      [
+        -130.27,
+        -134.02
+      ],
+      [
+        -130.7,
+        -122.8
+      ],
+      [
+        -121.97,
+        -122.53
+      ],
+      [
+        -122.02,
+        -121.8
+      ],
+      [
+        -90.07,
+        -120.8
+      ],
+      [
+        -90.24,
+        -117.68
+      ]
+    ],
+    "81": [
+      [
+        -49.26,
+        -197.72
+      ],
+      [
+        -49.77,
+        -187.17
+      ],
+      [
+        -34.01,
+        -186.38
+      ],
+      [
+        -33.56,
+        -197.06
+      ]
+    ],
+    "131": [
+      [
+        -156.24,
+        -120.95
+      ],
+      [
+        -155.92,
+        -132.75
+      ],
+      [
+        -169.8,
+        -133.18
+      ],
+      [
+        -170.11,
+        -121.39
+      ]
+    ],
+    "132": [
+      [
+        -169.8,
+        -133.18
+      ],
+      [
+        -157.5,
+        -132.78
+      ],
+      [
+        -157.16,
+        -144.35
+      ],
+      [
+        -169.42,
+        -144.84
+      ]
+    ],
+    "133": [
+      [
+        -157.16,
+        -144.35
+      ],
+      [
+        -156.94,
+        -150.86
+      ],
+      [
+        -169.23,
+        -151.26
+      ],
+      [
+        -169.42,
+        -144.84
+      ]
+    ],
+    "134": [
+      [
+        -156.94,
+        -150.86
+      ],
+      [
+        -156.31,
+        -172.96
+      ],
+      [
+        -168.57,
+        -173.45
+      ],
+      [
+        -169.23,
+        -151.26
+      ]
+    ],
+    "182": [
+      [
+        -105.19,
+        -201.52
+      ],
+      [
+        -105.63,
+        -188.81
+      ],
+      [
+        -57.66,
+        -186.83
+      ],
+      [
+        -55.4,
+        -187.5
+      ],
+      [
+        -54.67,
+        -199.25
+      ]
+    ],
+    "422": [
+      [
+        -42.29,
+        -133.03
+      ],
+      [
+        -40.42,
+        -171.26
+      ],
+      [
+        -54.73,
+        -170.78
+      ],
+      [
+        -55.8,
+        -164.26
+      ],
+      [
+        -55.21,
+        -162.66
+      ],
+      [
+        -56.45,
+        -133.56
+      ],
+      [
+        -56.09,
+        -130.13
+      ],
+      [
+        -56.4,
+        -120.15
+      ],
+      [
+        -56.06,
+        -83.03
+      ],
+      [
+        -56.91,
+        -73.03
+      ],
+      [
+        -58.5,
+        -70.09
+      ],
+      [
+        -58.7,
+        -65.38
+      ],
+      [
+        -56.85,
+        -63.76
+      ],
+      [
+        -44.99,
+        -63.63
+      ]
+    ],
+    "441": [
+      [
+        -106.59,
+        -202.66
+      ],
+      [
+        -124.45,
+        -203.25
+      ],
+      [
+        -124.1,
+        -188.88
+      ],
+      [
+        -107.09,
+        -188.28
+      ]
+    ]
+  },
+  "zones": {
+    "inn": {
+      "plot": 78,
+      "bounds": [
+        -89.2,
+        -170.8,
+        -72.9,
+        -108.5
+      ],
+      "height": 20.2
+    },
+    "court": {
+      "plot": 78,
+      "bounds": [
+        -121.4,
+        -143,
+        -89.2,
+        -121
+      ],
+      "height": 7.54
+    },
+    "westInn": {
+      "plot": 78,
+      "bounds": [
+        -124.61,
+        -168.9,
+        -121.4,
+        -121.3
+      ],
+      "height": 7.06
+    },
+    "east": {
+      "plot": 422,
+      "bounds": [
+        -56.7,
+        -170.8,
+        -40.9,
+        -64
+      ],
+      "height": 14.53
+    },
+    "alo": {
+      "plot": 441,
+      "bounds": [
+        -124,
+        -203,
+        -106.8,
+        -188.6
+      ],
+      "height": 11.6
+    },
+    "garage": {
+      "plot": 182,
+      "bounds": [
+        -105.65,
+        -201.5,
+        -50,
+        -186.85
+      ],
+      "height": 15.35,
+      "portal": {
+        "center": -63.25,
+        "spring": 3.576,
+        "rise": 0.374,
+        "width": 4.1,
+        "photos": [
+          "F1522",
+          "F1541",
+          "F1564",
+          "F1577",
+          "F1583",
+          "R1645"
+        ]
+      }
+    },
+    "halo": {
+      "plot": 81,
+      "bounds": [
+        -49.77,
+        -197.5,
+        -34,
+        -186.9
+      ],
+      "height": 10.3
+    },
+    "terrace": {
+      "plot": null,
+      "bounds": [
+        -157,
+        -207,
+        -130,
+        -196
+      ],
+      "height": 11.2
+    },
+    "p131": {
+      "plot": 131,
+      "bounds": [
+        -167.9,
+        -126.15,
+        -154.65,
+        -120.97
+      ],
+      "height": 7.092
+    },
+    "p132": {
+      "plot": 132,
+      "bounds": [
+        -169.9,
+        -139.98,
+        -156.13,
+        -126.15
+      ],
+      "height": 6.02
+    },
+    "p133": {
+      "plot": 133,
+      "bounds": [
+        -169.9,
+        -151.15,
+        -156.39,
+        -139.98
+      ],
+      "height": 6.53
+    },
+    "p134": {
+      "plot": 134,
+      "bounds": [
+        -169.9,
+        -157.94,
+        -156.52,
+        -151.15
+      ],
+      "height": 6.15
+    },
+    "northCorner": {
+      "plot": 134,
+      "bounds": [
+        -169.9,
+        -173.4,
+        -156.65,
+        -157.94
+      ],
+      "height": 9.8
+    },
+    "courtNorth": {
+      "plot": 78,
+      "bounds": [
+        -117.42,
+        -143,
+        -89.2,
+        -135.66
+      ],
+      "height": 10.18
+    },
+    "courtUpper": {
+      "plot": 78,
+      "bounds": [
+        -99.2,
+        -135.66,
+        -89.2,
+        -121.01
+      ],
+      "height": 10.12
+    }
+  },
+  "unitsById": {
+    "soup": {
+      "name": "Princeton Soup & Sandwich Company",
+      "address": "30 Palmer Square East",
+      "plot": 78,
+      "face": "N",
+      "span": [
+        -89.2,
+        -72.9
+      ],
+      "photos": [
+        "B1685",
+        "B1688",
+        "B1691",
+        "B1694",
+        "B1639"
+      ],
+      "style": 0,
+      "use": 1,
+      "returnZ": [
+        -170.8,
+        -159
+      ],
+      "porch": [
+        6.19,
+        10.34,
+        1.75,
+        3.33
+      ],
+      "arches": [
+        [
+          3.16,
+          4.94
+        ],
+        [
+          13.18,
+          4.75
+        ]
+      ],
+      "view": [
+        -69.7,
+        -180.55,
+        2.535,
+        0.149
+      ],
+      "trees": [
+        [
+          -82.32,
+          -174.38
+        ],
+        [
+          -84.39,
+          -174.4
+        ]
+      ],
+      "lamp": [
+        -70.31,
+        -174.53
+      ]
+    },
+    "frame": {
+      "name": "FRAMEBRIDGE",
+      "address": "28 Palmer Square East",
+      "plot": 78,
+      "face": "E",
+      "span": [
+        -159,
+        -145
+      ],
+      "photos": [
+        "B1594",
+        "B1619"
+      ],
+      "style": 2,
+      "use": 3
+    },
+    "hotel": {
+      "name": "NASSAU INN",
+      "address": "10 Palmer Square",
+      "plot": 78,
+      "face": "E",
+      "span": [
+        -112.4,
+        -100.4
+      ],
+      "photos": [
+        "B1565",
+        "B1569"
+      ],
+      "style": 5,
+      "use": 3,
+      "view": [
+        -65.03,
+        -106.4,
+        1.5707963267948966,
+        0.057
+      ]
+    },
+    "playa": {
+      "name": "PLAYA BOWLS",
+      "address": "10 Hulfish St",
+      "plot": 422,
+      "face": "N",
+      "span": [
+        -56.7,
+        -40.9
+      ],
+      "photos": [
+        "B1650",
+        "R1634",
+        "R1628"
+      ],
+      "style": 0,
+      "use": 1,
+      "returnZ": [
+        -170.8,
+        -158.9
+      ],
+      "arcade": [
+        5.36,
+        4.12,
+        4.68
+      ],
+      "view": [
+        -63.65,
+        -179.9,
+        -2.405,
+        0.14
+      ]
+    },
+    "toys": {
+      "name": "jaZams",
+      "address": "25 Palmer Square East",
+      "plot": 422,
+      "face": "W",
+      "span": [
+        -158.9,
+        -116.45
+      ],
+      "photos": [
+        "R1575",
+        "R1597",
+        "R1614"
+      ],
+      "style": 0,
+      "use": 2
+    },
+    "teresa": {
+      "name": "TERESA CAFFÉ",
+      "address": "23 Palmer Square East",
+      "plot": 422,
+      "face": "W",
+      "span": [
+        -112.4,
+        -100.4
+      ],
+      "photos": [
+        "R1568"
+      ],
+      "style": 1,
+      "use": 0,
+      "note": "June 2026 panorama shows number 23 under the east arcade opposite the Inn. Position and recess depth are estimated.",
+      "view": [
+        -63.3,
+        -106.4,
+        -1.5707963267948966,
+        0.08
+      ]
+    },
+    "alo": {
+      "name": "alo",
+      "address": "23 Hulfish St",
+      "plot": 441,
+      "face": "S",
+      "span": [
+        -124,
+        -106.8
+      ],
+      "photos": [
+        "R1700"
+      ],
+      "style": 5,
+      "use": 1
+    },
+    "rhone": {
+      "name": "RHONE",
+      "address": "19 Hulfish St",
+      "plot": 182,
+      "face": "S",
+      "span": [
+        -105.65,
+        -96
+      ],
+      "photos": [
+        "R1687"
+      ],
+      "style": 5,
+      "use": 1
+    },
+    "ref": {
+      "name": "REFORMATION",
+      "address": "15 Hulfish St",
+      "plot": 182,
+      "face": "S",
+      "span": [
+        -96,
+        -85
+      ],
+      "photos": [
+        "R1679"
+      ],
+      "style": 2,
+      "use": 1
+    },
+    "brandy": {
+      "name": "BRANDY MELVILLE",
+      "address": "11 Hulfish St",
+      "plot": 182,
+      "face": "S",
+      "span": [
+        -85,
+        -66.06
+      ],
+      "photos": [
+        "F1637"
+      ],
+      "style": 3,
+      "use": 1
+    },
+    "pub": {
+      "name": "HALO PUB",
+      "address": "9 Hulfish St",
+      "plot": 81,
+      "face": "S",
+      "span": [
+        -49.77,
+        -41.9
+      ],
+      "photos": [
+        "R1645"
+      ],
+      "style": 5,
+      "use": 0
+    },
+    "cake": {
+      "name": "HALO FÊTE",
+      "address": "5 Hulfish St",
+      "plot": 81,
+      "face": "S",
+      "span": [
+        -41.9,
+        -34
+      ],
+      "photos": [
+        "R1645"
+      ],
+      "style": 6,
+      "use": 0
+    },
+    "med": {
+      "name": "MEDITERRA",
+      "address": "29 Hulfish St",
+      "plot": null,
+      "face": "S",
+      "span": [
+        -157,
+        -130
+      ],
+      "photos": [],
+      "style": 1,
+      "use": 0
+    },
+    "lace": {
+      "name": "LACE SILHOUETTES",
+      "address": "51 Palmer Square West",
+      "plot": 131,
+      "face": "E",
+      "span": [
+        -126.15,
+        -120.97
+      ],
+      "photos": [],
+      "style": 6,
+      "use": 1,
+      "edge": -154.65
+    },
+    "olsson": {
+      "name": "OLSSON’S FINE FOODS",
+      "address": "53 Palmer Square West",
+      "plot": 131,
+      "face": "E",
+      "span": [
+        -132.36,
+        -126.15
+      ],
+      "photos": [],
+      "style": 0,
+      "use": 0,
+      "edge": -156.13
+    },
+    "optic": {
+      "name": "MORGENTHAL FREDERICS",
+      "address": "57 Palmer Square West",
+      "plot": 132,
+      "face": "E",
+      "span": [
+        -139.98,
+        -132.36
+      ],
+      "photos": [],
+      "style": 5,
+      "use": 2,
+      "edge": -156.13
+    },
+    "g": {
+      "name": "gorjana",
+      "address": "59 Palmer Square West",
+      "plot": 132,
+      "face": "E",
+      "span": [
+        -144.71,
+        -139.98
+      ],
+      "photos": [],
+      "style": 2,
+      "use": 2,
+      "edge": -156.39
+    },
+    "row": {
+      "name": "ROWAN",
+      "address": "63 Palmer Square West",
+      "plot": 133,
+      "face": "E",
+      "span": [
+        -151.15,
+        -144.71
+      ],
+      "photos": [],
+      "style": 7,
+      "use": 2,
+      "edge": -156.39,
+      "view": [
+        -145.44,
+        -146.24,
+        1.446,
+        0.103
+      ]
+    },
+    "bar": {
+      "name": "BARBOUR",
+      "address": "67 Palmer Square West",
+      "plot": 134,
+      "face": "E",
+      "span": [
+        -157.94,
+        -151.15
+      ],
+      "photos": [],
+      "style": 0,
+      "use": 1,
+      "edge": -156.52
+    },
+    "john": {
+      "name": "JOHNNY WAS",
+      "address": "69 Palmer Square West",
+      "plot": 134,
+      "face": "E",
+      "span": [
+        -165.6,
+        -157.94
+      ],
+      "photos": [],
+      "style": 1,
+      "use": 1,
+      "edge": -156.65
+    },
+    "nic": {
+      "name": "NIC + ZOE",
+      "address": "73 Palmer Square West",
+      "plot": 134,
+      "face": "E",
+      "span": [
+        -173.4,
+        -165.6
+      ],
+      "photos": [],
+      "style": 3,
+      "use": 1,
+      "edge": -156.65
+    },
+    "blue": {
+      "name": "bluemercury",
+      "address": "72 Palmer Square West",
+      "plot": 78,
+      "face": "W",
+      "span": [
+        -168.9,
+        -154.7
+      ],
+      "photos": [],
+      "style": 3,
+      "use": 2,
+      "edge": -138.36,
+      "view": [
+        -146.55,
+        -160.81,
+        -1.521,
+        0.11
+      ],
+      "passage": [
+        -154.7,
+        -150.2
+      ]
+    },
+    "lindt": {
+      "name": "Lindt Chocolate",
+      "address": "68 Palmer Square West",
+      "plot": 78,
+      "face": "W",
+      "span": [
+        -150.2,
+        -138.4
+      ],
+      "photos": [],
+      "style": 5,
+      "use": 0,
+      "edge": -137.74,
+      "view": [
+        -146.7,
+        -145.25,
+        -2.1608,
+        -0.06
+      ],
+      "eaves": 3.78,
+      "archHeight": 3.626,
+      "door": 2.1,
+      "canopy": 3.64,
+      "porticoEnd": 8.38,
+      "bays": 2
+    },
+    "tap": {
+      "name": "YANKEE DOODLE TAP ROOM",
+      "address": "10B Palmer Square West",
+      "plot": 78,
+      "face": "W",
+      "span": [
+        -138.4,
+        -121.3
+      ],
+      "photos": [],
+      "style": 0,
+      "use": 0,
+      "edge": -129.14,
+      "view": [
+        -140.36,
+        -137.04,
+        -1.62,
+        0.086
+      ],
+      "terrace": [
+        -137.42,
+        -135.99,
+        -129.1,
+        -123.01
+      ],
+      "chimney": [
+        -130.7,
+        -132.1,
+        10.35
+      ]
+    }
+  },
+  "photos": [
+    {
+      "key": "B1691",
+      "caption": "Princeton Soup & Sandwich Company · Hulfish frontage",
+      "seq": 9194649,
+      "index": 1691,
+      "bearing": 118.06,
+      "date": "2024-07-20",
+      "x": -83.14,
+      "z": -181.64,
+      "lat": 40.350953,
+      "lon": -74.661403,
+      "id": "2019366921",
+      "url": "https://kartaview.org/details/9194649/1691"
+    },
+    {
+      "key": "B1688",
+      "caption": "Recessed entrance and outdoor seating",
+      "seq": 9194649,
+      "index": 1688,
+      "bearing": 114.8,
+      "date": "2024-07-20",
+      "x": -77.35,
+      "z": -181.42,
+      "lat": 40.350969,
+      "lon": -74.661338,
+      "id": "2019366841",
+      "url": "https://kartaview.org/details/9194649/1688"
+    },
+    {
+      "key": "B1685",
+      "caption": "The two façades at Palmer Square East",
+      "seq": 9194649,
+      "index": 1685,
+      "bearing": 117.38,
+      "date": "2024-07-20",
+      "x": -73.58,
+      "z": -181.35,
+      "lat": 40.35098,
+      "lon": -74.661296,
+      "id": "2019366745",
+      "url": "https://kartaview.org/details/9194649/1685"
+    },
+    {
+      "key": "B1701",
+      "caption": "Nassau Inn courtyard",
+      "seq": 9194649,
+      "index": 1701,
+      "bearing": 116.59,
+      "date": "2024-07-20",
+      "x": -107.1,
+      "z": -181.61,
+      "lat": 40.350879,
+      "lon": -74.661668,
+      "id": "2019367417",
+      "url": "https://kartaview.org/details/9194649/1701"
+    },
+    {
+      "key": "B1650",
+      "caption": "Playa Bowls · corner arcade",
+      "seq": 9194649,
+      "index": 1650,
+      "bearing": 163.77,
+      "date": "2024-07-20",
+      "x": -61.56,
+      "z": -183.84,
+      "lat": 40.351038,
+      "lon": -74.661173,
+      "id": "2019365017",
+      "url": "https://kartaview.org/details/9194649/1650"
+    },
+    {
+      "key": "R1645",
+      "caption": "Hulfish Garage and Halo Pub",
+      "seq": 9194665,
+      "index": 1645,
+      "bearing": 18.35,
+      "date": "2024-07-20",
+      "x": -62.11,
+      "z": -183.8,
+      "lat": 40.351036,
+      "lon": -74.661179,
+      "id": "2019366265",
+      "url": "https://kartaview.org/details/9194665/1645"
+    },
+    {
+      "key": "F1637",
+      "caption": "Hulfish Street storefronts",
+      "seq": 9194681,
+      "index": 1637,
+      "bearing": 298.77,
+      "date": "2024-07-20",
+      "x": -60.39,
+      "z": -182.58,
+      "lat": 40.351031,
+      "lon": -74.661155,
+      "id": "2019367337",
+      "url": "https://kartaview.org/details/9194681/1637"
+    },
+    {
+      "key": "R1687",
+      "caption": "North side of Hulfish Street",
+      "seq": 9194665,
+      "index": 1687,
+      "bearing": 23.98,
+      "date": "2024-07-20",
+      "x": -88.26,
+      "z": -181.49,
+      "lat": 40.350936,
+      "lon": -74.661459,
+      "id": "2019368473",
+      "url": "https://kartaview.org/details/9194665/1687"
+    }
+  ],
+  "align": {
+    "reference": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=40.3504149,-74.661965&heading=93.44&pitch=-1.93&fov=75",
+    "size": [
+      2088,
+      1188
+    ],
+    "cameraHeight": 2.43,
+    "fov": 55,
+    "landmarks": {
+      "entrance": [
+        443,
+        465
+      ],
+      "canopy": [
+        407,
+        334
+      ],
+      "rightPost": [
+        1245,
+        727
+      ],
+      "chimney": [
+        1158,
+        80
+      ],
+      "lamp": [
+        1456,
+        354
+      ],
+      "step": [
+        461,
+        842
+      ],
+      "awn": [
+        910,
+        556
+      ],
+      "dormer": [
+        973,
+        205
+      ],
+      "gable": [
+        136,
+        125
+      ]
+    },
+    "notes": "Pixel locations estimated by eye for the reference composition. Street-level reference camera lowers to pedestrian eye height on movement."
+  },
+  "nassau": {
+    "view": {
+      "pose": [
+        -134.6,
+        0.388,
+        -1.543,
+        -0.005
+      ],
+      "cameraHeight": 1.925,
+      "fov": 33.35,
+      "size": [
+        1280,
+        960
+      ],
+      "image": "../streets/img/F1415.jpg",
+      "url": "https://kartaview.org/details/9194681/1415"
+    },
+    "approaches": [
+      {
+        "name": "Chambers St",
+        "x": -243.65,
+        "opening": 9.5,
+        "signal": false,
+        "source": [
+          "https://kartaview.org/details/9194681/1385",
+          "https://kartaview.org/details/9194649/1401",
+          "https://kartaview.org/details/9194649/1403",
+          "https://kartaview.org/details/9194649/1404"
+        ]
+      },
+      {
+        "name": "John St Alley",
+        "x": -177.49,
+        "opening": 4.5,
+        "source": [
+          "https://kartaview.org/details/9194681/1398",
+          "https://kartaview.org/details/9194649/1415",
+          "https://kartaview.org/details/9194649/1416",
+          "https://kartaview.org/details/2069550/615"
+        ]
+      },
+      {
+        "name": "Palmer Sq W",
+        "x": -121,
+        "opening": 8.4,
+        "exit": true,
+        "source": [
+          "https://kartaview.org/details/9194681/1412",
+          "https://kartaview.org/details/9194649/1431"
+        ]
+      },
+      {
+        "name": "Palmer Sq E",
+        "x": -95,
+        "opening": 8.75,
+        "entry": true,
+        "source": [
+          "https://kartaview.org/details/9194681/1415",
+          "https://kartaview.org/details/9194681/1420",
+          "https://kartaview.org/details/9194681/1435"
+        ]
+      },
+      {
+        "name": "Witherspoon St",
+        "x": 0,
+        "opening": 10.6,
+        "signal": true,
+        "source": [
+          "https://kartaview.org/details/2069430/30",
+          "https://kartaview.org/details/2069430/31",
+          "https://kartaview.org/details/2069430/32",
+          "https://kartaview.org/details/2069550/602",
+          "https://kartaview.org/details/2069550/603",
+          "https://kartaview.org/details/2069550/604"
+        ]
+      }
+    ],
+    "source": "KartaView, July 2024 and January 2020. Interpretive model for the walk. Signs, counts, markings and vehicle positions represent the reference scenes, not current traffic guidance.",
+    "knots": [
+      [
+        1385,
+        -230
+      ],
+      [
+        1388,
+        -219
+      ],
+      [
+        1398,
+        -190
+      ],
+      [
+        1405,
+        -167
+      ],
+      [
+        1412,
+        -145
+      ],
+      [
+        1415,
+        -134.6
+      ],
+      [
+        1420,
+        -115
+      ],
+      [
+        1421,
+        -113.78
+      ]
+    ],
+    "evidence": {
+      "center": [
+        "https://kartaview.org/details/9194681/1388",
+        "https://kartaview.org/details/9194681/1398",
+        "https://kartaview.org/details/9194681/1405",
+        "https://kartaview.org/details/2069550/614"
+      ],
+      "crossing": [
+        "https://kartaview.org/details/9194681/1415",
+        "https://kartaview.org/details/9194681/1420",
+        "https://kartaview.org/details/2069430/24",
+        "https://kartaview.org/details/2069550/609"
+      ],
+      "east": [
+        "https://kartaview.org/details/2069550/606",
+        "https://kartaview.org/details/2069430/28",
+        "https://kartaview.org/details/2069430/31",
+        "https://kartaview.org/details/2069430/34"
+      ]
+    },
+    "curb": 8.5,
+    "throughLanes": {
+      "east": 1,
+      "west": 1
+    },
+    "crossings": [
+      -127.28,
+      -88.42,
+      -8.64,
+      8.5,
+      108.7
+    ],
+    "pockets": [
+      [
+        -291,
+        -253,
+        -264
+      ],
+      [
+        -207,
+        -184,
+        -191
+      ],
+      [
+        -139.7,
+        -102.4,
+        -107.37
+      ],
+      [
+        -66,
+        -11.1,
+        -25.8
+      ]
+    ],
+    "paintIslands": [
+      [
+        -232,
+        -203,
+        -1
+      ],
+      [
+        -174,
+        -139,
+        1
+      ],
+      [
+        -103,
+        -78,
+        1
+      ]
+    ],
+    "parking": [
+      [
+        -291,
+        -268,
+        -1
+      ],
+      [
+        -231.5,
+        -184,
+        -1
+      ],
+      [
+        -171,
+        -133,
+        -1
+      ],
+      [
+        -66.2,
+        -14.2,
+        -1
+      ],
+      [
+        14,
+        66,
+        -1
+      ],
+      [
+        -287,
+        -258,
+        1
+      ],
+      [
+        -231,
+        -144,
+        1
+      ],
+      [
+        -73,
+        -27,
+        1
+      ],
+      [
+        15,
+        67,
+        1
+      ]
+    ],
+    "lamps": [
+      [
+        -278,
+        -253,
+        -222,
+        -196,
+        -169,
+        -142,
+        -104.25,
+        -77.8,
+        -58,
+        -34,
+        -12,
+        17,
+        42
+      ],
+      [
+        -283,
+        -256,
+        -235,
+        -207,
+        -181,
+        -155,
+        -117,
+        -91.7,
+        -69,
+        -46,
+        -24,
+        13,
+        37
+      ]
+    ],
+    "coach": [
+      -113.04,
+      7.035,
+      13.55
+    ],
+    "shelter": [
+      -81,
+      -10.11
+    ],
+    "pedestrianMarker": [
+      -91.41,
+      1.164
+    ]
+  },
+  "inn": {
+    "view": {
+      "key": "F1514",
+      "pose": [
+        -64.6815,
+        -78.096,
+        -0.00744,
+        -0.00332
+      ],
+      "cameraHeight": 1.928,
+      "size": [
+        1280,
+        960
+      ],
+      "fov": 33.17,
+      "image": "../streets/img/F1514.jpg",
+      "url": "https://kartaview.org/details/9194681/1514",
+      "landmarks": {
+        "leftFoot": [
+          359,
+          595
+        ],
+        "rightFoot": [
+          991,
+          609
+        ],
+        "leftSpring": [
+          355,
+          342
+        ],
+        "rightSpring": [
+          1007,
+          362
+        ],
+        "crown": [
+          675,
+          291
+        ],
+        "cornice": [
+          685,
+          214
+        ],
+        "leftLamp": [
+          328,
+          374
+        ],
+        "rightLamp": [
+          1031,
+          388
+        ]
+      },
+      "roll": 0.02198
+    },
+    "near": {
+      "key": "F1522",
+      "pose": [
+        -63.962,
+        -82.01,
+        -0.00349,
+        -0.00512
+      ],
+      "cameraHeight": 1.845,
+      "size": [
+        1280,
+        960
+      ],
+      "fov": 33.17,
+      "image": "../streets/img/F1522.jpg",
+      "url": "https://kartaview.org/details/9194681/1522",
+      "landmarks": {
+        "leftFoot": [
+          243,
+          611
+        ],
+        "rightFoot": [
+          1016,
+          626
+        ],
+        "leftSpring": [
+          237,
+          299
+        ],
+        "rightSpring": [
+          1025,
+          324
+        ],
+        "crown": [
+          635,
+          231
+        ],
+        "cornice": [
+          643,
+          157
+        ],
+        "leftLamp": [
+          207,
+          342
+        ],
+        "rightLamp": [
+          1060,
+          359
+        ]
+      },
+      "roll": 0.02223
+    },
+    "anchors": [
+      [
+        1500,
+        280.16
+      ],
+      [
+        1507,
+        288.2
+      ],
+      [
+        1514,
+        295.5
+      ],
+      [
+        1522,
+        299.49
+      ],
+      [
+        1535,
+        302.1
+      ],
+      [
+        1541,
+        311.45
+      ],
+      [
+        1547,
+        319.1
+      ],
+      [
+        1552,
+        328.1
+      ],
+      [
+        1564,
+        352.8
+      ]
+    ],
+    "panorama": {
+      "date": "2026-06",
+      "label": "10 Palmer Sq E",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BOWCgRxeTa9TqkgJHivohg&heading=255&pitch=-5&fov=90",
+      "notes": "Visual check only. Hotel doors on the west, restaurant 23 on the east. Two pedestrian galleries, chain lanterns, inset ramps, bicycle at northeast pier, parking signs, brick and fieldstone transition."
+    },
+    "evidence": {
+      "approach": [
+        "F1500",
+        "F1507",
+        "F1514",
+        "F1522"
+      ],
+      "passage": [
+        "F1541",
+        "B1565",
+        "B1569",
+        "R1568"
+      ],
+      "north": [
+        "F1552",
+        "B1574",
+        "R1575",
+        "R1597",
+        "R1614"
+      ]
+    },
+    "limits": "Entrances and openings checked against the drive. Hand-fitted dimensions, roof and detail behind vehicles remain estimates. Temporary activity is illustrative."
+  },
+  "addresses": {
+    "VERONICA BEARD": "5 Palmer Square West",
+    "FAHERTY": "7 Palmer Square West",
+    "HERMÈS": "17 Palmer Square West",
+    "MIYA TABLE & HOME": "27 Palmer Square West",
+    "THOMAS SWEET": "29 Palmer Square West",
+    "ROJO’S ROASTERY": "33 Palmer Square West",
+    "the bent spoon": "35 Palmer Square West",
+    "LE LABO": "39 Palmer Square West",
+    "HIGHBAR BOUTIQUE": "41 Palmer Square West",
+    "LILLY PULITZER": "45 Palmer Square West",
+    "DANDELION": "47 Palmer Square West",
+    "ARHAUS": "17 Palmer Square East",
+    "Triumph Brewing Company": "20 Palmer Square East",
+    "J.CREW": "1 Palmer Square East",
+    "Jammin’ Crepes": "20 Nassau St",
+    "MORNING GLORY": "20 Nassau St",
+    "MILK & COOKIES": "20 Nassau St",
+    "SAKRID COFFEE": "20 Nassau St",
+    "NASSAU BARBERS": "20 Nassau St",
+    "ZOË": "30 Nassau St",
+    "lululemon": "36 Nassau St",
+    "Madewell": "38 Nassau St",
+    "URBAN OUTFITTERS": "42 Nassau St",
+    "WARBY PARKER": "46 Nassau St",
+    "POLO RALPH LAUREN": "54 Nassau St",
+    "MUSEUM STORE": "56 Nassau St",
+    "PNC BANK": "76 Nassau St",
+    "KUNG FU TEA": "80 Nassau St",
+    "PROOF": "84 Nassau St",
+    "MTea": "86 Nassau St",
+    "HAMILTON": "92 Nassau St",
+    "GRADUATE PRINCETON": "10 Chambers St",
+    "Winberie’s": "1 Palmer Square"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "side",
+  "name": "Witherspoon Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -34.4
+      ]
+    ]
+  ],
+  "radius": 7,
+  "pose": [
+    0,
+    -28.52,
+    -2.998,
+    -0.048
+  ],
+  "marker": [
+    0,
+    -28
+  ],
+  "offset": [
+    -54,
+    -43
+  ],
+  "label": "Witherspoon N",
+  "scope": "At 5 Witherspoon the June 2026 view shows one northbound lane, gray pavers, a bike corral, inset trees and the bank’s arched return.",
+  "remaining": "Only the immediate corner is walkable. Beyond it the street wall is visual context. Farther storefronts, heights, furniture spacing and the depth of the block are inferred.",
+  "photos": [
+    {
+      "label": "E31",
+      "src": "../streets/img/E31.jpg",
+      "source": "https://kartaview.org/details/2069430/31",
+      "date": "2020-01"
+    },
+    {
+      "label": "W603",
+      "src": "../streets/img/W603.jpg",
+      "source": "https://kartaview.org/details/2069550/603",
+      "date": "2020-01"
+    }
+  ],
+  "panoramas": [
+    {
+      "label": "South",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=151&pitch=-2&fov=83"
+    },
+    {
+      "label": "Bank",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=255.33&pitch=-2&fov=83"
+    },
+    {
+      "label": "North",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=333.38&pitch=-2&fov=83"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        0,
+        -28.52,
+        0,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=340&pitch=-2&fov=88",
+      "observation": "From 5 Witherspoon the pavers and parked row continue north. Hamilton gives way to a light restaurant facade with shutters and a vertical sign on the right. A columned entrance is on the left. The model road and shop walls previously stopped in open space.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        0,
+        -28.52,
+        -3.141592653589793,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=160&pitch=-2&fov=88",
+      "observation": "Looking to Nassau, the bicycle racks, amber wheel stop, 6097 sign and planted container face the white bank return. A hydrant and dark lamps flank the walk. The gate and mature trees close the sightline.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Extended the paving and parking vista, built the columned office, restaurant frontage, Rolex valances and raised displays, added metal stair rails, hydrant, cone, seating, young trees and planters. Corrected the bank's depth.",
+  "files": [
+    "witherspoon.js",
+    "campus-returns.js"
+  ]
+}

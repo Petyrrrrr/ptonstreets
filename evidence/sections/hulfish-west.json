@@ -1,0 +1,114 @@
+{
+  "id": "hulfish-west",
+  "name": "West end of Hulfish",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -155,
+        -180
+      ],
+      [
+        -125,
+        -180
+      ]
+    ],
+    [
+      [
+        -144,
+        -180
+      ],
+      [
+        -144,
+        -153
+      ]
+    ]
+  ],
+  "radius": 9,
+  "pose": [
+    -141,
+    -180,
+    1.53,
+    0.097
+  ],
+  "marker": [
+    -141,
+    -180
+  ],
+  "offset": [
+    -101,
+    0
+  ],
+  "label": "West end",
+  "scope": "Rebuilt the gabled entrance and checked the western crosswalk, garage-side parking and the turn into Palmer West.",
+  "remaining": "The western approach continues beyond the walkable review section as simplified scenery. Tree positions and distant parking structures are approximate.",
+  "photos": [
+    {
+      "label": "F1686",
+      "src": "survey/F1686.jpg",
+      "source": "https://kartaview.org/details/9194681/1686",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1700",
+      "src": "survey/F1700.jpg",
+      "source": "https://kartaview.org/details/9194681/1700",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1705",
+      "src": "survey/F1705.jpg",
+      "source": "https://kartaview.org/details/9194681/1705",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1711",
+      "src": "survey/B1711.jpg",
+      "source": "https://kartaview.org/details/9194649/1711",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1719",
+      "src": "survey/B1719.jpg",
+      "source": "https://kartaview.org/details/9194649/1719",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1700",
+      "src": "survey/R1700.jpg",
+      "source": "https://kartaview.org/details/9194665/1700",
+      "date": "2024-07"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -140,
+        -180,
+        -1.5707963267948966,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=8myifg4cFts9Ateff7nLiQ",
+      "observation": "The white gable has a lattice clerestory, central rectangular vent and black awnings over multipane windows. Flower baskets hang from the lamps by the crossing.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -140,
+        -180,
+        -4.71238898038469,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=8myifg4cFts9Ateff7nLiQ",
+      "observation": "US 206 and 1 route shields mark the junction. The shuttered brick corner has a raised parapet rail. Beyond it the street continues through trees past brick offices and low deck openings.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added route shields and flower baskets, built clerestory windows and a grille into the gable, and extended the curb, tree canopy, road and backdrop with individual buildings and a parking deck.",
+  "files": [
+    "hulfish.js",
+    "palmer-west.js"
+  ]
+}

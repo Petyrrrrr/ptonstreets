@@ -1,0 +1,81 @@
+{
+  "id": "green-west",
+  "name": "Green · west drive",
+  "marker": [
+    -121,
+    -36
+  ],
+  "offset": [
+    -101,
+    -21
+  ],
+  "pose": [
+    -119.28,
+    -36.14,
+    -2.989,
+    -0.072
+  ],
+  "label": "West drive",
+  "segments": [
+    [
+      [
+        -121,
+        -10
+      ],
+      [
+        -121,
+        -66.5
+      ]
+    ]
+  ],
+  "radius": 10,
+  "scope": "The June 2026 panorama shows two outbound turn lanes, west-side parking, the iron fence, Faherty’s blue awnings and red shutters, and the low Veronica Beard storefront.",
+  "remaining": "Parked vehicles hide parts of the storefront bases. Exact window widths and roof setbacks are estimated.",
+  "level": "partial",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Turns",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=151&pitch=-2&fov=83"
+    },
+    {
+      "label": "Shops",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=263.66&pitch=-2&fov=83"
+    },
+    {
+      "label": "North",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=325.03&pitch=-2&fov=83"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -119.84,
+        -35.54,
+        0,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=340&pitch=-2&fov=88",
+      "observation": "Blue awnings lead to a brick corner with two shutter patterns, a pediment and a white upper addition. The low railing reveals the lawn path.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -119.84,
+        -35.54,
+        -3.141592653589793,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=160&pitch=-2&fov=88",
+      "observation": "Two marked turn lanes approach Nassau beside a row of south-facing parked cars. The museum store has white shutters and a dark door under a fanlight.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Rebuilt the corner bays and rooftop addition, refined the museum door, lowered the hedge and turned the parked cars toward Nassau.",
+  "files": [
+    "green-drive.js",
+    "green-south.js"
+  ]
+}

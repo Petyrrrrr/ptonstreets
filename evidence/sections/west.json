@@ -1,0 +1,86 @@
+{
+  "id": "west",
+  "name": "Palmer Square West",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -144,
+        -130
+      ],
+      [
+        -144,
+        -66.5
+      ],
+      [
+        -121,
+        -66.5
+      ]
+    ]
+  ],
+  "radius": 12,
+  "stop": 6,
+  "marker": [
+    -144,
+    -92
+  ],
+  "offset": [
+    -98,
+    0
+  ],
+  "label": "Palmer West",
+  "scope": "Three June 2026 panoramas guide the cycle corrals, garden crossing, stair rails, stone passage, gallery and south bend. The sidewalk now connects the terrace to the corner.",
+  "remaining": "The passage depth, garden path grade, tree crowns and window displays are estimates. The view starts near the center of the road.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Crossing",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LmkcuK8UX2lMgidggmgVBw&heading=151&pitch=-6&fov=75"
+    },
+    {
+      "label": "Steps",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LmkcuK8UX2lMgidggmgVBw&heading=80&pitch=-6&fov=75"
+    },
+    {
+      "label": "Gallery",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=40aGglbZmDBdG4A8taPYow&heading=180&pitch=-6&fov=75"
+    },
+    {
+      "label": "Bend",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GCevSiU0ZEvN73tP_koaPw&heading=150.74&pitch=-6&fov=75"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -146.73,
+        -102.24,
+        0,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=103&pano=40aGglbZmDBdG4A8taPYow",
+      "observation": "Dandelion and Lace Silhouettes flank a segmental stone passage. A light brick upper floor and dormers continue above it. Across the road a low sign stands at the garden steps.",
+      "date": "Jun 2026",
+      "horizontalFov": 103
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -146.73,
+        -102.24,
+        -3.141592653589793,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=103&pano=40aGglbZmDBdG4A8taPYow",
+      "observation": "A shared upstairs veranda runs above Lilly Pulitzer and Highbar. Three white rails, a pale ceiling and a recessed green door face the open lawn.",
+      "date": "Jun 2026",
+      "horizontalFov": 103
+    }
+  ],
+  "changes": "Brought the shops closer to the curb, rebuilt the gallery and passage, and corrected the direction of parked cars. Lowered the hedge and connected seven walkable steps to the garden path.",
+  "files": [
+    "west-garden.js",
+    "palmer-west.js"
+  ]
+}

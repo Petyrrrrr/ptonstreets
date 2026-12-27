@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 914 389" role="img" aria-labelledby="title">
+<title id="title">Downtown Princeton model, schematic review areas</title>
+<rect width="914" height="389" rx="18" fill="#132b2b"/><g font-family="Arial, sans-serif" fill="#f4f4e9">
+<text x="39" y="52" font-size="13" fill="#8cddbd" letter-spacing="3">PRINCETON  /  NJ</text><text x="37" y="96" font-size="34" font-family="Georgia,serif">Downtown walk</text><text x="39" y="124" font-size="15" fill="#c0d0c8">17 sections   ·   34 directions</text><circle cx="46" cy="162" r="6" fill="#78e5bc"/><text x="60" y="167" font-size="14">Includes a matched view</text><circle cx="46" cy="188" r="6" fill="#ffd289"/><text x="60" y="193" font-size="14">Photo review</text><rect x="508" y="242" width="35" height="54" rx="9" fill="#3c6c54"/><rect x="464" y="84" width="150" height="74" rx="12" fill="#204638"/><text x="539" y="115" font-size="14" letter-spacing="1" fill="#97b9a3" text-anchor="middle">PALMER</text><text x="539" y="134" font-size="14" letter-spacing="1" fill="#97b9a3" text-anchor="middle">SQUARE</text><polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="637,205 637,149"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="637,149 637,89"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="637,89 637,59"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="571,59 637,59"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="483,59 571,59"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="637,59 707,59"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="407,59 483,59"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="435,59 435,97"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="435,97 435,130"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="435,130 435,221 493,221"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="557,221 637,221 637,205"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="557,302 557,221"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="72,316 407,316"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="407,316 601,316"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="493,316 493,302"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="557,316 557,302"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="601,316 858,316"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="798,316 798,267"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="493,221 557,221"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="493,302 493,221"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="184,316 184,272"/>
+<polyline fill="none" stroke="#87a5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" points="351,316 351,297"/>
+<path stroke="#789693" stroke-width="1.5" d="M637 170 L653 169"/><circle cx="637" cy="170" r="7" fill="#78e5bc" stroke="#132b2b" stroke-width="2"/><text x="661" y="177" text-anchor="start" font-size="15" font-weight="500">Nassau Inn</text>
+<path stroke="#789693" stroke-width="1.5" d="M637 119 L653 115"/><circle cx="637" cy="119" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="661" y="123" text-anchor="start" font-size="15" font-weight="500">Palmer East</text>
+<path stroke="#789693" stroke-width="1.5" d="M614 59 L647 39"/><circle cx="614" cy="59" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="655" y="33" text-anchor="start" font-size="15" font-weight="500">Soup &amp; Sandwich</text>
+<path stroke="#789693" stroke-width="1.5" d="M521 59 L524 39"/><circle cx="521" cy="59" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="524" y="33" text-anchor="middle" font-size="15" font-weight="500">Hulfish</text>
+<path stroke="#789693" stroke-width="1.5" d="M443 59 L418 39"/><circle cx="443" cy="59" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="410" y="33" text-anchor="end" font-size="15" font-weight="500">Hulfish west</text>
+<path stroke="#789693" stroke-width="1.5" d="M435 117 L417 114"/><circle cx="435" cy="117" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="409" y="122" text-anchor="end" font-size="15" font-weight="500">Lindt garden</text>
+<path stroke="#789693" stroke-width="1.5" d="M435 184 L417 181"/><circle cx="435" cy="184" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="409" y="189" text-anchor="end" font-size="15" font-weight="500">Palmer West</text>
+<path stroke="#789693" stroke-width="1.5" d="M614 221 L654 218"/><circle cx="614" cy="221" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="662" y="226" text-anchor="start" font-size="15" font-weight="500">Arhaus</text>
+<path stroke="#789693" stroke-width="1.5" d="M557 265 L576 270"/><circle cx="557" cy="265" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="584" y="264" text-anchor="start" font-size="15" font-weight="500">Green</text>
+<path stroke="#789693" stroke-width="1.5" d="M218 316 L217 344"/><circle cx="218" cy="316" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="217" y="352" text-anchor="middle" font-size="15" font-weight="500">Chambers to John</text>
+<path stroke="#789693" stroke-width="1.5" d="M508 316 L508 344"/><circle cx="508" cy="316" r="7" fill="#78e5bc" stroke="#132b2b" stroke-width="2"/><text x="508" y="352" text-anchor="middle" font-size="15" font-weight="500">Nassau</text>
+<path stroke="#789693" stroke-width="1.5" d="M732 316 L721 344"/><circle cx="732" cy="316" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="721" y="352" text-anchor="middle" font-size="15" font-weight="500">Witherspoon</text>
+<path stroke="#789693" stroke-width="1.5" d="M798 276 L809 252"/><circle cx="798" cy="276" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="809" y="246" text-anchor="middle" font-size="15" font-weight="500">Witherspoon N</text>
+<path stroke="#789693" stroke-width="1.5" d="M531 221 L530 202"/><circle cx="531" cy="221" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="530" y="196" text-anchor="middle" font-size="15" font-weight="500">Square South</text>
+<path stroke="#789693" stroke-width="1.5" d="M493 265 L473 267"/><circle cx="493" cy="265" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="465" y="261" text-anchor="end" font-size="15" font-weight="500">West drive</text>
+<path stroke="#789693" stroke-width="1.5" d="M184 285 L184 253"/><circle cx="184" cy="285" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="184" y="247" text-anchor="middle" font-size="15" font-weight="500">Graduate</text>
+<path stroke="#789693" stroke-width="1.5" d="M351 300 L327 289"/><circle cx="351" cy="300" r="7" fill="#ffd289" stroke="#132b2b" stroke-width="2"/><text x="327" y="283" text-anchor="middle" font-size="15" font-weight="500">John St Alley</text>
+</g></svg>

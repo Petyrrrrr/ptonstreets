@@ -1,0 +1,27 @@
+{
+  "spacing": 0.15,
+  "tested": 681507,
+  "counts": {
+    "inn": 20688,
+    "east": 21056,
+    "soup": 22038,
+    "hulfish": 34724,
+    "hulfish-west": 29861,
+    "lindt": 10552,
+    "west": 51510,
+    "arhaus": 23911,
+    "green": 35013,
+    "chambers": 127542,
+    "nassau": 80642,
+    "witherspoon": 107663,
+    "side": 17480,
+    "south": 11362,
+    "green-west": 32676,
+    "graduate": 11721,
+    "alley": 3992,
+    "context": 39076
+  },
+  "unsupported": 0,
+  "samples": 10861,
+  "failed": 0
+}

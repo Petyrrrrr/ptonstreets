@@ -1,0 +1,121 @@
+{
+  "id": "soup",
+  "name": "Soup & Sandwich corner",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -64,
+        -159
+      ],
+      [
+        -64,
+        -180
+      ]
+    ],
+    [
+      [
+        -90,
+        -180
+      ],
+      [
+        -64,
+        -180
+      ]
+    ]
+  ],
+  "radius": 9,
+  "stop": 5,
+  "marker": [
+    -73,
+    -180
+  ],
+  "offset": [
+    109,
+    31
+  ],
+  "label": "Soup & Sandwich",
+  "scope": "Checked the twin arches, recessed café door, return windows, corner radius and the opposing Playa arcade. Moved seating off the walking line.",
+  "remaining": "Roof pitches and the hidden roof junction are inferred. The distant Witherspoon buildings are indicative scenery. Cafe furniture and vehicles are representative.",
+  "photos": [
+    {
+      "label": "B1691",
+      "src": "survey/B1691.jpg",
+      "source": "https://kartaview.org/details/9194649/1691",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1688",
+      "src": "survey/B1688.jpg",
+      "source": "https://kartaview.org/details/9194649/1688",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1685",
+      "src": "survey/B1685.jpg",
+      "source": "https://kartaview.org/details/9194649/1685",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1650",
+      "src": "survey/B1650.jpg",
+      "source": "https://kartaview.org/details/9194649/1650",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1634",
+      "src": "../streets/img/R1634.jpg",
+      "source": "https://kartaview.org/details/9194665/1634",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1628",
+      "src": "../streets/img/R1628.jpg",
+      "source": "https://kartaview.org/details/9194665/1628",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1648",
+      "src": "../streets/img/B1648.jpg",
+      "source": "https://kartaview.org/details/9194649/1648",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1622",
+      "src": "../streets/img/F1622.jpg",
+      "source": "https://kartaview.org/details/9194681/1622",
+      "date": "2024-07"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -73,
+        -180,
+        -1.5707963267948966,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=nUN6dcEAjDueXdD4ixaxTg",
+      "observation": "The garage has separate car and pedestrian approaches opposite the brick corner arcade. A white-trimmed vented gable breaks the metal roofline. Beyond the crossing the street leads toward a banded midrise seen through trees.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -73,
+        -180,
+        -4.71238898038469,
+        -0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=nUN6dcEAjDueXdD4ixaxTg",
+      "observation": "The cafe has paired white arches beside its recessed porch and mottled tree trunks. Indigo awnings, residential terraces and large planters line the opposite side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Lowered the arcade wing by a storey and modeled the cross gable, fan vents, roof seams and drainpipes. Added planting and planters, adjusted awnings and terraces and opened the sightline east past the crossing.",
+  "files": [
+    "hulfish.js",
+    "district.js"
+  ]
+}
