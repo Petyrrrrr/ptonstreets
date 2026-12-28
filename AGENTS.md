@@ -4,20 +4,20 @@ This expanded checkout contains the original 396 m Palmer Square route, both dir
 
 ## Start here
 
-If the assignment is specific, follow it. If asked simply to contribute, take one small, evidence-backed task through verification. Do not wait for a project briefing.
+For a multi-area [detail pass](DETAILS.md), keep the existing walking boundary and repeat the workflow below for each block. If asked simply to contribute, take one small, evidence-backed task through verification. Do not wait for a project briefing.
 
-1. Check `git status --short --branch`. Keep unrelated edits intact. Work on a separate branch or in an isolated checkout per agent. Start from current main when creating a new branch.
+1. Check `git status --short --branch`. Keep unrelated edits intact. Work on a separate branch or in an isolated checkout per agent. For detail work, branch from the expanded walk on `nassau/walk-network` while `main` still contains only the original 17 sections.
 2. Use Node 24 and npm. No install, API keys, Blender, prior chat or external cache is needed to run the walk or tests. From the root run
 
    ```sh
    npm run brief
-   npm run brief -- arhaus
+   npm run brief -- library
    npm test
    npm start
    ```
 
-   The last command serves the site on loopback. Keep it running and use a second terminal. For parallel checkouts use e.g. `npm start -- 8790` and `npm run brief -- arhaus --port 8790`. For machine-readable output use `node tools/brief.mjs arhaus --json`. Omit the ID for all sections.
-3. Follow the assigned issue or section ID. Otherwise check [issues](https://github.com/Petyrrrrr/ptonstreets/issues) and [pull requests](https://github.com/Petyrrrrr/ptonstreets/pulls) for work in progress. Use an unclaimed task. The briefs are suggestions, not live assignments. Good independent starting points are `arhaus` (construction dates), `soup` (corner geometry), and `alley` (paving and shop returns). If offline, work locally and flag that ownership is unconfirmed.
+   The last command serves the site on loopback. Keep it running and use a second terminal. For parallel checkouts use e.g. `npm start -- 8793` and `npm run brief -- library --port 8793`. For machine-readable output use `node tools/brief.mjs library --json`. Omit the ID for all sections.
+3. Follow the assigned issue or section ID. Otherwise check [issues](https://github.com/Petyrrrrr/ptonstreets/issues) and [pull requests](https://github.com/Petyrrrrr/ptonstreets/pulls) for work in progress. Use an unclaimed task. The briefs are suggestions, not live assignments. If offline, work locally and flag that ownership is unconfirmed.
 4. Use `<section>/<short-change>` for a new branch and `[section] Short description` for a report or PR. Check the shared files listed in the brief before touching another section. Coordinate in the existing issue when authorized. If several agents share a checkout, separate their worktrees before running builds.
 
 ## Establish what is wrong
@@ -31,7 +31,7 @@ If the assignment is specific, follow it. If asked simply to contribute, take on
 ## Make one change
 
 - Fix curb, grade, footprint, height and roofline before trim or signs. Preserve corner returns, collisions and shop finder access. Use meters, +Y up, +X toward Witherspoon, +Z toward campus. A review pose is `[x, z, yaw, pitch]` in radians. Use the [file guide](CONTRIBUTING.md#where-changes-go) for shared systems.
-- Update the relevant `evidence/sections/<id>.json`. Keep IDs and historic provenance stable. Record what each direction actually shows, what changed, what remains uncertain and one specific `nextReview`. Keep capture dates tied to the correct source. A new matched view requires reproducible camera and image evidence. Tests alone cannot promote a section.
+- Update the relevant `evidence/sections/<id>.json`. For scenery outside a station, record dated observations in a field note under `evidence/` and keep the existing cameras and ratings intact. Keep IDs and historic provenance stable. Record what each direction actually shows, what changed, what remains uncertain and one specific `nextReview`. Keep capture dates tied to the correct source. A new matched view requires reproducible camera and image evidence. Tests alone cannot promote a section.
 - Edit source files. Regenerate shared outputs from combined inputs after merging, including the index, diagram, checks, coverage, survey and lighting. Never resolve a conflict by choosing one agent’s entire generated output. Keep temporary renders in ignored `workbench/` or outside the repo.
 
 ## Verify and hand off

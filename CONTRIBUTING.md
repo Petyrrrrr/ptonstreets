@@ -4,7 +4,7 @@ Start with [the walk and the checks](README.md). New to the project? A useful fi
 
 ## Work one section at a time
 
-Run `npm run brief` to see all suggested reviews. Check existing issues and PRs for work in progress. Use a [street report](https://github.com/Petyrrrrr/ptonstreets/issues/new?template=street-report.md) to coordinate or include a local report if you cannot post. Use the ID from the [index](evidence/README.md) in the title, for example `[west] Check the gallery setback at Highbar`. Mention the neighboring section if your work crosses a boundary. In an authorized checkout, branch from the latest main. Keep unrelated formatting, building and traffic changes in separate pull requests.
+Run `npm run brief` to see all suggested reviews. Check existing issues and PRs for work in progress. Use a [street report](https://github.com/Petyrrrrr/ptonstreets/issues/new?template=street-report.md) to coordinate or include a local report if you cannot post. Use the ID from the [index](evidence/README.md) in the title, for example `[west] Check the gallery setback at Highbar`. Mention the neighboring section if your work crosses a boundary. For the [detail pass](DETAILS.md), start from the expanded branch containing the 100 review stations. Keep unrelated formatting, building and traffic changes in separate pull requests.
 
 ```sh
 git switch -c west/gallery-setback

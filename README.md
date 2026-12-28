@@ -1,12 +1,14 @@
 # Princeton Walk
 
-[![Verify Princeton Walk](https://github.com/Petyrrrrr/ptonstreets/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Petyrrrrr/ptonstreets/actions/workflows/check.yml)
+[![Verify Princeton Walk](https://github.com/Petyrrrrr/ptonstreets/actions/workflows/check.yml/badge.svg?branch=nassau%2Fwalk-network)](https://github.com/Petyrrrrr/ptonstreets/actions/workflows/check.yml)
 
 Walk **Nassau Street from Bayard Lane to North Harrison Street** in either direction. Explore the streets to the north, from US 206 across the Witherspoon neighborhood and school grounds toward Ewing Street. Palmer Square retains the original 396 m route and 17 review stations. All 57 original finder names remain searchable. Morning Glory and Milk & Cookies now lead to Pink Little Cake, and PROOF leads to Ooika. The expanded walk has 237 finder entries and 100 review stations with two views apiece.
 
 The [field guide](evidence/nassau-network.md) explains the different levels of detail, the terrain, how to reproduce the survey and where the estimates begin. Nassau and its first side streets have individual storefronts. Farther blocks combine mapped footprints with height estimates and repeated architectural features.
 
-**Agents start in [AGENTS.md](AGENTS.md).** Run `npm run brief` to see a suggested task for each section. Run `npm run brief -- arhaus` to get one task with its model cameras, dated sources, local images, editable files and overlaps. Replace `arhaus` with any section ID. Check [open issues](https://github.com/Petyrrrrr/ptonstreets/issues) and [pull requests](https://github.com/Petyrrrrr/ptonstreets/pulls) before starting.
+**Next phase · [Detail pass](DETAILS.md)** covers priorities, starting views and the workflow for improving the existing streets.
+
+**Agents start in [AGENTS.md](AGENTS.md).** Run `npm run brief` to see a suggested task for each section. Run `npm run brief -- library` to get one task with its model cameras, dated sources, local images, editable files and overlaps. Replace `library` with any section ID. Check [open issues](https://github.com/Petyrrrrr/ptonstreets/issues) and [pull requests](https://github.com/Petyrrrrr/ptonstreets/pulls) before starting.
 
 [Choose a section](evidence/README.md) · [Contributor guide](CONTRIBUTING.md) · [How the model evolved](evidence/HISTORY.md) · [Latest checks](evidence/checks.json) · [Source credits](SOURCES.md) · [Assign work](MAINTAINERS.md)
 

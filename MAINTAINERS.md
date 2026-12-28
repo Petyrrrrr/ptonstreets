@@ -4,11 +4,11 @@ Share **https://github.com/Petyrrrrr/ptonstreets**. Keep the repository as the s
 
 ## Assign a task
 
-For an agent that can read a repository, send the URL and this short instruction.
+For the current phase, share [the detail pass on the expanded branch](https://github.com/Petyrrrrr/ptonstreets/blob/nassau/walk-network/DETAILS.md) with this prompt.
 
-> Read AGENTS.md. Choose one unclaimed review, check it in both directions and return a tested patch or an evidence report.
+> Read DETAILS.md and get to work on the existing walk. Start with Princeton Shopping Center and the Public Library / Hinds Plaza area, then improve a range of other places. Choose the details that matter most at street level. Keep the walking area fixed and verify your changes.
 
-To divide work, substitute a specific ID for “one unclaimed review”. Use `npm run brief` to see all proposed reviews. Try `arhaus`, `soup` and `alley` for three initial assignments with different scene files. Each agent needs a separate checkout or worktree and local port. The repository does not start agents or assign issues automatically.
+To divide work, assign a specific area or section ID. Use `npm run brief` to see all proposed reviews. Check the shared files listed by each brief. Each agent needs a separate checkout or worktree and local port. The repository does not start agents or assign issues automatically.
 
 For local reviewers, send this invitation.
 
