@@ -1,0 +1,85 @@
+{
+  "id": "firehouse",
+  "name": "Princeton Fire Department",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        39.593,
+        -1202.267
+      ],
+      [
+        40.91,
+        -1236.13
+      ],
+      [
+        40.97,
+        -1241.44
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    36.476,
+    -1215.456,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    40.104,
+    -1215.456
+  ],
+  "offset": [
+    55,
+    -2
+  ],
+  "label": "Firehouse",
+  "scope": "The station frontage at 363 Witherspoon across from Community Park South, including its driveway, the west path and the edge of the lot.",
+  "remaining": "Door positions and the truck depict the June capture. The apparatus, small lettering, charger details, parking arrangement and less visible rear elevations are estimates.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        36.476,
+        -1215.456,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=PFbPBm2RmR9qJ1-9XToJVQ",
+      "observation": "Four bays face the white diagonals on Witherspoon. A truck is visible in the open second bay from the left. Above them, the fire department name and smaller lettering run below a pale band on brick. The narrow glazed stair tower is on the left. A flagpole, concrete apron and red hydrant stand in front.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        36.476,
+        -1215.456,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=PFbPBm2RmR9qJ1-9XToJVQ",
+      "observation": "Across the road, three charging units with yellow posts sit between the parked cars and the path. A green bin and five inverted U stands are farther north. A school warning sign and a wooden utility pole stand in the grass near the street.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the single footprint with a four-bay station, projecting glazed tower and north wing. Added a flag, hydrant, truck and concrete apron. Built a continuous path past the park with the charging units, bin and bicycle stands. Carried the jambs of all four doorways down to local grade.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-firehouse.js",
+    "nassau-henry.js",
+    "nassau-yards.js",
+    "nassau-boundaries.js"
+  ],
+  "panoramas": [
+    {
+      "label": "South return and flagpole from 347 Witherspoon",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=WHVNvElRvspcPAiOS014ng",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the inward return between the tower and the north wing from the public crossing to the municipal building."
+}

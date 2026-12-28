@@ -1,0 +1,159 @@
+{
+  "id": "walnut-lane",
+  "name": "Walnut Lane at Houghton Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        717.3,
+        -465.65
+      ],
+      [
+        717.78,
+        -475.36
+      ]
+    ],
+    [
+      [
+        717.78,
+        -475.36
+      ],
+      [
+        718.95,
+        -516.08
+      ]
+    ],
+    [
+      [
+        718.95,
+        -516.08
+      ],
+      [
+        720.65,
+        -568.47
+      ]
+    ],
+    [
+      [
+        720.65,
+        -568.47
+      ],
+      [
+        720.92,
+        -576.83
+      ]
+    ],
+    [
+      [
+        720.92,
+        -576.83
+      ],
+      [
+        721.2,
+        -586.39
+      ]
+    ],
+    [
+      [
+        721.2,
+        -586.39
+      ],
+      [
+        724.75,
+        -663.38
+      ]
+    ],
+    [
+      [
+        724.75,
+        -663.38
+      ],
+      [
+        725.36,
+        -679.31
+      ]
+    ],
+    [
+      [
+        725.36,
+        -679.31
+      ],
+      [
+        725.76,
+        -689.92
+      ]
+    ]
+  ],
+  "radius": 8.11,
+  "pose": [
+    722,
+    -558.17,
+    -0.03490658503988659,
+    0.06981317007977318
+  ],
+  "marker": [
+    722,
+    -558.17
+  ],
+  "offset": [
+    19,
+    -18
+  ],
+  "label": "Walnut Lane",
+  "scope": "The east edge of the school grounds, the entrances to the Westminster campus and Christ Congregation opposite. The comparison follows Walnut Lane, with a separate view of the church.",
+  "remaining": "The rear church offices have a clear height profile but their windows and service doors are estimates. Trees hide the dining entrance from much of the public walk. No interior route is inferred.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Christ Congregation, with red doors left of a gridded glass gable",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KQHULvk4o1IApOApyjLytA&heading=245&pitch=5&fov=90"
+    },
+    {
+      "label": "Wooden service screen between the two driveways",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KQHULvk4o1IApOApyjLytA&heading=150&pitch=4&fov=72"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        722,
+        -558.17,
+        -0.03490658503988659,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KQHULvk4o1IApOApyjLytA&heading=342&pitch=4&fov=90",
+      "observation": "Crosswalks at Houghton lead to a red brick school with bands of windows and a light gray wing on the west. Tall pines and a long brick block face the school across the grass. A pole carries transformers at the corner.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        722,
+        -558.17,
+        -3.1764992386296798,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KQHULvk4o1IApOApyjLytA&heading=162&pitch=4&fov=90",
+      "observation": "Young trees line grass verges on both sides of the unmarked road. The tan stone church stands back from its west lawn. Opposite it a wooden screen and red brick are visible below the trees.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the glazed front, steep sanctuary roof and the side and rear wings at 50 Walnut. Modeled the brick entrance walk, leaning tree and small sign. Distinguished the low brick dining center from Seabrook’s taller west face. Set a short screen beside the service lane between the drives. The chapel's roof and flanking walls now meet at one level. The parking court rises behind them toward the service entrance.",
+  "files": [
+    "east-walnut.js",
+    "east-westminster.js",
+    "east-canopy.js",
+    "east-houses.js",
+    "east-residences.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-palisade.js"
+  ],
+  "nextReview": "Check the length of the utility screen and the height of the western service wing from the walk just south of Houghton."
+}

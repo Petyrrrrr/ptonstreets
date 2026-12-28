@@ -1,0 +1,101 @@
+{
+  "id": "moran",
+  "name": "Moran Avenue at Saint Paul School",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        626.78,
+        -9.5
+      ],
+      [
+        626.78,
+        -11.6
+      ]
+    ],
+    [
+      [
+        626.78,
+        -11.6
+      ],
+      [
+        623.46,
+        -74.68
+      ]
+    ]
+  ],
+  "radius": 8.11,
+  "pose": [
+    626.47,
+    -31.2,
+    0.017453292519943295,
+    0.06981317007977318
+  ],
+  "marker": [
+    626.47,
+    -31.2
+  ],
+  "offset": [
+    -23,
+    -17
+  ],
+  "label": "Moran Ave",
+  "scope": "The schoolyard side of Moran Avenue and the opposite buff brick house and parking area. Mapped footprints and the height grid continue north beyond the views.",
+  "remaining": "The tree crowns obscure the schoolyard. Bench spacing, the bay’s exact curvature and the upper windows farther along Moran are estimates. The school lot and cemetery farther up Moran are contextual scenery. The height grid helps locate the low roof at the north edge of the lot. Ivy screens most of the cemetery in the June 2026 view toward the west. Its gate and the distribution of planting are approximate. Foliage obscures much of the roof in the frontal view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The ivy-covered cemetery boundary from Moran",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=surpwknr0KJ33N50vhmzAA&heading=250&pitch=3&fov=90"
+    },
+    {
+      "label": "Paired porch columns, dark sash, buff brick and the bowed gate at 230",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MRfwqKEDqzj9Bvte387jxQ&heading=340&pitch=6&fov=52"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        626.47,
+        -31.2,
+        0.017453292519943295,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3mSFJwGG15hP9vc6CK2XKw&heading=339&pitch=4&fov=90",
+      "observation": "The narrow roadway has no center stripe. A low iron rail follows the left edge below the school trees and blue picnic benches. On the right, clipped planting screens the paved court.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        626.47,
+        -31.2,
+        -3.12413936106985,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3mSFJwGG15hP9vc6CK2XKw&heading=159&pitch=4&fov=90",
+      "observation": "The rounded blue-gray shingled bay above the stone base turns toward the corner. The hedge, school lawn and rail frame the opening back to Nassau.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the rounded bay, service court, iron fence, blue tables and a cluster of trees along the school lawn. Aligned the short paths through the lawns with the corresponding steps, including separate paths at paired entrances. The lengths follow the local sidewalk edge. The closer view across Nassau resolves buff brick above a stone base at 230, the double gate and a porch on pairs of columns. The chimney position and the break between the front dormers follow the 2015 roof samples.",
+  "files": [
+    "east-st-pauls.js",
+    "east-chestnut.js",
+    "east-returns.js",
+    "east-residences.js",
+    "east-lots.js",
+    "east-details.js",
+    "east-houses.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-parish.js",
+    "east-parks.js"
+  ],
+  "nextReview": "Look toward the school from the next driveway north. Check the length of the fence and the edge of the paved court behind the corner house."
+}

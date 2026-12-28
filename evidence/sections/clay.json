@@ -1,0 +1,90 @@
+{
+  "id": "clay",
+  "name": "Clay Street and Franklin Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        21.76,
+        -709.19
+      ],
+      [
+        22.39,
+        -723.45
+      ],
+      [
+        22.59,
+        -733.04
+      ],
+      [
+        22.791,
+        -762
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    23.616,
+    -730.232,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    22.59,
+    -733.04
+  ],
+  "offset": [
+    47,
+    -3
+  ],
+  "label": "Clay",
+  "scope": "The offset junctions and opening to Franklin seen from Witherspoon. A second eastward view in June 2026 informs the pergola. The low housing rows are based on the older view and a municipal study.",
+  "remaining": "The porch and addition depths are estimates. The eastern rows may have changed since the redevelopment study. Their back doors, planting and local grade are approximate. The shelter is positioned by sight.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        23.616,
+        -730.232,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=OuxrwYsCxYsBmZzp9NUYKw",
+      "observation": "Franklin Avenue runs past a marked crossing. A pergola and seating stand on the left with the higher red brick and white apartments beyond. Low brick homes sit on a bank on the right.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        23.616,
+        -730.232,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=OuxrwYsCxYsBmZzp9NUYKw",
+      "observation": "Behind the Clay Street turn a gray upper floor sits on a red brick base. Across the turn a pink building has paired doors, a short canopy and low iron fence. Cream siding and a raised porch follow, then a pale blue front with a picture window.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added the frontage at 230–238, the short railing beside Clay, porch columns, picture windows, the brick rows opposite and a slatted shelter with a table inside the park. The long ridges and shallow vents over the one-storey brick rows stay level across the rise from Franklin.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-lytle.js",
+    "nassau-leigh.js",
+    "nassau-avalon.js",
+    "nassau-boundaries.js",
+    "nassau-porches.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Looking east · pergola and park edge",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=UxPKmdGTWtLWseWo_PWFHg",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "From inside Franklin Avenue, check whether the low rows survive and where the corner bank meets the walking path toward Albert Way."
+}

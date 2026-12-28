@@ -1,0 +1,85 @@
+{
+  "id": "tiger-garage",
+  "name": "Tiger Garage and the park drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        38.51,
+        -1174.37
+      ],
+      [
+        39.593,
+        -1202.267
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    35.072,
+    -1189.955,
+    -1.5707963267948966,
+    0.10471975511965977
+  ],
+  "marker": [
+    39.14,
+    -1189.955
+  ],
+  "offset": [
+    64,
+    1
+  ],
+  "label": "Tiger Garage",
+  "scope": "The garage and adjoining commercial building at 343 and 345 Witherspoon, opposite the planted edge of Community Park South.",
+  "remaining": "Some lower shop signs are obscured. ProCommunications reproduces the visible wall lettering only. The interiors, rear walls and planted swale are schematic.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        35.072,
+        -1189.955,
+        -1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=WHVNvElRvspcPAiOS014ng",
+      "observation": "Two flat masonry fronts stand across from the park. The cream building has four upper windows and brown lettering. To the right are a clock, a gridded garage door and small shop entrances under white trim. The yellow house is beyond. At the left, the fire station has four pale apparatus doors, a flagpole and a hydrant.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        35.072,
+        -1189.955,
+        1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=WHVNvElRvspcPAiOS014ng",
+      "observation": "Trees interrupt the view of the closely parked cars in Community Park South. The planted swale and grassy edge of the walk are in front of the parking area.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Modeled the clock, bay door, shop entrances and taller white parapet separately from the lower cream parapet and lettering at 345. Placed the two buildings behind the east walk and continued the west path beside the lot. Set the two planters on the graded forecourt at 345.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-guyot.js",
+    "nassau-firehouse.js",
+    "nassau-boundaries.js"
+  ],
+  "panoramas": [
+    {
+      "label": "345 Witherspoon and the four upper windows",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=62&pitch=5&fov=26&pano=WHVNvElRvspcPAiOS014ng",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Clock and divided garage door",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=88&pitch=5&fov=30&pano=WHVNvElRvspcPAiOS014ng",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Use a closer public sidewalk view to check the two small canopies, the garage door recess and the orange sign to its right."
+}

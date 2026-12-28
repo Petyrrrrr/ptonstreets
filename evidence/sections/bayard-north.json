@@ -1,0 +1,107 @@
+{
+  "id": "bayard-north",
+  "name": "Bayard Lane from Boudinot to Hodge",
+  "label": "Boudinot St",
+  "marker": [
+    -452.368,
+    -187.172
+  ],
+  "offset": [
+    -16,
+    2
+  ],
+  "radius": 8.23,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -451.64,
+        -177.44
+      ],
+      [
+        -452.37,
+        -187.17
+      ],
+      [
+        -459.36,
+        -248.05
+      ],
+      [
+        -463.86,
+        -283.81
+      ],
+      [
+        -467.93,
+        -316.25
+      ],
+      [
+        -469.66,
+        -330.08
+      ],
+      [
+        -471.89,
+        -349.15
+      ]
+    ]
+  ],
+  "pose": [
+    -468.818,
+    -287.587,
+    0.10472,
+    0.069813
+  ],
+  "scope": "A row of detached houses north of Boudinot faces the Greenholm turn and the fieldstone wall at the Lewis School. The roofs include a mansard, a hipped Georgian roof and the twin projecting bays near Hodge.",
+  "remaining": "Building heights and spacing use mapped outlines and a 2015 height survey. Trees obscure many entrance details. The stone coping, porch rails and the house behind the Greenholm turn are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "White portico and three dormers · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=244&pitch=7&fov=90&pano=uFS9mbdOm91G3iNDNeT9yw"
+    },
+    {
+      "label": "Stone wall and dormers · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=64&pitch=6&fov=90&pano=uFS9mbdOm91G3iNDNeT9yw"
+    },
+    {
+      "label": "Twin towers by Hodge Road · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=244&pitch=7&fov=90&pano=PmW-kjfedrYBkr7hR5W8pA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -468.818,
+        -287.587,
+        0.10472,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=334&pitch=4&fov=90&pano=uFS9mbdOm91G3iNDNeT9yw",
+      "observation": "A hedge beside the narrow walk and a young tree frame the left edge. At right a rough stone wall with projecting upright stones separates the lawn from the walk. Wooden poles lead toward the signal at Paul Robeson Place.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -468.818,
+        -287.587,
+        -3.036873,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=154&pitch=4&fov=90&pano=uFS9mbdOm91G3iNDNeT9yw",
+      "observation": "On the right, two red and white standing restrictions face the road beside a clipped hedge. Opposite, square gate piers interrupt the wall. Dormers and a porch show above the grounds.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Added separate masses for the five houses along the former Morven tract, the eastern setback buildings and drive openings. The clipped hedge and stone wall follow the two sides of the street.",
+  "files": [
+    "bayard-lane.js",
+    "bayard-villas.js",
+    "west-returns.js",
+    "west-landmarks.js",
+    "bayard-grounds.js"
+  ],
+  "nextReview": "Use the view from Boudinot Street to check which face of the corner house carries the projecting three-sided bay."
+}

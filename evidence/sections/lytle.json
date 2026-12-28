@@ -1,0 +1,82 @@
+{
+  "id": "lytle",
+  "name": "Lytle Street and Witherspoon Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        19.34,
+        -648.95
+      ],
+      [
+        19.75,
+        -654.75
+      ],
+      [
+        20.75,
+        -688.73
+      ],
+      [
+        21.76,
+        -709.19
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    18.063,
+    -663.745,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    20.015,
+    -663.745
+  ],
+  "offset": [
+    -44,
+    3
+  ],
+  "label": "Lytle",
+  "scope": "The near corners of Lytle Street and Witherspoon Lane are seen from the street west of the long retail front. A municipal inventory informs the next house at 216.",
+  "remaining": "The street pair predates a proposed change to the rear lot. The drive, parking layout and rooftop outline follow earlier evidence. Window group spacing, shutter colors and boundary planting are estimates.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        18.063,
+        -663.745,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=EVI9NkHYkTFWO7HKPR3jDw",
+      "observation": "A flat roof spans a long red brick front. Roughly ten upper windows with green shutters stand above six broad white grids. A straight brick walk reaches two doors with dark rails. Another door under a small gable stands toward the left. Low round bushes sit beneath the windows.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        18.063,
+        -663.745,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=EVI9NkHYkTFWO7HKPR3jDw",
+      "observation": "A broad white arch stands between triple windows in the gray corner building near Lytle. To its right a pale duplex has red doors above a full flight of brick steps with white rails.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added the red brick building at 217–221, individual divided displays, two separate walks, raised entry and planting beds. The gray corner building faces it across the street, next to the red doors and eight steps. Cleared a row of flower stalks that belonged at Green Street from the pavement across Lytle.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-lytle.js",
+    "nassau-porches.js",
+    "nassau-yards.js",
+    "arts-council.js"
+  ],
+  "nextReview": "From Witherspoon Lane, check the commercial return and the north end of the rear parking lot against a current view. Confirm which driveway remains in use."
+}

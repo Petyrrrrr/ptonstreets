@@ -1,10 +1,18 @@
+import {makeWalk} from '../../site/downtown/walking.js';
+import {streetAtlas,avenueLength,avenuePose} from '../../site/downtown/streets.js';
+import {landmarks as mapLandmarks} from '../../site/downtown/atlas.js';
+import {shopEntries,shopView,namedShop} from '../../site/downtown/finder.js';
+import {checkCentral} from './nassau-central-check.mjs';
+import {gradeAt} from '../../site/downtown/relief.js';
+import {checkEastWalk} from './east-check.mjs';
 import fs from 'node:fs';
 const {build}=await import('../../site/downtown/build.js'), T=await import('../../site/streets/three.js');
 const empty=()=>{}, gradient={addColorStop:empty}, c=new Proxy({createLinearGradient:()=>gradient,createRadialGradient:()=>gradient},{get:(target,prop)=>target[prop]||empty});
 global.document={createElement:()=>({getContext:()=>c})};
 T.TextureLoader.prototype.load=function(path){if(!fs.existsSync(path))throw Error(path);return new T.Texture()};
 const town=JSON.parse(fs.readFileSync('town.json'));
-let scene=new T.Scene(),{solids,trunks,directory,landmarks}=build(scene,town);
+let scene=new T.Scene(),{solids,trunks,walks,directory,landmarks,models}=build(scene,town);
+checkCentral(T,landmarks,gradeAt(town.neighborhood.relief));
 // Reproject hand-picked features into the uncropped supplied photograph. This checks
 // the same camera used to fit the geometry, not real-world dimensional accuracy.
 const {align,unitsById:{lindt}}=town.survey,[w,h]=align.size;
@@ -19,33 +27,94 @@ const residuals=Object.entries(align.landmarks).map(([key,[u,v]])=>{
 });
 console.log('Lindt camera residuals (pixels)',Object.fromEntries(residuals));
 let script=fs.readFileSync('main.js','utf-8');
-const test=new Function('solids','trunks','abs','pi','max','min',script.slice(script.indexOf('const footpath'),script.indexOf('function locate'))+script.slice(script.indexOf('const areas='),script.indexOf('function sidewalk'))+';return {allowed,point}');
-let {allowed,point}=test(solids,trunks,Math.abs,Math.PI,Math.max,Math.min),bad=[];
+const {allowed,areas}=makeWalk(solids,trunks,town.network,walks);
+for(const [x,z,r,angle=0] of trunks){
+ if(r!==1.27)continue;
+ const car=models.find(([model,u,,v])=>u===x&&v===z&&['sedan','estate','delivery'].includes(model));
+ if(!car||Math.abs(Math.sin(car[4]-angle))>1e-8)throw Error('Misaligned parked car at '+[x,z])
+}
+// A parallel parked estate projects along Nassau. Its hood is solid,
+// while the sidewalk just beside the driver's window stays open.
+if(allowed(-274.46,-7.14)||!allowed(-276.33,-9.14))throw Error('Check parking by Jammin’ Crepes');
+checkEastWalk(allowed);
+const point=new Function('pi',script.slice(script.indexOf('const footpath'),script.indexOf('function locate'))+';return point')(Math.PI);
+const bad=[];
 for(let j=0;j<=3960;j++){let [a,b]=point(j/10);if(!allowed(a,b))bad.push([a,b])}
 for(let j=-955;j<=88;j++)if(!allowed(j/10,0))bad.push([j/10,0]);
 
-let jump=script.slice(script.indexOf('function storefront(d)'),script.indexOf('const allShops')).replace(/shops.close\(\)[^]*$/,'return best}');
-let lookup=new Function('allowed','trunks','solids',jump+';return storefront')(allowed,trunks,solids);
-const rows=Array.from(new Map(directory.filter(d=>d.name&&d.name!=='ARHAUS STUDIO'&&d.name!=='PRINCETON UNIVERSITY ART MUSEUM').map(d=>[d.name,d])).values());
-console.log('blocked path points',bad.length,'shops',rows.length)
-for(const d of rows){let n=lookup(d);if(!n||Math.hypot(n[0]-d.x,n[1]-d.z)<6)console.log(d.name, d.x,d.z,n)}
-fs.writeFileSync('directory.json',JSON.stringify(rows,null,1));// Flood the walkable region from the reference view, then test all finder jumps for reachability.
-const seen=new Set(),queue=[[-70,-180]];
-for(let i=0;i<queue.length;i++){
- const [x,z]=queue[i];
- for(const [u,v] of [[x+.5,z],[x-.5,z],[x,z+.5],[x,z-.5]]){
-  const id=u*10000+v;
-  if(!seen.has(id)&&allowed(u,v)){seen.add(id);queue.push([u,v])}
+const lookup=d=>shopView(d,allowed,trunks,solids);
+const rows=shopEntries(directory);
+console.log('blocked path points',bad.length,'shops',rows.length);
+for(const row of rows){
+ const view=lookup(row);
+ if(view?.length!==4||!view.every(Number.isFinite)||!allowed(...view))
+  throw Error('Invalid shop view for '+row.name);
+ if(row.view&&row.view!==view)throw Error('Obstructed finder position for '+row.name);
+ if(Math.hypot(view[0]-row.x,view[1]-row.z)<6)console.log(row.name,row.x,row.z,view);
+ for(const name of [row.name,...(row.aliases||[])])
+  if(namedShop(rows,name)!==row)throw Error('Wrong shop destination for '+name)
+}
+for(const [alias,name]of [['Milk & Cookies','Pink Little Cake'],['Morning Glory','Pink Little Cake'],['PROOF','Ooika']])
+ if(namedShop(rows,alias)?.name!==name)throw Error('Check former shop '+alias);
+// Keep the meter and its collision disk out of the 190 Witherspoon approach.
+for(let i=0;i<=10;i++)if(!allowed(12.04+i*.302,-611.157))throw Error('Blocked Studio Hillier driveway');
+for(const [a,b,c,d] of town.neighborhood.paint.curbside){
+ if(a>12&&a<16&&Math.max(b,d)>-614.52&&Math.min(b,d)<-607.79)
+  throw Error('Parking space across the drive at 190 Witherspoon')
+}
+fs.writeFileSync('directory.json',JSON.stringify(rows,null,1));
+// Flood from the original reference view on the same 0.5 m lattice.
+// A dense byte grid avoids a Set and a coordinate array per reached point.
+const left=Math.floor(2*Math.min(...areas.map(p=>p[0])))-3;
+const top=Math.floor(2*Math.min(...areas.map(p=>p[1])))-3;
+const width=Math.ceil(2*Math.max(...areas.map(p=>p[2])))-left+4;
+const depth=Math.ceil(2*Math.max(...areas.map(p=>p[3])))-top+4;
+const seen=new Uint8Array(width*depth);
+const address=(x,z)=>(Math.round(2*z)-top)*width+Math.round(2*x)-left;
+let queue=new Uint32Array(65536),count=1;
+seen[queue[0]=address(-70,-180)]=1;
+const moves=[1,-1,width,-width];
+for(let i=0;i<count;i++)for(const d of moves){
+ const k=queue[i]+d;
+ if(seen[k])continue;
+ if(!allowed((k%width+left)/2,(Math.floor(k/width)+top)/2)){seen[k]=2;continue}
+ if(count===queue.length){
+  const more=new Uint32Array(count*2);more.set(queue);queue=more
+ }
+ seen[k]=1;
+ queue[count++]=k
+}
+const reached=(x,z)=>[-.5,0,.5].some(a=>[-.5,0,.5].some(b=>seen[address(x+a,z+b)]===1));
+// Search results must arrive on the named public street. Test both
+// guided directions independently of the legacy photographic route.
+const atlas=streetAtlas(town,allowed);
+const stops=new Function('town',script.slice(script.indexOf('const stops='),script.indexOf('const lenses='))+';return stops')(town);
+const locations=mapLandmarks(JSON.parse(fs.readFileSync('coverage.json')).areas,stops,rows);
+for(const {name,pose} of locations){
+ if(pose.length!==4||!pose.every(Number.isFinite)||!allowed(...pose)||!reached(...pose))
+  throw Error('Map landmark is off the connected walk at '+name+' '+pose.slice(0,2))
+}
+console.log(locations.length,'map landmark jumps on the connected walk.');
+for(const name of new Set(atlas.roads.map(r=>r.name))){
+ const pose=atlas.streets.find(r=>r.name===name)?.pose;
+ if(!pose||!allowed(...pose)||!reached(...pose)||atlas.label(...pose)!==name)
+  throw Error('Check street jump for '+name)
+}
+for(const reverse of [false,true]){
+ const n=Math.ceil(avenueLength/.087);
+ for(let j=0;j<=n;j++){
+  const pose=avenuePose(j*avenueLength/n,reverse);
+  if(!allowed(...pose)||!reached(...pose))throw Error('Nassau tour cannot reach '+pose.slice(0,2))
  }
 }
-const reached=(x,z)=>[-.5,0,.5].some(a=>[-.5,0,.5].some(b=>seen.has(1e4*(Math.round(2*x)*.5+a)+Math.round(2*z)*.5+b)));
+console.log(atlas.streets.length,'named street and path destinations and both Nassau tours checked.');
 const missing=rows.filter(d=>!lookup(d)||!reached(...lookup(d)));
 let loop=[[-144,-66.5],[-144,-180],[-64,-180],[-64,-66.5],[-144,-66.5]],bumps=[];
 for(let j=1;j<loop.length;j++)for(let i=0;i<500;i++){
  let [x,z]=loop[j-1].map((v,k)=>v+(loop[j][k]-v)*i/500);
  if(!allowed(x,z))bumps.push([x,z]);
 }
-console.log(queue.length,'connected walkable samples, unreachable',missing.map(d=>d.name),'blocked loop samples',bumps.length,bumps.slice(0,3));
+console.log(count,'connected walkable samples, unreachable',missing.map(d=>d.name),'blocked loop samples',bumps.length,bumps.slice(0,3));
 if(missing.length||bumps.length||bad.length)process.exitCode=1
 const walk=[[-140.46,-169],[-140.46,-126],[-139.72,-125],[-139.72,-121.4]];
 const blocked=[];
@@ -72,3 +141,23 @@ for(const x of D.crossings.filter(v=>v<23.95)){
 for(const z of [-3.77,3.77])for(let j=-2840;j<=230;j++)probe(j/10,z);
 console.log('Nassau lane and crossing samples',samples,'blocked',obstructions.length,obstructions.slice(0,5));
 if(obstructions.length)process.exitCode=1;
+
+// Track detached streets separately from doors. Each centreline should be
+// reachable on foot from Palmer Square, including the tips of cul-de-sacs.
+const disconnected=new Map(),attention=new Map();
+let metres=0,probes=0;
+for(const {open,name,path,id} of town.network.roads){
+ if(!open)continue;
+ for(let j=1;j<path.length;j++){
+  const [x,z]=path[j-1],[u,v]=path[j],d=Math.hypot(x-u,z-v),n=Math.ceil(d);
+  metres+=d;
+  for(let k=0;k<=n;k++){
+   const a=x+(u-x)*k/n,b=z+(v-z)*k/n;
+   const target=allowed(a,b)?reached(a,b)?null:disconnected:attention;
+   if(target&&!target.has(id))target.set(id,[name,+a.toFixed(2),+b.toFixed(2)]);
+   probes++
+  }
+ }
+}
+console.log('Street network',Math.round(metres),'m,',probes,'probes, disconnected',[...disconnected.values()],'blocked',[...attention.values()]);
+if(disconnected.size||attention.size)process.exitCode=1;

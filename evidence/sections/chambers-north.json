@@ -1,0 +1,100 @@
+{
+  "id": "chambers-north",
+  "name": "Chambers Street at the hotel lobby",
+  "label": "Hotel lobby",
+  "marker": [
+    -242.924,
+    -58.5
+  ],
+  "offset": [
+    -13,
+    7
+  ],
+  "radius": 9.431,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -242.924,
+        -31
+      ],
+      [
+        -242.924,
+        -76
+      ],
+      [
+        -243.65,
+        -94
+      ]
+    ]
+  ],
+  "pose": [
+    -243.772,
+    -55.675,
+    0,
+    0
+  ],
+  "scope": "The Graduate entrance faces the gabled transept of Nassau Christian Center. The hotel’s new Chambers wing differs from the retained building on Nassau.",
+  "remaining": "The canopy depth, rear wall and roof breaks are visual estimates. Construction drawings describe a proposal. The restaurant’s basement sign is tiny in the reference, so the name follows the operating restaurant.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Canopy and lights · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=278&pitch=13&fov=90&pano=2psqt91WdAq6dcdGGsjGYA"
+    },
+    {
+      "label": "Transept · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=10&fov=90&pano=2psqt91WdAq6dcdGGsjGYA"
+    },
+    {
+      "label": "Approach from Sakrid · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=326&pitch=5&fov=73&pano=b4dENMS9upOR8ktjpAjvOQ"
+    },
+    {
+      "label": "11 Chambers · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=_Av0EX8FW1avhw7xq6X1vA"
+    },
+    {
+      "label": "Hotel casements · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=_Av0EX8FW1avhw7xq6X1vA"
+    },
+    {
+      "label": "Balcony at 15 Chambers · Sep 2015",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=84&pano=HsLMs_V7gORr1JbGnCqWZQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -243.772,
+        -55.675,
+        0,
+        0
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=0&fov=88&pano=2psqt91WdAq6dcdGGsjGYA",
+      "observation": "A projecting hotel marquee and three high boxed windows line the left. On the right the low stone church wing has two upper windows and a doorway, followed by a pale two-storey building.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -243.772,
+        -55.675,
+        -3.141593,
+        0
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=0&fov=88&pano=2psqt91WdAq6dcdGGsjGYA",
+      "observation": "Parked cars, an acorn lamp and the church windows fill the left. Dark grilles near the centerline and three tall, pale-framed casements precede the coffee frontage on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Moved the hotel door and finder destination about 30 m north. Added a steel and glass canopy, paneled doors, three large window groups on each side, a new upper storey rhythm, the church transept and the raised entrance at 11 Chambers.",
+  "files": [
+    "twenty-nassau.js",
+    "campus-returns.js",
+    "chambers-street.js",
+    "nassau-edge.js"
+  ],
+  "nextReview": "Compare the projected marquee edge with the church gable from a second position, then check the driveway north of the hotel."
+}

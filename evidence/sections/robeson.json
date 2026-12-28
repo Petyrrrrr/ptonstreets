@@ -1,0 +1,159 @@
+{
+  "id": "robeson",
+  "name": "Paul Robeson Place at Chambers",
+  "label": "Robeson turn",
+  "marker": [
+    -211.45,
+    -298.68
+  ],
+  "offset": [
+    13,
+    7
+  ],
+  "radius": 7.658,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -224.89,
+        -276.13
+      ],
+      [
+        -224.8,
+        -281.18
+      ],
+      [
+        -224.3,
+        -287.01
+      ],
+      [
+        -223.43,
+        -290.94
+      ],
+      [
+        -217.07,
+        -296.31
+      ],
+      [
+        -211.45,
+        -298.68
+      ],
+      [
+        -197.63,
+        -298.35
+      ],
+      [
+        -177.75,
+        -299.43
+      ],
+      [
+        -169.69,
+        -298.32
+      ]
+    ],
+    [
+      [
+        -223.43,
+        -290.94
+      ],
+      [
+        -222.23,
+        -296.38
+      ],
+      [
+        -221.61,
+        -297.81
+      ],
+      [
+        -216.43,
+        -306.38
+      ],
+      [
+        -207.14,
+        -317.4
+      ]
+    ],
+    [
+      [
+        -207.14,
+        -317.4
+      ],
+      [
+        -202.88,
+        -313.06
+      ],
+      [
+        -200.78,
+        -311.16
+      ],
+      [
+        -193.83,
+        -306.33
+      ],
+      [
+        -185.85,
+        -302.54
+      ],
+      [
+        -177.75,
+        -299.43
+      ]
+    ]
+  ],
+  "pose": [
+    -213.181,
+    -297.36,
+    -3.01942,
+    0.05236
+  ],
+  "scope": "The rounded corner of the residences faces the divided approach to John Street. A second view along Paul Robeson Place shows the low stair and vehicle arches farther east.",
+  "remaining": "Stoop widths, window spacing, exact radii and roof heights are estimated. The street views cannot establish the court layout, interior arcade or access beyond the two openings. The temporary steps at Dorothea’s House describe June 2026 only.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Townhouse arches · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=dqi_5rva-zmHA6eLh28_tA"
+    },
+    {
+      "label": "Dorothea’s House · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=90&pano=Y_-zAFBFt96h1qywzLwRrQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        -213.181,
+        -297.36,
+        -3.01942,
+        0.05236
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=153&pitch=3&fov=90&pano=qW123BaqA42TKnTTlBaOvQ",
+      "observation": "Two rounded brick projections flank a recessed light upper wall at the corner. A raised door faces the crossing between the two streets. A black lamp, trees and low planting mark the approach.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "North",
+      "pose": [
+        -213.181,
+        -297.36,
+        0.122173,
+        0.05236
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=333&pitch=3&fov=90&pano=qW123BaqA42TKnTTlBaOvQ",
+      "observation": "A planted divider and a stop line lead toward lights. A high wood fence follows the left bend. A blue play canopy is visible beyond the roadway.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Built a pair of rounded brick bays, the diagonal entrance, an attached row and separate openings over the main steps and vehicle lane. Added a high wood fence, globe lamps, hydrants, a blue canopy and the gabled building on John Street.",
+  "files": [
+    "robeson-place.js",
+    "west-landmarks.js",
+    "robeson-field.js",
+    "bayard.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Compare the two round bays from the south crossing and check the step count, rail spacing and vehicle clearance under the two lower arches."
+}

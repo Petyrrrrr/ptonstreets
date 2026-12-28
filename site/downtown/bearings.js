@@ -1,11 +1,23 @@
 // Station coordinates use the street grid. The external links use true bearings.
 // Keep the photo in Google Maps. No external requests until a user opens a link.
+// On the desktop web panorama the query's FOV sets the vertical angle.
+// The inherited horizontalFov field is the number in the source URL.
+// Keep a second calibration for narrower viewers and original renders.
+export function reviewLens(degrees,ratio,original=false){
+ // A request for a wider field still displays 90° in Maps on desktop.
+ if(!original)return Math.min(90,degrees);
+ return Math.min(79,2*Math.atan(Math.tan(degrees*Math.PI/360)/ratio)*180/Math.PI)
+}
+
 export function reviewBar(areas,visit,exit){
  const bar=document.createElement('div'),notes=document.createElement('details');
  bar.id='bearings';
  bar.innerHTML='<select aria-label="Section"></select><button></button><button></button><a target="_blank" rel="noopener">Street View ↗</a><button aria-label="Return to walk" title="Return to walk (Esc)">×</button>';
  notes.id='stationNotes';
- notes.innerHTML='<summary></summary><p></p><strong>In the model</strong><p></p><strong>Still to check</strong><p></p>';
+ notes.innerHTML='<summary></summary><p></p><strong>In the model</strong><p></p><strong>Still to check</strong><p></p><label><input type="checkbox"> Use original camera framing</label>';
+ const lens=notes.querySelector('input');
+ lens.checked=new URLSearchParams(location.search).get('lens')==='original';
+ lens.onchange=()=>show(current.id,index);
  const select=bar.firstElementChild,[a,b,close]=bar.querySelectorAll('button'),link=bar.querySelector('a');
  const text=notes.querySelectorAll('p');
  for(const area of areas)select.add(new Option(area.name,area.id));
@@ -25,8 +37,8 @@ export function reviewBar(areas,visit,exit){
   text[1].textContent=area.changes||area.scope;
   text[2].textContent=area.remaining;
   if(!bar.isConnected)document.body.append(bar,notes);
-  visit(p.pose,p.horizontalFov||88);
-  history.replaceState(null,'','?review='+area.id+(reverse?'&reverse=1':''));
+  visit(p.pose,p.horizontalFov||88,lens.checked);
+  history.replaceState(null,'','?review='+area.id+(reverse?'&reverse=1':'')+(lens.checked?'&lens=original':''));
  }
  function quit(){
   if(!bar.isConnected)return;

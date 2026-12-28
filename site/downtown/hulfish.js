@@ -1,3 +1,5 @@
+import {northCurb} from './hulfish-west.js';
+
 // Hulfish, from the Palmer Square East arcade to the west crosswalk.
 // Frame IDs refer to the local July 2024 B/R/F drive. Positions are metric
 // estimates. Temporary signs, parked vehicles and planting are illustrative.
@@ -193,7 +195,7 @@ export function hulfish(g,{arch,sash}){
  }
  // F1700 and B1728 show the crossing on the far side of Palmer West.
  for(let j=0;j<7;j++)line(-152.826,-184.104+j*1.329,2.617,.494,0xd8d4c2,.021);
- for(let z of [-180.22,-179.99])line(-171.061,z,32.945,.088,0xddbc65,.023);
+ // Hulfish west of the crossing follows the bend in hulfish-west.js.
  for(let j=0;j<5;j++)line(-146.79+j*1.181,-175.396,.718,.216,0xd3d0bf,.03);
  // Planted setback by Mediterra in R1721. The terrace runs to the
  // north building beyond the limit of the walkable street surface.
@@ -229,105 +231,70 @@ function streetEnds(g){
   box(0,h-.24,.076,w+.24,.167,.376,cast);
   box(0,h-.087,.129,w+.39,.119,.495,bronze)
  }
- // The parking frontage lies behind the west crosswalk, well beyond
- // the two calibrated sidewalks. Do not extend player collision there.
+ // Collision now follows the commercial frontage beyond the crosswalk.
  at();
- road(-217.29,-180,50.13,9.116,.005);
- curb(-199.3,-187.534,82.63,5.976);
- curb(-203.41,-172.766,69.282,5.391);
- road(17.9,-179.995,55.147,9.116,.007);
- curb(-20.627,-185.966,27.035,2.833);
- curb(23.676,-189.039,38.542,9.04);
- curb(23.676,-168.22,38.542,14.515);
- // Angled return of the north-side brick commercial block, plot 361.
- box(-189.758,0,-205.4,59.68,12.782,30,0xd19b87,'brickwork',2.65);
- box(-188.634,.02,-188.942,57.27,9.504,3.21,0xdbb09b,'brickwork',2.58);
- floor(-183.89,.153,-188.38,54.05,4.032,0xe4dac9,'concrete',28,2);
- for(let [x,z,yaw,width,n] of [[-188.634,-187.337,0,57.27,14],[-159.872,-198.861,PI/2,22.8,6]]){
-  at(x,z,yaw);cap(width,9.524);
-  for(let y of [3.662,3.962,6.517])box(0,y,.104,width,.113,.236,y===3.962?0xb2a79e:0xbb967a);
-  for(let i=0;i<n;i++){
-   const u=width*((i+.5)/n-.5);
-   window(u,4.473,2.04,1.519,2,bronze);
-   window(u,7.132,1.831,1.441,2,bronze);
-   if(i===n-1||i%6===0){
-    box(u,.145,.076,2.74,3.358,.089,0x373433);
-    window(u,.221,1.759,2.91,2,0x6e6058);
-    box(u,3.299,.652,3.44,.142,1.513,bronze);
-    lantern(u-1.611,2.796)
-   }else window(u,.53,width/n-.28,2.918,4);
-   if(i%3===0)box(u-width/n/2,.136,.129,.336,8.96,.284,0xb57d69,'brickwork',2.61)
-  }
+ // The extended network now joins the sidewalks at both ends.
+ // The north side of plot 361 has a deeper forecourt and angled
+ // frontage. Its shop returns and the garage portal are in hulfish-west.js.
+ // The garage continues around to Chambers and John Street Alley in
+ // west-returns.js. Its Hulfish edge is oblique. The old square end
+ // projected well into the service lane and onto the Chambers turn.
+ const dx=44.19,dz=2.89,span=Math.hypot(dx,dz);
+ const place=u=>at(-176.51-u*dx/span,-171.59-u*dz/span,PI-Math.atan2(dz,dx));
+ const shop=6.61;
+ place(span/2);
+ box(0,.014,-.74,span,7.744,1.48,0xd6b79b,'brickwork',2.488);
+ // Leave a 10.74 m opening for the gabled exit near x = −203.
+ for(const [a,b,n] of [[shop,20.877,3],[31.617,span,2]])for(let i=0;i<n;i++){
+  const pitch=(b-a)/n;
+  place(a+pitch*(i+.5));
+  box(0,1.262,.059,pitch-.162,2.476,.083,0x3d3a34);
+  box(0,4.751,.063,pitch-.162,1.417,.098,0x48453d);
+  box(pitch/2-.172,.145,.203,.505,7.737,.573,0xc3a083);
+  box(0,6.163,.096,pitch-.148,.94,.179,0xbca68b);
+  if(i===0)lantern(pitch/2-.172,3.389)
  }
- at(-189.758,-190.4);cap(59.68,12.76);
- for(let i=-8;i<=8;i++)window(i*3.38,10.1,1.73,1.898,2);
- // A darker setback and glazed bays on the east return make the corner
- // legible even at a severe angle from the middle of Hulfish.
- at(-159.902,-199.6,PI/2);
- for(let i=-2;i<=2;i++)window(i*3.501,10.018,1.799,1.78,2);
- at();
- box(-205.15,0,-125.46,54.89,7.761,92.47,0xd6b79b,'brickwork',2.488);
- box(-173.687,0,-163,7.49,6.624,17.384,0xe2cdb4,'brickwork',2.57);
- at(-201.223,-171.727,PI);
- for(let i=-5;i<=5;i++){
-  const u=i*5.485;
-  box(u,1.262,.059,5.36,2.476,.083,0x3d3a34);
-  box(u,4.751,.063,5.36,1.417,.098,0x48453d);
-  box(u+2.711,.145,.203,.505,7.737,.573,0xc3a083);
-  box(u,6.163,.096,5.37,.94,.179,0xbca68b);
-  if(i%3===0)lantern(u+2.697,3.389)
- }
- at(-173.687,-171.692,PI);
- window(-1.47,.568,3.58,2.164,4);window(1.679,.231,1.962,2.631,2);
+ place(shop/2);
+ box(0,.021,-.062,shop,6.624,.172,0xe2cdb4,'brickwork',2.57);
+ window(-1.31,.568,3.338,2.164,4);window(1.689,.231,1.962,2.631,2);
  quad(xyz(-3.158,3.56,.06),xyz(2.94,3.56,.06),xyz(2.94,2.841,1.173),xyz(-3.158,2.841,1.173),0x2d4844);
- for(let i of [-1,1])window(i*1.823,4.182,1.817,1.719,2);
- cap(7.49,6.677);
- // Eastern visual terminus. The slab at plot 152 had an unbroken
- // untextured back face. Form windows, corner cores and staggered parapets.
- at(43.02,-185.96,-PI/2);
- box(0,.005,-.01,47.46,16.38,.146,0xe0d3bb,'stucco',2.85);
- for(let i=-7;i<=7;i++){
-  const x=i*3.064,core=i%5===2||i===-3;
-  if(core)box(x,.066,.13,3.033,16.487,.296,0xb8a388,'brickwork',3.15);
-  for(let j=0;j<5;j++){
-   if(core)box(x,.699+3.033*j,.294,1.142,2.219,.106,0x777878);
-   else window(x,.721+3.06*j,1.877,1.826,2,0xc5bca8)
-  }
- }
- for(let i=1;i<6;i++)box(0,.273+3.048*i,.082,47.48,.164,.18,cast);
- cap(47.48,16.322);
- at(62.876,-175.95,-PI/2);
- for(let i=-4;i<=4;i++)for(let j=0;j<4;j++)window(i*3.033,1.246+j*2.91,1.635,1.875,2);
- at();
- box(-21.467,.116,-196.161,24.991,5.201,18.487,0xb7a88f,'brickwork',2.51);
- at(-21.467,-186.882);
- for(let i=-2;i<=2;i++){
-  window(i*4.985,.484,4.389,2.996,4,bronze);
-  box(i*4.985,3.509,.181,4.66,.527,.519,0x424344)
- }
- cap(24.99,5.289);
+ for(let i of [-1,1])window(i*1.639,4.182,1.817,1.719,2);
+ cap(shop,6.677);
+ // The north corner opens into the Griggs lot. Keep the view into it
+ // clear from both Hulfish and the opposite walk on Witherspoon.
  at();
  for(let z of [-180.22,-179.99]){
-  line(-210.183,z,44.781,.073,0xc9af6d,.026);
   line(-28.21,z,36.92,.079,0xd7b865,.026)
  }
- const cars=[[-157.89,-183.32],[-165.23,-183.32],[-178.38,-183.32],[-184.6,-183.32],[-191,-183.32],[-46.71,-183.29],[-39.6,-183.29],[-30,-183.29],[-23.3,-183.29]];
+ const cars=[-157.89,-165.23,-178.38,-184.6,-191].map(x=>[x,northCurb(x)+1.192]);
+ // Leave the mapped driveway into the Griggs lot clear.
+ cars.push([-46.71,-183.29],[-39.6,-183.29],[-32.86,-183.29],[-19.78,-183.29]);
  cars.forEach(([x,z],i)=>{
-  models.push([i===4?'delivery':i%2?'sedan':'estate',x,.014,z,PI/2,[0xf5efe7,0xc6c2ba,0x332e33,0x866648][i%4]]);
-  shadow(x,.027,z,6.133,2.937)
+  const slope=x< -155?northCurb(x+.5)-northCurb(x-.5):0;
+  models.push([i===4?'delivery':i%2?'sedan':'estate',x,.014,z,PI/2-Math.atan(slope),[0xf5efe7,0xc6c2ba,0x332e33,0x866648][i%4]]);
+  shadow(x,.027,z,6.133,2.937);
+  if(x< -155||x> -35.14){
+   const half=i===4?2.695:2.289;
+   const depth=.925+half*slope;
+   g.solids.push([x-half,z-depth,x+half,z+depth])
+  }
  });
  for(let i=0;i<9;i++){
-  tree(-156.6-i*8.223,-185.863-i*.021,10.846+sin(i*1.119)*2.022,1.115);
-  if(i>1)tree(-156.7-i*8.721,-173.022,8.376+.4*i,.973)
+  tree(i===5?-193.463:-156.6-i*8.223,-185.863-i*.021,10.846+sin(i*1.119)*2.022,1.115);
+  if(i>1)tree(i===5?-197.547:i===6?-207.842:-164.073-i*7.383,-174.298-.326*(i-2),8.376+.4*i,.973)
  }
  for(let i=0;i<7;i++){
-  tree(6.375+i*5.337,i%2?-187.088:-171.232,8.149+sin(i*2),1.047);
-  plant(29.23+i*1.193,-183.794+i*.641,3.131,2.277,0x899365,8);
-  tree(-234+sin(i)*2,-188.108+2.788*i,10.75+2.764*sin(i*2),1.014);
-  plant(-234.38,-188.1+2.79*i,2.373,3.487,0x5e7550,9)
+  // Continue the canopy behind the northern Bank Street walk. The
+  // former leafy backdrop ran straight across the Chambers junction.
+  const x=-306.9+i*8.992;
+  tree(x,i?-186.231+.437*sin(i):-196.4,10.75+2.764*sin(i*2),1.014);
+  plant(x-.284,-188.359+.671*sin(i),1.459,1.815,0x6b825a,9)
  }
- for(let i=0;i<15;i++)plant(-179.417-i*2.53,-172.263,1.08,1.279,0x728459,10);
- for(let x of [-167.214,-195.585,-208.383])lamp(x,-185.123);
+ for(let i=0;i<15;i++){
+  const x=i<8?-184.077-i*1.94:-207.051-(i-8)*2.057;
+  plant(x,-172.91+.065*(x+184.077),.836,.741,0x728459,10)
+ }
+ // The three western lamps and baskets share one curb line in hulfish-west.js.
  at()
 }
 

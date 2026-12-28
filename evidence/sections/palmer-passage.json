@@ -1,0 +1,95 @@
+{
+  "id": "palmer-passage",
+  "name": "Chambers Walk at John Street Alley",
+  "label": "Chambers Walk",
+  "marker": [
+    -190.31,
+    -114.455
+  ],
+  "offset": [
+    -12,
+    12
+  ],
+  "radius": 2.114,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -154.66,
+        -116.55
+      ],
+      [
+        -171.019,
+        -116.55
+      ],
+      [
+        -175.52,
+        -113.55
+      ],
+      [
+        -178.703,
+        -113.55
+      ],
+      [
+        -197.427,
+        -115.01
+      ],
+      [
+        -237.03,
+        -115.4
+      ]
+    ]
+  ],
+  "pose": [
+    -171.91,
+    -115.955,
+    -1.570796,
+    0.017453
+  ],
+  "scope": "The western part of Chambers Walk runs from the Palmer Square crosswalk through two brick arches to the pay station at Chambers Street. It crosses John Street Alley diagonally.",
+  "remaining": "The older Palmer Square block and garage use different grids. The jump pose splits the difference. Interior slopes, light spacing, arch dimensions and the precise join between paving patterns are estimated. The case artwork is illustrative.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Open walk from Chambers · Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=90&pano=joTsBYOWeBY98eIWgH0YZQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -173.15,
+        -115.08,
+        -1.570796,
+        0.017453
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=1&fov=90&pano=9B0NS0nLdA-lzH2PD-3FCA",
+      "observation": "A low brick arch beneath the pale shop backs opens to daylight at Palmer Square. Two dark bollards with light bands and gold caps stand between tubs. A white service door sits to the right.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -173.15,
+        -115.08,
+        1.570796,
+        0.017453
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=1&fov=90&pano=9B0NS0nLdA-lzH2PD-3FCA",
+      "observation": "A second brick projection has grouped sash above another low arch. Poster cases flank the opening and a yellow pay-station sign hangs over pale paving. The route turns under the garage.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Opened the opaque rear of the old vault and built a second entrance through the garage. The new walk has continuous flags, low lighting, poster cases, planters, capped bollards and a paved connection to Chambers Street.",
+  "files": [
+    "west-garden.js",
+    "palmer-passage.js",
+    "west-returns.js",
+    "john-returns.js",
+    "chambers-street.js"
+  ],
+  "nextReview": "Walk the two arches from the Chambers side. Compare the switch between covered and open paving and check the bend at the pay station."
+}

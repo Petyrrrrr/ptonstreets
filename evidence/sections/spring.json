@@ -1,0 +1,132 @@
+{
+  "id": "spring",
+  "name": "Spring Street at the garage",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        3.52,
+        -138.71
+      ],
+      [
+        13.87,
+        -138.92
+      ],
+      [
+        64.26,
+        -139.85
+      ],
+      [
+        113.09,
+        -140.76
+      ],
+      [
+        117.99,
+        -140.88
+      ],
+      [
+        141.58,
+        -141.89
+      ],
+      [
+        166.94,
+        -142.36
+      ]
+    ]
+  ],
+  "radius": 7,
+  "pose": [
+    104.21,
+    -142.29,
+    -1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    99.65,
+    -140.51
+  ],
+  "offset": [
+    -30,
+    -32
+  ],
+  "label": "Spring",
+  "scope": "The June pair identifies the short block around the Spring garage, the two Tulane junctions and the silhouette of the opposite apartment buildings. Other shop addresses come from public business listings. Two June views across the garage locate the left exit, right entry, grouped awnings and glazed stair. A third angle across the street distinguishes the angular market corner and striped awnings.",
+  "remaining": "The westernmost awnings, shop interiors and stair flights are estimates. The modeled street drops more steeply between the two garage stations than the 2015 ground data. This shifts some canopy heights between the views. The tower crest is behind trees. The lettering on the white gable predates the current gallery. The door split behind the market arch is partly hidden, and the end of one return inscription is clearer than its beginning. The grille pattern and the depth of the entrance recess are estimates. The deep corners behind the awnings, shutters and rear windows are schematic.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        104.21,
+        -142.29,
+        -1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=90&pano=KlaEaU68P2zauznWp6QlFQ",
+      "observation": "The white gable to the left carries old C. J. Skillman upholstery lettering above a blue bicycle and a door marked 38. Across the road a brick building has a slate mansard with a row of dormers and an iron stair. A one-way sign stands near the corner.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        104.21,
+        -142.29,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=90&pano=KlaEaU68P2zauznWp6QlFQ",
+      "observation": "Looking toward Witherspoon, red and cream apartment fronts rise over a long gray-green pizza awning. A cream vented garage above brick piers stands to the right. Maroon awnings, dark openings and yellow bollards mark the parking entrance.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Moved both driveway openings west to leave the glazed stair and walkable approach at the eastern end of the garage. Added the silver grilles and separate maroon awnings at Hinkson’s. The upper openings follow two opposing ramps to the back landing. Set the market apartments level above the slope, with groups of two and three sash windows above the two striped awnings. Built the white gable with bicycle motif at 38, the mansard and iron stair at 41. Added the white marquee, round arch, rectangular lamps, tricolor and three weathered awnings seen on South Tulane. Recessed the door below the projecting upper bay to match the oblique arch and flag seen from South Tulane. Added the gated service apron between 38 and the glazed stair. Moved the iron stair to the side facing Lincoln Court. The brick wall along South Tulane has shutters at the lower windows. The bicycle and lettering at 38 now sit level below the gable. Added end rails at the two iron landings and corrected the shop roof at 45.",
+  "files": [
+    "nassau-central.js",
+    "nassau-window-atlas.js",
+    "nassau-side-streets.js",
+    "nassau-civic.js",
+    "nassau-spring.js",
+    "nassau-residential.js",
+    "nassau-lots.js"
+  ],
+  "nextReview": "Check the storefront west of Hinkson’s and the side of the garage stair from a clearer point on North Tulane.",
+  "panoramas": [
+    {
+      "label": "Spring garage · shop awnings and EXIT",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=80&pano=uLk6gP_IBPm4Q760gjP2Vg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Spring garage · both lanes and projecting stair",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=293&pitch=6&fov=74&pano=KlaEaU68P2zauznWp6QlFQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Spring garage · rails and glazing",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=311&pitch=11&fov=69&pano=KlaEaU68P2zauznWp6QlFQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Market · two striped awnings and grouped windows",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=8&fov=84&pano=KlaEaU68P2zauznWp6QlFQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "South Tulane · awning rhythm and Market return",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=230&pitch=6&fov=81&pano=rZdE1P8VvxZp6-VSN2_GIw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Tulane · Italian flag and arch at the corner",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=284&pitch=4&fov=44&pano=rZdE1P8VvxZp6-VSN2_GIw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Mansard and iron stair from South Tulane",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=s-p8cJNXjOLRdKAa-g_51w",
+      "date": "Jun 2026"
+    }
+  ]
+}

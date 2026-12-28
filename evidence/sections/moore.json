@@ -1,0 +1,183 @@
+{
+  "id": "moore",
+  "name": "The bank court and Moore Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        377.31,
+        0
+      ],
+      [
+        491.24,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    417.11,
+    2.62,
+    -1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    417.11,
+    0
+  ],
+  "offset": [
+    0,
+    31
+  ],
+  "label": "Moore Street",
+  "scope": "Compared the brick gable at 188, the setback of 190, the painted façade and roof at 192, both rows of windows at 194, and the lower shops and verandas to Moore. The June 2026 street views guide the visible order of the banks and cafés. A view across Nassau shows the tables along the east return of 183. The lower school wing, connector and entrance beyond the lawn at 185 are clearer in the south-facing views. Separate June views at 195 distinguish the brick commercial wing and blue house from the gray building beyond the lane.",
+  "remaining": "The depth of the portico, paving pattern, tree crowns, signs and window displays are estimates. The office names rely on directories. Interior layouts, the ends of rear additions and the smaller text at 206 remain unresolved. The lettering and placement of the ice cream sign are approximate. The roof trim, portico details and garden layout are estimates. Trees interrupt the view of the entrance at 185. Suite positions at 195 are approximate. The five-story rear mass is based on proposed heights, with uncertain as-built setbacks.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        417.11,
+        2.62,
+        -1.5707963267948966,
+        0.06981317007977318
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=88&pano=B500zlC-lzNOeQW0tShHNQ",
+      "observation": "The long honey-colored brick building has two dark rows of industrial windows above the stores. Lower gabled buildings continue toward Moore. A black iron fence follows the opposite side of Nassau.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        417.11,
+        2.62,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=88&pano=B500zlC-lzNOeQW0tShHNQ",
+      "observation": "A white dormer rises above the deep portico of the red brick building. The roof is gray, the supports pale and the approach edged with shrubs. A narrower side view separates the open red canopy at the east end from the darker entrance on the west.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Opened the portico and tiled forecourt between 188 and 192 and added the steps and rails at 192. Grouped the upper windows at 194 in threes and pairs. Carried the dormers, canopy and outdoor tea tables around the return on Moore. Added the curved steps and side awning at Thomas Sweet with a path past six tables. Modeled the school and cupola, curved benches and two gates. Linked the open gate to the east and west paths around the central lawn and placed the closed gate west of the main stair axis. The two south-facing views together locate a large oak behind the fence. Added both gables, the stained-glass entrance and shop windows at 195. Marked the one-way exit. Linked the Corcoran window to 195 and kept a separate jump to the courtyard at 190. Leveled the long roof at 194 and the two wings at 185 above the changing grade. Used the common 90° framing to place the open gate and the two ends of the closed gate, then checked the path to the fork. Added a continuous painted reflection across each group of upper panes at 194 Nassau. Narrowed the arch at 188, raised its louver above a second bank of glazing and lowered the portico to the observed capitals. Set the address plaque inside the column edge to keep all three digits visible from the opposite sidewalk. Added the small conifer, a second bench and the chimney on the pale yellow office behind the court. The roof and upper windows over the café and the tea room wrap the corner at a fixed height. The low white return sits at a separate level along Moore. Kept the café shown in the June view at 200 Nassau. The finder identifies Ellinikon as a former tenant.",
+  "files": [
+    "nassau-central.js",
+    "nassau-window-atlas.js",
+    "nassau-central-buildings.js",
+    "nassau-moore.js",
+    "nassau-campus.js",
+    "nassau-victorians.js",
+    "nassau-stoops.js",
+    "nassau-arts.js",
+    "nassau-boundaries.js",
+    "nassau-195.js"
+  ],
+  "panoramas": [
+    {
+      "label": "188 Nassau · arched window and lease notice",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=337&pitch=8&fov=87&pano=-DV0Yw2ZHw1olgAC3EpDDQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "190 Nassau · courtyard",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=8&fov=90&pano=2mXCm3jh9OZ8vwjmObyx6A",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "188–190 Nassau · canopy and court from the east",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=284&pitch=4&fov=76&pano=NNP1OMOy7aJhnL0XNKUdCg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "192 Nassau · painted brick and shutters",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=9&fov=80&pano=B500zlC-lzNOeQW0tShHNQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "194 Nassau · bank entrances",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=8&fov=90&pano=3LpKZS7GyngN5Dxv-Bk0Cw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "200 Nassau · café and vacant shop",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=337&pitch=9&fov=83&pano=RhFgovodsN_qsFaMCMXcsQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "202–206 Nassau · florist and apartment entrance",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=339&pitch=10&fov=88&pano=cYys68y6CCVDoMEgBfUJog",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "210 Nassau · tea parlor at Moore",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=334&pitch=10&fov=88&pano=ztu2s-Gkp19dnZLWvApbSA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "183 Nassau · picnic tables and path",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=84&pano=-DV0Yw2ZHw1olgAC3EpDDQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "183 Nassau · orange awning and sign",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=175&pitch=1&fov=34&pano=-DV0Yw2ZHw1olgAC3EpDDQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "185 Nassau · two school wings and cupola",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=B500zlC-lzNOeQW0tShHNQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "185 Nassau · open gate and circular lawn",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=2&fov=90&pano=B500zlC-lzNOeQW0tShHNQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "185 Nassau · windows and entrance columns",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=77&pano=NNP1OMOy7aJhnL0XNKUdCg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "185 Nassau · stone steps",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=RhFgovodsN_qsFaMCMXcsQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "185 Nassau · closed gate and raised deck",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=RhFgovodsN_qsFaMCMXcsQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "195 Nassau · brick wing and basement",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=138&pitch=4&fov=53&pano=cYys68y6CCVDoMEgBfUJog",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "195 Nassau · gables and six steps",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=176&pitch=8&fov=84&pano=ztu2s-Gkp19dnZLWvApbSA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "195 Nassau · transom and Corcoran window",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=187&pitch=1&fov=40&pano=ztu2s-Gkp19dnZLWvApbSA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "195 to 199 Nassau · alley and exit sign",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=114&pitch=8&fov=89&pano=ztu2s-Gkp19dnZLWvApbSA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "188 Nassau · ridge, address and narrow arched louver",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=60&pano=-DV0Yw2ZHw1olgAC3EpDDQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "188 and 190 · side dormer, paired columns and court",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=305&pitch=5&fov=52&pano=2mXCm3jh9OZ8vwjmObyx6A",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Use a view looking south on Moore to check the end of the canopy at 210 and where the two-story corner meets the low rear wing."
+}

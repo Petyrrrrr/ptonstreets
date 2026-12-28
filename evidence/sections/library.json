@@ -1,0 +1,126 @@
+{
+  "id": "library",
+  "name": "Princeton Public Library and Hinds Plaza",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        3.52,
+        -138.71
+      ],
+      [
+        4.15,
+        -166.24
+      ],
+      [
+        4.58,
+        -186.78
+      ],
+      [
+        7.4,
+        -258.12
+      ],
+      [
+        7.99,
+        -269.22
+      ]
+    ],
+    [
+      [
+        4.58,
+        -186.78
+      ],
+      [
+        23.72,
+        -188.17
+      ],
+      [
+        23.72,
+        -200.7
+      ]
+    ],
+    [
+      [
+        23.72,
+        -188.17
+      ],
+      [
+        39.33,
+        -188.41
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    3.03,
+    -195.53,
+    0,
+    0.05235987755982988
+  ],
+  "marker": [
+    5.18,
+    -201.16
+  ],
+  "offset": [
+    52,
+    -35
+  ],
+  "label": "Library",
+  "scope": "The June views cover the library corner, the plaza entrance and the southward approach on Witherspoon. A separate view toward the library shows two green sign panels and an open metal frame around the roof. A view from near 68 Witherspoon shows the pier spacing, entrance, poster and two young trees.",
+  "remaining": "The canopy dimensions, paving grid, signs, pergola and furniture are approximations. The glass and reading room displays are original illustrations. The approach views do not establish the internal parking layout or every plaza-facing entrance.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        3.03,
+        -195.53,
+        0,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=90&pano=MWuK1s7nK-d0aEkij2J3GA",
+      "observation": "On the right, two floors of tall windows sit between round red brick piers. A metal belt separates them from the lighter third floor. A glass corner, canopy and number 65 mark the entrance.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        3.03,
+        -195.53,
+        -3.141592653589793,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=MWuK1s7nK-d0aEkij2J3GA",
+      "observation": "The southward view opens toward Hinds Plaza. Benches line the parking side to the right. A striped crossing lies near the square. The angled view across the street resolves the plaza paving and planted edge more clearly.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Built a taller glass corner with a narrow eased edge between two entrance canopies, red brick piers and an upper metal frame. Added angled paving joints, cutouts for trees, a low hedge with rails, a pergola and restaurant terraces. Both passages from Spring connect to the plaza. Adjusted the spacing of piers on Witherspoon, the entrance width and the two young trees. Dark glazing now shows stair rails and narrow bands of light. Extended the masonry apron to the two recessed restaurant doors on Hinds Plaza.",
+  "files": [
+    "nassau-central.js",
+    "nassau-window-atlas.js",
+    "nassau-side-streets.js",
+    "nassau-civic.js",
+    "nassau-central-buildings.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Library entrances and plaza",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=74&pitch=7&fov=90&pano=MWuK1s7nK-d0aEkij2J3GA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Glazed corner and supporting pier",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=8&fov=90&pano=MWuK1s7nK-d0aEkij2J3GA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "From 68 Witherspoon · piers and library doors",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=5nnDIBUo-6UTYWrsw-kX3A",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the setback between the benches and the pergola from the southeast side of Hinds Plaza, then compare the east end of the canopy with the next brick pier."
+}

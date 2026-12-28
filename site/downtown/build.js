@@ -1,9 +1,24 @@
+import {bayard} from './bayard.js';
+import {nassauZ,palmerFront} from './palmer-front.js';
+import {westReturns} from './west-returns.js';
+import {networkGround} from './network.js';
+import {roadMarkings} from './road-markings.js';
+import {makeLayer,finishLayer,paintedTexture} from './geometry.js';
+import {groundCuts,resolution,gradeAt} from './relief.js';
+import {nassauCentral} from './nassau-central.js';
+import {nassauEast} from './nassau-east.js';
+import {nassauGround,backOfWalk} from './nassau-corridor.js';
 import {greenSouth,greenShops,arhausRoof} from './green-south.js';
 import {innTrees} from './inn-trees.js';
 import {innStreet} from './inn-street.js';
 import {innBridge} from './inn-bridge.js';
 import {witherspoonCorner,campusFence,nassauDetails} from './nassau-edge.js';
+import {palmerKiosk} from './palmer-kiosk.js';
+import {nassauPnc} from './nassau-pnc.js';
+import {nassauTea} from './nassau-tea.js';
+import {nassauNinety} from './nassau-ninety.js';
 import {nassauRoad} from './nassau.js';
+import {nassauStreet} from './nassau-street.js';
 import {district} from './district.js';
 import * as T from '../streets/three.js';
 const PI=Math.PI, tau=2*PI,{cos,sin}=Math;
@@ -14,7 +29,8 @@ export function build(scene,town) {
 seed=3872;
 const landmarks={};
 const loads=new T.LoadingManager(),loader=new T.TextureLoader(loads);
-const mats=new Map(),layers=new Map(),solids=[],trunks=[];
+const mats=new Map(),layers=new Map(),solids=[],trunks=[],walks=[];
+const steps=scene.userData.stepRegions=[];
 function tex(t){t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;t.wrapS=t.wrapT=T.RepeatWrapping;return t}
 function material(k){
  if(mats.has(k))return mats.get(k);
@@ -31,17 +47,19 @@ function material(k){
   m=new T.MeshStandardMaterial({...props,color:new T.Color().setScalar(c*c),map:load('Diffuse',true),normalMap:load('nor_gl'),normalScale:new T.Vector2(.61,.61),roughnessMap:arm,roughness:1,aoMap:arm,aoMapIntensity:.53});
  }else{
   if(k!=='base')props.map=tex(loader.load('../streets/surfaces/'+k+'.webp'));
+  // Opposite edges of the grass photograph differ in colour. Mirror the
+  // repeat to avoid a visible grid in broad school and cemetery lawns.
+  if(k==='grass')props.map.wrapS=props.map.wrapT=T.MirroredRepeatWrapping;
   m=new T.MeshLambertMaterial(props)
  }
  mats.set(k,m);return m
 }
 function canvas(k,w,h,paint,kind=''){
  if(mats.has(k))return k;
- const c=document.createElement('canvas'); c.width=w;c.height=h;paint(c.getContext('2d'),w,h);
- const map=tex(new T.CanvasTexture(c));
+ const map=tex(paintedTexture(T,w,h,paint));
  let m;
  if(kind==='shade')m=new T.MeshBasicMaterial({map,transparent:true,depthWrite:false,vertexColors:true,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-1});
- else m=new T.MeshLambertMaterial({map,vertexColors:true,alphaTest:kind==='leaf'?.42:0,side:T.DoubleSide});
+ else m=new T.MeshLambertMaterial({map,vertexColors:true,alphaTest:kind==='leaf'||kind==='cutout'?.42:0,side:T.DoubleSide});
  mats.set(k,m);return k
 }
 function label(str,bg='#242421',ink='#f8f3e6',font='600',style='sans-serif'){
@@ -64,17 +82,45 @@ for(let c=0;c<4;c++)canvas('leaves'+c,512,512,(g,w,h)=>{
   }
  }
 },'leaf');
-const row=key=>{let L=layers.get(key);if(!L){L={p:[],uv:[],color:[],i:[]};layers.set(key,L)}return L};
+const row=key=>{let L=layers.get(key);if(!L){L=makeLayer();layers.set(key,L)}return L};
 let ox=0,oz=0,C=1,S=0;
 function at(x=0,z=0,ang=0){ox=x;oz=z;C=cos(ang);S=sin(ang)}
 function xyz(x,y,z){return [ox+C*x+S*z,y,oz-S*x+C*z]}
 const colors=new Map();
+const splitGround=groundCuts(town.neighborhood.relief);
+// Large masonry buildings can stand on a common sill even where
+// the surrounding street drops several metres along a block.
+let anchor=null;
+const levelAt=()=>anchor;
+function followsGround(a,b,c,d){
+ // A constant-height slab can differ by a few ulps after bilinear
+ // subdivision. Cut it at the terrain planes just like a single quad.
+ if(a[1]>=1.6)return false;
+ const near=(x,y)=>Math.abs(x-y)<1e-8;
+ if(near(a[1],b[1])&&near(a[1],c[1])&&near(a[1],d[1]))return true;
+ // Match the exposed side of a low porch, turf or driveway apron
+ // to the same breaks as its top. Taller walls keep their own profile.
+ if(Math.max(a[1],b[1],c[1],d[1])>.32||Math.min(a[1],b[1],c[1],d[1])>0)return false;
+ const pair=(p,q)=>p[0]===q[0]&&p[2]===q[2];
+ return pair(a,d)&&pair(b,c)||pair(a,b)&&pair(c,d)
+}
+function level(x,z,draw){
+ const last=anchor;
+ anchor=[x,z];
+ try{return draw()}finally{anchor=last}
+}
 function col(a){if(!colors.has(a))colors.set(a,new T.Color(a).toArray());return colors.get(a)}
-function quad(a,b,c,d,color=0xffffff,k='base',u=1,v=1,ao=1,coords=null){
+function quad(a,b,c,d,color=0xffffff,k='base',u=1,v=1,ao=1,coords=null,far=1){
  let l=row(k),j=l.p.length/3;const cr=col(color);
+ if(anchor){
+  const spans=l.levels??=[],prev=spans.at(-1);
+  if(prev?.anchor===anchor&&prev.end===j)prev.end+=4;
+  else spans.push({anchor,start:j,end:j+4})
+ }else if(followsGround(a,b,c,d)&&splitGround(l,a,b,c,d,cr,u,v,ao,coords,far))return;
  l.p.push(...a,...b,...c,...d);
  if(coords)l.uv.push(...coords);else l.uv.push(0,0,u,0,u,v,0,v);
- l.color.push(cr[0]*ao,cr[1]*ao,cr[2]*ao,cr[0]*ao,cr[1]*ao,cr[2]*ao,...cr,...cr);
+ l.color.push(cr[0]*ao,cr[1]*ao,cr[2]*ao,cr[0]*ao,cr[1]*ao,cr[2]*ao,
+   cr[0]*far,cr[1]*far,cr[2]*far,cr[0]*far,cr[1]*far,cr[2]*far);
  l.i.push(j,j+1,j+2,j,j+2,j+3)
 }
 function wall(x,y,z,w,h,color,k='base',u=1,v=1,ao=1){
@@ -161,7 +207,21 @@ function lamp(x,z,banner=false){
  trunks.push([x,z,.23]);at()
 }
 // Ground and street cross sections. X runs along Nassau, negative Z runs into Palmer Square.
-at();floor(-80,-.08,-55,850,690,0xffffff,'grass',112,92);
+at();
+// A common diagonal with the network triangles keeps the grass below
+// both edges even on hills. Rotate the lawn grain away from the street
+// grid and sample it in world coordinates through each tile boundary.
+const {x:left,z:north,step:cell,heights}=town.neighborhood.relief;
+const sizeAt=resolution(town.neighborhood.relief);
+const lawn=(x,z)=>[(.919*x+.394*z)/10.5,(.394*x-.919*z)/10.5];
+for(let a=north;a<north+cell*(heights.length-1);){
+ const step=sizeAt(a,a+cell),z=a+step;
+ for(let x=left+step;x<=left+cell*(heights[0].length-1);x+=step){
+  quad([x-step,-.08,a],[x-step,-.08,z],[x,-.08,z],[x,-.08,a],
+    0xffffff,'grass',1,1,1,[...lawn(x-step,a),...lawn(x-step,z),...lawn(x,z),...lawn(x,a)])
+ }
+ a=z
+}
 for(const [w,p,name,kind] of town.roads){
  if(kind==='steps'||!p.length)continue;
  for(let i=1;i<p.length;i++){
@@ -177,23 +237,22 @@ function curb(x,z,w,d){
  box(x,0,z,w,.14,d,0xc9c3b7);
  floor(x,.145,z,w,d,0xf7efe3,'concrete',Math.max(1,Math.round(w/1.72)),Math.max(1,Math.round(d/1.72)))
 }
-road(-100,0,526,17);
+road((-288+23.95)/2,0,311.95,17);
 road(-95,-33,8.75,66,.002);road(-121,-33,8.4,66,.002);road(-101.82,-66.5,84.36,8.1,.003);
 // Cut the deck at each change in shade. Keep one continuous UV field.
 for(const [a,b] of [[-181.5,-120],[-120,-115],[-115,-112.4],[-112.4,-106.4],[-106.4,-100.4],[-100.4,-98],[-98,-93],[-93,-64.5]]){
  const p=(s,z)=>[-64+s*4.363,.006,z],u=z=>(-64.5-z)/11;
- const j=row('asphalt').color.length;
- quad(p(-1,b),p(1,b),p(1,a),p(-1,a),0xc3c0ba,'asphalt',1,1,1,[0,u(b),.79,u(b),.79,u(a),0,u(a)]);
- for(let k=0;k<12;k++){
-  const edge=Math.abs((k<6?b:a)+106.4);
-  row('asphalt').color[j+k]*=Math.min(1,.5+.044*edge+.09*Math.max(0,edge-6))
- }
-}road(-101,-180,183,9.1,.003);road(-144,-121,8.8,118,.004);
-for(const [x,w] of [[0,10.6],[-243.65,9.5],[112,7]])road(x,-83,w,154,.004);
-for(let [a,b] of [[-350,-140.73],[-135.95,-82.61],[-77.86,130]])curb((a+b)/2,12.3,b-a,7.6);
+ const shade=z=>{
+  const edge=Math.abs(z+106.4);
+  return Math.min(1,.5+.044*edge+.09*Math.max(0,edge-6))
+ };
+ quad(p(-1,b),p(1,b),p(1,a),p(-1,a),0xc3c0ba,'asphalt',1,1,shade(b),[0,u(b),.79,u(b),.79,u(a),0,u(a)],shade(a));
+}road((-155-35.14)/2,-180,155-35.14,9.1,.003);road(-144,-121,8.8,118,.004);
+for(const [x,w,end] of [[0,10.6,85],[-243.65,9.5,76]])road(x,-(6+end)/2,w,end-6,.004);
+for(let [a,b] of [[-288,-140.73],[-135.95,-82.61],[-77.86,23.95]])curb((a+b)/2,12.3,b-a,7.6);
 road(-138.34,16.24,4.78,15.48,.006);road(-80.23,29.2,4.76,41.4,.005);
-road(-177.49,-35,4.5,53,.004);
-for(let [a,b] of [[-350,-248.4],[-238.9,-179.74],[-175.24,-125.2],[-116.8,-99.375],[-90.625,-5.3],[5.3,108.49]])curb((a+b)/2,-15,b-a,13);
+road(-177.49,-19.75,4.5,22.5,.004);
+for(let [a,b] of [[-288,-248.4],[-238.9,-179.74],[-175.24,-125.2],[-116.8,-99.375],[-90.625,-5.3],[5.3,23.95]])curb((a+b)/2,-15,b-a,13);
 // Shared edge coordinates, including the tighter right curb at J.Crew.
 // Existing road extends beneath the raised sidewalk at the change of width.
 function greenWalk(west,east,north,south){curb((west+east)/2,(north+south)/2,east-west,south-north)}
@@ -222,7 +281,7 @@ for(let [x,z,r,d,sign] of [[-71.048,-73.25,2.7,2.7,1],[-135,-75,6.42,4.45,-1]]){
 }
 // Share the exact kerb line and end the stem where the main deck starts.
 // This avoids both exposed grass slivers and coplanar corner overlap.
-for(const [a,b,z] of [[-9.55,-5.3,-110],[5.3,10.2,-110],[-238.9,-235.85,-83],[-251.55,-248.4,-99]]){
+for(const [a,b,z] of [[-9.55,-5.3,-85],[5.3,10.2,-85],[-238.9,-235.85,-76],[-251.55,-248.4,-76]]){
  curb((a+b)/2,(z-21.5)/2,b-a,-21.5-z);
 }
 const white=0xf0ede0,yellow=0xf1b436;
@@ -414,25 +473,14 @@ function parcel(a,b,z,h,shops,wallKey='brickwork',shade=0xf7edda,depth=17){
  let total=shops.reduce((sum,t)=>sum+t[0],0),pos=a;
  for(const [len,n,p,k]of shops){
   const width=len/total*w;
-  facade(pos+width*.5,z,0,width,h,Math.max(2,Math.round(width/3.05)),n,p,k,a!==-287&&(p===0||p===3));
+  facade(pos+width*.5,z,0,width,h,Math.max(2,Math.round(width/3.05)),n,p,k,p===0||p===3);
   pos+=width
  }
 }
-// West Nassau and the hotel block
-parcel(-304,-287,-13.7,11.82,[[1,'',0,1],[1,'',6,0]]);
-parcel(-287,-248.8,-13.7,16.2,[[10,'Jammin’ Crepes',1,0],[7,'MORNING GLORY',7,2],[5,'NASSAU BARBERS',3,3],[6,'MILK & COOKIES',0,0],[10,'SAKRID COFFEE',5,0]],'redbrick',0xfff7eb,32.56);
-// The coffee shop wraps the first 12 m of Chambers. Keep the Graduate
-// entrance on its own axis, then continue the hotel bays to the north.
-facade(-248.8,-28.3,PI/2,28.8,16.2,9,'GRADUATE PRINCETON',5,3,false,(w,name,p,kind)=>{
- shop(5.2,name,p,kind);
- for(let j=0;j<5;j++){
-  const x=2.6+(j+.5)*2.35;
-  displayBay(x,2.216,oak,false,j,'glazing');
-  box(x,2.919,.148,2.268,.47,.252,oak);
- }
-});
-at(-250.13,-13.7);box(0,4.18,.687,1.17,8.16,.54,0x24272e);
-for(let i=0;i<8;i++)title('GRADUATE'[i],0,11.35-i*.921,.961,.97,.92,'#24272e','#fff0c9',600,'Georgia');
+// The western shopfronts now live in bayard.js. Keep the interior textures
+// used elsewhere and resume the original seed before the John Street block.
+for(const [kind,variant] of [[1,2],[1,0],[0,2],[0,0],[2,2],[2,0],[3,2],[3,0],[0,1],[3,1]])interior(kind,variant);
+seed=152139206;
 // Pale frames, dark glazed bays and the white John Alley corner (B1410–22).
 palettes[8]=[0xede8db,0xdcdad1,'#312c2a'];
 palettes[10]=[0xdcd5c7,0xbab3a3,'#34332f'];
@@ -440,74 +488,26 @@ parcel(-209,-201.5,-12.3,11.25,[[1,'ZOË',8,1]],'brickwork',0xf5eade);
 parcel(-201.5,-189.3,-12.3,12.9,[[1,'lululemon',5,1]],'brickwork');
 // The John Street frontages and their return walls are built in john-street.js.
 
-parcel(-159.9,-147,-13,12.26,[[1,'WARBY PARKER',3,2]],'stucco');
-parcel(-147,-129.4,-13,14.8,[[10,'POLO RALPH LAUREN',0,1],[7.6,'MUSEUM STORE',5,2]],'brickwork',0xf9e4ce,12.5);
-
-
-// Set-back glass upper storey facing the square.
-block(-60.5,-23.9,22.2,19,14.63,0xecd1af);
-at(-60.5,-14.4);shop(22.17,'PNC BANK',4,3);
-at(-71.6,-23.9,-PI/2);
-for(let j=-2;j<=2;j++){
- box(j*3.609,.224,.063,3.33,3.69,.147,0x433f37);
- wall(j*3.609,.583,.153,3.15,3.207,0x656966,'glazing');
- for(let i of [-1,1])box(j*3.609+i*.523,.56,.179,.047,3.263,.128,0x6a685b);
- box(j*3.609,2.914,.177,3.287,.077,.101,0x6b6655)
-}
-box(0,.146,.035,19,.454,.401,0xafa38b);
-for(let [x,z,a,w,n]of [[-60.5,-14.4,0,22.2,7],[-71.6,-23.9,-PI/2,19,6]]){
- at(x,z,a);cornice(w,4.002,0xe2d1b7);
- for(let i=0;i<n;i++)for(let j=0;j<3;j++){
-   const u=(i+.5-n/2)*w/n;
-   box(u,5.006+3.047*j,.044,1.473,2.006,.122,limestone);
-   wall(u,5.114+3.047*j,.115,1.299,1.794,0x414541,'lite');
-   box(u,5.025+3.047*j,.139,1.594,.12,.222,cream)
- }
- box(0,14.73,-.206,w,2.665,.258,0x9f997f);
- for(let i=0;i<n*2;i++){
-   const u=(i+.5-n)*w/n*.5;
-   wall(u,14.915,-.057,w/n*.5-.119,2.295,0x566264,'lite');
-   box(u,16.59,-.028,w/n*.5,.064,.089,0xe1d9c4)
- }
- box(0,14.51,.033,w+.044,.427,.467,limestone);box(0,17.183,.221,w+.91,.311,1.13,limestone)
-}
-at();box(-60.5,14.64,-23.9,18.96,2.75,16.092,0xb19a79);roof(-60.5,-23.9,22.99,19.89,17.434,1.865,0x697d70);
-parcel(-49.4,-39.9,-14.4,10.7,[[1,'KUNG FU TEA',1,0]],'stucco');
-parcel(-39.9,-30.1,-14.4,11.1,[[1,'PROOF',4,2]],'redbrick');
-parcel(-30.1,-24.7,-14.4,10.8,[[1,'MTea',2,0]],'brickwork');
-witherspoonCorner({at,xyz,box,wall,quad,pole,block,roof,bay,cornice,shop,interior,windowBay});
-parcel(24.2,55,-14.6,12.12,[[1,'',3,1],[1,'',5,0]],'redbrick');
+palmerFront({at,xyz,quad,wall,floor,box,canvas,interior,solids,directory,walks});
+palmerKiosk({at,xyz,box,wall,quad,canvas,title,shadow,level,solids,trunks,directory});
+nassauPnc({at,xyz,box,wall,quad,pole,shadow,floor,canvas,level,solids,trunks,directory});
+// Restore the two shared shop textures at their previous seeds.
+seed=1917164567;interior(2,1);
+seed=248292215;interior(1,1);
+nassauTea({at,xyz,box,wall,quad,pole,floor,canvas,shadow,level,counter,interior,solids,trunks,directory});
+nassauNinety({at,xyz,box,wall,quad,pole,floor,canvas,level,solids,trunks});
+witherspoonCorner({at,xyz,box,quad,cornice,windowBay});
+// Start the original Green sequence independently of western and eastern infill.
+seed=541363679;
 
 // The curved path around the Green, the restaurant corner and the covered passage.
 block(-72.35,-48.2,36.3,21.4,16.77,0xfff4de);
 block(-59.6,-36.2,19.6,6.2,18.48,0xf5efeb);
-greenShops({at,xyz,box,wall,quad,pole,canvas,title,shadow,canopy,lantern,interior,directory,models,plant,tree,solids});
+greenShops({at,xyz,box,wall,quad,pole,floor,canvas,title,shadow,canopy,lantern,interior,directory,plant,tree,solids,trunks,walks,steps});
 greenWalk(-90.5,-65.835,-37.5,-21.5);greenWalk(-65.835,-55.89,-33.13,-21.5);
-at(-59.58,-33.10);windows(6,4.3,19.5);windows(6,7.82,19.5);windows(6,11.3,19.5);windows(6,14.7,19.5);shop(19.36,'',7,2);
-
-// Kiosk on the south end of the square.
-block(-86.17,-15.47,5.14,5.6,3.45,0xe7e0c8,'base');// Pitched roof with courses of clay tile, white corner trim and projecting eaves.
-at(-86.17,-15.47);
-const tile=canvas('kiosk tile',256,256,(c,w,h)=>{
- for(let j=0;j<16;j++){
-  const x=j*16,g=c.createLinearGradient(x,0,x+16,0);
-  g.addColorStop(0,'#896147');g.addColorStop(.31,'#d49d69');g.addColorStop(1,'#a46a4a');
-  c.fillStyle=g;c.fillRect(x,0,16,h)
- }
- for(let i=0;i<14;i++){c.fillStyle='#603d298c';c.fillRect(0,i*18.32,w,2);c.fillStyle='#fde0ad77';c.fillRect(0,i*18.32+2,w,1)}
-});
-box(0,3.429,0,5.978,.178,6.193,0xd2cfc2);
-for(let a of [0,PI/2,PI,-PI/2]){
- const d=a%PI?2.96:3.081,w=a%PI?3.081:2.96;
- at(-86.17,-15.47,a);
- quad(xyz(-w,3.6,d),xyz(w,3.6,d),xyz(.15,5.805,.15),xyz(-.15,5.805,.15),0xfffbea,tile,1,1,1,[0,0,2,0,1.05,1,.95,1]);
- for(let side of [-1,1])box(side*(w-.55),.148,d-.4,.129,3.241,.22,0xf5f4e9)
-}
-box(0,5.791,0,.339,.119,.339,0x936b47);
-for(let a of [0,PI/2,PI,-PI/2]){
- at(-86.17+sin(a)*(a%PI?2.58:2.82),-15.47+cos(a)*(a%PI?2.58:2.82),a);
- pic('kiosk',0,.16,4.86,3.25,.05);title('Palmer Square',0,3.09,.08,4.84,.33,'#25251e','#f3efe3',500,'Georgia');
-}
+// Preserve the church sash variation after removing a shop buried
+// inside the party wall between the bank and the stair core.
+seed=964731159;
 
 // Palmer Square East and the covered passage
 at(-56.7,-101.47,-PI/2);box(0,4.41,.06,74.94,10.13,.18,0xfff2dd,'stucco',2.34);
@@ -519,35 +519,8 @@ block(-87.2,-100.95,11.875,12.12,7.69,0xe0cebc);
 at(-93.14,-90.9,-PI/2);windows(9,1.96,31,2.56);box(0,6.89,.07,32,.28,.44,limestone);box(0,.1,.04,32,.56,.45,0x917e65);
 // Nassau Inn bridge, covered arcades and portal lanterns.
 innBridge({T,mats,at,xyz,quad,wall,floor,box,pole,canvas,shadow,solids,landmarks});
-// Princeton Presbyterian Church, university buildings and the edge of the green
-block(-105.8,41,31.8,29,12.6,0xe9e5dc,'base');
-at(-105.8,25.95,PI);box(0,0,1.8,19.5,1.1,5.11,0xbcb6a9);
-for(let i=0;i<6;i++)box(0,i*.18,5.91-i*.34,18.6,.19,.42,0xcccac3);
-for(let x of [-8.2,-4.12,0,4.12,8.2]){
- pole(x,1,3.33,.52,9.78,0xf8f6e6,.44,12);box(x,10.48,3.33,1.34,.56,1.34,0xf1ede2);
-}
-box(0,10.95,1.8,19.7,1.7,5.28,0xede9df);
-quad(xyz(-9.9,12.61,4.48),xyz(9.9,12.61,4.48),xyz(0,15.35,4.48),xyz(0,15.35,4.48),0xe6e4dd);
-for(let i of [-1,0,1])box(i*4.21,1,.62,2.6,4,.32,0x9a9082);
-for(let x=-275;x<-211;x+=21.6){
- block(x,34,21.54,22,11.6,0xd7d4c3,'masonry');
- roof(x,34,21.53,22,11.6,4.27);
- at(x,23,PI);windows(6,1.51,21,2.9);windows(6,6.8,21,2.9);
- // Place the buttresses between the mullioned bays, not across the outer glazing.
- for(let t of [-10.36,-3.5,3.5]){
-   box(t,0,.329,.78,10.82,1.07,0xd4ccb8,'masonry',2.1);
-   for(const y of [.7,5.227,10.76])box(t,y,.328,.918,.223,1.14,0xbbb29f)
- }
- for(const y of [1.51,6.8])for(let j=0;j<6;j++){
-   const u=(j-2.5)*3.5;
-   for(const d of [-1,1])box(u+.351*d,y+.045,.187,.046,2.986,.079,0xd8d0bf);
-   box(u,y+3.044,.174,1.936,.177,.39,0xd8d0bf)
- }
-}
-block(-157.55,29,11.23,12,30.8,0xe0d6cb,'masonry');at(-157.55,23,PI);
-for(let x of [-4.9,4.9]){box(x,0,.53,1.45,32.92,1.76,0xb4a996);pole(x,32.9,.53,.8,2.6,limestone,.08,5)}
-for(let x of [-2.35,0,2.35]){box(x,21.2,.08,1.5,6.52,.26,0x514c43);box(x,21.24,.23,.15,6.46,.16,limestone)}
-for(let y of [5,20.1,28.5,30.7])box(0,y,.33,11.45,.36,1,limestone);
+// The campus frontage and Nassau Presbyterian Church are in west-campus.js.
+// Across the street, the stone tower and nave belong to the Chambers church.
 block(-223.7,-38.8,27.9,41,11.7,0xa79889,'masonry');roof(-223.7,-38.8,28.4,41,11.75,7.32);
 at(-223.7,-18.27);for(let x of [-9,-5,0,5,9]){box(x,2,.16,2.71,7.78,.5,0x534d45);box(x,2,.42,.19,7.73,.12,limestone)}
 block(-234,-26,6.82,15.5,20.82,0x9f9385,'masonry');
@@ -555,30 +528,14 @@ at(-234,-18.25);windowBay(0,13.65,3.3,5.2);box(0,.1,.08,3.85,5,.22,brown);
 for(let x of [-3,3])box(x,0,.26,.74,22.1,.86,0xafa089);
 at(-209,-21.35,-PI/2);cornice(16.92,3.79);cornice(17,10.89);
 for(let j=0;j<5;j++)for(let y of [1.12,4.66,7.88])bay(-6.55+3.29*j,y,1.12,2.03,true);
-at(-179.74,-21,PI/2);windows(5,4.7,15);windows(5,7.82,15);
-at(-248.8,-21,PI/2);cornice(12,12.88);
+// The staggered Madewell return and upper sash live in john-street.js.
 
 
 
 campusFence({at,box,quad,wall,floor,pole});
-const skip=new Set([361,74,132,133,134,151,441,47,51,53,54,70,71,78,79,80,81,123,121,122,120,125,124,135,136,138,139,140,141,142,178,179,180,182,422,440,76,92,145]);
-for(const [id,rings,height,name] of town.buildings){
- if(skip.has(id)||[126,127,128,129,130,131].includes(id))continue;
- const pts=rings[0],xs=pts.map(p=>p[0]),zs=pts.map(p=>p[1]);
- const a=Math.min(...xs),b=Math.max(...xs),f=Math.min(...zs),g=Math.max(...zs),x=(a+b)/2,z=(f+g)/2;
- if(x>-340&&x<71&&z>-215&&z<80){
-  if(z>-38||x>-119&&x<-37||x<-211&&z>-86||x<-121&&z>-75)continue;
- }
- if(x<-395||x>109||z<-245||z>120)continue;
- const w=b-a,d=g-f;
- if(w<2||d<2)continue;
- block(x,z,w*.95,d*.96,Math.max(4,height),pick([0xdebea2,0xae7762,0xe3d9bf,0xc6adb0]),'brickwork',false);
- for(let [u,v,t,W]of [[x,z+d*.48,0,w],[x,z-d*.48,PI,w],[x+w*.475,z,PI/2,d]]){
-  at(u,v,t);pic(pick(['zoe','west','graduate','polo','white']),0,.1,W*.94,Math.max(4,height)-.47,.027);
- }
-}
-block(-58,47,20.8,20,9.6,0x9b7865);roof(-58,47,20.8,20,9.6,5);
-at(-58,37,PI);windows(6,1.23,20,2.15,true);windows(6,5.58,20,2.23,true);
+// Buildings beyond the hand-modelled façades are drawn by neighborhood.js
+// from mapped outlines, including the interior courts where available.
+seed=848828498; // Retain the original planting variation when context changes.
 at();
 function plant(x,z,h,r,tint=0xffffff,n=13){
  for(let i=0;i<n;i++){
@@ -588,7 +545,7 @@ function plant(x,z,h,r,tint=0xffffff,n=13){
   quad([X-dx,Y-dy,Z-dz],[X+dx,Y-dy,Z+dz],[X+dx-v*lean,Y+dy,Z+dz+u*lean],[X-dx-v*lean,Y+dy,Z-dz+u*lean],tint,'leaves'+(i%4),1,1,.53)
  }
 }
-function tree(x,z,h,wide=1){
+function tree(x,z,h,wide=1,foliage){
  const r=h*(.283+rnd()*.114)*wide,tint=pick([0xc0a777,0x969f84,0x818b69,0x8c9372,0xb6af92]);
  const rr=.018*h;at();pole(x,0,z,rr,h*.75,0x504436,rr*.37,7);
  if(h>6){
@@ -600,7 +557,7 @@ function tree(x,z,h,wide=1){
    }
   }
  }
- plant(x,z,h*.76,r,tint,19);
+ plant(x,z,h*.76,r,foliage??tint,19);
  if(x>-305&&x<20&&z<26&&z>-187){
   for(let p=0;p<4;p++){
    let t=p*2.39+h,U=x+.68*r*cos(t),V=z+.68*r*sin(t);
@@ -612,20 +569,40 @@ function tree(x,z,h,wide=1){
  }
 }
 for(const [x,z,h] of town.trees){
- if(h<4||x<-355||x>82||z<-213||z>100)continue;
+ if(h<4||x<-288||x>23.95||z<-213||z>100)continue;
  if((z>22||z<-192||z<-39&&x<-155||z<-34&&x>14)&&rnd()>.32)tree(x,z,Math.min(19,h)*.91)
 }
-for(let i=-320;i<80;i+=12+rnd()*10){
- if(Math.abs(i)>8&&Math.abs(i+80)>4.5&&Math.abs(i+138)>4.1)tree(i,12.1+rnd()*3,10+7*rnd());
+// Retain the eastern canopy. The western row uses the tree survey below.
+seed=733013944;
+for(let i=-22.849720443994627;i<23.95;i+=12+rnd()*10){
+ if(Math.abs(i)>8)tree(i,12.1+rnd()*3,10+7*rnd());
 }
 // Overlapping willow and plane-tree crowns anchor both sides of the long vista.
-for(const [x,z,h,r] of [[-105.6,-13,8.27,1.21],[-84,-12.85,7.26,1.16],[-75.1,-11.3,7.37,1.18],[-95,14.02,14.68,1.14],[-92,16.86,18.3,1.05],[-85,11.237,11.44,1.19],[-73,12.1,10.88,1.48],[-61,12.61,11.97,1.22],[-25,13,12.7,1.36],[-11,14.6,14.94,1.55],[-10.98,-11.96,11.21,1.42],[24,-10.2,12.45,1.43],[36,11,17,1.51],[51,-10,18.4,1.48],[67,9.8,18.96,1.44],[84,-10,17.99,1.46],[105,11,18.32,1.36]])tree(x,z,h,r);
-for(let i=0;i<10;i++)tree(133+randN(i)*15,-23+i*5,12.4+i%5*2.42,1.19);
-function randN(i){return .5+.48*sin(i*22.42)}
+seed=1749487085;
+for(const [x,z,h,r] of [[-105.6,-13,8.27,1.21],[-85.113,-11.128,12.172,.626],[-75.94,-18.76,9.8,.758],[-95,14.02,14.68,1.14],[-92,16.86,18.3,1.05],[-85,11.237,11.44,1.19],[-73,12.1,10.88,1.48],[-64.53,12.61,11.97,1.22],[-25,13,12.7,1.36],[-11,14.6,14.94,1.55],[-10.98,-11.96,11.21,1.42],[24,-10.2,12.45,1.43],[36,11,17,1.51],[51,-10,18.4,1.48],[67,9.8,18.96,1.44],[84,-10,17.99,1.46],[105,11,18.32,1.36]])tree(x,z,h,r);
+seed=2146937869;
 for(let x=-92;x<56;x+=4.71)if(Math.abs(x+80)>4&&Math.abs(x)>6){
- for(let i=0;i<3;i++)plant(x+i*1.44,17.31,.963,1.473,0x84a258,9)
+ // Leave the steps and open leaves across from Dohm Alley clear.
+ // Move the plants to the lawn so the rest of the seed sequence stays fixed.
+ for(let i=0;i<3;i++){
+  const u=x+i*1.44,nearGate=Math.abs(u-38.73)<3.8||Math.abs(u+57.4)<3.27;
+  plant(nearGate?u+8:u,nearGate?19.1:17.31,.963,1.473,0x84a258,9)
+ }
 }
-for(let i of [-282,-272,-260,-229,-215,-202,-188,-167,-151,-135,-64,-44,-28,-15,21,30,47])tree(i,-9.9,7.2+3.72*rnd(),.84);
+for(const x of [-282,-272,-260,-229,-215,-202,-188,-167,-149.98,-135,-68.24]){
+ const h=7.2+3.72*rnd();
+ // The June 2026 PNC view shows a low, spreading crown west of the door.
+ if(x===-68.24)tree(x,-9.9,6.884,1.19);
+ else tree(x,-9.9,h,.84)
+}
+// June 2026 at 84 Nassau. The middle crown is above the diner
+// and the next trunk is beside the arches, clear of the oriel.
+for(const [x,h,s] of [[-52.17,9.08,.916],[-44.65,7.079,.89],[-36.147,7.139,.777],[-18.132,7.32,.962]]){
+ tree(x,-9.523,h,s);
+ at();floor(x,.155,-9.523,2.721,1.506,0x756149,'concrete',1,1)
+}
+for(const x of [-40.033,-22.88])lamp(x,-9.015);
+seed=884801900;
 for(let z of [-21,-37,-51])tree(-102,z,10.4+rnd()*2);
 for(let z of [-82,-135,-147.15,-167])tree(-70.26,z,9+rnd()*4);
 for(let z of [-85.6,-129.4,-154.7])tree(-58.84,z,8+rnd()*3.4);
@@ -680,40 +657,51 @@ function stop(x,z){
  }
  title('STOP',0,2.22,.067,.7,.226,'#af2727','#ffffff',700)
 }
-at(-59.07,-172.361,PI);pole(0,.154,0,.038,1.959,0x676965);box(0,2.073,0,.776,.776,.054,0xfff6e3);
+// The two Hulfish entry signs and their posts are built together in district.js.
 let carN=0;
 function car(x,z,a,clr){
  const r=(++carN)%10;
  models.push([r===2?'delivery':r%3===0||r===7?'estate':'sedan',x,.01,z,a,r===2?0xe5e2d8:clr]);
  at(x,z,a);shadow(0,.029,0,3.66,7.04);shadow(0,.031,0,2.91,6.4);
- trunks.push([x,z,1.27]);
+ trunks.push([x,z,1.27,a]);
 }
 function streetAsset(k,x,z,a=0,r=.31){
  models.push([k,x,.147,z,a,0xffffff]);
  trunks.push([x,z,r]);at(x,z,a);shadow(0,.16,0,k==='bench'?3:1.68,1.48)
 }
 for(let i of [-244,-195,-182,-137,-68,-24]){
- if(i!==-244)streetAsset('bike',i,-9.14,PI*.48,.59);
+ if(i===-68)streetAsset('bike',-66.607,-9.473,PI*.48,.59);
+ else if(i!==-244)streetAsset('bike',i,-9.14,PI*.48,.59);
  streetAsset('litter',i===-244?-249:i-2.04,-9.47)
 }
 for(let x of [-103.07,-112.91])streetAsset('bench',x,-20.17,0,.59);
 for(let z of [-129,-158])streetAsset('bike',-69.4,z,.08,.53);
 for(let [x,z] of [[-92.179,-58.12],[-59.06,-73.48],[-58.68,-124.5],[-125.86,-47.75],[-151.65,-83],[-107,-10.22]])streetAsset('litter',x,z);
 for(let [x,z] of [[-273,-9.13],[-204,-9.12],[-128.19,-61.54],[-69.37,-159.5],[-51.97,-9.18]])streetAsset('hydrant',x,z);
-for(let [x,z,a] of [[-281,-11.44,0],[-275.71,-11.38,0],[-253.07,-11.46,0],[-55.32,-167.63,PI/2],[-155.045,-83.12,PI/2],[-155.045,-78.8,PI/2]])streetAsset('cafe',x,z,a,.75);
-for(let x of [-263,-257,-200,-188,-173,-160,-148,-135,-69,-52,-38,-19])streetPot(x,-11.86);
-for(let z of [-126,-133,-141,-161])streetPot(-70.92,z);
-for(let z of [-114,-130,-145,-157])streetPot(-57.95,z);
-for(let x of [-124,-140,-150,-176,-209,-231,-249,-270,-288])tree(x,18.55,10+rnd()*8,.98);
+for(let [x,z,a] of [[-55.32,-167.63,PI/2],[-155.045,-83.12,PI/2],[-155.045,-78.8,PI/2]])streetAsset('cafe',x,z,a,.75);
+// The pot adjoining 82 stands beside the narrow service doorway.
+for(let x of [-264.83,-261.92,-200,-188,-173,-160,-148,-135,-69,-52,-34.579,-19]){
+ const square=x===-148||x===-135;
+ const X=x===-148?-147.45:x===-135?-133.98:x;
+ streetPot(X,x>=-173&&x<=-135?nassauZ(X)+1.14:-11.86,square);
+}
+// Keep the walking lines behind the lamps clear on both sides.
+for(let z of [-126,-133,-141,-161])streetPot(-69.62,z);
+for(let z of [-113.24,-131,-144,-157])streetPot(z===-113.24?-57.95:-58.84,z);
+// Mapped trees on the public walk in front of Madison and Holder.
+for(const [x,z,spread=.891,max=20.1] of [[-285.51,14.11],[-270.3,13.21],[-259.54,12.84],[-241.77,10.74],
+  [-224.68,10.52,.695,16.7],[-197.51,11.82,.728,14.87],[-182.31,10.92],[-174.1,11.75],[-154.46,10.33]]){
+ tree(x,z,Math.min(max,13.4+rnd()*6.7),spread)
+}
 
 at();
-for(let x of [-253,-218,-171,-147,-75,-47,-22]){
+for(let x of [-266.38,-218.4,-178.46,-133.07,-75,-47,-22]){
  for(let j=0;j<7;j++)plant(x+j*1.05,17.88,1,.942,0x91aa64,7)
 }
 // Open lawn along the campus approach, observed from Nassau and John Street.
 floor(-255,.019,19.55,89.85,6.88,0xa5bb79,'grass',12,1.3);
 const paint=()=>pick([0x253e4e,0x8f3024,0xbcb6a2,0x303133,0xf8f7f4,0x385551,0x788391,0xf2f1ef]);
-nassauRoad(town.survey.nassau,{T,mats,at,xyz,quad,box,pole,wall,floor,canvas,shadow,models,solids,trunks,tree,streetAsset,plant});
+const markings=nassauRoad(town.survey.nassau,{T,mats,at,xyz,quad,box,pole,wall,floor,canvas,shadow,models,solids,trunks,tree,streetAsset,plant});
 nassauDetails({at,xyz,box,pole,wall,floor,quad,shadow,streetAsset,trunks,windowBay,canvas});
 carN=22;
 for(let [z,clr]of [[-26.11,0x425b71],[-32.66,0xced1ce],[-45.77,0x938d7f],[-52.32,0x313536]])car(-93.585,z,0,clr);
@@ -724,7 +712,7 @@ models.push(['delivery',-66.87,.017,-168.8,0,0xfafaf7]);trunks.push([-66.87,-168
 function cornice(w,y,col=cream){
  for(let [Y,Z,H] of [[0,.08,.15],[.155,.14,.09],[.25,.18,.06]])box(0,y+Y,Z,w+.1,H,2*Z,col);
 }
-function bay(x,y,w=1.19,h=1.92,shutter=false){
+function bay(x,y,w=1.19,h=1.92,shutter=false,cols=3,rows=6){
  box(x,y-.045,.026,w+.25,h+.25,.057,0x766453);
  box(x,y,.059,w+.175,h+.129,.082,cream);
  box(x,y+.033,.1,w+.048,h+.036,.029,0x574f42);
@@ -737,11 +725,16 @@ function bay(x,y,w=1.19,h=1.92,shutter=false){
   if(shutter){
    let t=x+s*(w/2+.375);
    box(t,y,.091,.47,h+.12,.117,shutter===true?0x34413b:shutter);
-   for(let j=0;j<18;j++)box(t,y+.1+j*(h-.125)/18,.155,.37,.045,.036,0x202d2a)
+   for(let j=0;j<18;j++)wall(t,y+.1+j*(h-.125)/18,.173,.37,.045,0x202d2a)
   }
  }
- for(let i=1;i<3;i++)box(x+(i/3-.5)*w,y+.055,.148,.019,h,.034,cream);
- for(let i=1;i<6;i++)box(x,y+.048+h*i/6,.151,w,i===3?.055:.022,i===3?.08:.032,cream);
+ // Thin glazing bars keep their front faces. Preserve the depth of
+ // the meeting rail, projecting jambs, sill and lintel.
+ for(let i=1;i<cols;i++)wall(x+(i/cols-.5)*w,y+.055,.165,.019,h,cream);
+ for(let i=1;i<rows;i++){
+  if(i*2===rows)box(x,y+.048+h*i/rows,.151,w,.055,.08,cream);
+  else wall(x,y+.048+h*i/rows,.167,w,.022,cream)
+ }
  box(x,y-.054,.13,w+.35,.097,.34,cream);box(x,y+h+.06,.1,w+.32,.146,.235,cream);
 }
 function lantern(x,y){
@@ -811,9 +804,17 @@ function westWing(){
  at();tree(-157.87,-47.28,10.56);tree(-145.2,-48.67,11.39);
 
 }
-function streetPot(X,Z){
- at();pole(X,.15,Z,.256,.49,0x343831,.399,16);
- pole(X,.624,Z,.444,.079,0x444540,.432,16);
+function streetPot(X,Z,square=false){
+ trunks.push([X,Z,.39]);
+ at();
+ if(square){
+  // The pair beside Polo in B1422 and B1428 have pale square casings.
+  box(X,.15,Z,.714,.52,.714,0xe7e0ce);
+  box(X,.614,Z,.777,.083,.777,0xf6f0df)
+ }else{
+  pole(X,.15,Z,.256,.49,0x343831,.399,16);
+  pole(X,.624,Z,.444,.079,0x444540,.432,16)
+ }
  plant(X,Z,.874,.528,0x7a935c,16);
  shadow(X,.16,Z,1.61,1.5);
  for(let i=0;i<26;i++){
@@ -887,33 +888,30 @@ district(town.survey,{landmarks,mats,T,at,xyz,quad,wall,floor,box,pole,block,roo
 
 directory.push({name:'Winberie’s',x:-74.35,z:-58.9,nx:0,nz:-1,width:24});
 for(const d of directory)if(town.survey.addresses[d.name])d.address=town.survey.addresses[d.name];
-// Scenery beyond the walkable approaches hides the ends of the traffic paths.
-at();
-for(const edge of [-1,1]){
- const X=edge>0?153:-360;
- for(let j=0;j<27;j++){
-  const z=(j-13)*3.65,h=5.63+randN(j+4)*6.45;
-  plant(X+edge*randN(j)*6,z,h*.47,h*.9,0x727d58,15);
-  plant(X+edge*1.3,z,1.9,4.87,0x636948,12)
- }
- box(X+edge*12,-3,0,3,8.51,114,0x555b49);
-}
-for(let i=0;i<23;i++){
- const x=22+i*5.73;
- for(let s of [-1,1]){
-  const z=s*(13.4+randN(i+12)*3);
-  plant(x,z,1.878,3.48,0x748064,7);
-  plant(x,z,5.1,4.194,0x878966,5)
- }
-}
+seed=2024437720; // Existing Inn and Green assets retain their own variation.
 at();
 innStreet({at,xyz,box,pole,wall,floor,canvas,shadow,quad,trunks,models,streetAsset});
 innTrees({T,at,xyz,quad,box,wall,floor,canvas,shadow,trunks,plant});
 greenSouth({at,xyz,quad,wall,floor,box,pole,bay,canvas,shadow,roof,tree,plant,lamp,models,solids,trunks});
+const h={town,landmarks,mats,T,walks,steps,level,levelAt,grade:gradeAt(town.neighborhood.relief),at,xyz,quad,wall,floor,box,pole,block,roof,pic,title,canvas,shadow,
+ curb,road,line,sign,tree,plant,lamp,streetAsset,lantern,shop,canopy,displayBay,facade,bay,cornice,
+ counter,interior,solids,trunks,directory,models,windowBay,awning,windows,retail,label,backOfWalk,rnd};
+nassauGround(h);
+networkGround({...h,row,col});
+seed=4602251;
+bayard(h);
+westReturns(h);
+seed=1670764;
+nassauCentral(h);
+seed=223872;
+nassauEast(h);
+seed=31453;
+nassauStreet(h,markings);
+seed=945871;
+roadMarkings(h,markings);
 for(let [key,l]of layers){
- const g=new T.BufferGeometry();
- for(let [a,arr,size]of [['position',l.p,3],['uv',l.uv,2],['color',l.color,3]])g.setAttribute(a,new T.Float32BufferAttribute(arr,size));
- g.setIndex(l.i);g.computeVertexNormals();const m=new T.Mesh(g,material(key));
+ const g=finishLayer(T,l),m=new T.Mesh(g,material(key));
+ if(l.levels)g.userData.levels=l.levels;
  m.castShadow=key!=='shade'&&!['asphalt','concrete','grass'].includes(key);m.receiveShadow=true;
  if(key==='shade')m.renderOrder=4;
  if(key.startsWith('Nassau ')){
@@ -924,5 +922,5 @@ for(let [key,l]of layers){
  m.name=key;scene.add(m)
 }
 layers.clear();
-return {solids,trunks,loads,models,directory,landmarks}
+return {solids,trunks,walks,loads,models,directory,landmarks,mats}
 }

@@ -1,0 +1,139 @@
+{
+  "id": "chestnut-street",
+  "name": "Chestnut Street to Engine Company No. 1",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        683.67,
+        -9.5
+      ],
+      [
+        683.67,
+        -11.6
+      ]
+    ],
+    [
+      [
+        683.67,
+        -11.6
+      ],
+      [
+        686.98,
+        -36.54
+      ]
+    ],
+    [
+      [
+        686.98,
+        -36.54
+      ],
+      [
+        691.25,
+        -83.7
+      ]
+    ]
+  ],
+  "radius": 8.11,
+  "pose": [
+    685.94,
+    -28.6,
+    -0.05235987755982988,
+    0.05235987755982988
+  ],
+  "marker": [
+    685.94,
+    -28.6
+  ],
+  "offset": [
+    18,
+    -17
+  ],
+  "label": "Chestnut St",
+  "scope": "Both directions from the first parking lot and a closer view of the station. The three rolling doors, smaller south opening, window rhythm and copper-colored cupola distinguish the firehouse from its neighbors. An additional June station records the houses across the street from each other at 17–19 Chestnut.",
+  "remaining": "The pale porch appears to belong to the lower rear wing of the corner shop. Its depth, the lettering over the engine doors and the division of rooms in the houses are uncertain. Future redevelopment is outside the scope of the June views. The exact distance of the tree from the curb, the north end of the hedge and the depth of the drive are estimates. The near turret at Nassau and the smaller one at 17 are separate landmarks. The survey is less reliable on the roof of 17, where it includes tree crowns.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Engine Company No. 1 and neighboring yellow house",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xAxhtEPO2569HzVJd7nSNg&heading=72&pitch=14&fov=90"
+    },
+    {
+      "label": "Turret, red entrance door and front porch looking south",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xAxhtEPO2569HzVJd7nSNg&heading=163&pitch=3&fov=89"
+    },
+    {
+      "label": "Looking north, a garden tree, dark green porch trim and long low hedge meet the light driveway. The opposite hedge sits on a narrow stone base",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1sj5ecZIHGGasu15VWGXEQ&heading=344&pitch=-6&fov=85"
+    },
+    {
+      "label": "Looking out toward the Nassau shops beyond the sunroom and salon",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1sj5ecZIHGGasu15VWGXEQ&heading=162&pitch=4&fov=84"
+    },
+    {
+      "label": "Low porch roofs and a narrow drive between 17 and 19",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ov0p-narNxBWxrHnPhEeUQ&heading=65&pitch=6&fov=86"
+    },
+    {
+      "label": "Three-sided bay, scalloped siding and eight-sided roof at 17",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ov0p-narNxBWxrHnPhEeUQ&heading=104&pitch=6&fov=62"
+    },
+    {
+      "label": "The paired red doors and lattice skirt on the opposite side of the road",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ov0p-narNxBWxrHnPhEeUQ&heading=245&pitch=6&fov=86"
+    },
+    {
+      "label": "The pair of slim trunks along the west curb and the drive to their south",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ov0p-narNxBWxrHnPhEeUQ&heading=202&pitch=3&fov=69"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        685.94,
+        -28.6,
+        -0.05235987755982988,
+        0.05235987755982988
+      ],
+      "horizontalFov": 89,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pSbSdEv9_Y4iIG98Q8A1RQ&heading=343&pitch=3&fov=89",
+      "observation": "A gray clapboard house stands beyond the west-side paling. Its white front gable and projecting octagonal turret rise above the porch. A white lattice borders the parking lot on the east side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        685.94,
+        -28.6,
+        -3.193952531149623,
+        0.05235987755982988
+      ],
+      "horizontalFov": 89,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pSbSdEv9_Y4iIG98Q8A1RQ&heading=163&pitch=3&fov=89",
+      "observation": "The restaurant’s blue curved glazing and red lower panels rise above a brick base on the left. Across the road a pale yellow porch with a dark green edge and white lattice precedes the buff wall and green door near the Nassau Street sign.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Built the projecting turret, gable, red door and porch. Added the brick engine house, cupola, paved yard, lattice and green-edged porch opposite the curved restaurant windows. Aligned the short paths through the lawns with the corresponding steps, including separate paths at paired entrances. The lengths follow the local sidewalk edge. Extended the engine house apron and the neighboring driveway to follow the diagonal back edge of the Chestnut sidewalk. Extended the parking aisle through the break in the east hedge. Placed the small tree in a bed inside the narrow west sidewalk and the long clipped screen behind it. Replaced three estimated front gables with two low side-facing ridges, the high polygonal bay at 17 and the deep eave and double doors on the other side. The small garage at the end of the drive is a visual estimate. Added two dark-leaf trees at the edge of the west walk, allowing room for a pedestrian to pass the front steps at 18. Raised the low ridge under the solar panels at 19 and marked the porch post at 17. The engine house and its lower wing use separate roof levels. The three door sills follow the level at the apron.",
+  "files": [
+    "east-chestnut.js",
+    "east-returns.js",
+    "east-residences.js",
+    "east-lots.js",
+    "east-details.js",
+    "east-houses.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-porches.js"
+  ],
+  "nextReview": "Compare a closer west-facing view of the first parking court and the yellow porch to check how far the rear wing of 236 projects toward Chestnut."
+}

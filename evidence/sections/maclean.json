@@ -1,0 +1,118 @@
+{
+  "id": "maclean",
+  "name": "Maclean Street and Mt. Pisgah AME Church",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        16.12,
+        -540.83
+      ],
+      [
+        17.11,
+        -564.19
+      ],
+      [
+        17.32,
+        -569.2
+      ],
+      [
+        17.91,
+        -582.79
+      ],
+      [
+        18.057,
+        -589.61
+      ]
+    ],
+    [
+      [
+        -16,
+        -565.545
+      ],
+      [
+        10.57,
+        -564.12
+      ],
+      [
+        17.11,
+        -564.19
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    12.66,
+    -561.62,
+    -1.5707963267948966,
+    0.10471975511965977
+  ],
+  "marker": [
+    15.338,
+    -564.169
+  ],
+  "offset": [
+    -48,
+    -4
+  ],
+  "label": "Maclean",
+  "scope": "The pair looks across the mouth of Maclean Street. The clearer oblique angle covers the church. The 2015 height survey and municipal inventory supplement the view of the former school and the run of houses on the opposite side of Witherspoon.",
+  "remaining": "The church window colors and pattern behind the protective glass are illustrative. The Maclean wall is set back for sidewalk clearance. The shape of the rear additions, porch depths, low garden walls and exact door colors are estimates.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        12.66,
+        -561.62,
+        -1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=2Y-cL-dckqcwmIsttf9sqA",
+      "observation": "Across Witherspoon a low wall edges the garden. A drive between houses leads toward a garage near a tall tree. A white gable with an orange door and a pale yellow house with blue shutters stand toward the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        12.66,
+        -561.62,
+        1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=2Y-cL-dckqcwmIsttf9sqA",
+      "observation": "The stone front of the church stands to the left of Maclean Street, with a pointed central window over red doors between tapering piers. The side is white. A gray two-story house stands beyond the street behind a low fence. Direction signs face the corner.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Modeled the gabled sanctuary, tracery above the red double doors, angled buttresses, narrow courses of pink stone and lower south wing. Added the projecting entrance, left-facing stairs and paired windows of Douglass Hall and the alternating gabled wings at 173, 177 and 181. The path through the fence at Douglass Hall now bends around the mapped trunk.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-maclean.js",
+    "nassau-porches.js",
+    "nassau-stoops.js",
+    "nassau-boundaries.js",
+    "nassau-cemetery.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Southwest · Mt. Pisgah AME Church entrance",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=205&pitch=17&fov=90&pano=2Y-cL-dckqcwmIsttf9sqA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "172 · angled buttresses, tracery and low side wing",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=12&fov=90&pano=IN5l6joht0QqBR0RPcJ9wA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Douglass Hall · porch, stair and corner fence",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=8&fov=90&pano=EurF4nHW9Py_LMtScYCufg",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the back of the Maclean Street wall and the lower roof junction beside the last pair of windows from farther west. Tree cover still hides part of the Douglass Hall porch."
+}

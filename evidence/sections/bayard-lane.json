@@ -1,0 +1,101 @@
+{
+  "id": "bayard-lane",
+  "name": "Lower Bayard Lane and First Church",
+  "label": "First Church",
+  "marker": [
+    -440.428,
+    -90.688
+  ],
+  "offset": [
+    -23,
+    2
+  ],
+  "radius": 8.39,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -428.811,
+        -18.571
+      ],
+      [
+        -432.36,
+        -28.7
+      ],
+      [
+        -433.07,
+        -35.81
+      ],
+      [
+        -442.189,
+        -103.784
+      ]
+    ]
+  ],
+  "pose": [
+    -441.299,
+    -83.417,
+    0.10472,
+    0.069813
+  ],
+  "scope": "The approach to First Church of Christ, Scientist, seen from US 206. On the other side the long Palmer House wall returns to its iron gate at Nassau.",
+  "remaining": "The church spire and portico follow two angles from the road. The height of the front lawn, exact path curve, position of the rail, shrubs, rear wings and the details of 10 Bayard remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Portico and spire · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=244&pitch=9&fov=90&pano=q7ATnOKiBZc2HuwuDZW8rw"
+    },
+    {
+      "label": "Garden walk and steps · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=90&pano=q7ATnOKiBZc2HuwuDZW8rw"
+    },
+    {
+      "label": "Ivy and brick piers · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=64&pitch=5&fov=90&pano=q7ATnOKiBZc2HuwuDZW8rw"
+    },
+    {
+      "label": "10 Bayard Lane · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=244&pitch=7&fov=90&pano=Jhl1U-GNNfNq35dlJmfIrg"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -441.299,
+        -83.417,
+        0.10472,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=334&pitch=4&fov=90&pano=q7ATnOKiBZc2HuwuDZW8rw",
+      "observation": "The church sits back on the left above a lawn and trimmed shrubs. On the right, ivy drapes the red brick wall. A grass strip, utility cables and the northbound 206 mile marker follow the walk.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -441.299,
+        -83.417,
+        -3.036873,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=154&pitch=4&fov=90&pano=q7ATnOKiBZc2HuwuDZW8rw",
+      "observation": "The long wall runs toward Nassau on the left. Two transformers hang from the timber pole. Across the road two trees and a hedge partly hide the house above the drive. The lane arrow points left.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Recessed the estate gate and followed the bend of the sidewalk. Added the layered roof at 10, the church portico, belfry and low rear wing. Aligned the spire to the high returns near the front of the nave and curved the garden walk toward the five steps by the road. Centered the painted arrows between the turn lane boundaries, including the southbound approach where the arrow overlapped a dashed line.",
+  "files": [
+    "bayard-lane.js",
+    "bayard.js",
+    "mercer-fork.js",
+    "west-returns.js",
+    "bayard-inn.js",
+    "bayard-grounds.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Compare a leaf-off view toward 10 Bayard Lane with the municipal drive to locate its outer porch columns."
+}

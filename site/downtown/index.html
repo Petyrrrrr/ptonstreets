@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>Princeton · Downtown walk</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='32' height='32' fill='%231e4037' rx='8'/%3E%3Cpath d='M6 24V13C6 1 26 1 26 13V24H22V14C22 6 10 6 10 14V24Z' fill='%23fcdfb2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="coverage.css"></head>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="coverage.css"><link rel="stylesheet" href="atlas.css"></head>
 <body>
 <canvas id="view" aria-label="Interactive street scene. Drag to look, use W A S D to walk."></canvas>
 <div id="hud">
@@ -11,6 +11,7 @@
  <h1 id="name">Palmer Square West</h1>
  <div id="innLinks" class="glass" hidden><button id="innDoor">Hotel entrance</button><i></i><button id="cafeDoor">Teresa Caffé</button><i></i><button id="matchInn" title="Compare two street photos with the model (P)">Compare</button><i></i><a id="innPano" title="Open June 2026 Street View at the Inn" target="_blank" rel="noopener">360° ↗</a></div><div id="westLinks" class="glass" hidden><button id="crossing">Crossing</button><i></i><button id="stairs">Steps</button><i></i><button id="gallery">Gallery</button><i></i><button id="bend">Bend</button><i></i><a id="westPano" title="Open Google Street View" target="_blank" rel="noopener">360° ↗</a></div><div id="driveLinks" class="glass" hidden><button id="drive">Turn lanes</button><i></i><button id="faherty">Faherty</button><i></i><button id="driveNorth">North</button><i></i><a id="drivePano" title="June 2026 Street View" target="_blank" rel="noopener">360° ↗</a></div><a id="date" target="_blank" rel="noopener"></a></div>
  <nav>
+  <button class="glass shopBtn" id="atlasOpen" aria-haspopup="dialog" aria-controls="atlas" aria-keyshortcuts="g" title="Explore the street map (G)"><svg viewBox="0 0 24 24"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3ZM8 2v17m8-14v17"/></svg>Map</button>
   <button class="glass shopBtn" id="finder" title="Find a storefront (M)"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>Shops</button>
   <div class="glass segmented" aria-label="Choose view">
    <button id="model" aria-pressed="true" title="Walk freely in the model (P)"><svg><path d="M12 3 3 8v9l9 5 9-5V8ZM3 8l9 5 9-5M12 13v9"/></svg>3D walk</button>
@@ -31,19 +32,59 @@
   <div class="segmented glass" id="lenses"></div>
   <button id="next" class="circle glass" aria-label="Next capture"><svg><path d="m9 6 6 6-6 6"/></svg></button>
  </div>
- <div id="stops" class="glass" aria-label="Jump to a landmark"></div>
+  <div id="journey" class="glass" role="group" aria-label="Guided walk" hidden>
+   <button id="playWalk" aria-keyshortcuts="Space" title="Pause walk">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+   </button>
+   <div class="walkTime">
+    <div><span id="nextBlock"></span><span id="walkReadout"></span></div>
+    <input type="range" id="walkSeek" aria-label="Distance along the walk" min="0" max="396" value="0" step="0.1">
+   </div>
+   <button id="walkBack" title="Previous intersection" aria-label="Previous intersection"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14m14-13-10 6 10 6Z"/></svg></button>
+   <button id="walkNext" title="Next intersection" aria-label="Next intersection"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14M5 6l10 6-10 6Z"/></svg></button>
+   <button id="endWalk" title="End guided walk" aria-label="End guided walk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div id="stops" class="glass" aria-label="Jump to a landmark"></div>
 </div>
 <div id="stick"><b></b></div>
 <div class="credits"><a href="https://kartaview.org/" target="_blank" rel="noopener">© Grab and KartaView Contributors</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a><br><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <button id="sources">Sources</button></div>
 </div>
 <button id="restore" class="glass circle" title="Show controls (H)" hidden>+</button>
+<dialog id="atlas" aria-labelledby="atlasTitle">
+ <aside class="atlasIndex">
+  <div class="eyebrow">Princeton &nbsp; / &nbsp; New Jersey</div>
+  <h2 id="atlasTitle">Street map</h2>
+  <input type="search" id="findStreet" spellcheck="false" autocomplete="off" placeholder="Find a street or landmark" aria-label="Find a street or landmark">
+  <div id="atlasList" aria-label="Jump to a street or landmark"></div>
+  <div class="atlasTour">
+   <strong>Walk Nassau Street</strong><span>1.73 km · both directions</span>
+   <div><button id="eastWalk" title="Walk from Bayard Lane to North Harrison">Eastbound →</button><button id="westWalk" title="Walk from North Harrison to Bayard Lane">← Westbound</button></div>
+   <button id="squareWalk">Palmer Square · 396 m</button>
+  </div>
+ </aside>
+ <div class="atlasSheet">
+  <canvas id="atlasMap" tabindex="0" aria-label="Street map. Drag to pan, scroll to zoom, select a street to walk there. Use the street list to navigate by keyboard."></canvas>
+  <div class="atlasPills"><button id="atlasAll">All streets</button><button id="atlasMain">Nassau</button><button id="atlasHere">You</button></div>
+  <div class="atlasZoom"><button id="atlasIn" aria-label="Zoom in">+</button><button id="atlasOut" aria-label="Zoom out">−</button></div>
+  <div id="atlasHint" aria-live="polite">Select a street to walk there</div>
+  <span class="atlasCredit">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</span>
+ </div>
+ <form method="dialog"><button class="circle" aria-label="Close street map">×</button></form>
+</dialog>
 <dialog id="coverage" aria-labelledby="coverageTitle">
  <form method="dialog"><button class="circle" aria-label="Close audit map">×</button></form>
  <h2 id="coverageTitle">Audit map</h2>
- <p class="auditIntro">Explore both directions in 17 sections. Green arrows mark photos aligned to specific viewpoints. Unmarked scenery is approximate.</p>
+ <p class="auditIntro">Explore both directions in <span id="auditCount">the marked</span> sections. Green arrows mark photos aligned to specific viewpoints. Unmarked scenery is approximate.</p>
  <div class="auditLayout">
   <div class="auditChart">
-   <svg id="auditMap" viewBox="0 0 660 450" role="img" aria-label="Princeton review areas. The same streets can be selected from the area menu."></svg>
+   <div class="auditRegion">
+    <select id="auditRegion" aria-label="Review neighborhood"></select>
+    <span id="auditTotal"></span>
+   </div>
+   <div class="auditLayers">
+    <canvas id="auditBase" width="1320" height="900" aria-hidden="true"></canvas>
+    <svg id="auditMap" viewBox="0 0 660 450" role="img" aria-label="Princeton review areas. The same streets can be selected from the area menu."></svg>
+   </div>
    <div class="auditLegend"><span data-level="audited">Matched view</span><span data-level="partial">Photo review</span><span data-level="base">Context only</span></div>
   </div>
   <section class="auditNotes">
@@ -84,7 +125,9 @@
 <dialog id="shops"><form method="dialog"><button class="circle" aria-label="Close shops">×</button></form><div class="eyebrow">Downtown Princeton</div><h2>Find a storefront</h2><input type="search" placeholder="Search shops or addresses" id="search" aria-label="Search shops or addresses"><div id="shopList"></div><small>Names from Palmer Square and local map data. Locations, storefronts and interiors are approximate.</small></dialog>
 <dialog id="help"><form method="dialog"><button class="circle" aria-label="Close">×</button></form>
 <div class="eyebrow">Field guide</div><h2>Walking Princeton</h2>
-<p>Explore the 396 m route from Nassau Street through Palmer Square to Hulfish Street. Press <strong>Space</strong> to start a guided walk from the beginning. Press again to stop and explore. Press <strong>M</strong> to find a shop, or select a stop or the map. At Lindt, press <strong>7</strong> to return to the camera position and <strong>P</strong> to open its review notes and external panorama. Walk away to lower the camera to pedestrian height. On the main route P opens the closest available street photographs.</p>
+<p>Open <strong>Map</strong> or press <strong>G</strong> to find a street, visit a landmark or walk Nassau in either direction. Drag the map to move it. Select any marked street to jump there. Side streets lead north to US 206. Buildings and landscaping away from the reviewed blocks are approximate.</p>
+<p>Press <strong>Space</strong> to start, pause or resume the original 396 m walk from Nassau through Palmer Square to Hulfish. Open <strong>Map</strong> to take the longer Nassau tour in either direction. Drag the slider or skip between intersections. You can pause to look around. Walking takes you off the tour.</p>
+<p>Press <strong>M</strong> to find a shop. At Lindt, press <strong>7</strong> to return to the camera position and <strong>P</strong> to open its review notes and external panorama. Walk away to lower the camera to pedestrian height. On the original route P opens the closest available street photographs.</p>
 <h3>3D walk</h3>
 <p>Drag to look. Use <strong>W A S D</strong> to walk at double speed. Use the arrows for finer movement or tap the ground. Hold <strong>Shift</strong> to run. On touchscreens use the lower-left stick.</p>
 <h3>Street photos</h3>

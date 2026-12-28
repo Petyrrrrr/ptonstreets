@@ -1,0 +1,95 @@
+{
+  "id": "bayard-stanworth",
+  "name": "Bayard Lane north of Oak Lane",
+  "label": "Stanworth",
+  "marker": [
+    -502.331,
+    -563.063
+  ],
+  "offset": [
+    -17,
+    4
+  ],
+  "radius": 9.031,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -495.5,
+        -527.3
+      ],
+      [
+        -508.36,
+        -594.62
+      ],
+      [
+        -508.42,
+        -594.9
+      ]
+    ]
+  ],
+  "pose": [
+    -508.307,
+    -571.572,
+    0.174533,
+    0.069813
+  ],
+  "scope": "The first block north of Oak Lane has a raised row of cream townhouses opposite a small dark gable with a herringbone panel and a stepped red brick wall.",
+  "remaining": "No drive enters the four recesses facing Bayard. They are modeled as screened bays and their use is uncertain. The dark timber gable, townhouse heights and lawn slopes are estimated. The 2015 survey precedes the new houses.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Dark gable with brick nogging · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=240&pitch=5&fov=90&pano=RWm1tS7y0qCmXoG3FQAp9w"
+    },
+    {
+      "label": "Nine steps between fences · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=60&pitch=5&fov=90&pano=RWm1tS7y0qCmXoG3FQAp9w"
+    },
+    {
+      "label": "Four recesses and low roof · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=91&pitch=2&fov=64&pano=RWm1tS7y0qCmXoG3FQAp9w"
+    },
+    {
+      "label": "Double gable from Oak Lane · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=15&pitch=3&fov=90&pano=fU6pnAIgwMnjLNlKwZfosA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -508.307,
+        -571.572,
+        0.174533,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=330&pitch=4&fov=90&pano=RWm1tS7y0qCmXoG3FQAp9w",
+      "observation": "A dark blue house on the left has a hipped roof, central dormer and paired columns under a white pediment. Evergreen branches partly cover the porch.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -508.307,
+        -571.572,
+        -2.96706,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=150&pitch=4&fov=90&pano=RWm1tS7y0qCmXoG3FQAp9w",
+      "observation": "Four pale recesses appear behind trees on the left. Narrow white posts and a rail span the opening. Across the lane a tall wood fence tops the bank of ivy.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Added the wing facing the nine garden steps, rebuilt the dark blue house and modeled the stepped brick wall and timber braces. A second angle shows four recesses under a low hip beside a taller double gable. Replaced the earlier garage interpretation.",
+  "files": [
+    "bayard-stanworth.js",
+    "bayard-gatehouse.js",
+    "bayard-lane.js",
+    "west-returns.js",
+    "oak-lane.js"
+  ],
+  "nextReview": "Locate the dark gable from a second station and check how far it stands in front of the mapped house."
+}

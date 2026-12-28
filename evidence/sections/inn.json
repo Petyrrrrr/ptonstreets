@@ -111,7 +111,7 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Deepened the soffit edge, lightened the fieldstone and built out the window returns, brackets, hood and lobby notice case. Adjusted the north tree and added utility guards at the pier.",
+  "changes": "Deepened the soffit edge, lightened the fieldstone and built out the window returns, brackets, hood and lobby notice case. Adjusted the north tree and added utility guards at the pier. Turned the service door onto the side return and shifted the bike rack clear of the passage toward Witherspoon.",
   "files": [
     "inn-bridge.js",
     "inn-ground.js",
@@ -119,7 +119,8 @@
     "inn-street.js",
     "inn-light.js",
     "inn-trees.js",
-    "inn-coach.js"
+    "inn-coach.js",
+    "witherspoon-west.js"
   ],
   "nextReview": "Compare the depth of the hotel entrance and notice case with the brick pier. Keep the two calibrated arch frames within tolerance."
 }

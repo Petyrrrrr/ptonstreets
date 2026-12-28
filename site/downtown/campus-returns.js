@@ -1,7 +1,6 @@
-// The view back across Nassau matters from both short streets. The Madison
-// projection uses the north edge of plot 53. Silhouette and tracery are
-// estimates from the June 2026 Chambers view. They are background scenery.
-export function campusReturns({at,xyz,wall,box,quad,pole,block,tree,plant,arch,sash,canvas,shadow,floor,trunks,streetAsset}){
+// North-side return walls seen from the campus walks. The buildings on
+// the south side of Nassau have their own elevations in west-campus.js.
+export function campusReturns({at,xyz,wall,box,quad,pole,tree,plant,arch,canvas,shadow,floor,solids,trunks,streetAsset}){
  const {PI,sin,cos}=Math,trim=0xb3a28c,stone=0xd5ccba;
  function lancet(x,y,r,h,z,door=false){
   const p=(s,t)=>xyz(x+s*r*(1-t*t),y+h+t*r*1.441,z);
@@ -21,50 +20,12 @@ export function campusReturns({at,xyz,wall,box,quad,pole,block,tree,plant,arch,s
   for(let i of [-1,0,1])box(x+r*i*.463,y,z+.041,.069,h+r*(i?.86:1.368),.055,trim);
   for(let j=1;j<4;j++)box(x,y+j*h/4,z+.042,2*r,.059,.062,trim)
  }
- // Flat stretches in the base skyline have clustered mullions and projecting piers.
- at(-245,22.09,PI);
- box(0,.01,-.462,36.97,10.956,.984,stone,'masonry',2.38);
- for(let i=-4;i<=4;i++){
-  const x=i*4.096;
-  if(i===-1)lancet(x,.42,1.483,3.416,.121,true);
-  else lancet(x,1.033,1.24,3.467,.121);
-  lancet(x,6.922,.976,2.136,.121);
-  box(x-2.016,.1,.125,.496,10.871,.681,stone,'masonry',1.84);
-  for(const y of [1.81,6.233,10.387])box(x-2.016,y,.158,.671,.165,.835,trim)
- }
- for(const y of [6.131,10.721])box(0,y,.144,37,.227,.366,trim);
- // North projection and pinnacled roofline.
- block(-222.185,26.235,9.69,10.15,26.364,0xc0b9ae,'masonry');
- for(let i=0;i<4;i++){
-  const a=i*PI/2;
-  at(-222.185+4.848*sin(a),26.235+5.086*cos(a),a);
-  for(let u of [-3,0,3]){
-   lancet(u,17.392,.913,6.112,.133);
-   lancet(u,11.553,.826,3.583,.113)
-  }
-  for(let j of [-1,1])for(let y of [1.511,6.75])lancet(j*2.26,y,1.096,3.038,.179);
-  for(let u of [-4.407,-1.505,1.505,4.407])box(u,0,.127,.386,26.67,.779,stone,'masonry',2.11);
-  for(const y of [5.983,10.972,16.782,25.625,26.357])box(0,y,.176,9.7,.205,.643,trim);
-  for(let j=-3;j<=3;j++)box(j*1.256,26.35,.21,.661,.569,.58,stone,'masonry',2);
-  pole(4.294,26.23,.028,.648,2.282,trim,.526,8);pole(4.294,28.5,.028,.52,1.577,trim,.035,8)
- }
- at();for(let j=0;j<9;j++)plant(-261+j*4.086,19.91,.941,1.103,0x78914d,9);
- // Church portico and a shaded yard beyond the drive instead of a sky gap.
- at(-105.8,26.462,PI);
- for(let x of [-12.72,12.72]){
-  wall(x,2,.13,2.065,5.895,0x59524a,'lite');arch(x,7.905,1.028,.221,.075,.252,0xf4edda,0x656460);
-  for(let y of [2.924,3.958,4.992,6.026,7.06])box(x,y,.189,2.111,.078,.096,0xeee6da);
-  for(let s of [-1,0,1])box(x+s*.619,2,.191,.088,5.92,.094,0xeee6da)
- }
- for(let x of [-4.21,0,4.21]){
-  box(x,1.086,.987,2.31,4.333,.145,0x57564e);
-  for(let j of [-1,1])for(let y of [1.378,3.044])box(x+j*.539,y,1.073,.887,1.461,.131,0x746a5c);
-  arch(x,5.407,1.153,.236,1.154,1.321,0xebe5d8,0x4a4d4a)
- }
- for(let [x,z,h] of [[-123,24,17.8],[-128,30,19],[-132.77,38,17.9],[-146.8,28.6,15.7],[-128.56,53.28,18.49],[-12,32,19],[17,34,18],[8.5,44,19],[-9,49,22]])tree(x,z,h,1.38);
+ // Leave a gap at the arched door and the ramp beside Madison Hall.
+ at();for(let j=0;j<9;j++)plant(-278.23+j*2.532,19.18,.941,1.103,0x78914d,9);
+ for(let [x,z,h] of [[-125.1,20.34,17.8],[-130.8,31.2,19],[-132.77,38,17.9],[-146.8,28.6,15.7],[-130.3,53.28,18.49],[-12,32,19],[17,34,18],[8.5,44,19],[-9,49,22]])tree(x,z,h,1.38);
  at();
  for(let i=0;i<24;i++){
-  const x=-153.33+i*1.74;
+  const x=-150.98+i*.41;
   plant(x,50.17,1.834,2.94,0x8ea260,7);plant(x,53.27,5.971,4.17,0x7b8b6e,7)
  }
 
@@ -110,55 +71,59 @@ export function campusReturns({at,xyz,wall,box,quad,pole,block,tree,plant,arch,s
    member(side*4.091,10.46,0,16.56,.431,.225,cream);
    box(side*3.426,0,.2,.595,10.571,.64,stone,'masonry',2.06)
  }
- lancet(0,.222,1.552,2.827,.158,true);lancet(0,6.382,1.846,3.998,.173);
- wall(0,6.395,.192,3.651,3.97,0xe8e3e1,lead,1.42,1.61);
+ // The June 2026 eastward view opposite the hotel separates a low
+ // gridded arch from the smaller pair of timber doors to its left.
+ solids.push([-238.231,-62.082,-228.264,-54.406]);
+ lancet(-2.145,.244,.782,2.117,.172,true);
+ for(let j of [-1,1]){
+  box(-2.145+j*.369,.396,.194,.534,.771,.069,0x67483a);
+  box(-2.145+j*.369,1.307,.194,.534,.839,.069,0x67483a)
+ }
+ lancet(.561,.651,1.281,1.729,.158);
+ for(let i of [-1,0,1]){
+  const h=i?2.886:4.127,r=i?.566:1.057,x=i*1.939;
+  lancet(x,5.619,r,h,.175);
+  wall(x,5.632,.192,r*2-.045,h-.019,0xe8e3e1,lead,r*1.016,h/2.254)
+ }
+ // Blind roundel in the stone gable below the coping.
+ const p=(r,t,f)=>xyz(r*cos(t),12.618+r*sin(t),f);
+ for(let i=0;i<28;i++){
+  const a=i*PI/14,b=(i+1)*PI/14;
+  quad(p(.708,a,.131),p(.708,b,.131),p(0,b,.131),p(0,a,.131),0x817462);
+  quad(p(.708,a,.183),p(.914,a,.183),p(.914,b,.183),p(.708,b,.183),trim)
+ }
+ // Lower rear wing and narrow entrance before the raised stone office.
+ at(-235.379,-65.748,-PI/2);
+ box(0,.104,-13.363,7.501,6.461,26.726,0xafa18d,'masonry',2.15);
+ solids.push([-235.379,-69.499,-208.653,-61.997]);
+ box(0,6.372,.119,7.619,.179,.334,stone);
+ for(let s of [-1,1]){
+  const u=s*1.107;
+  wall(u,3.368,.038,1.083,1.667,cream);
+  wall(u,3.447,.057,.935,1.531,0x635e52,'lite');
+  wall(u,4.208,.067,.951,.062,cream);
+  box(u,3.284,.068,1.183,.131,.242,trim)
+ }
+ box(0,.128,.021,1.813,2.771,.174,trim);
+ wall(0,.19,.121,1.542,2.454,0x524137,'glazing');
+ box(0,.19,.132,.061,2.458,.061,0x382d24);
+ box(-1.683,.135,.068,.198,5.954,.309,stone);
  for(let z of [-31.38,-41.86,-48.58,-54.33])tree(-238.464,z,5.49+sin(z),.856);
  at();
  for(let i=0;i<19;i++)plant(-238.122,-29.15-i*1.39,.728,.841,0x85975e,6);
  pole(-234.91,.173,-15.963,.082,2.48,0x645144,.052,8);
  for(let i=0;i<6;i++)plant(-234.91+.83*sin(i*3.11),-15.963+.65*cos(i*2.38),3.1+.43*sin(i),1.49,0x814658,9);
 
- // Separate Graduate blade faces read down the avenue, with brackets
- // behind the sign and a narrow brass frame inset into the outer edges.
- const blade=canvas('Graduate projecting blade',152,1920,(c,w,h)=>{
-  c.fillStyle='#24272e';c.fillRect(0,0,w,h);
-  c.strokeStyle='#d3af78';c.lineWidth=4;c.strokeRect(7,7,w-14,h-14);
-  c.textAlign='center';c.textBaseline='middle';c.fillStyle='#fff1d1';c.font='bold 132px Georgia';
-  for(let i=0;i<8;i++)c.fillText('GRADUATE'[i],76,132+i*235,116)
- });
- for(let s of [-1,1]){
-   at(-250.13,-13.013,s*PI/2);wall(0,4.215,.601,.54,8.099,cream,blade)
- }
- at(-250.13,-13.7);
- for(let y of [4.67,8.165,11.784])box(0,y,.223,.292,.109,.448,dark);
-
- // White framed fixed glazing next to the hotel entrance, followed by
- // a lower brick wing with a decorative lozenge beneath the coping.
- at(-248.8,-28.3,PI/2);
- for(let x of [-1.664,1.664])sash(x,1.523,.602,1.858,.307,2,2,'glazing',cream);
- for(let i=0;i<5;i++){
-  let u=2.6+(i+.5)*2.35;
-  sash(u,1.976,.724,2.377,.275,2,3,'glazing',cream);
-  box(u,3.203,.328,2.349,.156,.386,cream)
- }
- box(0,3.336,.445,5.434,.182,1.121,cream);
- for(let u of [-2.407,2.407]){
-  box(u,.146,.694,.297,3.208,.296,cream);
-  for(let y of [.154,3.138])box(u,y,.694,.415,.205,.425,cream)
- }
- for(let [z,l,h,n] of [[-52.872,13.224,6.358,4],[-69.711,20.454,14.742,6]]){
-  at(-248.8,z,PI/2);box(0,0,-7.43,l,h,14.86,0xfff2d7,'redbrick',2.39);
-  for(let y of [.68,h-.56,h-.16])box(0,y,.089,l,.155,.387,cream);
-  for(let j=0;j<n;j++){
-    const u=l*((j+.5)/n-.5);
-    sash(u,2.53,.874,2.518,.065,3,2,'glazing',cream);
-    if(n===4){
-      for(let d of [.423,.288])quad(xyz(u-d,4.936,.19-d*.1),xyz(u,4.936+d,.19-d*.1),xyz(u+d,4.936,.19-d*.1),xyz(u,4.936-d,.19-d*.1),d>.3?cream:0x964c3d)
-    }else for(let y of [4.438,7.694,10.95])sash(u,1.67,y,2.121,.064,2,3,'lite',cream)
-  }
- }
- for(let i of [-3,-2,-1,1,2,3])tree(-243+6.4*i,-85.63-7.38*cos(i*4.32),16.1+sin(i)*2,1.56);
- for(let i of [-236.43,-250.17])tree(i,-62.94,12.77,1.06);
+ // The Chambers lobby is farther north, opposite the gabled transept.
+ // Its canopy, high casements and guest floors are in twenty-nassau.js.
+ // The former screen crossed the lane and put trunks inside the new
+ // Chambers buildings. Retain the tree count beside the open lots.
+ for(const [x,z,h,w] of [
+  [-280.48,-88.186,14.45,1.032],[-288.712,-91.29,12.71,1.141],
+  [-249.362,-85.799,7.46,.718],[-236.99,-100.773,8.39,.774],
+  [-236.206,-80.009,6.228,.721],[-218.714,-83.82,8.747,.874],
+  [-238.378,-63.17,6.417,.723],[-247.585,-82.597,7.4,.699]
+ ])tree(x,z,h,w);
  // The escape ladder and two grated platforms on the exposed ZOË return.
  at(-209,-21.35,-PI/2);
  for(let y of [4.411,7.616]){
@@ -189,80 +154,64 @@ export function campusReturns({at,xyz,wall,box,quad,pole,block,tree,plant,arch,s
  box(0,.635,0,1.793,1.197,.162,dark);box(0,.705,.096,1.627,1.043,.043,cream);
  box(0,1.236,.119,1.269,.388,.019,0x616e87);
  for(let i=0;i<3;i++)box(0,.838+i*.109,.124,1.184-.11*i,.033,.011,0x505154);
- for(let x of [-215.6,-211,-201.8,-193.49,-151.48,-129.55,-88.1,-34.5,-19.7,9.881])tree(x,14.72+.82*sin(x),16.478+1.64*cos(x*7),1.442);
+ // The tall crowns stand to either side of the portico and the gates.
+ for(const [x,z,w,h] of [[-210.639,13.27,.539,13.735],[-152.45,16.38,.75],[-131.35,22.91,1.14],
+   [-110.88,13.28,1.07],[-62.33,20.16,1.22],[-86.7,24.58,.853],[-39.45,15.65,.914]]){
+  tree(x,z,h??(16.478+1.64*cos(x*7)),w)
+ }
+ for(let x of [-34.5,-19.7,9.881])tree(x,14.72+.82*sin(x),16.478+1.64*cos(x*7),1.442);
  at()
 
  // The Museum Store wraps onto the west drive. Align the pediment to
  // the return in green-drive.js and carry the pitched roof westward.
  at(-129.4,-19.25,PI/2);
  quad(xyz(-6.238,14.85,.001),xyz(6.238,14.85,.001),xyz(0,18.198,.001),xyz(0,18.198,.001),0xf6ddc3,'brickwork',5.81,1.589);
+ // W609–10 and the higher oblique view from the Green show the
+ // chimneys joined above the ridge. Keep the fanlight in front of the
+ // brickwork and end the white rake where it meets each outside stack.
  for(let s of [-1,1]){
-   let u=6.463*s;
-   quad(xyz(u,14.82,.243),xyz(0,18.328,.243),xyz(0,18.328,-11.69),xyz(u,14.82,-11.69),0x544d47);
-   member(u,14.82,0,18.328,.25,.206,cream);
-   member(u*.971,14.69,0,18.122,.244,.083,trim)
+   const u=6.463*s,t=3.563*s;
+   // The eaves follow Nassau's angled frontage to the party wall.
+   const end=s<0?u+.816:u;
+   quad(xyz(u,14.82,.243),xyz(t,16.394,.243),xyz(t,16.394,-17.81),xyz(end,14.82,-17.81),0x544d47);
+   quad(xyz(t,16.394,-.088),xyz(0,18.328,-.088),xyz(0,18.328,-17.81),xyz(t,16.394,-17.81),0x544d47);
+   member(u,14.82,t,16.394,.25,.206,cream);
+   member(u*.971,14.69,t,16.174,.244,.083,trim)
+ }
+ const stack=0xe2bba5;
+ box(0,16.252,-.548,7.186,2.412,1.167,stack,'brickwork',2.15);
+ for(let s of [-1,1]){
+   const u=2.434*s;
+   box(u,18.657,-.546,2.318,1.753,1.169,stack,'brickwork',2.15);
+   box(u,20.38,-.55,2.398,.112,1.266,0xaf907b,'redbrick',2.15);
+   box(u,20.478,-.55,2.454,.072,1.299,0x9b8d7d)
  }
  arch(0,15.32,1.304,.117,.069,.214,cream,0x575551);
  for(let i=1;i<8;i++)member(0,15.324,1.296*cos(i*PI/8),15.324+1.296*sin(i*PI/8),.192,.052,cream);
  box(0,15.24,.154,3.014,.096,.233,cream);
- at(-133.2,-13);
- for(let side of [-1,1]){
-  const x=2.411*side;
-  sash(x,2.37,.537,2.246,.303,3,2,'glazing',cream);
-  quad(xyz(x-1.364,2.502,1.12),xyz(x+1.364,2.502,1.12),xyz(x+1.364,3.113,.256),xyz(x-1.364,3.113,.256),0xb0a89a);
-  box(x,2.214,1.12,2.716,.292,.063,0xbab4a9);
-  box(x,2.205,1.126,2.73,.039,.077,cream);
-  box(side*3.678,.146,.301,.215,3.547,.43,cream)
- }
- sash(0,1.598,.247,2.587,.369,2,3,'glazing',cream,true);
- box(0,2.952,.407,7.591,.674,.302,cream);
- const museum=canvas('Museum Nassau plaque',1232,147,(c,w,h)=>{
-  c.fillStyle='#625e56';c.fillRect(0,0,w,h);
-  c.font='600 85px Georgia';c.fillStyle='#fefdf5';c.textAlign='center';c.fillText('MUSEUM STORE',616,104,1172)
- });
- wall(0,3.027,.563,3.856,.466,cream,museum);
- // Stair handrails with returns to the upper landing, across the avenue.
- for(let x of [-114.51,-108.63,-102.97,-97.09]){
-  at(x,21.96,-PI/2);
-  for(let i=0;i<4;i++)pole(-2.052+i*.719,i*.322,0,.038,1.096,dark);
-  for(let k of [1.067,.631]){
-   member(-2.291,k-.088,.081,k+1.011,.001,.066,dark);
-   for(let j=0;j<32;j++)box(-2.246+j*.076,k-.061+j*.035,0,.114,.049,.065,dark);
-   box(.797,k+.994,0,1.49,.069,.073,dark)
+ // The narrow Nassau display is in palmer-front.js. The wider display
+ // and arched entry continue along the drive in green-drive.js.
+ at();
+ // The green roof is visible above the glass band from the pedestrian
+ // crossing (E24 and F1415). The older shallow hip hid behind its cornice.
+ // The high band begins about three metres in from the western eaves in
+ // the 2015 survey. Exact panel spacing remains a visual estimate.
+ for(let j=0;j<4;j++){
+  at(-60.5,-23.9,j*PI/2);
+  const w=j%2?20.216:23.416,d=j%2?11.708:10.108,run=2.901;
+  const point=(t,k,y=0)=>xyz((w-2*run*k)*(t-.5),17.483+k*2.267+y,d-run*k);
+  quad(point(0,0),point(1,0),point(1,1),point(0,1),0x7e9e8e);
+  const n=Math.floor(w/.721);
+  for(let i=1;i<n;i++){
+   const a=(i-.031)/n,b=(i+.031)/n;
+   quad(point(a,0,.012),point(b,0,.012),point(b,1,.012),point(a,1,.012),0x627e72)
   }
-  pole(1.499,1.043,0,.038,1.021,dark)
+  box(0,17.497,d+.007,w+.102,.081,.112,0x535d53);
+  box(0,19.671,d-run+.01,w-2*run+.192,.107,.118,0x5f8277)
  }
  at();
- // PNC windows sit in deep cut stone reveals. A layered sky reflection
- // occupies the upper panes. The ground-floor panes show lobby fixtures.
- const office=canvas('Nassau bank lobby',384,448,(c,w,h)=>{
-   const panel=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
-   const glow=c.createLinearGradient(0,0,0,h);
-   glow.addColorStop(0,'#323739');glow.addColorStop(.49,'#737068');glow.addColorStop(1,'#2e3437');
-   panel(0,0,w,h,glow);panel(0,117,w,141,'#192527');
-   for(let j=0;j<4;j++){
-    panel(j*121,40,92,6,'#e2d5b7');panel(j*121,126,102,106,'#556062');
-    panel(j*121+14,261,72,45,'#23292a');panel(j*121+39,294,14,32,'#26282a')
-   }
-   panel(0,314,w,122,'#4a3930');panel(0,314,w,9,'#edddbe');
-   panel(0,0,w,h,'#38526065');panel(0,84,w,122,'#8db4c336');
-   c.fillStyle='#c7d8dc24';c.beginPath();c.moveTo(0,0);c.lineTo(157,0);c.lineTo(294,448);c.lineTo(137,448);c.fill()
- });
- for(let [x,z,a,w,n]of [[-60.5,-14.4,0,22.2,7],[-71.6,-23.9,-PI/2,19,6]]){
-   at(x,z,a);
-   for(let i=0;i<n;i++)for(let j=0;j<3;j++){
-    const u=w*((i+.5)/n-.5);
-    wall(u,5.147+3.047*j,.134,1.288,1.753,0x80a6c1,'west pane');
-    box(u,5.165+3.047*j,.126,.043,1.733,.059,cream)
-   }
-   for(let i=0;i<2*n;i++)wall(w*((i+.5)/(2*n)-.5),14.946,-.053,w/(2*n)-.114,2.235,0x9bb6cc,'west pane')
- }
- at(-60.5,-14.4);
- for(let side of [-1,1])for(let i=-2;i<=2;i++){
-  const x=side*7.083+i*1.543;
-  wall(x,.563,.156,1.476,2.163,cream,office);
-  wall(x,.563,.172,1.476,2.163,0x8bb0b6,'west pane')
- }
+ floor(-60.5,19.741,-23.9,17.724,14.524,0x87988d);
+ // The clerestory, both returns and the lobby glazing are in nassau-pnc.js.
  // Mechanical poster cabinet and planted curb urn on the approach.
  at(-22.155,-9.826);
  pole(0,.158,0,.316,1.85,dark,.316,12);
@@ -290,12 +239,14 @@ export function campusReturns({at,xyz,wall,box,quad,pole,block,tree,plant,arch,s
  }
 
  // Secondary tree line behind the gate and the side street vanishing points.
- for(let [x,z] of [[-35,21.46],[-49,20.7],[-54,24.33],[-60,27.96],[-37,29.21],[14,23.6],[26,30.29],[-23,27.31],[21.34,19.65],[-29.8,26.55]]){
+ for(let [x,z] of [[-35,21.46],[-49,20.7],[-66.64,24.33],[-70.99,27.96],[-37,29.21],[14,23.6],[26,30.29],[-23,27.31],[21.34,19.65],[-29.8,26.55]]){
   tree(x,z,16.91+sin(x),1.29);plant(x,z,3.28,4.215,0x74835b,10)
  }
- for(let [x,z] of [[-243,-112],[0,-138]])for(let i=-3;i<=3;i++){
-  plant(x+i*3.17,z+sin(i*2.89)*2.1,1.899,3.88,0x7b845d,11);
-  plant(x+i*3.07,z-2.88*cos(i),6.976,6.12,0x718255,11)
+ // Shift the western foliage behind the Bank Street gardens and
+ // keep the Chambers through lanes clear beyond the old boundary.
+ for(let i=-3;i<=3;i++){
+  plant(-288.96+1.038*i,-145.242+3.23*i,1.572,1.811,0x7b845d,11);
+  plant(-288.94+1.039*i,-145.242+3.26*i,6.946,4.721,0x718255,11)
  }
  at()
 }

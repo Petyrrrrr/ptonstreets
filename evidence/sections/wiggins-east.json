@@ -1,0 +1,88 @@
+{
+  "id": "wiggins-east",
+  "name": "Wiggins near Madison",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        327.1,
+        -296.85
+      ],
+      [
+        333.32,
+        -297.1
+      ],
+      [
+        382.12,
+        -300.44
+      ],
+      [
+        394.27,
+        -301.17
+      ],
+      [
+        468.64,
+        -304.73
+      ],
+      [
+        476.37,
+        -305.31
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    384.2,
+    -301.26,
+    -1.5707963267948966,
+    0.05235987755982988
+  ],
+  "marker": [
+    384.2,
+    -300.56
+  ],
+  "offset": [
+    0,
+    31
+  ],
+  "label": "Wiggins",
+  "scope": "The June 2023 pair identifies several roof forms and the change from large corner houses to a tighter group of porches. The present work concentrates on the southern edge of Wiggins.",
+  "remaining": "The main houses are set well back from the road, limiting identification of each lot from the paired station. The exact correspondence of colors to addresses, utility-pole spacing and the far garden wall remain uncertain.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        384.2,
+        -301.26,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=90&pano=XqkPQB8dINT-z9l1tLJFyA",
+      "observation": "Large pale houses with hipped roofs occupy the north corner. To the right, a slate-blue gambrel with white trim precedes a brown house with a hipped roof and white porch.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        384.2,
+        -301.26,
+        1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=3&fov=90&pano=XqkPQB8dINT-z9l1tLJFyA",
+      "observation": "Wooden utility poles line the south side. Pale houses combine projecting gables, dormers and hipped roofs. Purple hedges and a low masonry garden wall run along part of the north side.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Built the individual southern row from mapped footprints and surveyed roof elevations. Gave the slate-blue house a two-pitch gambrel, made the following hip and pale porch distinct, and added pale dormers on the westward approach. Separated the roof and porch levels of the houses near Madison from the surrounding ground slope.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-lots.js",
+    "nassau-residential.js"
+  ],
+  "nextReview": "Compare the two corners from nearer Moore. Count the paired entry bays before fixing the address and setback of the blue gambrel."
+}

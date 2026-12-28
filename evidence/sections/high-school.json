@@ -1,0 +1,123 @@
+{
+  "id": "high-school",
+  "name": "Princeton High School on Moore Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        488.48,
+        -595.8
+      ],
+      [
+        493.6,
+        -698.45
+      ],
+      [
+        493.88,
+        -704.19
+      ],
+      [
+        494.62,
+        -726.88
+      ]
+    ],
+    [
+      [
+        488.48,
+        -595.8
+      ],
+      [
+        573,
+        -588
+      ],
+      [
+        633.13,
+        -583.8
+      ],
+      [
+        714,
+        -577.4
+      ]
+    ]
+  ],
+  "radius": 8.85,
+  "pose": [
+    494.08,
+    -704.655,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    494.08,
+    -704.655
+  ],
+  "offset": [
+    11,
+    -6
+  ],
+  "label": "High School",
+  "scope": "The Franklin Avenue junction and the curved campus drive viewed from Moore, with a second check on Houghton Road.",
+  "remaining": "The cedar, temporary classrooms and parked vehicles conceal much of the older facade. The height of the east return is a roof-grid estimate. This is an exterior view from the public walk.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        494.08,
+        -704.655,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 76,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=76&pano=wSWZl7-c5pVKYoBAaAom_w",
+      "date": "Jun 2026",
+      "observation": "The striped one-way exit turns behind a pair of Do Not Enter signs. A large cedar hides most of the older entrance. The brick ranges beyond have tall grouped windows and pale stone bands."
+    },
+    {
+      "dir": "West",
+      "pose": [
+        494.08,
+        -704.655,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 76,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=76&pano=wSWZl7-c5pVKYoBAaAom_w",
+      "date": "Jun 2026",
+      "observation": "Across the zebra crossing, Franklin Avenue continues past two-storey houses with set-back walks, planted strips and mature trees. The far curbs narrow in perspective."
+    }
+  ],
+  "changes": "Split the single high-school outline at the classroom ranges, retained the internal courts and added window groups, higher parapets and the one-way exit. Houghton Road has the low annex and evergreen screen visible in June. Cut the asphalt exit through the concrete sidewalk. Connected the school path and aligned five white bars, the stop line and the one-way signs. The second position shows the corner blade and hydrant south of the drive.",
+  "files": [
+    "public-schools.js",
+    "school-fields.js",
+    "nassau-side-streets.js",
+    "nassau-boundaries.js",
+    "road-markings.js",
+    "network.js",
+    "roadside.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Window groups past the entrance trees",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=93&pitch=5&fov=42&pano=wSWZl7-c5pVKYoBAaAom_w"
+    },
+    {
+      "label": "Houghton Road screen and parking entrance",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=7&fov=90&pano=36mgBHyXA3aBh9voi1A1fA"
+    },
+    {
+      "label": "Low classroom building beside the drive",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=90&pano=XDYy_GSZZk3mYs67uNFY9A"
+    },
+    {
+      "label": "Curb return, signs and crossing from the north",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=134&pitch=-13&fov=75&pano=YiSxiU72b4v9dl3Y5WAvmw"
+    }
+  ],
+  "nextReview": "Check the main entrance roof and front projection from a clear winter view along the Moore Street sidewalk."
+}

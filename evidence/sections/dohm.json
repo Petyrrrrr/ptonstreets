@@ -1,0 +1,156 @@
+{
+  "id": "dohm",
+  "name": "Dohm Alley to South Tulane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        23.95,
+        0
+      ],
+      [
+        112,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    46.23,
+    4.25,
+    -1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    46.23,
+    0
+  ],
+  "offset": [
+    0,
+    31
+  ],
+  "label": "Dohm Alley",
+  "scope": "Compared the Lower Pyne return, Dohm Alley opening and storefront order through the narrow west return of South Tulane. The tall gable and white cupola are also visible in the January 2020 drive.",
+  "remaining": "The roof returns predate the storefront references. The alley displays, shop interiors, canopy depths and positions behind parked vehicles are estimates. The eastern window beside 124 has no confirmed lettering. The second gate and details of the houses are estimates. The paths farther inside the campus are scenery.",
+  "photos": [
+    {
+      "label": "E29",
+      "src": "../streets/img/E29.jpg",
+      "source": "https://kartaview.org/details/2069430/29",
+      "date": "2020-01"
+    },
+    {
+      "label": "E31",
+      "src": "../streets/img/E31.jpg",
+      "source": "https://kartaview.org/details/2069430/31",
+      "date": "2020-01"
+    },
+    {
+      "label": "W602",
+      "src": "../streets/img/W602.jpg",
+      "source": "https://kartaview.org/details/2069550/602",
+      "date": "2020-01"
+    },
+    {
+      "label": "E33",
+      "src": "../streets/img/E33.jpg",
+      "source": "https://kartaview.org/details/2069430/33",
+      "date": "2020-01"
+    },
+    {
+      "label": "E34",
+      "src": "../streets/img/E34.jpg",
+      "source": "https://kartaview.org/details/2069430/34",
+      "date": "2020-01"
+    },
+    {
+      "label": "E35",
+      "src": "../streets/img/E35.jpg",
+      "source": "https://kartaview.org/details/2069430/35",
+      "date": "2020-01"
+    },
+    {
+      "label": "E36",
+      "src": "../streets/img/E36.jpg",
+      "source": "https://kartaview.org/details/2069430/36",
+      "date": "2020-01"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        46.23,
+        4.25,
+        -1.5707963267948966,
+        0.06981317007977318
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=88&pano=pkuyMiJshAW2gvJM2uAgkg",
+      "observation": "At 106 Nassau the pale shop windows give way to the shingled gable at Tacoria, three vertical openings in the charcoal building and the low red brick bookstore below a white cupola. A truck hides some of the glass.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        46.23,
+        4.25,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=88&pano=pkuyMiJshAW2gvJM2uAgkg",
+      "observation": "The white coffee shop leads toward projecting black and white Tudor bays. Trees partly hide the flower boxes, green awnings and red tiled roof with chimney stacks. The white arches of the bank stand beyond the junction and the iron campus fence runs along the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Turned Lower Pyne’s broad gable toward Witherspoon and carried the smaller gables and projecting bays east to 98. Opened Dohm Alley, added the mansard shops, shingled gable, two university store elevations and paired chimneys around the cupola. The south side now has two breaks in the iron fence, ball-topped stone piers, paths and the houses in front of Chancellor Green. The projecting three-light bay and upper sash now share a continuous painted reflection of sky and trees. Leveled the bookstore ridge, paired chimneys, cupola and cornice over the falling street. The long white wall along South Tulane now meets the local pavement while its gable stays level.",
+  "files": [
+    "nassau-central.js",
+    "nassau-window-atlas.js",
+    "nassau-central-buildings.js",
+    "district.js",
+    "nassau-edge.js",
+    "nassau-pyne.js",
+    "nassau-dohm.js",
+    "nassau-side-streets.js",
+    "nassau-campus.js",
+    "nassau-boundaries.js"
+  ],
+  "panoramas": [
+    {
+      "label": "92 Nassau · Lower Pyne",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=326&pitch=14&fov=80&pano=3e3SEYmLZrgff6aHyx6tFA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "106 Nassau · Dohm Alley",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=350&pitch=7&fov=76&pano=pkuyMiJshAW2gvJM2uAgkg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "110 Nassau · Tacoria",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=330&pitch=11&fov=68&pano=nJA0AilzRuo65gLhB-aiKg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "116 Nassau · Labyrinth",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=338&pitch=8&fov=88&pano=KJBAhAHF3AVHFx200XzKxw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "128 Nassau · South Tulane",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=332&pitch=7&fov=88&pano=8xkCGL_jFC3WAq-Z4MSSvA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Campus gate opposite Dohm",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=pkuyMiJshAW2gvJM2uAgkg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Fence and lawn opposite 116",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=KJBAhAHF3AVHFx200XzKxw",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check how far the Labyrinth canopy projects and where it meets the lower university shop using a side view from South Tulane."
+}

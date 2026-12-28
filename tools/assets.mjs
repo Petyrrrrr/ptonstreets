@@ -60,7 +60,18 @@ for(const a of areas){
   for(const p of a.pair){
     const ref=new URL(p.url);
     const compass={North:340,South:160,West:250,East:70};
-    assert.equal(Number(ref.searchParams.get('heading')),compass[p.dir],a.id+' bearing');
+    const diagonal={Northeast:45,Southeast:135,Southwest:225,Northwest:315};
+    // North is 340° on the rectified grid. The original stations stay
+    // cardinal. A diagonal side street can also use its geographical
+    // compass label (Stockton faces northeast and southwest).
+    const bearing=(Math.round(340-p.pose[2]*180/Math.PI)%360+360)%360;
+    const heading=Number(ref.searchParams.get('heading'));
+    assert(ref.searchParams.has('heading'));
+    assert.equal(heading,bearing,a.id+' link and model bearing');
+    if(areas.indexOf(a)<17)assert.equal(heading,compass[p.dir],a.id+' original bearing');
+    const cardinal=Object.hasOwn(compass,p.dir);
+    const center=cardinal?compass[p.dir]:diagonal[p.dir];
+    assert(Math.abs((bearing-center+540)%360-180)<=(cardinal?45:22.5),a.id+' direction label');
     assert(Math.abs(p.pose[3])<Math.PI/2 && p.date && p.observation.trim().length);
   }
   assert.notEqual(a.pair[0].dir,a.pair[1].dir);
@@ -84,6 +95,12 @@ for(const family of ['street','pedestrians']){
   assert.equal(data.length,end);
 }
 assert(shops.length>=57 && areas.length>=17 && refs.size>=362,'Baseline coverage lost');
+const originalShops=read('evidence/network/original-shops.json');
+assert.equal(originalShops.length,57);
+for(const name of originalShops){
+  const matches=shops.filter(s=>s.name===name||s.aliases?.includes(name));
+  assert.equal(matches.length,1,'Missing or ambiguous original destination '+name);
+}
 const result={sections:areas.length,directions:areas.length*2,shops:shops.length,photoPairs:refs.size,
   patches:Object.keys(patches).length,localReviewLinks:areas.reduce((n,a)=>n+a.photos.length,0)};
 console.log('Verified local imagery, models, links and direction labels.');

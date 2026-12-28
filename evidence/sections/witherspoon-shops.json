@@ -1,0 +1,128 @@
+{
+  "id": "witherspoon-shops",
+  "name": "Witherspoon from Agricola to Spring",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        0,
+        -34.4
+      ],
+      [
+        0,
+        -84
+      ],
+      [
+        1.45,
+        -112
+      ],
+      [
+        3.52,
+        -138.71
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    3.01,
+    -65.97,
+    0,
+    0.05235987755982988
+  ],
+  "marker": [
+    0,
+    -69.34
+  ],
+  "offset": [
+    48,
+    -26
+  ],
+  "label": "Shops",
+  "scope": "The June pair follows the east row and parking break between Nassau and Spring. Two views toward 15 and 17 show the narrow salon and J.McLaughlin. A second station near 27 shows the peach awning, dark parapet and the Hamilton Home return.",
+  "remaining": "The west sidewalk is visible in the paired photographs but its farther shop divisions remain approximate. The service wing depths, exact footprint of the tent and lettering sizes cannot be measured from these views. The private loading aisle is scenery.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        3.01,
+        -65.97,
+        0,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=90&pano=VwGJKQcQeub3ahHfiAuA9w",
+      "observation": "The east side has a white three-story clapboard front with gray shutters, gold script, deep teal mullions and a recessed central door. Beyond the planters the building line breaks for parking, followed by a tent or low tan canopy.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        3.01,
+        -65.97,
+        -3.141592653589793,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=VwGJKQcQeub3ahHfiAuA9w",
+      "observation": "Looking back toward Nassau, young trees sit in planting cutouts along the east side. A dark shopfront gives way to red brick and pale sash trim toward the Hamilton corner. The road and parking bay continue beneath the tree cover.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Separated the east row into individual setbacks with a shuttered restaurant, flower boxes, salon plaque, white bench and a recessed J.McLaughlin front. Added upper sash pairs at Hamilton Home, the Junbi canopy and the blue Public Wine storefront. Modeled the break in the row with a private drive and parking bays. Across the street, added the café awning, planted sidewalk, clipped shop recesses, opening into the alley and the return of the Hulfish Building.",
+  "files": [
+    "nassau-central.js",
+    "nassau-window-atlas.js",
+    "nassau-side-streets.js",
+    "witherspoon.js",
+    "nassau-central-buildings.js",
+    "nassau-spring.js",
+    "nassau-yards.js",
+    "witherspoon-west.js",
+    "inn-ground.js",
+    "inn-street.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Salon and corner of J.McLaughlin",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=VwGJKQcQeub3ahHfiAuA9w",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "J.McLaughlin toward the parking break",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=34&pitch=4&fov=46&pano=VwGJKQcQeub3ahHfiAuA9w",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Junbi and Hamilton Home",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=Xgp0TiO8McRUmcM7CdKUxg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "West sidewalk and café",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=7&fov=90&pano=VwGJKQcQeub3ahHfiAuA9w"
+    },
+    {
+      "label": "Bicycles and café seating",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=7&fov=90&pano=YTTpHpdg-ClkDy8QeGq3Ag"
+    },
+    {
+      "label": "Alley and clothing rack",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=Xgp0TiO8McRUmcM7CdKUxg"
+    },
+    {
+      "label": "Shopfront, lamp and kiosk",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=yJU5bfwhrz4x4WpaPgxsaA"
+    },
+    {
+      "label": "Fire escape at the northern end",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=7&fov=90&pano=3jC1B61oT8EuZhhF5DLEwA"
+    }
+  ],
+  "nextReview": "Compare the depth of the J.McLaughlin recess and width of the parking entrance from a second point near 23 Witherspoon. Verify the placement of the tan covering relative to Public Wine and La Mezzaluna."
+}

@@ -1,0 +1,75 @@
+{
+  "id": "hillier",
+  "name": "The studio drive on Witherspoon",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        18.057,
+        -589.61
+      ],
+      [
+        19.34,
+        -648.95
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    16.05,
+    -596.476,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    18.205,
+    -596.476
+  ],
+  "offset": [
+    48,
+    -8
+  ],
+  "label": "Studio",
+  "scope": "The opposing September 2019 views cover the drive at 190 and the large house across Witherspoon. Roof height data and footprints continue to Lytle Street.",
+  "remaining": "The 2019 views do not resolve the studio entrance under the trees. Openings of the rear workshop, yard layout, driveway paving and homes closest to Lytle are estimates. Proposed development may have changed nearby houses.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        16.05,
+        -596.476,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=nQ3iBTB1_Z3fUqCBOpnIVw",
+      "observation": "A large white house has one attic sash in the center gable. Six windows rise above an enclosed porch with a shallow pediment. A red paved area and iron boundary lie toward the right.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        16.05,
+        -596.476,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=nQ3iBTB1_Z3fUqCBOpnIVw",
+      "observation": "A gray house has four steps to the right end of its enclosed porch. Farther right, three clipped trees in iron grates screen a white wall and a narrow approach. A driveway runs toward a rear building.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added the low former workshop behind the pitched roofs, driveway, paved approach and three trees, and closed porches and steps on both sides. The larger white house has six upper windows and a centered attic. Cleared the meter, parking bays and grass strip from the driveway at 190. Connected the paved aisle between the parked cars to the studio entrance. The approach follows the older view and the parking layout is approximate.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-lytle.js",
+    "nassau-porches.js",
+    "nassau-yards.js",
+    "nassau-boundaries.js",
+    "roadside.js"
+  ],
+  "nextReview": "Look west along the drive from a newer position near the north wall at 190 to locate the side entry relative to the front wall and rear shop."
+}

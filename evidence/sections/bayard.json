@@ -1,0 +1,136 @@
+{
+  "id": "bayard",
+  "name": "Bayard Lane to Bank Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -428,
+        0
+      ],
+      [
+        -288,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    -342.86,
+    -10.96,
+    -1.571,
+    0.02
+  ],
+  "marker": [
+    -360,
+    0
+  ],
+  "offset": [
+    0,
+    31
+  ],
+  "label": "Bayard Ln",
+  "scope": "The north side runs from the Palmer House wall to a raised white porch and shuttered shopfronts. Across the street, the war memorial and flower pavilion sit on opposite sides of Mercer Street.",
+  "remaining": "The bearings share one camera on a straightened road. The wall height, porch depth, stair rise, memorial curve and roof pitches are estimates. Summer foliage obscures most of Palmer House.",
+  "photos": [
+    {
+      "label": "W625",
+      "src": "../streets/img/W625.jpg",
+      "source": "https://kartaview.org/details/2069550/625",
+      "date": "2020-01"
+    },
+    {
+      "label": "W626",
+      "src": "../streets/img/W626.jpg",
+      "source": "https://kartaview.org/details/2069550/626",
+      "date": "2020-01"
+    },
+    {
+      "label": "W627",
+      "src": "../streets/img/W627.jpg",
+      "source": "https://kartaview.org/details/2069550/627",
+      "date": "2020-01"
+    },
+    {
+      "label": "B1390",
+      "src": "../streets/img/B1390.jpg",
+      "source": "https://kartaview.org/details/9194649/1390",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1391",
+      "src": "../streets/img/B1391.jpg",
+      "source": "https://kartaview.org/details/9194649/1391",
+      "date": "2024-07"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -342.86,
+        2.2,
+        -1.5707963267948966,
+        0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=2&fov=88&pano=oMBMJZuNL9s2U5zqwShccQ",
+      "observation": "The white frontage starts beyond a narrow drive. Lower green and blue canopies lead to the traffic signal and a stepped brick gable across Bank Street. On the right, dark beams span brick piers beside the walk.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -342.86,
+        2.2,
+        -4.71238898038469,
+        0.035
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=2&fov=88&pano=oMBMJZuNL9s2U5zqwShccQ",
+      "observation": "Parked cars line a long brick wall under trees. A grass verge borders the narrow walk. Beyond the Mercer Street fork a flag rises above a curved pale stone seat on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "panoramas": [
+    {
+      "label": "Bayard Lane crossing · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=1&fov=88&pano=BAWJsiuDp-xP7hwFkYFsDw"
+    },
+    {
+      "label": "Estate gate · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=50&pitch=-3&fov=72&pano=suuQlWCtymlWRCNRPgF9yA"
+    },
+    {
+      "label": "Palmer House wall · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=88&pano=zgkF_AcrGpTOu1gDE35T_A"
+    },
+    {
+      "label": "War memorial · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=193&pitch=0&fov=64&pano=zgkF_AcrGpTOu1gDE35T_A"
+    },
+    {
+      "label": "Flower pavilion · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=133&pitch=0&fov=82&pano=oMBMJZuNL9s2U5zqwShccQ"
+    },
+    {
+      "label": "Raised porch · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=5&pitch=9&fov=58&pano=oMBMJZuNL9s2U5zqwShccQ"
+    },
+    {
+      "label": "2–10 Nassau · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=309&pitch=6&fov=46&pano=AgKdqCjPgqmzVjR7WeBhOQ"
+    },
+    {
+      "label": "Bank Street corner · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=6&pitch=13&fov=57&pano=FC7JfPCR9KNQEdpQ0287MA"
+    }
+  ],
+  "changes": "Extended the street to Bayard Lane and opened the Bank Street approach. Replaced a generic block with the porch, shopfronts and stepped gable. Added the estate wall, scored paving, memorial steps, pavilion and 4 Mercer Street.",
+  "files": [
+    "bayard.js",
+    "mercer-fork.js",
+    "bank-street.js",
+    "nassau-corridor.js",
+    "build.js"
+  ],
+  "nextReview": "Use a leaf-off view from Bayard Lane to check where the iron gate meets the brick wall and how much of the Palmer House porch is visible."
+}

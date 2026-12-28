@@ -1,8 +1,10 @@
 import * as T from '../streets/three.js';
+import {propTiles} from './spatial.js';
+import {roadFrame} from './relief.js';
 const json=path=>fetch('models/'+path).then(r=>r.json());
 const buffer=path=>fetch('models/'+path).then(r=>r.arrayBuffer());
 export function assets(){return Promise.all([json('map.json'),buffer('map.ao'),json('street.json'),buffer('street.bin')])}
-export function assemble([manifest,occlusion,library,bytes],scene,models){
+export function assemble([manifest,occlusion,library,bytes],scene,models,grade){
  const shadows=new Uint8Array(occlusion);let start=0;
  for(const [key,size]of manifest){
   let m=scene.children.find(o=>o.name===key&&o.isMesh);
@@ -21,18 +23,26 @@ export function assemble([manifest,occlusion,library,bytes],scene,models){
   shader.fragmentShader=varying+shader.fragmentShader.replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=clamp(.68-vSurface.x*.534-vSurface.y*.35-vSurface.z*.384,.08,1.);').replace('#include <metalnessmap_fragment>','#include <metalnessmap_fragment>\nmetalnessFactor=.03+.41*vSurface.x+.54*vSurface.y+.31*vSurface.z;')
  };
  for(const [key,[offset,n,idxCount]]of Object.entries(library)){
-  let poses=models.filter(row=>row[0]===key);if(!poses.length)continue;
-  const data=new Float32Array(bytes,offset,n*12),ib=new T.InterleavedBuffer(data,12),g=new T.InstancedBufferGeometry();
+  const instances=models.filter(row=>row[0]===key);
+  if(!instances.length)continue;
+  const data=new Float32Array(bytes,offset,n*12),ib=new T.InterleavedBuffer(data,12);
+  const index=new T.BufferAttribute(new Uint32Array(bytes,offset+n*48,idxCount),1);
+  for(const poses of propTiles(instances)){
+  const g=new T.InstancedBufferGeometry();
   for(const [k,i]of [['position',0],['normal',3],['color',6],['surface',9]])g.setAttribute(k,new T.InterleavedBufferAttribute(ib,3,i));
-  g.setIndex(new T.BufferAttribute(new Uint32Array(bytes,offset+n*48,idxCount),1));
+  g.setIndex(index);
   const tint=new Float32Array(poses.length*3);
   g.setAttribute('tint',new T.InstancedBufferAttribute(tint,3));g.instanceCount=poses.length;
   const obj=new T.InstancedMesh(g,mat,poses.length);
   for(let i=0;i<poses.length;i++){
-   let [,x,y,z,a,c]=poses[i];obj.setMatrixAt(i,new T.Matrix4().makeRotationY(a).setPosition(x,y,z));
+   const [,x,y,z,a,c]=poses[i],m=new T.Matrix4();
+   const h=['sedan','estate','delivery','coach'].includes(key)?
+    roadFrame(m,x,z,a,grade):(m.makeRotationY(a),grade?.(x,z)||0);
+   obj.setMatrixAt(i,m.setPosition(x,y+h,z));
    new T.Color(c).toArray(tint,i*3)
   }
   obj.name='Blender '+key;obj.castShadow=obj.receiveShadow=true;scene.add(obj)
+  }
  }
 }
 export function capture(renderer,scene,stop){

@@ -1,0 +1,172 @@
+{
+  "id": "garden",
+  "name": "Bainbridge House and Garden Theatre",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        112,
+        0
+      ],
+      [
+        237.74,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    179.14,
+    4.96,
+    -1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    179.14,
+    0
+  ],
+  "offset": [
+    0,
+    31
+  ],
+  "label": "Garden Theatre",
+  "scope": "Compared the heights, shop sequence and returns from South Tulane to Vandeventer with the June 2026 panoramas. E35 and E36 also look toward the brick bank at the west end.",
+  "remaining": "The covered lobby depth, portions of the roof behind the deck, second row of roofs and shop interiors are estimates. Broken lines and original posters stand in for rotating film listings, and the café furniture and drive lanes are shown at one point in time. The June views leave the turret hidden and show only glimpses of the light courts. The low wall, steps and relief on the wall are seen from one position. Their offsets and the height of the upper glazing are estimates.",
+  "photos": [
+    {
+      "label": "E35",
+      "src": "../streets/img/E35.jpg",
+      "source": "https://kartaview.org/details/2069430/35",
+      "date": "2020-01"
+    },
+    {
+      "label": "E36",
+      "src": "../streets/img/E36.jpg",
+      "source": "https://kartaview.org/details/2069430/36",
+      "date": "2020-01"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        179.14,
+        4.96,
+        -1.5707963267948966,
+        0.06981317007977318
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=88&pano=pDoNN7QmxnQVa6rZbjNCDA",
+      "observation": "PJ’s striped awning projects over a terrace. A two-story brick front with pale window heads and dark shutters follows, with a stone tower beyond. A truck partly screens the theater entrance and the rear wing. Pavement arrows split left-turning and through traffic.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        179.14,
+        4.96,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=88&pano=pDoNN7QmxnQVa6rZbjNCDA",
+      "observation": "The white building at 148 has dark shutters. Beyond the sidewalk café, a dark blue awning hangs below red brick with a steep, pale dormer roof.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the arched bank and its return, the two taller brick shop buildings, café frontage, four-bay block at 148 and the PJ’s canopy. Set the cinema behind the five-bay museum house with a separate ticket lobby and paved forecourt. Drew different window displays for the food shops and a white reader panel below the small two-line gable sign. Across Nassau, added the raised walk, two tree rows, planted light courts, stone wall and round turret of Firestone Library. A solid tablet and dark flanking windows sit on a continuous stone base behind the steps. Five trunks and a low bench mark this stretch of the terrace. Gave the auditorium its own ridge level and kept the museum steps and benches on the sloping approach. Placed the portico between the planter beds, with a sloping approach to the right-hand door. The Palladian window and vent belong to the taller, offset gable behind it. Added the return on Vandeventer, a curved stage wall with two lamps and a high railed deck on dark braces. Gave Firestone a level row of windows above the terrace, stepped roofs and a pair of raised blocks behind the north wall. Lowered the young tree west of the entrance to keep the top window visible. Separated the two roofs behind Maruichi and shortened the tall mansard block at 138. The rear ridge sits much lower. Level ridges and cornices keep the upper windows aligned from the bank through 148. The end walls around the Firestone light court meet the long cap beside the terrace. Placed the poster kiosk in front of the theatre using two views to estimate depth. Shifted the crossing signal and street blade and kept the curb bay open. Lowered a floating metal cap to meet the two glass slopes of Firestone’s western light court. The precise roof pitch remains an estimate.",
+  "files": [
+    "nassau-central.js",
+    "nassau-window-atlas.js",
+    "nassau-central-buildings.js",
+    "nassau-garden.js",
+    "nassau-side-streets.js",
+    "nassau-campus.js",
+    "nassau-boundaries.js",
+    "nassau-firestone.js",
+    "nassau-furniture.js",
+    "nassau-street.js",
+    "roadside.js"
+  ],
+  "panoramas": [
+    {
+      "label": "132 Nassau · Charles Schwab",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=10&fov=83&pano=mQ3WqRdnEdlnboDXNa2N5A",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "138 Nassau · mansard",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=10&fov=83&pano=dmuJnKWhxaQM5B-DnRESlQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "140 Nassau · Alfalfa",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=336&pitch=9&fov=80&pano=D7kzFH7qoe2SDqDRgvEqZw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "148 Nassau · Hotbirds",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=9&fov=80&pano=pDoNN7QmxnQVa6rZbjNCDA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "158 Nassau · Bainbridge House",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=338&pitch=9&fov=80&pano=VxJMtlAAVdvSx8cBzXhGnw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "160 Nassau · Garden Theatre",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=337&pitch=6&fov=76&pano=n7IuK59zwXnX_ydG4MwrLQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Firestone meadow and light courts",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=mQ3WqRdnEdlnboDXNa2N5A",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Firestone terrace opposite 148",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=pDoNN7QmxnQVa6rZbjNCDA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Two treads and the relief on the back wall",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=89&pano=pDoNN7QmxnQVa6rZbjNCDA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Firestone paving opposite the cinema",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=n7IuK59zwXnX_ydG4MwrLQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Tree cover at Washington Road",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=196&pitch=5&fov=89&pano=HzLLX7ku8YOK7WYWBFYnxQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Firestone wall · recessed stone tablet",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=168&pitch=4&fov=42&pano=pDoNN7QmxnQVa6rZbjNCDA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Garden Theatre · Vandeventer side exit and service yard",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=YjOWXcvFT-Lq64itDrFnSQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Garden Theatre · deck over the rounded wall",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=222&pitch=6&fov=49&pano=7nmgB_EbO0qrhg7maFJ0Hg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Garden Theatre · upper window, portico and reader",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=337&pitch=6&fov=42&pano=n7IuK59zwXnX_ydG4MwrLQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Cinema from the museum · poster wings and low beds",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=3&pitch=5&fov=47&pano=ZxTX_eqL7bZ3KIh-VsmIzg",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the right corner of the cinema portico and its junction with the ridge from a clear angle near the crosswalk at Washington Road."
+}

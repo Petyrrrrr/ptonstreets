@@ -30,7 +30,7 @@
   ],
   "radius": 10,
   "scope": "The June 2026 panorama shows two outbound turn lanes, west-side parking, the iron fence, Faherty’s blue awnings and red shutters, and the low Veronica Beard storefront.",
-  "remaining": "Parked vehicles hide parts of the storefront bases. Exact window widths and roof setbacks are estimated.",
+  "remaining": "Parked vehicles hide parts of the storefront bases. Exact window widths, the large fanlight and the roof and stack setbacks are estimated.",
   "level": "partial",
   "photos": [],
   "panoramas": [
@@ -45,6 +45,10 @@
     {
       "label": "North",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5GQc5eqCcogSi8qKl55Yw&heading=325.03&pitch=-2&fov=83"
+    },
+    {
+      "label": "Upper museum return from Nassau · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=300&pitch=10&fov=82&pano=BAXi9iS1JBSQ2LhNyIOhAg"
     }
   ],
   "pair": [
@@ -73,10 +77,12 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Rebuilt the corner bays and rooftop addition, refined the museum door, lowered the hedge and turned the parked cars toward Nassau.",
+  "changes": "Rebuilt the corner bays and rooftop addition, refined the museum door, lowered the hedge and turned the parked cars toward Nassau. Preserved the four-bay window grouping above the drive display and kept white shutters on its first upper floor.",
   "files": [
     "green-drive.js",
-    "green-south.js"
+    "green-south.js",
+    "campus-returns.js",
+    "palmer-front.js"
   ],
   "nextReview": "Compare the upper addition setback and shutter spacing over the blue awnings. Use the Shops view to separate the façade from parked cars."
 }

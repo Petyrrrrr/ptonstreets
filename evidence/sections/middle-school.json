@@ -1,0 +1,89 @@
+{
+  "id": "middle-school",
+  "name": "Princeton Middle School from Guyot Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        745.92,
+        -1088.26
+      ],
+      [
+        836.61,
+        -1082.7
+      ],
+      [
+        908.1,
+        -1078.61
+      ]
+    ]
+  ],
+  "radius": 8.35,
+  "pose": [
+    838.447,
+    -1086.32,
+    -3.141592653589793,
+    0.08726646259971647
+  ],
+  "marker": [
+    838.447,
+    -1086.32
+  ],
+  "offset": [
+    11,
+    -6
+  ],
+  "label": "Middle School",
+  "scope": "The public walk past the north entrance on Guyot Avenue and the view across to the surface lot.",
+  "remaining": "The model shows the June 2026 exterior. Later plans for additions are excluded. Rear elevations, parking density and window divisions remain approximate.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        838.447,
+        -1086.32,
+        -3.141592653589793,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=o8fsil2Vnnz11rVyaCjQIQ",
+      "date": "Jun 2026",
+      "observation": "A red masonry building with high square glazing and projecting cream fascia stands on the left. A straight concrete walk separates it from the older brown brick wing with a dark fascia, the school name and blue entrance rails."
+    },
+    {
+      "dir": "North",
+      "pose": [
+        838.447,
+        -1086.32,
+        0,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=90&pano=o8fsil2Vnnz11rVyaCjQIQ",
+      "date": "Jun 2026",
+      "observation": "A narrow lawn and sidewalk lead to the white-striped parking area. Trees and a yellow-edged island divide its rows, with taller planting at the back."
+    }
+  ],
+  "changes": "Replaced four single-height buildings with the separate entrance range, classroom blocks, upper glazing and connecting wing. Added blue rails and the path between the two north buildings.",
+  "files": [
+    "public-schools.js",
+    "school-fields.js",
+    "nassau-side-streets.js",
+    "nassau-boundaries.js",
+    "road-markings.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Facing the red entrance from Walnut Lane",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=_W2VUGZWKjs7G1hOAxWwMw"
+    },
+    {
+      "label": "Lower connector seen across the lawn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=qQTYtHVWzVSMFzUgjeoWAQ"
+    }
+  ],
+  "nextReview": "Recheck the junction between the red wing and the older entrance range when dated views of the renovation become available."
+}

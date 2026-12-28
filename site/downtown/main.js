@@ -1,5 +1,13 @@
-import {reviewBar} from './bearings.js';
+import {streetAtlas,onSquare,avenuePose,avenueLength} from './streets.js';
+import {atlasPanel} from './atlas.js';
+import {shopEntries,shopView,namedShop,cleanName} from './finder.js';
+import {makeWalk,walkTarget} from './walking.js';
+import {tourControls} from './tour.js';
+import {neighborhood} from './neighborhood.js';
+import {spatialBatches} from './spatial.js';
+import {reviewBar,reviewLens} from './bearings.js';
 import {terrain} from './terrain.js';
+import {gradeAt,raiseTown} from './relief.js';
 import {shadeArcade} from './inn-light.js';
 import {makeInnCoach} from './inn-coach.js';
 import {coverage} from './coverage.js';
@@ -36,11 +44,13 @@ sun.shadow.camera.updateProjectionMatrix();sun.shadow.normalBias=.025;sun.shadow
 scene.add(new T.HemisphereLight(0xe7f0ff,0xffe2c2,1.75),sun,sun.target);
 let dirty=true;
 function redraw(){dirty=true}
-const {loads,solids,trunks,directory,models}=build(scene,town);
+const {loads,solids,trunks,walks,directory,models,mats}=build(scene,town);
 const ground=terrain(scene);
+const grade=gradeAt(town.neighborhood.relief);
+raiseTown(scene,grade);
 const ready=new Promise(resolve=>{loads.onLoad=resolve});
 loads.onError=path=>console.warn('Could not load',path);
-let loaded=false,reviewPose=null,reviewFov=88,previousMotion;
+let loaded=false,reviewPose=null,reviewFov=88,originalLens=false,previousMotion;
 const photo=photographic(renderer,town,redraw);
 const stops=[
  ['Chambers',-277.4,3.864,-1.567,-.058,'F'],
@@ -81,6 +91,7 @@ function locate(a,b){
  return out;
 }
 function place(){
+ if(!onSquare(x,z))return atlas.label(x,z);
  if(z>-15&&x<-90&&x>-124&&z<-9)return 'Palmer Square';
  if(z<=-98&&z>=-114.4&&abs(x+64)<8)return 'Nassau Inn';
  if(z<-170 || z<-160&&x>-111)return 'Hulfish Street';
@@ -94,30 +105,56 @@ function place(){
  if(z<-12.6)return 'Palmer Square East';
  return x>-11?'Nassau & Witherspoon':'Nassau Street'
 }
-let tour=false,tourS=0,streetFocus=false,innFocus=false;
+let promenade=null,tour=false,paused=false,tourS=0,streetFocus=false,innFocus=false;
+const routePlayer=tourControls(toggleTour,pauseTour,seekTour,endTour);
+const tourLength=()=>promenade===null?396:avenueLength;
 function tourLabel(){
- $('tour').innerText=tour?'Ⅱ  Pause':mode?'▶  Play photos':'▶  Walk route';
- $('tour').title=tour?'Pause here (Space)':'Start the main route on Nassau Street (Space)';
+ const active=tour||paused;
+ const finish=active&&tourS>=tourLength()-.001;
+ $('tour').innerText=tour?'Ⅱ  Pause':finish?'▶  Replay':paused?'▶  Resume':mode?'▶  Play photos':'▶  Walk route';
+ $('tour').title=tour?'Pause here (Space)':paused?'Continue this route (Space)':'Start the main route on Nassau Street (Space)';
+ routePlayer.show(active,tour,promenade,mode,tourS)
 }
 function pauseTour(){
  if(!tour)return;
- tour=false;tourLabel();redraw()
+ tour=false;paused=true;tourLabel();redraw()
+}
+function endTour(){
+ if(!tour&&!paused)return;
+ tour=paused=false;promenade=null;tourLabel();redraw();
+ prevPos=[]
 }
 function toggleTour(){
  if(tour){pauseTour();return}
  keys.clear();goal=null;hideHint();holdShot=null;origin=null;side=false;
+ if(paused){
+  paused=false;tour=true;
+  if(tourS>=tourLength()-.001)tourS=0;
+  tourLabel();tourStep(0);return
+ }
  tourS=0;tour=true;streetFocus=innFocus=false;tourLabel();
  if(mode){s=0;setLens('F')}
- else{[x,z,yaw]=point(0);pitch=.082}
+ else{[x,z,yaw]=point(0);pitch=.082;elevation=sidewalk()}
  redraw()
 }
+function seekTour(d){
+ tourS=clamp(d,0,tourLength());
+ tourStep(0);tourLabel()
+}
 $('tour').onclick=()=>{toggleTour();$('tour').blur()};
-function tourStep(){
+function tourStep(elapsed=dt){
+ if(promenade!==null){
+  tourS=min(avenueLength,tourS+elapsed*5.1);
+  [x,z,yaw,pitch]=avenuePose(tourS,promenade);bob=.009*sin(tourS*2.46);
+  elevation=sidewalk();
+  if(tourS>=avenueLength)pauseTour();
+  routePlayer.progress(tourS);redraw();return
+ }
  if(mode){
   const r=town.photos.F,gap=(r[idx+1]?.[0]??396)-r[idx][0];
-  tourS=min(396,tourS+dt*max(4.8,gap*1.17));goPhoto(tourS)
+  tourS=min(396,tourS+elapsed*max(4.8,gap*1.17));goPhoto(tourS)
  }else{
-  tourS=min(396,tourS+dt*3.82);
+  tourS=min(396,tourS+elapsed*3.82);
   const [a,b]=point(tourS-3.8),[u,v]=point(tourS+6.2);
   const [tx,tz]=point(tourS);
   x=tx;z=tz;yaw=Math.atan2(a-u,b-v);
@@ -131,6 +168,7 @@ function tourStep(){
    x+=(dest[0]-x)*t;z+=(dest[1]-z)*t;yaw+=(dest[2]-yaw)*t;pitch+=(dest[3]-pitch)*t;
  }
  if(tourS>=396)pauseTour()
+ routePlayer.progress(tourS)
 }
 const shops=$('shops');
 const guide=$('help'),hint=$('hint');
@@ -156,7 +194,7 @@ function setLens(k){
  lens=k;idx=-1;panX=panY=0;
  $('lenses').replaceChildren();
  for(const c of options()){
-  const b=btn($('lenses'),lenses[c],()=>{pauseTour();setLens(c)});
+  const b=btn($('lenses'),lenses[c],()=>{endTour();setLens(c)});
   b.setAttribute('aria-pressed',String(c===k))
  }
  updatePhoto()
@@ -206,7 +244,7 @@ function goPhoto(d){
  s=dest;updatePhoto()
 }
 function advance(v){
- pauseTour();
+ endTour();
  const rows=town.photos[lens],dir=v*(lens==='W'?-1:1);
  let i=idx+dir;
  while(rows[i]&&(rows[i][0]-s)*dir<.08)i+=dir;
@@ -254,7 +292,7 @@ $('entrance').onclick=()=>{
  savedCamera=null;overlay.close();visitInn();
 };
 function visitInn(key='hotel'){
- pauseTour();if(mode)setMode(false);keys.clear();goal=null;
+ endTour();if(mode)setMode(false);keys.clear();goal=null;
  if(showCoach)toggleCoach();
  [x,z,yaw,pitch]=town.survey.unitsById[key].view;
  elevation=bob=0;innFocus=streetFocus=false;hideHint();redraw()
@@ -306,6 +344,7 @@ overlay.onclose=()=>{
  savedCamera=null;innPlate=null;keys.clear();redraw()
 };
 function setMode(want){
+ if(want&&!mode&&!onSquare(x,z)){openAudit();return}
  if(want&&!mode&&driveArea()){openAudit('green-west');return}
  if(want&&!mode&&z<-10&&x<-236&&x>-252){openAudit('graduate');return}
  if(want&&!mode&&z<-10&&abs(x+177.49)<2.6){openAudit('alley');return}
@@ -319,7 +358,7 @@ function setMode(want){
   showProof(forward?(x>-72?5:x<-95?7:6):x<-90?3:x>-65?4:0);
   proof.showModal();return
  }
- if(mode===want)return;pauseTour();
+ if(mode===want)return;endTour();
  mode=want;tourLabel();goal=null;keys.clear();
  if(want)toPhoto();
  else{
@@ -331,7 +370,7 @@ function setMode(want){
  showHint();redraw()
 }
 function jump(i){
- pauseTour();streetFocus=i===7;innFocus=i===3;elevation=bob=0;
+ endTour();streetFocus=i===7;innFocus=i===3;elevation=bob=0;
  let k;[,x,z,yaw,pitch,k]=stops[i];goal=null;keys.clear();panX=panY=0;holdShot=null;
  if(i>=4&&mode){setMode(false);[,x,z,yaw,pitch]=stops[i]}else if(mode)toPhoto(k);
  redraw()
@@ -344,39 +383,23 @@ $('prev').onclick=()=>advance(-1);$('next').onclick=()=>advance(1);
 $('info').onclick=$('sources').onclick=()=>{keys.clear();goal=null;pauseTour();guide.showModal()};
 guide.onclick=e=>{if(e.target===guide&&e.clientX<guide.getBoundingClientRect().left)guide.close()};
 function storefront(d){
- let {x:a,z:b,nx:n,nz:m}=d;
- let rating=Infinity,best=d.view&&allowed(...d.view)?d.view:null;
- for(let l of [10.3,8.3,12.4,6.8,5,4,3])for(let t of [0,1.5,-1.5,2.5,-2.5,4,-4]){
-  let u=a+l*n+t*m,v=b+l*m-t*n;
-  if(d.view&&best)break;
-  if(!allowed(u,v))continue;
-  let score=Math.abs(l-10.3)*.48+Math.abs(t)*.28;
-  // Choose a sightline between poles and trees and avoid the sides of parked cars.
-  for(let [x0,z0,r]of trunks){
-   let du=u-a,dv=v-b,p=((x0-a)*du+(z0-b)*dv)/(du*du+dv*dv);
-   if(p<=0||p>=1)continue;
-   const sep=Math.hypot(x0-a-p*du,z0-b-p*dv);
-   const gap=r===1.27?1.63:r<.31?r+.333:r*.62;
-   if(sep<gap)score+=(1-sep/gap)*(r===1.27?6:3)
-  }
-  for(let q=.13;q<.98;q+=.073){
-   let x0=a+(u-a)*q,z0=b+(v-b)*q;
-   if(solids.some(([L,N,R,S])=>x0>L&&x0<R&&z0>N&&z0<S)){score+=80;break}
-  }
-  if(score<rating){best=[u,v];rating=score}
- }
- if(!best)return false;
- const [u,v]=best;
- shops.close();pauseTour();if(mode)setMode(false);keys.clear();goal=null;origin=null;
- x=u;z=v;yaw=best[2]??Math.atan2(u-a,v-b);pitch=best[3]??.121;redraw();return true
+ const pose=shopView(d,allowed,trunks,solids);
+ if(!pose)return false;
+ if(shops.open)shops.close();
+ arrive(pose);
+ return true
 }
-const allShops=Array.from(new Map(directory.filter(d=>d.name&&d.name!=='ARHAUS STUDIO'&&d.name!=='PRINCETON UNIVERSITY ART MUSEUM').map(d=>[d.name,d])).values()).sort((a,b)=>a.name.localeCompare(b.name));
+const allShops=shopEntries(directory).sort((a,b)=>a.name.localeCompare(b.name));
 function searchShops(){
  const list=$('shopList');list.replaceChildren();
- const clean=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
+ const query=cleanName($('search').value);
  for(let item of allShops){
-  if(!clean(item.name+' '+(item.address||'')).includes(clean($('search').value)))continue;
-  let b=btn(list,item.name,()=>{if(!storefront(item))b.textContent='No walkable viewpoint'});
+  if(![item.name,item.address,...(item.aliases||[])].some(value=>value&&cleanName(value).includes(query)))continue;
+  const b=btn(list,'',()=>{if(!storefront(item))b.textContent='No walkable viewpoint'});
+  const label=document.createElement('strong');label.textContent=item.name;b.append(label);
+  if(item.aliases?.length){
+   const old=document.createElement('small');old.textContent='Formerly '+item.aliases.join(' · ');label.append(old)
+  }
   let sub=document.createElement('span');
   sub.textContent=(item.address|| (item.z< -180?'Hulfish St':item.name.includes('GRADUATE')?'Chambers St':item.z>=-15?'Nassau St':item.x< -119?'Palmer Sq W':'Palmer Sq E'))+'  ↗';b.append(sub)
  }
@@ -409,17 +432,18 @@ function visitDrive(i){
  jump(5);[,x,z,yaw,pitch]=driveViews[i];redraw()
 }
 driveViews.forEach(([id],i)=>$(id).onclick=()=>visitDrive(i));
-const review=reviewBar(auditData.areas,(pose,fov)=>{
+const review=reviewBar(auditData.areas,(pose,fov,original)=>{
+ originalLens=original;
  if(!reviewPose)previousMotion=activeCrowd;
  $('hud').hidden=true;$('restore').hidden=true;activeCrowd=false;
- pauseTour();if(mode)setMode(false);keys.clear();goal=null;origin=null;streetFocus=innFocus=false;
+ endTour();if(mode)setMode(false);keys.clear();goal=null;origin=null;streetFocus=innFocus=false;
  reviewPose=pose;reviewFov=fov;[x,z,yaw,pitch]=pose;elevation=sidewalk();bob=0;redraw()
 },()=>{
  reviewPose=null;$('hud').hidden=false;activeCrowd=previousMotion;
  keys.clear();hideHint();redraw()
 });
 const audit=coverage(auditData,town,area=>{
- review.quit();pauseTour();keys.clear();goal=null;
+ review.quit();endTour();keys.clear();goal=null;
  if(mode)setMode(false);
  if(area.stop){jump(area.stop-1);return}
  origin=null;streetFocus=innFocus=false;[x,z,yaw,pitch]=area.pose;elevation=bob=0;redraw()
@@ -430,33 +454,37 @@ function openAudit(id){
 }
 $('auditOpen').onclick=()=>openAudit();
 auditDialog.onclose=()=>{keys.clear();redraw()};
-const map=$('map'),g=map.getContext('2d');
-function mapDraw(){
- const w=map.width,h=map.height,f=1.158;
- g.resetTransform();g.clearRect(0,0,w,h);
- g.translate(354,224);g.scale(f,f);
- g.lineCap='round';g.lineJoin='round';
- function lines(p,color,r){
-  g.beginPath();for(const a of p)g.lineTo(a[0],a[1]);g.strokeStyle=color;g.lineWidth=r;g.stroke();
- }
- function dot(a,b,r,c){
-  g.beginPath();g.arc(a,b,r,0,pi*2);g.fillStyle=c;g.fill()
- }
- for(const [,rings]of town.buildings){
-  g.beginPath();for(const [a,b] of rings[0])g.lineTo(a,b);g.fillStyle='#f4faff1b';g.fill()
- }
- for(const [w,pts,,kind]of town.roads)if(w>=4&&kind!=='footway')lines(pts,'#f0faff36',w*.75)
- g.fillStyle='#88b885';g.fillRect(-115,-56,14,36);
- audit.draw(g,x,z,yaw,pitch);
- for(const [,a,b] of stops)dot(a,b,4.3,'#fffbf2');
- g.save();g.translate(x,z);g.rotate(-yaw);
- g.beginPath();g.moveTo(0,0);g.arc(0,0,30,-2.25,-.89);g.closePath();g.fillStyle='#fff9';g.fill();
- dot(0,0,9,'white');dot(0,0,6,'#12735c');g.restore()
+const {allowed}=makeWalk(solids,trunks,town.network,walks);
+const atlas=streetAtlas(town,allowed);
+const atlasDialog=$('atlas');
+function arrive(pose){
+ if(!pose)return;
+ if(reviewPose)review.quit();
+ endTour();if(mode)setMode(false);
+ keys.clear();goal=origin=holdShot=null;joyX=joyY=bob=0;
+ streetFocus=innFocus=false;
+ [x,z,yaw,pitch]=pose;elevation=sidewalk();hideHint();redraw()
 }
-map.onclick=e=>{
- pauseTour();
- const box=map.getBoundingClientRect();
- let gx=((e.clientX-box.x)*map.width/box.width-354)/1.158,gz=((e.clientY-box.y)*map.height/box.height-224)/1.158;
+$('squareWalk').onclick=()=>{
+ atlasDialog.close();endTour();if(mode)setMode(false);toggleTour()
+};
+function walkNassau(west){
+ arrive(avenuePose(0,west));tourS=0;tour=true;promenade=west;tourLabel()
+}
+const panel=atlasPanel(town,atlas,auditData.areas,stops,allShops,audit,arrive,walkNassau);
+function openAtlas(){
+ pauseTour();keys.clear();goal=holdShot=null;joyX=joyY=0;
+ panel.open(x,z,yaw)
+}
+$('atlasOpen').onclick=openAtlas;
+$('map').onclick=e=>{
+ endTour();
+ const [gx,gz]=panel.localPoint(e);
+ if(!onSquare(gx,gz)){
+  const pose=atlas.jump(gx,gz);
+  if(pose)arrive(pose);else openAtlas();
+  return
+ }
  if(!mode&&gz<-8&&gz>-39){
   for(const [u,id]of [[-243.65,'graduate'],[-177.49,'alley'],[0,'side']]){
    if(abs(gx-u)<10){[x,z,yaw,pitch]=auditData.areas.find(a=>a.id===id).pose;goal=null;redraw();return}
@@ -475,7 +503,7 @@ map.onclick=e=>{
   x=u;z=v;yaw=gz<-166?pi:1.52;pitch=.144;goal=null;redraw();return
  }
  if(gx<-112&&gz<-19){jump(5);return}
- let [d,branch]=locate(((e.clientX-box.x)*map.width/box.width-354)/1.158,((e.clientY-box.y)*map.height/box.height-224)/1.158);
+ let [d,branch]=locate(gx,gz);
  [x,z,yaw]=point(d,branch);pitch=.065;goal=null;
  if(mode)toPhoto(branch?'E':'F');redraw()
 };
@@ -515,26 +543,14 @@ function hud(){
  $('distance').textContent=west?'West spur':side?'Nassau spur':Math.round(s)+' m';
  $('length').textContent=west?'Shops':side?(mode?'2020 photos':'Witherspoon'):'396 m';
  jumpBtns.forEach((b,i)=>b.setAttribute('aria-pressed',String(hypot(stops[i][1]-x,stops[i][2]-z)<(i===4?16:i===2?6:i===6?3.4:10)&&(i!==6||sin(yaw)<0))));
- mapDraw()
-}
-const areas=[[-151.8,-69.99,-115,-60.17],[-156.06,-180,-141.1,-61.36],[-128.2,-60,-125,-14],[-288,-13.32,23.95,15.7],[-155.6,-185.96,-35.14,-172.04],[-89.23,-180,-68.39,-171.48],[-155.81,-190.84,-126.35,-182],[-127.7,-73.85,-91.12,0],[-124,-74.13,-57.36,-59.82],[-71.37,-184,-57.45,-60.42],[-8.5,-34.4,9.21,0],[-247.7,-31,-239,0],
- // East sidewalk, portico and the covered approach to the tap room.
- [-145,-170,-138.2,-75],[-145,-117.77,-113.22,-115.33],[-145,-76,-130.2,-68.12],[-158.17,-75.1,-146,-62.01],[-140,-138.12,-134.28,-136.34]];
-function allowed(u,v){
- if(!areas.some(([a,b,c,d])=>u>a&&v>b&&u<c&&v<d))return false;
- if(u<-149.2&&v>-62&&v<-39&&u>-154)return false;
- if(u<-99.7&&u>-116.5&&v<-22&&v>-54&&abs(u+108.2)>6.65)return false;
- // Narrow pedestrian arcades are walkable between the real brick piers.
- const inArcade=abs(u+64)<8&&v<-96&&v>-117;
- const margin=inArcade?.284:.62;
- for(const [a,b,c,d]of solids)if(u>a-margin&&u<c+margin&&v>b-margin&&v<d+margin)return false;
- for(const [a,b,r] of trunks){
-  if(abs(u-a)>3.1||abs(v-b)>3.1)continue;
-  if(r===1.27){
-   const h=abs(abs(b)-7.1)<.04;if(abs(u-a)<(h?2.58:1.32)&&abs(v-b)<(h?1.32:2.58))return false
-  }else if((u-a)**2+(v-b)**2<(r+.28)**2)return false
+ if(promenade!==null){
+  $('distance').textContent=Math.round(tourS)+' m';
+  $('length').textContent=(avenueLength/1000).toFixed(2)+' km'
+ }else if(!onSquare(x,z)){
+  $('distance').textContent='Princeton';
+  $('length').textContent='NJ'
  }
- return true
+ panel.locator(x,z,yaw,pitch)
 }
 function sidewalk(){
  // Use the same physical mesh and triangle heights as the ground audit.
@@ -546,19 +562,22 @@ function blur(){pauseTour();keys.clear();joyX=joyY=0;holdShot=null;gesture=null;
 window.addEventListener('blur',blur);
 function cycle(dir){let a=options();setLens(a[(a.indexOf(lens)+a.length+dir)%a.length])}
 window.addEventListener('keydown',e=>{
- if(e.metaKey||e.altKey||e.ctrlKey||auditDialog.open||guide.open||shops.open||proof.open||overlay.open)return;
+ if(e.metaKey||e.altKey||e.ctrlKey||atlasDialog.open||auditDialog.open||guide.open||shops.open||proof.open||overlay.open)return;
  const k=e.key.toLowerCase();
+ if(e.target.closest?.('#journey button')&&k===' ')return;
  if(review.current){
   if(k==='escape'){review.quit();return}
   if(e.target.tagName==='SELECT')return;
   if(k==='h'){review.quit();return}
   if(k==='c'){e.preventDefault();openAudit(review.current);return}
-  if(k==='p'||k===' '||k==='r'||k==='m'||/^[0-9]$/.test(k))review.quit()
+  if(k==='p'||k===' '||k==='r'||k==='m'||k==='g'||/^[0-9]$/.test(k))review.quit()
  }
  if(k.startsWith('arrow'))e.preventDefault();
  if(e.repeat)return;
  if(k===' '){e.preventDefault();toggleTour();return}
- if(['arrowup','arrowdown','arrowleft','arrowright','w','s','a','d'].includes(k))pauseTour();
+ if(k==='escape'&&(tour||paused)){endTour();return}
+ if(['arrowup','arrowdown','w','s','a','d'].includes(k)||mode&&['arrowleft','arrowright'].includes(k))endTour();
+ if(k==='arrowleft'||k==='arrowright')pauseTour();
  if(k==='9'||k==='0'){visitInn(k==='9'?'hotel':'teresa');return}
  if(k==='b'&&!mode&&innArea()){toggleCoach();return}
  if(k==='p'){if(!mode&&innArea())compare('inn',z< -81?inn.near:inn.view);else if(!mode&&hypot(x-roadX,z-roadZ)<9)compare('road');else setMode(!mode);return}
@@ -568,6 +587,7 @@ window.addEventListener('keydown',e=>{
  if(k==='r'){jump(2);return}
  if(k==='c'){e.preventDefault();openAudit();return}
  if(k==='m'){e.preventDefault();openShops();return}
+ if(k==='g'){e.preventDefault();openAtlas();return}
  if(/^[1-8]$/.test(k)){jump(+k-1);return}
  if(!['arrowup','arrowdown','arrowleft','arrowright','w','s','a','d','shift'].includes(k))return;
  hideHint();goal=null;
@@ -604,10 +624,8 @@ cv.onpointerup=e=>{
  if(e.pointerId!==gesture?.id)return;
  if(!gesture.drag&&!mode){
   let dir=new T.Vector3(e.clientX/innerWidth*2-1,1-2*e.clientY/innerHeight,.5).unproject(eye).sub(eye.position).normalize();
-  if(dir.y<-.035){
-   const len=min(28,-eye.position.y/dir.y);
-   goal=[x+len*dir.x,z+len*dir.z]
-  }
+  goal=walkTarget(eye.position,dir,grade,ground);
+  if(goal)endTour()
  }
  if(!gesture.drag&&mode)advance(e.clientX<innerWidth*.33?-1:1);
  gesture=null;panX=panY=0;
@@ -619,7 +637,7 @@ function joystick(e){
  const r=stick.getBoundingClientRect(),a=e.clientX-r.x-r.width/2,b=e.clientY-r.y-r.height/2,l=max(hypot(a,b),r.width/3);
  joyX=a/l;joyY=b/l;stick.firstChild.style.transform='translate('+joyX*25+'px,'+joyY*25+'px)'
 }
-stick.onpointerdown=e=>{pauseTour();goal=null;stick.setPointerCapture(e.pointerId);joystick(e)};
+stick.onpointerdown=e=>{endTour();goal=null;stick.setPointerCapture(e.pointerId);joystick(e)};
 stick.onpointermove=joystick;
 stick.onpointercancel=stick.onpointerup=()=>{joyX=joyY=0;stick.firstChild.style.transform=''};
 const held=(...keysToCheck)=>Number(keysToCheck.some(k=>keys.has(k)));
@@ -670,8 +688,8 @@ let last=performance.now(),sx=NaN,sz=NaN,prevPos=[];
 function frame(t){
  requestAnimationFrame(frame);
  dt=clamp((t-last)*.001,.001,.082);last=t;
- if(!auditDialog.open&&!guide.open&&!shops.open&&!proof.open&&!overlay.open)update();
- if(!mode&&animateCrowd&&(dirty||activeCrowd&&t-lastAnimation>=43)&&!auditDialog.open&&!guide.open&&!shops.open&&!proof.open&&!overlay.open){
+ if(!atlasDialog.open&&!auditDialog.open&&!guide.open&&!shops.open&&!proof.open&&!overlay.open)update();
+ if(!mode&&animateCrowd&&(dirty||activeCrowd&&t-lastAnimation>=43)&&!atlasDialog.open&&!auditDialog.open&&!guide.open&&!shops.open&&!proof.open&&!overlay.open){
  if(activeCrowd)worldTime+=min(.1,(t-lastAnimation)*.001);
  lastAnimation=t;dirty=true
  }
@@ -686,7 +704,10 @@ function frame(t){
   animateCrowd(worldTime,x,z,crossing);
   let ax=Math.round(x/10)*10,az=Math.round(z/10)*10;
   if(ax!==sx||az!==sz){
-   sx=ax;sz=az;sun.position.set(sx-31,87,sz-46);sun.target.position.set(sx,0,sz);
+   surroundings.move(x,z);
+   sx=ax;sz=az;
+   const surface=grade(sx,sz);
+   sun.position.set(sx-31,87+surface,sz-46);sun.target.position.set(sx,surface,sz);
    renderer.shadowMap.needsUpdate=true
   }
   // Project the reference and the model through the same viewing rectangle.
@@ -704,13 +725,14 @@ function frame(t){
   const match=f*f*(3-2*f)*(1-survey);
   const scale=shot.size[0]/shot.size[1],ratio=eye.aspect;
   const normalized=2*Math.atan(Math.tan(shot.fov*pi/360)*min(1,scale/ratio))*180/pi;
-  const F=59+match*(normalized-59)+survey*(Math.min(79,2*Math.atan(Math.tan(reviewFov*pi/360)/ratio)*180/pi)-59),shift=(road||innShot)?0:match*max(0,scale-ratio)*.247;
+  const F=59+match*(normalized-59)+survey*(reviewLens(reviewFov,ratio,originalLens)-59);
+  const shift=(road||innShot)?0:match*max(0,scale-ratio)*.247;
   if(eye.fov!==F||eye.userData.shift!==shift){
    eye.fov=F;eye.userData.shift=shift;eye.updateProjectionMatrix();
    eye.projectionMatrix.elements[8]-=2*shift/ratio;
    eye.projectionMatrixInverse.copy(eye.projectionMatrix).invert()
   }
-  eye.position.set(x,1.63+.82*survey+(shot.cameraHeight-1.63)*match+(elevation+bob)*(1-match),z);sky.position.copy(eye.position);
+  eye.position.set(x,grade(x,z)+1.63+.82*survey+(shot.cameraHeight-1.63)*match+(elevation+bob)*(1-match),z);sky.position.copy(eye.position);
   eye.rotation.set(pitch,yaw,(innShot?.roll||0)*match,'YXZ');renderer.render(scene,eye);
  }else photo.draw(eye.aspect,slideX,slideY,lean,dt);
  if(x!==prevPos[0]||z!==prevPos[1]||yaw!==prevPos[2]||mode!==prevPos[3]||pitch!==prevPos[4]){
@@ -731,21 +753,35 @@ if(driveViews.some(([key])=>key===stopParam))visitDrive(driveViews.findIndex(([k
 if(['side','alley','graduate','south','hulfish-west','east','witherspoon','hulfish'].includes(stopParam))[x,z,yaw,pitch]=auditData.areas.find(a=>a.id===stopParam).pose;
 if(stopParam==='door')visitInn();
 if(stopParam==='cafe')visitInn('teresa');
+const params=new URLSearchParams(location.search);
+const area=auditData.areas.find(a=>a.id===stopParam);
+if(area&&auditData.areas.indexOf(area)>=17)arrive(area.pose||stops[area.stop-1].slice(1,5));
+const street=atlas.streets.find(d=>d.name===params.get('street'));
+if(street)arrive(street.pose);
+const selectedShop=namedShop(allShops,params.get('shop')||'');
+if(selectedShop)storefront(selectedShop);
 $('status').textContent='Loading storefronts and street furniture…';
 const bakeData=await data;
 if(new URLSearchParams(location.search).has("preview"))bakeData[0]=[];
-assemble(bakeData,scene,models);
+assemble(bakeData,scene,models,grade);
 shadeArcade(scene);
+spatialBatches(scene);
+const surroundings=neighborhood(scene,town.neighborhood,mats,grade);
+surroundings.move(x,z);
 await ready;
 $('status').textContent='Lighting Palmer Square…';
 sun.position.set(-94,92,-120);sun.target.position.set(-64,0,-75);
 renderer.shadowMap.needsUpdate=true;capture(renderer,scene,town.survey.nassau.coach);
-const drive=traffic(scene,town.survey.nassau);
+const drive=traffic(scene,town.survey.nassau,grade);
 const coach=makeInnCoach(scene);
 animateCrowd=await pedestrians(scene);loaded=true;finish();$('date').hidden=true;requestAnimationFrame(frame);
 const section=new URLSearchParams(location.search).get('review');
 if(section)review.show(section,Number(new URLSearchParams(location.search).get('reverse')==='1'));
 const reviewId=new URLSearchParams(location.search).get('coverage');
-if(reviewId)openAudit(reviewId)
+if(reviewId)openAudit(reviewId);
+else if(!section){
+ if(params.has('map'))openAtlas();
+ else if(['east','west'].includes(params.get('walk')))walkNassau(params.get('walk')==='west')
+}
 }
 init().catch(e=>{console.error(e);$('status').textContent='Could not start the walk. '+e.message});

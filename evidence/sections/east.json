@@ -84,11 +84,15 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Extended the parapet masonry, coping and corner stones above the toy shop. Raised the date plaque and detailed the display edge, service drain and fire sign. Added a curb meter and iron covers, and opened a gap between parked vehicles.",
+  "changes": "Extended the parapet masonry, coping and corner stones above the toy shop. Raised the date plaque and detailed the display edge, service drain and fire sign. Added a curb meter and iron covers, and opened a gap between parked vehicles. Opened the passage between the gallery and the terrace toward the Witherspoon shops. Moved the Reformation name forward of the vertical trim and cleared the overlap between the post office sash and the black pavilion. The two Hulfish signs now have separate faces and posts.",
   "files": [
     "inn-north.js",
     "district.js",
-    "hulfish.js"
+    "hulfish.js",
+    "inn-ground.js",
+    "inn-street.js",
+    "witherspoon-west.js",
+    "finder.js"
   ],
   "nextReview": "Check the toy shop parapet and oval plaque against adjacent window heads. Inspect the corner from the hotel sidewalk."
 }

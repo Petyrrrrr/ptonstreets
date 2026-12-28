@@ -1,0 +1,238 @@
+{
+  "id": "harrison-north",
+  "name": "North Harrison at the office, church and pantry",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1170.76,
+        -668.79
+      ],
+      [
+        1170.51,
+        -670.88
+      ]
+    ],
+    [
+      [
+        1170.51,
+        -670.88
+      ],
+      [
+        1167.45,
+        -696.96
+      ]
+    ],
+    [
+      [
+        1167.45,
+        -696.96
+      ],
+      [
+        1167.08,
+        -700.13
+      ]
+    ],
+    [
+      [
+        1167.08,
+        -700.13
+      ],
+      [
+        1165.93,
+        -709.91
+      ]
+    ],
+    [
+      [
+        1165.93,
+        -709.91
+      ],
+      [
+        1164.93,
+        -718.41
+      ]
+    ],
+    [
+      [
+        1164.93,
+        -718.41
+      ],
+      [
+        1161.69,
+        -746.03
+      ]
+    ],
+    [
+      [
+        1161.69,
+        -746.03
+      ],
+      [
+        1159.78,
+        -762.3
+      ]
+    ],
+    [
+      [
+        1159.78,
+        -762.3
+      ],
+      [
+        1154.25,
+        -809.48
+      ]
+    ],
+    [
+      [
+        1154.25,
+        -809.48
+      ],
+      [
+        1153.44,
+        -816.34
+      ]
+    ],
+    [
+      [
+        1153.44,
+        -816.34
+      ],
+      [
+        1157.2,
+        -828.25
+      ]
+    ],
+    [
+      [
+        1157.2,
+        -828.25
+      ],
+      [
+        1156.05,
+        -865.04
+      ]
+    ],
+    [
+      [
+        1156.05,
+        -865.04
+      ],
+      [
+        1150.05,
+        -906.78
+      ]
+    ],
+    [
+      [
+        1150.05,
+        -906.78
+      ],
+      [
+        1148.191,
+        -919.756
+      ]
+    ]
+  ],
+  "radius": 8.11,
+  "pose": [
+    1158.08,
+    -792.02,
+    0.08726646259971647,
+    0.06981317007977318
+  ],
+  "marker": [
+    1158.08,
+    -792.02
+  ],
+  "offset": [
+    16,
+    -18
+  ],
+  "label": "North Harrison",
+  "scope": "Both sides of North Harrison north of Franklin, including the smaller professional buildings, 211, the church at 223 and the former rescue squad building beyond Clearview Avenue.",
+  "remaining": "The separate church view resolves the front entrance and stair count. The number of side windows, ramp pitch, office parking layout and rear additions are estimates. The upper lettering on the pantry sign is too small to confirm. Tree cover obscures much of 188, 194 and 204. Secondary door positions, flower beds, the upper cladding at the rear and the precise driveway widths are estimates. The west-facing view does not show legible house numbers. OpenStreetMap fixes the order and likely addresses. Rear garages, doors, drive widths and windows are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The hipped office roof, entrance ramp and white gable at 211",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4rY5geoM6uLm-vRpkNheQw&heading=95&pitch=3&fov=90"
+    },
+    {
+      "label": "Four apparatus bays and the red office door at 237",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dP7Wc4oT-LcuSCUplKstpg&heading=67&pitch=6&fov=90"
+    },
+    {
+      "label": "The upper numerals and the pantry sign",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dP7Wc4oT-LcuSCUplKstpg&heading=85&pitch=1&fov=37"
+    },
+    {
+      "label": "223 entrance flights, fanlight, tall windows and white steeple",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UWkHXZ16_tZXVUAlDCXYkw&heading=65&pitch=6&fov=87"
+    },
+    {
+      "label": "Stepped wings and the pediment at 187 and 193",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lZSZ2Aaf3nmoAFOGwxYy_Q&heading=64&pitch=5&fov=90"
+    },
+    {
+      "label": "Driveway, taupe cladding and the lawn sign opposite",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lZSZ2Aaf3nmoAFOGwxYy_Q&heading=244&pitch=4&fov=90"
+    },
+    {
+      "label": "Deep setback at 204 and the angled dental office at 214",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j4TaIWEkgjbHGtZtNHBUxA&heading=244&pitch=5&fov=90"
+    },
+    {
+      "label": "West across the divided road at 223. Low brick ranch and broad dark crown, two-story white house with a lower attached garage, then another low white gable",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UWkHXZ16_tZXVUAlDCXYkw&heading=245&pitch=5&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1158.08,
+        -792.02,
+        0.08726646259971647,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4rY5geoM6uLm-vRpkNheQw&heading=335&pitch=4&fov=90",
+      "observation": "A low brick office with green shutters is on the left. Ahead on the right a white steeple rises above the front gable of a brick church. The tall side windows have white trim and dark shutters. A low sign stands beside the lot.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1158.08,
+        -792.02,
+        -3.0543261909900763,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4rY5geoM6uLm-vRpkNheQw&heading=155&pitch=4&fov=90",
+      "observation": "White clapboard and dark shutters above brick distinguish the taller end of the office building on the left. Dense rounded shrubs face the street in front of its parking spaces.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept a single high level under the main hipped roof and a separate taller wing at 211. Added the church roof and spire at 223. Set four garage doors under a stepped roofline and put the pantry sign between the office windows at 237. A separate front view at 223 fixes the center double doors under a fanlight, the tall flanking windows, eyebrow returns and the two flights of steps. The smaller buildings above Franklin now have distinct heights, setbacks and materials. Split the two-storey wings from their lower additions, set the portico back from the street at 204, and turned the low hipped office at 214 to face the lawn. Separated the low brick and taller white houses opposite 223 and stepped the garage roof down. Extended the drives across the grass at the west shoulder. Separated the two yellow lines on the narrow section between the hatched approaches.",
+  "files": [
+    "east-harrison-north.js",
+    "east-residences.js",
+    "east-houses.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-professional.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the width and number of spaces on the north side of 211, where the driveway meets the church parking area."
+}

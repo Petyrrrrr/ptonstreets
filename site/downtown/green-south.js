@@ -1,3 +1,5 @@
+import {palmerCourt} from './palmer-court.js';
+
 // Green and Palmer Square South. Local July 2024 captures F1449, F1456,
 // F1465, B1466, B1483, R1499, B1506, R1508. Dimensions inferred in metres.
 export function greenSouth({at,xyz,quad,wall,floor,box,pole,bay,canvas,shadow,roof,tree,plant,lamp,models,solids,trunks}){
@@ -205,7 +207,8 @@ export function greenSouth({at,xyz,quad,wall,floor,box,pole,bay,canvas,shadow,ro
 
 // 1 Palmer Square East and 1 Palmer Square South. The steps in the
 // courtyard put J.Crew above the restaurant on the street elevations.
-export function greenShops({at,xyz,box,wall,quad,pole,canvas,title,shadow,canopy,lantern,interior,directory,models,plant,tree,solids}){
+export function greenShops(g){
+ const {at,xyz,box,wall,quad,pole,canvas,title,canopy,lantern,interior,plant}=g;
  const {sin,cos,PI}=Math, white=0xece4d6,stone=0xcabea7,ink=0x292829;
  // Floor-to-floor windows give way to a lighter set-back glazed crown.
  at();
@@ -236,11 +239,14 @@ export function greenShops({at,xyz,box,wall,quad,pole,canvas,title,shadow,canopy
  for(let [x,z,a,w,n,upper] of [[-90.5,-48.2,-PI/2,21.4,3,4],[-72.35,-58.9,PI,36.3,6,9],[-80.996,-37.5,0,19.008,3,6]]){
   at(x,z,a);
   const side=a===-PI/2;
-  for(let i=0;i<n;i++){
-   const u=((i+.5)/n-.5)*w;
-   retailBand(u,w/n,3.347,side?(i?'clothes':'name'):a===PI&&i>3?'clothes':null,i);
+  // The higher court display is built with its own entrance below.
+  if(a!==0){
+   for(let i=0;i<n;i++){
+    const u=((i+.5)/n-.5)*w;
+    retailBand(u,w/n,3.347,side?(i?'clothes':'name'):i>3?'clothes':null,i);
+   }
+   for(let y of [3.285,6.582])box(0,y,.236,w+.126,.113,.581,stone)
   }
-  for(let y of [3.285,6.582])box(0,y,.236,w+.126,.113,.581,stone);
   for(let j=0;j<3;j++){
    let y=7.438+j*3.18;
    for(let i=0;i<upper;i++){
@@ -304,7 +310,6 @@ export function greenShops({at,xyz,box,wall,quad,pole,canvas,title,shadow,canopy
  }
  // Exposed brick piers frame the recessed restaurant glazing.
  at(-90.5,-48.2,-PI/2);
- directory.push({name:'J.CREW',x:-90.5,z:-52.43,nx:-1,nz:0,width:21.36});
  box(0,.152,.036,21.39,.372,.09,0x746862);
  window(-7.967,2.32,true,ink,'WINBERIE’S RESTAURANT & BAR');
  menu(-9.944,1.339);
@@ -329,38 +334,7 @@ export function greenShops({at,xyz,box,wall,quad,pole,canvas,title,shadow,canopy
  at();
  for(let i=0;i<10;i++)plant(-72.86-i*.316,-59.4,1,.4,0x889e69,10);
  for(let z of [-49.373,-45.103,-40.627])for(let j=-3;j<=3;j++)plant(-90.761,z+j*.383,.899,.342,0x99b178,6);
- // Public steps visible beside the kiosk. The raised landing and its doors
- // are scenery outside the walk corridor.
- box(-79.61,.136,-29.59,16.046,1.294,15.765,0xd7caba,'concrete',2.24);
- for(let i=0;i<8;i++)box(-90.219+i*.338,.146,-34.415,.343,.161*(i+1),5.633,0xd8d0bd,'concrete',2);
- for(let z of [-37.21,-34.43,-31.61]){
-  for(let i=0;i<3;i++)pole(-90.23+i*1.308,.206+i*.624,z,.028,.86,ink);
-  for(let y of [.669,1.016]){
-   quad([-90.23,y,z],[-87.587,y+1.273,z],[-87.587,y+1.333,z],[-90.23,y+.061,z],ink)
-  }
- }
- box(-88.97,.153,-27.016,2.956,1.426,9.057,0xb6ae9b,'stucco',1.5);
- box(-88.97,1.561,-27.016,3.124,.138,9.25,0xddd5c5);
- tree(-88.179,-27.576,9.832,.975);
- tree(-82.753,-23.757,10.29,1.087);
- for(let j=0;j<11;j++)plant(-89.54,-23.011-.77*j,1.8,.511,0x8ca264,8);
- models.push(['bench',-86.31,1.436,-27.4,-PI/2,0xffffff]);
- at(-80.996,-37.5);
- box(0,1.411,.044,18.91,1.893,.093,0x28282a);
- for(let j=-6;j<=6;j++){
-  wall(j*1.414,1.455,.12,1.379,1.839,0x90887a,j%2?'glazing':interior(1,1));
-  box(j*1.414-.68,1.421,.12,.078,1.934,.133,0x292727)
- }
- canopy(-4.803,4.876,ink,2.642);
- at(-87.144,-37.55,-PI/2);
- box(1.146,4.088,0,2.395,.062,.063,ink);
- box(1.22,3.456,0,1.813,.652,.116,ink);
- for(let dir of [1,-1]){
-  at(-87.14,-36.33,dir*PI/2);
-  title('J.CREW',0,3.496,.072,1.636,.534,'#211e1d','#faf6ed',500,'Georgia')
- }
- at(-71.6,-31.139,-PI/2);title('PNC BANK',0,2.487,.356,3.05,.676,'#21395c','#fff9e6',600,'Arial');
- at()
+ palmerCourt(g)
 }
 
 // Dec 2021 eastbound view from Palmer Square South, checked against

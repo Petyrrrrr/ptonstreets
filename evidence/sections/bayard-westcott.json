@@ -1,0 +1,94 @@
+{
+  "id": "bayard-westcott",
+  "name": "South Stanworth Drive to Westcott Road",
+  "label": "South Stanworth",
+  "marker": [
+    -515.291,
+    -632.196
+  ],
+  "offset": [
+    -17,
+    4
+  ],
+  "radius": 9.031,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -508.42,
+        -594.9
+      ],
+      [
+        -523.29,
+        -675.64
+      ],
+      [
+        -524.11,
+        -680.06
+      ]
+    ]
+  ],
+  "pose": [
+    -517.741,
+    -622.841,
+    0.174533,
+    0.069813
+  ],
+  "scope": "North of South Stanworth Drive, separate porch steps and two central doors face the western screen of conifers. The South Stanworth crossing connects the east walk on either side of the junction.",
+  "remaining": "The 2015 returns cannot establish the 2016 roof heights. Private approaches, screened buildings at 104 and 110, rear wings and the positions of the young trees are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Evergreens along the west property line · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=240&pitch=5&fov=90&pano=cvGDnQgmM08ht3ifqqYxoA"
+    },
+    {
+      "label": "Townhouse entrances and young trees · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=60&pitch=5&fov=90&pano=cvGDnQgmM08ht3ifqqYxoA"
+    },
+    {
+      "label": "Gable and trees opposite 110 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=60&pitch=4&fov=90&pano=cNh-aX0feDLfSwAwK_6LGA"
+    },
+    {
+      "label": "Evergreens at 110 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=240&pitch=4&fov=90&pano=cNh-aX0feDLfSwAwK_6LGA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -517.741,
+        -622.841,
+        0.174533,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=330&pitch=4&fov=90&pano=cvGDnQgmM08ht3ifqqYxoA",
+      "observation": "A dense screen of mature conifers runs along the left side. Utility poles are on that side of the road. On the right a grass verge and two-storey cream row houses run toward Westcott.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -517.741,
+        -622.841,
+        -2.96706,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=150&pitch=4&fov=90&pano=cvGDnQgmM08ht3ifqqYxoA",
+      "observation": "Looking south, a crossing marks South Stanworth Drive on the left. On the right the foliage parts by the drive marked 104.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Modeled the two central doors and paired walks near the zebra. Continued the fence and five young trees past the high steps, broad double porch and blank gable to the north. Shifted the 104 marker clear of the drive and varied the conifer crowns. Connected the driveway apron across the grass verge.",
+  "files": [
+    "bayard-stanworth.js",
+    "bayard-gatehouse.js",
+    "bayard-lane.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the spacing of the timber privacy panels beside the blank gable and where the rail fence breaks near Westcott Road."
+}

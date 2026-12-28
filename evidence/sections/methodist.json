@@ -1,0 +1,159 @@
+{
+  "id": "methodist",
+  "name": "Methodist church and Nassau shops",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        237.74,
+        0
+      ],
+      [
+        377.31,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    295.3,
+    3.45,
+    -1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    295.3,
+    0
+  ],
+  "offset": [
+    0,
+    31
+  ],
+  "label": "Methodist church",
+  "scope": "Compared the gable, western chapel, tower and planting at Vandeventer and the awnings and upper windows between Greene Street and 182 Nassau. Identified the opening beside the Reading Room. Across Nassau, separate views show the change from brick and stone at Washington to clapboard porches, paired mansards and a ramp in the gap east of 175.",
+  "remaining": "The stained glass is an interpretation. Trees obscure parts of the church, and the rear restaurant entrance and gallery light fixtures are approximate. Shop signs, displays and business assignments may change. Tree cover hides some windows at Aaron Burr Hall and part of the roof at 163. Porch depths and side returns are approximate. The upper suites, dormers over the gray pair and ramp dimensions are estimates. At 182 the small lettering, vestibule depth and set-back upper roof dimensions are approximate.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        295.3,
+        3.45,
+        -1.5707963267948966,
+        0.06981317007977318
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=88&pano=T8oy3sNHLJKYf1hCR7HHag",
+      "observation": "The pale three-story Cosmo Bleu frontage has a navy awning and central raised gable. A through lane continues beside a hatched median bordered by double yellow lines. A blue clapboard house stands on the campus side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        295.3,
+        3.45,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=88&pano=T8oy3sNHLJKYf1hCR7HHag",
+      "observation": "The stone church gable and crenellated tower rise behind mature trees. The nearer brick building has carved panels over a single, paired, single window rhythm. A truck hides the ground floor. There is a left turn toward Washington Road.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Rebuilt the stone church corner and lawn with two paths. Added the storefront sequence, narrow service gaps, limestone pharmacy, low shops and a brick-paved route to the rear restaurant. On the south side, built the stone base, brick facade and roofline of Aaron Burr Hall, the corner hedge, and three smaller houses with shutters, stairs and a rounded portico. Modeled the bays, dormers and coral trim of the two mansards and opened both the ramp and level route at 175. Set the tower, nave and western chapel at separate sill levels on the sloping site. The tall panes at Aaron Burr Hall and the upper windows between the CVS piers use a shared painted reflection. Replaced the apparent driveway at 182 with the vestibule visible from the east. Its brick floor follows the apron to the office door. Separated the ATM and bank doors, grouped the restaurant windows in threes, adjusted the planter boxes and aligned the upper rows with the June view. The pointed openings use fewer strips in the small belfry louvers than in the tall nave windows. Leveled the upper windows, lintels and roof trim along the shop row, Aaron Burr Hall and the mansards. The walks between them retain the slope.",
+  "files": [
+    "nassau-central.js",
+    "nassau-window-atlas.js",
+    "nassau-central-buildings.js",
+    "nassau-methodist.js",
+    "nassau-pharmacy.js",
+    "nassau-side-streets.js",
+    "nassau-campus.js",
+    "nassau-aaron-burr.js",
+    "nassau-university-houses.js",
+    "nassau-stoops.js",
+    "nassau-victorians.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Vandeventer · Methodist church",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=339&pitch=17&fov=87&pano=HzLLX7ku8YOK7WYWBFYnxQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "162 Nassau · Greene Street",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=338&pitch=9&fov=75&pano=Jws4_rjKHsw0IX_sr3aciw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "166–170 Nassau · Fruity Yogurt and Cosmo Bleu",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=9&fov=80&pano=T8oy3sNHLJKYf1hCR7HHag",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "172 Nassau · CVS",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=339&pitch=10&fov=87&pano=tXK6AXY8v1s6j8naZWytOw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "172 Nassau · window groups",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=8&fov=90&pano=X9aNUKMNj5aQSqkYN8U1gw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "178 Nassau · Reading Room",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=342&pitch=8&fov=82&pano=dkQ34UOiMpq65_U3YiSJsA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "182 Nassau · Citizens",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=341&pitch=8&fov=84&pano=lkOBUcJKTiLmYGNs5qFOdw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Corner of Washington at Aaron Burr Hall",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=HzLLX7ku8YOK7WYWBFYnxQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Stone entrance and upper windows of Aaron Burr Hall",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=165&pitch=11&fov=90&pano=AnVpQrocacMFgvLJhqCOpA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "159 Nassau · white facade and green shutters",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=T8oy3sNHLJKYf1hCR7HHag",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "163 and 169 Nassau · arched entry and raised porch",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=X9aNUKMNj5aQSqkYN8U1gw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "173 and 175 Nassau · doors and side passage",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=dkQ34UOiMpq65_U3YiSJsA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "179 and 183 Nassau · sushi shop and ice cream window",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=6&fov=90&pano=lkOBUcJKTiLmYGNs5qFOdw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "182 Nassau · window rows and sign positions",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=63&pano=lkOBUcJKTiLmYGNs5qFOdw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "182 Nassau · planters and bank sign",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=349&pitch=2&fov=42&pano=lkOBUcJKTiLmYGNs5qFOdw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "188 looking west · ATM and office vestibule at 182",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=285&pitch=3&fov=56&pano=-DV0Yw2ZHw1olgAC3EpDDQ",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the rear restaurant entrance against a view looking through the brick passage beside 178 Nassau and confirm the point where the paving widens."
+}

@@ -1,0 +1,213 @@
+{
+  "id": "chestnut",
+  "name": "Chestnut and Nassau",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        626.78,
+        0
+      ],
+      [
+        748,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    718.23,
+    1.76,
+    -0.18,
+    0.12
+  ],
+  "marker": [
+    684,
+    0
+  ],
+  "offset": [
+    -25,
+    -19
+  ],
+  "label": "Chestnut",
+  "scope": "The north side from Moran Avenue through the last shop before Ivy Inn. Parcel widths and mapped building outlines guide the frontages. June 2026 views show the raised patios, separate doorways and changing height of the row. On the south side near Olden, June 2026 views show the arches under a rooftop terrace, a set-back red brick telephone building and the deeper office court.",
+  "remaining": "The salon’s side windows and the gap next to the tea shop are visible. Tree crowns, the parked service truck and the crossing signal obscure parts of the shops. Window displays, canopy depths and stair heights are estimates. Current occupancy of the west corner at 235 is uncertain. The street evidence precedes the proposed redevelopment of 245–247. The exact shape of the corner bay and second-floor windows at 229–231 remains uncertain. The interpretation of the planting beds and narrow glazed eastern opening at 240 is approximate. The fire escape landing depths are visual estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Moran Avenue and 234 Nassau",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-uze4tILw912gFLD9axDBA&heading=340&pitch=6&fov=88"
+    },
+    {
+      "label": "The salon corner",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=idlsra-4Q1YZRww_XJdQ7Q&heading=295&pitch=18&fov=90"
+    },
+    {
+      "label": "The restaurant terrace",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=idlsra-4Q1YZRww_XJdQ7Q&heading=39&pitch=7&fov=90"
+    },
+    {
+      "label": "Hoagie Haven",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qW1Y95FxmF9f0SjseR07yg&heading=340&pitch=9&fov=90"
+    },
+    {
+      "label": "Pizza Den and the tea shop",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N8WK_rBI2CzKjs9B1Weqxg&heading=299&pitch=5&fov=54"
+    },
+    {
+      "label": "The east end of the row",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N8WK_rBI2CzKjs9B1Weqxg&heading=330&pitch=6&fov=88"
+    },
+    {
+      "label": "Restaurant terrace and the Verizon entrance",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vgLWBcIRa068IKH3jdOxrA&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "Deep parking court leading to 245",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6kX2ZXYJD0nTDCQVYoUQyw&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "Full porch and west gable above the court",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=seDc_wLS6VHjaFRd9D13cA&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "The yellow front and small dormer over the Olden corner, with Craft Cleaners beyond the lot",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MRfwqKEDqzj9Bvte387jxQ&heading=160&pitch=6&fov=90"
+    },
+    {
+      "label": "The shallow front portico and fence across the road",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MRfwqKEDqzj9Bvte387jxQ&heading=340&pitch=6&fov=90"
+    },
+    {
+      "label": "Paired porch columns, dark sash, buff brick and the bowed gate at 230",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MRfwqKEDqzj9Bvte387jxQ&heading=340&pitch=6&fov=52"
+    },
+    {
+      "label": "The chamfer at 235 and both awning returns from west of Olden",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8mRSn-TGMAXunX539GLwHQ&heading=126&pitch=6&fov=72"
+    },
+    {
+      "label": "White piers, a shallow curved metal hood and the lettering above the doors at 235",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8mRSn-TGMAXunX539GLwHQ&heading=107&pitch=4&fov=34"
+    },
+    {
+      "label": "Gray bay over a pale porch and gravel bed at 229–231",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8mRSn-TGMAXunX539GLwHQ&heading=160&pitch=6&fov=72"
+    },
+    {
+      "label": "The porch of 229–231 and stepped parapet of 235 in the same approach",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MRfwqKEDqzj9Bvte387jxQ&heading=120&pitch=5&fov=78"
+    },
+    {
+      "label": "White pharmacy side wall and two rows of short dark windows",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MRfwqKEDqzj9Bvte387jxQ&heading=27&pitch=6&fov=75"
+    },
+    {
+      "label": "SC House and the white-trimmed projection, steps, landing and doors at 240",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LruduKL5zosiTl5_W_PJvA&heading=340&pitch=3&fov=61"
+    },
+    {
+      "label": "Doors at 240 and the black violin shop plaque seen obliquely",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6kX2ZXYJD0nTDCQVYoUQyw&heading=295&pitch=3&fov=45"
+    },
+    {
+      "label": "Earlier central steps with black rails and ivy",
+      "date": "Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DMyuOyVhzxxL1ICFkH29Rg&heading=340&pitch=5&fov=86"
+    },
+    {
+      "label": "Earlier restaurant terrace, concrete base and capping",
+      "date": "Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DMyuOyVhzxxL1ICFkH29Rg&heading=290&pitch=6&fov=68"
+    },
+    {
+      "label": "Hoagie Haven, the charcoal pizza shop, the small tea shop roof and red corner beyond",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6kX2ZXYJD0nTDCQVYoUQyw&heading=340&pitch=6&fov=83"
+    },
+    {
+      "label": "Shallow segmented parapet and two steel landings facing the passage at 246",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6kX2ZXYJD0nTDCQVYoUQyw&heading=32&pitch=10&fov=54"
+    },
+    {
+      "label": "Canted ends of the two upper window bands at 246 before the storefront changed",
+      "date": "Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UJmP7p9x98aiUgjNnriM1Q&heading=340&pitch=8&fov=71"
+    },
+    {
+      "label": "Paired doors above one flight of steps and a narrow light over the ivy at 240",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LruduKL5zosiTl5_W_PJvA&heading=359&pitch=2&fov=52"
+    },
+    {
+      "label": "Meter and red-leaf tree",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=359&pitch=2&fov=52&pano=LruduKL5zosiTl5_W_PJvA"
+    },
+    {
+      "label": "Bench pair and pole at the curb",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=83&pano=6kX2ZXYJD0nTDCQVYoUQyw"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        718.23,
+        1.76,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=88&pano=qW1Y95FxmF9f0SjseR07yg",
+      "observation": "A narrow arched door in the brick wall gives way to a lower gray shop with a yellow door. A shallow red metal roof projects over the next display. Beyond the dark shop with red frames a green-and-white canopy marks the open forecourt.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        718.23,
+        1.76,
+        -4.71238898038469,
+        0.05235987755982988
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=3&fov=88&pano=qW1Y95FxmF9f0SjseR07yg",
+      "observation": "Red umbrellas stand above a low brick and rail terrace. Across the Chestnut crossing, two pale dormers rise over the tan brick shop’s side wall. The broad windowed corner turns back toward the signal.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the buff brick house and pharmacy row, the angled corner entrance and dormers, the raised dining terrace with a curved glass side room, and the stepped rooflines and inset shop doors from 240 to 246 Nassau. Modeled the openings at 235, its roof terrace and tables, the lawn and fence at 239 and the high porch columns beyond the parking court at 245. The low porch at 229–231 now stands in front of the upper floor. The gable sits to the left and a small dormer rises over the rounded bay on the right. Leveled the long roof and entrance apron at the telephone exchange. Rounded the nearby turret without leaving sashes inside the adjoining side wall. Adjusted the brick color, high chimney, gate and segmental lintels at 230. The opposite corner now has a pale porch, a gray projecting bay and a hip roof. The awnings and Ficus transom at 235 follow the June 2026 view. The restaurant announced its closure and is omitted from the shop finder. Adjusted the west return of 234, the salon base and the level of each shop sill. The 2015 roof samples at 238 separate the glazed conservatory from the narrower two-story wall. Two June 2026 positions locate both doors of 240 behind the projecting bay. Six steps lead to a landing across the front. The storefronts east of the steps now have a darker pizza shop frame, a small vertical window notice, the two canted upper window bands and the west fire escape at 246. The closer view at 240 separates the narrow glazed panel from the shop door. The model has a narrower bay and a stone cap beside the stair. Set the two angled end windows at 246 in line with the four center panes on each floor. Across the street, the porch at 245 now sits level with its threshold. Extended the jambs behind the narrow display frames at 234, 242, 242½ and 244. This closes the sight lines into the empty shell beside the recessed doors. Repositioned the meter by the red-leaf tree and placed the benches, utility pole, bin and young tree along the 240–246 frontage.",
+  "files": [
+    "east-chestnut.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-olden.js",
+    "east-offices.js",
+    "east-houses.js",
+    "east-returns.js",
+    "nassau-furniture.js",
+    "build.js"
+  ],
+  "nextReview": "Check the small lantern between the two lower windows at 240 from west of the pharmacy to judge the depth of the projection."
+}

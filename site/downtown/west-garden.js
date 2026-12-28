@@ -296,7 +296,8 @@ for(let i=0;i<36;i++){
 arch(0,spring,rad,.315,-.13,.083,0x776855);
 upper(0,8.89,3);pitchRoof(0,h,-6.41,8.895,13.33,3.57);
 flat(0,.154,-6.41,4.22,13.618,0xbab19d,pavers,2.45);
-box(0,0,-12.834,4.262,4.276,.248,0x353835);sash(0,2.45,.185,2.447,-12.67,3,4,'display',green,true);
+// The barrel continues through the rear wall to John Street Alley.
+// The far arch and walkable connection are in palmer-passage.js.
 for(let s of [-1,1]){
  at(west-6.4,C+rad*s,s>0?PI:0);
  for(let x of [-4.68,-1.54,1.54,4.68]){
@@ -359,7 +360,7 @@ for(let [lo,hi,name,face,eave,key,shade] of [
  box(0,2.683,.213,w-.265,.461,.428,white);
  badge(name,0,2.746,.438,Math.min(w-.449,Math.max(2.82,name.length*.262)),.327,'#fffdf3','#262a22',coffee?'italic bold 91px Georgia':'bold 86px Georgia');
  if(small)awn(0,3.078,.06,w-.032,.818,.639,'#2a2b28','');
- if(coffee||name==='THOMAS SWEET')for(let s of [-1,1])lantern(s*1.01,2.483);
+ if(coffee||name==='THOMAS SWEET')for(let s of [-1,1])lantern(s*(display+door+.24)*.5,2.483);
  if(name==='DANDELION'){
   box(0,2.639,.295,w,.481,.41,0x786764);
   badge('DANDELION',0,2.722,.507,2.87,.329,'#786764','#fff9f0','italic 88px Georgia');
@@ -420,7 +421,7 @@ sash(0,1.298,.239,2.391,.02,2,3,'glazing',red,true);
 box(0,2.766,.321,4.839,.396,.81,white);
 badge('MIYA TABLE & HOME',0,2.803,.734,4.263,.334,'#fffdf3','#26373b');
 directory.push({name:'MIYA TABLE & HOME',x:-150.57,z:-59.32,nx:0,nz:-1,width:16});
-for(let s of [-1,1])lantern(1.064*s,2.611);
+for(let s of [-1,1])lantern(2.491*s,2.611);
 at(-135.9,-59.25,PI);
 for(let s of [-1,1]){
  for(let j of [2.762,5.01]){

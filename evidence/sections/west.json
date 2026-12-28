@@ -78,10 +78,11 @@
       "horizontalFov": 103
     }
   ],
-  "changes": "Brought the shops closer to the curb, rebuilt the gallery and passage, and corrected the direction of parked cars. Lowered the hedge and connected seven walkable steps to the garden path.",
+  "changes": "Brought the shops closer to the curb, rebuilt the gallery and passage, and corrected the direction of parked cars. Lowered the hedge and connected seven walkable steps to the garden path. Placed the Rojo’s and Thomas Sweet lanterns above their display bays, clear of the shop names. The finder approaches Olsson’s and Le Labo past the hanging baskets.",
   "files": [
     "west-garden.js",
-    "palmer-west.js"
+    "palmer-west.js",
+    "finder.js"
   ],
   "nextReview": "Check the passage opening opposite the garden steps and the gallery setback. Walk the seven steps and the slope to inspect the join."
 }

@@ -1,8 +1,7 @@
+import {reviewSheets,chartLayout} from './audit-areas.js';
 // Streets are rectified local model metres. The review status follows the
 // nearest marked street, never the underlying OSM building or the whole block.
 const palette={audited:'#68e2ba',partial:'#ffd18b',base:'#a4b8c1'};
-const X=x=>600+2*x,Y=z=>394+2*z;
-const point=([x,z])=>X(x)+','+Y(z);
 const $=id=>document.getElementById(id);
 function svg(parent,type,attrs,text){
  const e=document.createElementNS('http://www.w3.org/2000/svg',type);
@@ -10,15 +9,36 @@ function svg(parent,type,attrs,text){
  if(text)e.textContent=text;
  parent.append(e);return e
 }
-export function locateArea(areas,x,z){
- let best,dist=Infinity;
+// A full ground audit calls this at 15 cm intervals. Every segment is in
+// each cell it could reach. Keep the source order to resolve ties at joins.
+const indexes=new WeakMap();
+const bucket=v=>Math.floor(v/24),key=(i,j)=>i*65536+j;
+function makeIndex(areas){
+ const cells=new Map();
  for(const area of areas)for(const line of area.segments){
   for(let i=1;i<line.length;i++){
    const [a,b]=line[i-1],[u,v]=line[i],dx=u-a,dz=v-b;
-   const t=Math.max(0,Math.min(1,((x-a)*dx+(z-b)*dz)/(dx*dx+dz*dz)));
-   const d=Math.hypot(a+t*dx-x,b+t*dz-z);
-   if(d<dist&&d<=area.radius){dist=d;best=area}
+   const r=area.radius,segment={area,a,b,dx,dz,length2:dx*dx+dz*dz};
+   for(let l=bucket(Math.min(a,u)-r);l<=bucket(Math.max(a,u)+r);l++){
+    for(let n=bucket(Math.min(b,v)-r);n<=bucket(Math.max(b,v)+r);n++){
+     const k=key(l,n);
+     if(!cells.has(k))cells.set(k,[]);
+     cells.get(k).push(segment)
+    }
+   }
   }
+ }
+ indexes.set(areas,cells);
+ return cells
+}
+export function locateArea(areas,x,z){
+ const index=indexes.get(areas)||makeIndex(areas),near=index.get(key(bucket(x),bucket(z)));
+ let best,dist=Infinity;
+ if(!near)return;
+ for(const {area,a,b,dx,dz,length2} of near){
+  const t=Math.max(0,Math.min(1,((x-a)*dx+(z-b)*dz)/length2));
+  const d=Math.hypot(a+t*dx-x,b+t*dz-z);
+  if(d<dist&&d<=area.radius){dist=d;best=area}
  }
  return best
 }
@@ -31,63 +51,85 @@ export function viewLevel(area,x,z,yaw,pitch=0){
 export function coverage(data,town,visit,ground,review){
  const dialog=$('coverage'),map=$('auditMap'),select=$('auditSelect');
  const {areas,levels}=data;
+ $('auditCount').textContent=String(areas.length);
  const context={name:'Unmarked scenery',id:'context',level:'base',photos:[],
   scope:'This point lies outside the marked street sections. The surrounding scenery provides context for the walk.',
   remaining:'Collect photos in both directions and mark the limits of a new section before starting a review.'};
- let current,selected;
+ const sheets=reviewSheets(areas),order=sheets.flatMap(sheet=>sheet.rows);
+ const picker=$('auditRegion'),underlay=$('auditBase');
+ let current,selected,camera,sheet,backdrop;
  const marks=new Map();
- const base=svg(map,'g',{'aria-hidden':true});
- for(const [,rings] of town.buildings){
-  const pts=rings[0];
-  if(!pts.some(([x,z])=>x>-320&&x<45&&z>-225&&z<45))continue;
-  svg(base,'polygon',{points:pts.map(point).join(' '),fill:'#354649'})
- }
- for(const [width,pts,,kind] of town.roads){
-  if(width<4||kind==='footway')continue;
-  svg(base,'polyline',{points:pts.map(point).join(' '),'stroke-width':width*1.5,stroke:'#435559'})
- }
- svg(base,'rect',{x:X(-115),y:Y(-56),width:28,height:72,rx:5,fill:'#4a715a'});
- svg(base,'path',{d:'M 36 107 L 36 70 M 26 88 L 36 70 L 46 88',stroke:'#e4e9db','stroke-width':2.3});
- svg(base,'text',{x:36,y:55},'N');
- svg(base,'path',{d:'M 32 224 v 7 h 100 v -7',stroke:'#bdc9bf','stroke-width':2});
- svg(base,'text',{x:82,y:217},'50 m');
- const streets=svg(map,'g',{}),names=svg(map,'g',{});
- for(const area of areas){
-  const option=new Option(area.name,area.id);select.add(option);
-  const grp=svg(streets,'g',{'class':'auditArea','data-level':area.level});
-  const color=palette[area.level==='audited'?'partial':area.level];
-  for(const segment of area.segments){
-   const points=segment.map(point).join(' ');
-   svg(grp,'polyline',{points,class:'auditHalo',stroke:color});
-   svg(grp,'polyline',{points,class:'auditRoute',stroke:color});
-   svg(grp,'polyline',{points,stroke:'transparent','stroke-width':25})
-  }
-  const [x,z]=area.marker,lx=X(x)+area.offset[0],ly=Y(z)+area.offset[1];
-  for(const [u,v,yaw] of area.views||[]){
-   const arrow=svg(grp,'g',{transform:'translate('+X(u)+','+Y(v)+') rotate('+(-yaw*180/Math.PI)+')'});
-   svg(arrow,'path',{d:'M0 -14 L9 6 L0 3 L-9 6 Z',fill:palette.audited,stroke:'#193630','stroke-width':1.6});
-  }
-  const tag=svg(names,'g',{class:'auditTag'}),w=area.label.length*8.72+22;
-  svg(tag,'path',{d:'M'+point(area.marker)+' L'+lx+','+ly,stroke:color,'stroke-width':1.5});
-  svg(tag,'circle',{cx:X(x),cy:Y(z),r:4.8,stroke:'#17272b','stroke-width':2,fill:color});
-  svg(tag,'rect',{x:lx-w/2,y:ly-14.5,rx:8,width:w,height:29,fill:'#152629',stroke:palette[area.level],'stroke-width':1});
-  svg(tag,'text',{x:lx,y:ly+5.1},area.label);
-  for(const node of [grp,tag]){
-   svg(node,'title',{},area.name+' · '+levels[area.level]);
-   node.onclick=()=>choose(area)
-  }
-  marks.set(area.id,{grp,tag})
+ for(const [index,group] of sheets.entries()){
+  picker.add(new Option(group.name,String(index)));
+  const list=document.createElement('optgroup');
+  list.label=group.name;
+  for(const area of group.rows)list.append(new Option(area.name,area.id));
+  select.append(list)
  }
  const elsewhere=new Option(context.name,context.id);
  elsewhere.hidden=true;select.add(elsewhere);
- const here=svg(map,'g',{'pointer-events':'none'});
- svg(here,'circle',{r:12,fill:'#121b20',opacity:.68});
- svg(here,'path',{d:'M0 -10 L7 7 L0 4 L-7 7 Z',fill:'#ffffff'});
+ function nearest(){
+  const [x,z]=camera;
+  const dist=a=>Math.hypot(x-a.marker[0],z-a.marker[1]);
+  return areas.reduce((best,a)=>dist(a)<dist(best)?a:best)
+ }
+ function region(group,includeCamera){
+  if(sheet===group&&!includeCamera)return;
+  sheet=group;picker.value=String(sheets.indexOf(group));
+  $('auditTotal').textContent=group.rows.length+' sections';
+  marks.clear();map.replaceChildren();
+  const {X,Y,f,cx,cz,labels,meters}=chartLayout(group.rows,includeCamera?[camera]:[],camera);
+  const point=([x,z])=>X(x)+','+Y(z);
+  // Reuse the atlas paths without loading another copy of the plan.
+  const g=underlay.getContext('2d');
+  g.setTransform(2,0,0,2,0,0);g.clearRect(0,0,660,450);
+  g.save();g.translate(330-cx*f,225-cz*f);g.scale(f,f);
+  backdrop(g,cx,cz,660,450,f,true);g.restore();
+  const base=svg(map,'g',{'aria-hidden':true});
+  svg(base,'path',{d:'M 27 65 L 41 27 L 25 41 M 41 27 L 45 48',stroke:'#e4e9db','stroke-width':2.4});
+  svg(base,'text',{x:46,y:20},'N');
+  svg(base,'path',{d:'M 18 427 v 6 h '+meters*f+' v -6',stroke:'#bdc9bf','stroke-width':2});
+  svg(base,'text',{x:18+meters*f/2,y:419},meters+' m');
+  const streets=svg(map,'g',{}),guides=svg(map,'g',{'pointer-events':'none'}),names=svg(map,'g',{});
+  for(const {area,x,y,u:lx,v:ly,w} of labels){
+   const grp=svg(streets,'g',{class:'auditArea','data-level':area.level});
+   const color=palette[area.level==='audited'?'partial':area.level];
+   for(const segment of area.segments){
+    const points=segment.map(point).join(' ');
+    svg(grp,'polyline',{points,class:'auditHalo',stroke:color});
+    svg(grp,'polyline',{points,class:'auditRoute',stroke:color});
+    svg(grp,'polyline',{points,stroke:'transparent','stroke-width':19})
+   }
+   for(const [a,b,yaw] of area.views||[]){
+    const arrow=svg(grp,'g',{transform:'translate('+X(a)+','+Y(b)+') rotate('+(-yaw*180/Math.PI)+')'});
+    svg(arrow,'path',{d:'M0 -14 L9 6 L0 3 L-9 6 Z',fill:palette.audited,stroke:'#193630','stroke-width':1.6});
+   }
+   const tag=svg(names,'g',{class:'auditTag'});
+   const edge=svg(guides,'line',{x1:x,y1:y,x2:lx,y2:ly,stroke:color,'stroke-width':1.5});
+   svg(tag,'circle',{cx:x,cy:y,r:4.8,stroke:'#17272b','stroke-width':2,fill:color});
+   svg(tag,'rect',{x:lx-w/2,y:ly-14.5,rx:8,width:w,height:29,fill:'#152629',stroke:palette[area.level],'stroke-width':1});
+   svg(tag,'text',{x:lx,y:ly+5.1},area.label);
+   for(const node of [grp,tag]){
+    svg(node,'title',{},area.name+' · '+levels[area.level]);
+    node.onclick=()=>choose(area)
+   }
+   marks.set(area.id,{grp,tag,edge})
+  }
+  const [x,z,yaw]=camera;
+  if(X(x)>0&&X(x)<660&&Y(z)>0&&Y(z)<450){
+   const here=svg(map,'g',{'pointer-events':'none',transform:'translate('+X(x)+','+Y(z)+') rotate('+(-yaw*180/Math.PI)+')'});
+   svg(here,'circle',{r:12,fill:'#121b20',opacity:.68});
+   svg(here,'path',{d:'M0 -10 L7 7 L0 4 L-7 7 Z',fill:'#ffffff'})
+  }
+ }
  function choose(area){
   selected=area;
-  for(const [id,{grp,tag}] of marks){
+  const target=area===context?nearest():area;
+  region(sheets.find(s=>s.rows.includes(target)),area===context);
+  for(const [id,{grp,tag,edge}] of marks){
    grp.classList.toggle('chosen',id===area.id);
-   tag.classList.toggle('chosen',id===area.id)
+   tag.classList.toggle('chosen',id===area.id);
+   edge.setAttribute('stroke-width',id===area.id?3:1.5)
   }
   select.value=area.id;
   $('auditLevel').textContent=levels[area.level];
@@ -115,26 +157,35 @@ export function coverage(data,town,visit,ground,review){
    photo.src=src;photo.alt=area.name+' reference';caption.textContent=label+' ↗';
    a.append(photo,caption);strip.append(a)
   }
-  for(const ref of area.panoramas||(area.id==='inn'?[{url:town.survey.inn.panorama.url,label:'Inn'}]:[])){
+  const panoramas=[...(area.panoramas||[])];
+  if(area.id==='inn'&&!panoramas.length)panoramas.push(town.survey.inn.panorama);
+  const pairs=(area.pair||[]).filter(d=>d.url?.includes('google.com/maps/'));
+  for(const view of pairs)if(!panoramas.some(ref=>ref.url===view.url)){
+   panoramas.push({url:view.url,label:view.dir,date:view.date})
+  }
+  for(const ref of panoramas){
    const a=document.createElement('a');
    a.href=ref.url;a.target='_blank';a.rel='noopener';
-   a.title=ref.label+' · Google Street View, June 2026';
+   const id=new URL(ref.url).searchParams.get('pano');
+   const date=ref.date||pairs.find(view=>id&&new URL(view.url).searchParams.get('pano')===id)?.date;
+   a.title=ref.label+' · Google Street View'+(date?' · '+date:'');
    a.className='auditPanorama';a.textContent=ref.label+' ↗';
-   const note=document.createElement('small');note.textContent='360° · Jun 2026';a.append(note);
+   const note=document.createElement('small');note.textContent=date?'360° · '+date:'Street View';a.append(note);
    strip.append(a)
   }
   strip.hidden=!strip.childElementCount;
   $('auditCredit').hidden=strip.hidden;
-  $('auditCredit').textContent=area.panoramas?(area.photos.length?'© Grab and KartaView Contributors · CC BY-SA 4.0 · Google Street View':'Google Street View · Opens a new tab'):area.photos[0]?.credit||'© Grab and KartaView Contributors · CC BY-SA 4.0';
+  $('auditCredit').textContent=panoramas.length?(area.photos.length?'© Grab and KartaView Contributors · CC BY-SA 4.0 · Google Street View':'Google Street View · Opens a new tab'):area.photos[0]?.credit||'© Grab and KartaView Contributors · CC BY-SA 4.0';
   $('auditCompare').hidden=area.level!=='audited'
  }
  function step(n){
-  const index=selected===context&&n<0?0:areas.indexOf(selected);
-  choose(areas[(index+n+areas.length)%areas.length])
+  const index=selected===context&&n<0?0:order.indexOf(selected);
+  choose(order[(index+n+order.length)%order.length])
  }
  $('auditPrev').onclick=()=>step(-1);
  $('auditNext').onclick=()=>step(1);
- select.onchange=()=>choose(areas[select.selectedIndex]||context);
+ select.onchange=()=>choose(order[select.selectedIndex]||context);
+ picker.onchange=()=>choose(sheets[Number(picker.value)].rows[0]);
  $('auditJump').onclick=()=>{dialog.close();if(selected!==context)visit(selected)};
  dialog.addEventListener('click',e=>{
   if(e.target!==dialog)return;
@@ -142,10 +193,11 @@ export function coverage(data,town,visit,ground,review){
   if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()
  });
  return {
+  useBackdrop(draw){backdrop=draw},
   open(x,z,yaw,id){
+   camera=[x,z,yaw];sheet=null;
    const area=areas.find(a=>a.id===id)||locateArea(areas,x,z)||context;
    choose(area);
-   here.setAttribute('transform','translate('+X(x)+','+Y(z)+') rotate('+(-yaw*180/Math.PI)+')');
    dialog.showModal();dialog.scrollTop=0
   },
   draw(g,x,z,yaw,pitch){

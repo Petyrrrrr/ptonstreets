@@ -30,8 +30,8 @@
     0.002,
     0.048
   ],
-  "scope": "The June 2026 views at the mouth of the alley supersede the older pavement treatment. The walking boundary stops just inside the buildings.",
-  "remaining": "The review looks in from Nassau. Only the first few meters of the alley are walkable. Its service doors, distant end, campus windows and roof heights are inferred.",
+  "scope": "The June 2026 pair records the paver band and corners at the open mouth on Nassau. A second station inside the alley shows the lower rear wing at Madewell opposite the white infill bays. The John Alley section continues north to Hulfish. Looking south, dormers sit above groups of two to five narrow lights. The high tower rises west of the sightline.",
+  "remaining": "The brick cornice hides the Urban Outfitters roof. Its upper setback, the sash spacing behind the tree, the exact step in the cream side wall and the campus roof heights are estimates. Foliage obscures the exact dormer spacing. Details across Holder Court are background estimates.",
   "photos": [
     {
       "label": "B1415",
@@ -55,6 +55,36 @@
       "label": "E21",
       "src": "../streets/img/E21.jpg",
       "source": "https://kartaview.org/details/2069430/21",
+      "date": "2020-01"
+    },
+    {
+      "label": "B1417",
+      "src": "../streets/img/B1417.jpg",
+      "source": "https://kartaview.org/details/9194649/1417",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1419",
+      "src": "../streets/img/B1419.jpg",
+      "source": "https://kartaview.org/details/9194649/1419",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1420",
+      "src": "../streets/img/B1420.jpg",
+      "source": "https://kartaview.org/details/9194649/1420",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1422",
+      "src": "../streets/img/B1422.jpg",
+      "source": "https://kartaview.org/details/9194649/1422",
+      "date": "2024-07"
+    },
+    {
+      "label": "E20",
+      "src": "../streets/img/E20.jpg",
+      "source": "https://kartaview.org/details/2069430/20",
       "date": "2020-01"
     }
   ],
@@ -86,10 +116,38 @@
       "horizontalFov": 101
     }
   ],
-  "changes": "Replaced both generic corner shops, extended the alley walls, rebuilt the paved apron and modeled a lower dormered campus wing across Nassau.",
+  "changes": "Rebuilt the paired corner shops, apron and dormered campus wing. Stepped the cream wall down behind the street block and separated the display and blind openings. Angled the four upper rows of white sash and the walk beneath them back to the John Street return. Added collision at the planters. Removed the brick overlay and the misplaced eastern tower. Rebuilt the lower range with stone gables, chimneys and a projecting eastern bay.",
   "files": [
     "john-street.js",
-    "nassau.js"
+    "nassau.js",
+    "build.js",
+    "john-returns.js",
+    "palmer-front.js",
+    "west-campus.js",
+    "college-stone.js",
+    "holder-hall.js"
   ],
-  "nextReview": "Check the gray paver apron and flanking shop returns at the alley mouth. Walk to the limit and inspect both corners on the way out."
+  "nextReview": "Recheck the narrow sash between the large windows and the tree from the opposite curb. Follow the projecting cap back into the alley to locate the drop in the Madewell roof.",
+  "panoramas": [
+    {
+      "label": "Urban Outfitters upper windows · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=5&pitch=27&fov=85&pano=9dN1kTawkGcpbAedWQKguA"
+    },
+    {
+      "label": "Madewell return toward Nassau · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=190&pitch=9&fov=90&pano=6Q-1n_k7RsCD3tH94dH5jg"
+    },
+    {
+      "label": "Holder dormers over Nassau · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=16&fov=78&pano=9dN1kTawkGcpbAedWQKguA"
+    },
+    {
+      "label": "Holder projecting bay · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=130&pitch=16&fov=78&pano=9dN1kTawkGcpbAedWQKguA"
+    },
+    {
+      "label": "Low wing at the east end · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=9&fov=83&pano=9qkmGZQFYHCAIAje49E3EQ"
+    }
+  ]
 }

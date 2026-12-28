@@ -41,7 +41,7 @@
   ],
   "label": "West end",
   "scope": "Rebuilt the gabled entrance and checked the western crosswalk, garage-side parking and the turn into Palmer West.",
-  "remaining": "The western approach continues beyond the walkable review section as simplified scenery. Tree positions and distant parking structures are approximate.",
+  "remaining": "The west approach continues in the Corkscrew review. Tree positions and distant parking structures are approximate.",
   "photos": [
     {
       "label": "F1686",
@@ -109,7 +109,8 @@
   "changes": "Added route shields and flower baskets, built clerestory windows and a grille into the gable, and extended the curb, tree canopy, road and backdrop with individual buildings and a parking deck.",
   "files": [
     "hulfish.js",
-    "palmer-west.js"
+    "palmer-west.js",
+    "hulfish-west.js"
   ],
   "nextReview": "Compare the gabled entrance and garage silhouette at the west crossing. Check the sightline as you turn into Palmer West."
 }

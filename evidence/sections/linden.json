@@ -1,0 +1,183 @@
+{
+  "id": "linden",
+  "name": "Maple Street to Linden Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        870.79,
+        0
+      ],
+      [
+        1016.87,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    955.04,
+    1.743,
+    -0.661,
+    0.096
+  ],
+  "marker": [
+    952.5,
+    0
+  ],
+  "offset": [
+    -24,
+    -21
+  ],
+  "label": "Linden",
+  "scope": "The five Nassau lots from the east side of Maple to the boundary of 294 and 298. Mapped frontages and roof returns locate the recessed houses. Two additional June 2026 views help separate the dark sunroom from the house behind it and distinguish the bright yellow house from its neighbors. Two June 2026 views facing south show the pump islands on either side of Murray Place.",
+  "remaining": "Cedars conceal much of 272. Part of the porch at 294 is visible in the June 2026 view. The laser profile is clearer farther back on its roof. Colors, side doors and the exact joining of the gables at 280 are estimates. Trees and shrubs are simplified. The number of windows and doors in the Sunoco garage and the positions of the small equipment are approximate. Foliage obscures much of 277 and the size of the rear wing at 291. Upper floors, paths and porches in the deep lots are estimates. The tree at 15 hides much of the roof from the street. On Spruce the location of the high windows and the width of the second porch remain approximate. The precise doors on the rear garages and the position of the small maple in front of the porch are estimates. Foliage hides much of 277 and the lower story of 287. Window spacing, the upper room over the front steps and edges of the gravel are estimates. The 2015 roof sample predates the new wall at 52 Maple. Its back roof and the approach to the recessed entrance are estimates. Trees partly cover the opposite porch and the pediment. The deeper wings and side windows at these two houses are less visible.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "272–276 across the front yards",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=88&pano=mkiKbtcf6elvbFUuh4f9HA"
+    },
+    {
+      "label": "Picket fence and house at 280",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=7&fov=88&pano=pBs7Lb9JbqaNJ-Z7S7nw5Q"
+    },
+    {
+      "label": "United pumps and the three garage bays at 271",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b5bWjwK8w-EjfInaNTcMXw&heading=160&pitch=6&fov=90"
+    },
+    {
+      "label": "Sunoco, white gable and pump island at 273",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0LivX-ej52kIjjRBmcsoZg&heading=160&pitch=4&fov=90"
+    },
+    {
+      "label": "A path through clipped hedges to two symmetric dormers at 283",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_Xeu3guy1x1bkFmdq-a9hg&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "Portico, tree and gray siding farther up Linden",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8gKQmdNJZ-wEfEUrOxmQkg&heading=74&pitch=6&fov=90"
+    },
+    {
+      "label": "Neighboring gables near Maple at Spruce",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6xF97qwXruzINmUxcB_2hA&heading=340&pitch=6&fov=90"
+    },
+    {
+      "label": "Round opening and the second gable",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6xF97qwXruzINmUxcB_2hA&heading=304&pitch=6&fov=72"
+    },
+    {
+      "label": "The chimney and small entrance roof at 280, with an arched upper light at 294",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_Xeu3guy1x1bkFmdq-a9hg&heading=340&pitch=6&fov=85"
+    },
+    {
+      "label": "Steps, trees, west drive and panel screen at 277 Nassau",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Enfy6-FAv1J9Sl9ljmJwyw&heading=160&pitch=6&fov=85"
+    },
+    {
+      "label": "Pickets, gravel drive and garden at 287 Nassau",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zn-Po5guii3Qhc9zmbkV8Q&heading=160&pitch=6&fov=85"
+    },
+    {
+      "label": "Bowed entry and faceted bay on Maple",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_KlpD_8nDZxaVH2xw6Iwdg&heading=256&pitch=6&fov=90"
+    },
+    {
+      "label": "Turret under the canopy toward Spruce",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_KlpD_8nDZxaVH2xw6Iwdg&heading=294&pitch=7&fov=60"
+    },
+    {
+      "label": "Sloping wall and corner glazing on the southern neighbor",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_KlpD_8nDZxaVH2xw6Iwdg&heading=215&pitch=4&fov=80"
+    },
+    {
+      "label": "Trees in front of the Maple and Spruce corner",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_KlpD_8nDZxaVH2xw6Iwdg&heading=76&pitch=6&fov=90"
+    },
+    {
+      "label": "Paired sash, glazed sunporch and brick drive",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_KlpD_8nDZxaVH2xw6Iwdg&heading=76&pitch=5&fov=65"
+    },
+    {
+      "label": "Earlier view of the conical roof across the construction site",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CW6whKty1dA0gaQdLzeOnw&heading=260&pitch=6&fov=85"
+    },
+    {
+      "label": "Earlier view toward the opposite retaining wall and gate",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CW6whKty1dA0gaQdLzeOnw&heading=80&pitch=6&fov=85"
+    },
+    {
+      "label": "Central dormer, screened porch and brick path at 12 Maple",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wrfWq59WkgmCTlJsjspB5w&heading=244&pitch=6&fov=86"
+    },
+    {
+      "label": "Pale stucco porch posts and red shutters at 24 Maple",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AvSpd5w_JXrCMJ3hm43doQ&heading=244&pitch=6&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        956.6,
+        2.51,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=88&pano=pBs7Lb9JbqaNJ-Z7S7nw5Q",
+      "observation": "Pale walls and a dark green sunroom show through mature foliage. A pitched entry canopy stands to the side of the glass. A clipped hedge turns inward at the drive.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        956.6,
+        2.51,
+        -4.71238898038469,
+        0.05235987755982988
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=3&fov=88&pano=pBs7Lb9JbqaNJ-Z7S7nw5Q",
+      "observation": "Two tall red chimneys and a blocky enclosed porch distinguish a white clapboard house. An oak stands in the lawn. The next house is bright yellow, with filling station pumps on the opposite side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added five distinct house and roof profiles, porch returns, garden trees and recessed paths. The yellow front has a timber entrance at the east end. Across Linden the dark enclosed porch and projecting gables share green trim. Added the United and Sunoco service courts, kiosks and freestanding sign opposite the houses. Placed the four houses on their deeper southern lots beyond the stations. Added the paired white dormers, recessed path and flat portico at 283, with a side dormer on the pale gable next door. Farther north, the front gable at 15 Linden sits above gray siding, high shuttered windows and a low porch with round columns. At 106 Spruce the shallow enclosed porch is in front of the higher ridge. The paired house west of the drive has a rounded light under the east gable. The yellow house at 274 has a narrower raised front and low wing by the drive. A windowed room projects toward Linden Lane on the east of 276. Three low outbuildings follow the measured breaks behind these lots and 280. The westward angle on 294 resolves the high arched sash, two smaller lights and gray siding. The south side now has stone steps and a drive along a timber screen at 277. The two parcel outlines at 287 and the view at 283 locate the projecting bay and transverse roof beside the tall gable. Near Spruce, 54–56 Maple has a bowed porch hood, a central oriel and an adjoining turret. The new building immediately south has a projecting white volume above a dark base. Across the drive, the corner entrance has a low pediment and the next house has a glazed porch on brick piers. Separate porch roofs, dormers, posts, entrance steps and approach paving at 12 and 24 Maple follow the additional June views. The Tudor entrance and the enclosed rooms carry one level across the change of grade by Linden. The porch behind the cedars, yellow house, enclosed porch and gray clapboard house now have separate level floors. The front paths stay on the sloping lawns.",
+  "files": [
+    "east-linden.js",
+    "east-houses.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-stations.js",
+    "east-princeton.js",
+    "east-context-lots.js",
+    "east-residences.js",
+    "east-tree-streets.js",
+    "east-linden-south.js",
+    "east-palisade.js",
+    "east-maple.js",
+    "east-lots.js",
+    "east-porches.js"
+  ],
+  "nextReview": "Check the width and depth of the two glazed rooms at 276 from the east side of Linden Lane in winter."
+}

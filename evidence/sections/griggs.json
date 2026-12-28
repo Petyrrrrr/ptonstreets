@@ -1,0 +1,107 @@
+{
+  "id": "griggs",
+  "name": "Griggs Corner and Hulfish Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -25.8,
+        -180
+      ],
+      [
+        -7.644,
+        -178.644
+      ],
+      [
+        4.37,
+        -177.75
+      ]
+    ],
+    [
+      [
+        -25.8,
+        -180
+      ],
+      [
+        -25.86,
+        -206.792
+      ],
+      [
+        -16.955,
+        -206.792
+      ],
+      [
+        -16.955,
+        -212.851
+      ]
+    ]
+  ],
+  "radius": 7,
+  "pose": [
+    -7.644,
+    -178.872,
+    0.017453292519943295,
+    0.12217304763960307
+  ],
+  "marker": [
+    -7.644,
+    -178.644
+  ],
+  "offset": [
+    -49,
+    14
+  ],
+  "label": "Griggs lot",
+  "scope": "The camera is on Hulfish by the west side of the Witherspoon crossing. The view across the lot establishes the relation of the restaurants to the library. The return view picks up the salon’s Hulfish elevation.",
+  "remaining": "The count of occupied spaces changes from view to view. Bay spacing, the pay station and the depth of the western service buildings are approximate. Vehicles hide much of the base of the fence and windows.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -7.644,
+        -178.872,
+        0.017453292519943295,
+        0.12217304763960307
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=339&pitch=7&fov=90&pano=ZvVExAGBfX78-Pwd5gLTmQ",
+      "observation": "A pay station interrupts a low black iron fence. A lamp stands in front of the opening on gray unit paving. Mistral’s six dark-shuttered windows and orange-brown doors sit beyond the parking rows. A low gable is to the left. The library’s high glass corner is on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -7.644,
+        -178.872,
+        -3.12413936106985,
+        0.12217304763960307
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=159&pitch=7&fov=90&pano=ZvVExAGBfX78-Pwd5gLTmQ",
+      "observation": "Four large window bays turn around the salon under a continuous dark steel edge. Brick piers separate the bays. A flag hangs at the near end by the steps. The glazed bank corner stands across Witherspoon.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Opened the Hulfish driveway between the parked cars and put a second opening in the iron fence at the pay station. Built the side benches, wood-framed restaurant bays, six shuttered windows and the short stone wing. The return has a separate apron and four large windows.",
+  "files": [
+    "griggs.js",
+    "hulfish.js",
+    "witherspoon-west.js",
+    "nassau-central.js",
+    "nassau-central-buildings.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Witherspoon return and benches",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=5nnDIBUo-6UTYWrsw-kX3A",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "The salon and corner porch",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=88&pano=epFBv_EI2xFHBsK_JMGnzQ",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "From the western end of the lot, check the stone gable, its relation to Mistral’s entrance and the width of the public opening between the two parking rows."
+}

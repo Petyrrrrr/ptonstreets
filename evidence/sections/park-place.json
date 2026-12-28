@@ -1,0 +1,77 @@
+{
+  "id": "park-place",
+  "name": "Park Place at the cedar house",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        248.3,
+        -116.27
+      ],
+      [
+        326.62,
+        -114.68
+      ],
+      [
+        339.31,
+        -114.41
+      ]
+    ]
+  ],
+  "radius": 7,
+  "pose": [
+    304.16,
+    -115.73,
+    -1.5707963267948966,
+    0.05235987755982988
+  ],
+  "marker": [
+    304.16,
+    -115.14
+  ],
+  "offset": [
+    0,
+    29
+  ],
+  "label": "Park Pl",
+  "scope": "The September 2019 pair establishes the contrast between the more recent wood-clad residence and the smaller gabled houses to its east. The earlier airborne scan largely records a bare site under trees.",
+  "remaining": "The 2019 pair gives little information about the rear roof, garden boundaries or current paint. The tower height and the assignment of porch and bay details to individual lots are estimates. Farther east of Madison remains context.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        304.16,
+        -115.73,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=90&pano=6X2RqZtHArEGo_PY1XhO2g",
+      "observation": "The left row shows a pale lemon house with a white projecting bay beneath a gable, then an olive facade with a white porch rail. Across the street are a green gabled house, dark shutters, a run of red steps and a large pale tree trunk.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        304.16,
+        -115.73,
+        1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=3&fov=90&pano=6X2RqZtHArEGo_PY1XhO2g",
+      "observation": "Looking toward Vandeventer, a newer house on the right has horizontal red cedar siding, a light metal hip roof, two silver dormers and a higher volume behind. A low stone wall separates the garden from the gravel drive.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Modeled the cedar house using the later mapped outline, including its standing seams, two dormers, dark window surrounds, garage and stone garden wall. Added a projecting white bay, contrasting porches, stair run and pale tree trunk along the eastward view. Aligned the porch roofs and ridges separately on each lot. The tall stair opposite the projecting bay reaches down to the sloping path.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-lots.js",
+    "nassau-spring.js",
+    "nassau-residential.js"
+  ],
+  "nextReview": "Check the cedar residence from a position beside its driveway. Compare the garage width and tower height with the eastern dormer, then confirm the number of risers opposite the bay."
+}

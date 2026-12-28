@@ -1,0 +1,196 @@
+{
+  "id": "moore-north",
+  "name": "Moore Street near Hawthorne",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        476.37,
+        -305.31
+      ],
+      [
+        477.22,
+        -311.75
+      ]
+    ],
+    [
+      [
+        477.22,
+        -311.75
+      ],
+      [
+        478.02,
+        -317.06
+      ]
+    ],
+    [
+      [
+        478.02,
+        -317.06
+      ],
+      [
+        480.2,
+        -341.04
+      ]
+    ],
+    [
+      [
+        480.2,
+        -341.04
+      ],
+      [
+        483.62,
+        -448.19
+      ]
+    ],
+    [
+      [
+        483.62,
+        -448.19
+      ],
+      [
+        484.48,
+        -473.7
+      ]
+    ],
+    [
+      [
+        484.48,
+        -473.7
+      ],
+      [
+        484.82,
+        -484.01
+      ]
+    ],
+    [
+      [
+        484.82,
+        -484.01
+      ],
+      [
+        485.06,
+        -491.36
+      ]
+    ],
+    [
+      [
+        485.06,
+        -491.36
+      ],
+      [
+        488.15,
+        -585.75
+      ]
+    ],
+    [
+      [
+        488.15,
+        -585.75
+      ],
+      [
+        488.48,
+        -595.8
+      ]
+    ]
+  ],
+  "radius": 9.11,
+  "pose": [
+    479.689,
+    -416.66,
+    0,
+    0.06981317007977318
+  ],
+  "marker": [
+    479.689,
+    -416.66
+  ],
+  "offset": [
+    -27,
+    -19
+  ],
+  "label": "Moore north",
+  "scope": "Moore Street from Hamilton to Houghton, with a separate view around the east corner at Hawthorne. The paired views show the verge and the fence. Views across the road give the distinct street fronts on the east side.",
+  "remaining": "The trees hide parts of the north return at 121. Its older height profile predates the current house. The detached garage at 4 Hawthorne and the western fence are visual estimates. Most of the west side remains background. The depth of the sheltered arch at 127 is estimated. The June 2023 view resolves the central portico at 96 more clearly than the heights of its neighbors. Their upper lights and roof junctions are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 85. Two large trees, an arched hood on the main axis of a gray front and a lower volume to the right",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5xUvJGghxovLXUHQB4er6Q&heading=70&pitch=5&fov=90"
+    },
+    {
+      "label": "Across from 96. A red wood garage with two vertical lights on the left and white walls above. The next driveway leads to the house on the right",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dzd1thrltJkPFaS8Xd9oAQ&heading=70&pitch=5&fov=90"
+    },
+    {
+      "label": "4 Hawthorne. Five bays in red brick under a gray roof. Three steps at the centered black door. White gable behind a brick drive to the right",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CE2NJaPoHim2P6cfTeLqOw&heading=340&pitch=5&fov=90"
+    },
+    {
+      "label": "121 Moore. Two white garage doors with lamps, upper double window, pale border to asphalt and young street tree",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7oWnMKjUiGe1jD4FzJ2EZQ&heading=70&pitch=5&fov=90"
+    },
+    {
+      "label": "121 from the north. Two overlapping stone gables, row of windows on a beige side wall and skylight on the return",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=alwxU_ypZc5SNjlXkA1VRg&heading=118&pitch=6&fov=61"
+    },
+    {
+      "label": "127 Moore. Cream stucco, dark arch, two white doors under a shallow curve and tan pavers",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=alwxU_ypZc5SNjlXkA1VRg&heading=70&pitch=5&fov=90"
+    },
+    {
+      "label": "127 detail. Slate courses with dark snow guards near the eaves, carriage vane above the two paired windows",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=alwxU_ypZc5SNjlXkA1VRg&heading=70&pitch=12&fov=55"
+    },
+    {
+      "label": "Pale yellow house and low fence at 96",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dzd1thrltJkPFaS8Xd9oAQ&heading=250&pitch=5&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        479.689,
+        -416.66,
+        0,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dzd1thrltJkPFaS8Xd9oAQ&heading=340&pitch=4&fov=90",
+      "observation": "Mature trees shade wide grass strips on both sides. Parked cars are on the east, with overhead wires and a streetlight on the west. There is no center stripe.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        479.689,
+        -416.66,
+        -3.141592653589793,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dzd1thrltJkPFaS8Xd9oAQ&heading=160&pitch=4&fov=90",
+      "observation": "Beyond the drive to the west, a white fence with two rails stands behind the walk. Low clipped shrubs line the grass. The road has grates on both sides.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Modeled the arched porch at 85, redwood garage at 99, two stone gables at 121, arched garage surround at 127 and five-bay front at 4 Hawthorne. Used roof profiles for the intervening houses. Added the white rails on both sides of the drive west of Moore. The angular views at 121 and 127 show the overlap of the fieldstone gables and the dark recess below the cream gable. Modeled the porch opening with curved soffit and lightened the redwood house’s upper walls. Across the road, a low white two-rail fence now has gaps for a driveway and the walks at 92 and 96. Five steps lead to the dark blue door beneath a small peaked hood at 96. A pale house with a full porch is partly hidden to its north. Moved a side sash out from behind the chimney at the southern bend and kept the sloping approaches joined to the lawn.",
+  "files": [
+    "east-moore.js",
+    "east-houses.js",
+    "east-residences.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js"
+  ],
+  "nextReview": "Check the relative heights of the garage wing and the lower stone gable at 121 from a clear view on the walk opposite the young tree."
+}

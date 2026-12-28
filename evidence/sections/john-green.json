@@ -1,0 +1,103 @@
+{
+  "id": "john-green",
+  "name": "John Street at Green Street",
+  "label": "John and Green",
+  "marker": [
+    -171.795,
+    -354.733
+  ],
+  "offset": [
+    12,
+    7
+  ],
+  "radius": 5.435,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -172.05,
+        -345.15
+      ],
+      [
+        -171.89,
+        -351.19
+      ],
+      [
+        -171.74,
+        -356.8
+      ],
+      [
+        -171.122,
+        -385.625
+      ]
+    ]
+  ],
+  "pose": [
+    -172.833,
+    -354.733,
+    -0.401426,
+    0.087266
+  ],
+  "scope": "The corner joins the church and Dorothea’s House to the first houses on Green. The long house across from the west lot stands back between John Street and the side wall of number 33. The opposite lawn ends at the driveway below a yellow gable.",
+  "remaining": "The curb edge, entrance projection and hedge setback are visual estimates. A closer view confirms pale blue siding and dark rails but the tree conceals both lower arches. The balcony, rear wing and width of the drive are approximate. The number and positions of parked cars are illustrative.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Lower entrance at the bend · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=111&pitch=5&fov=90&pano=FA92yctKHwS0pCXyOsz1UA"
+    },
+    {
+      "label": "Closer view at 123 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=88&pano=CLbOOtjZ50rb3yp2HeEI2w"
+    },
+    {
+      "label": "Opposite lawn · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=88&pano=CLbOOtjZ50rb3yp2HeEI2w"
+    },
+    {
+      "label": "Two rear openings and the outside stair · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=208&pitch=8&fov=64&pano=CLbOOtjZ50rb3yp2HeEI2w"
+    },
+    {
+      "label": "Balcony from the far side of the drive · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=161&pitch=4&fov=90&pano=QINWkF5UuzarrWEZl7qsGw"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -172.833,
+        -354.733,
+        -0.401426,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=3&pitch=5&fov=90&pano=-N2FTCuD-oi0O7-bvq9lbA",
+      "observation": "The long white house on the right has two arches on a low projecting wing and a clipped hedge. Pale siding and a fence stand opposite. Narrow grass verges separate the walks from the road. Cars and wires follow the east side.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -172.833,
+        -354.733,
+        2.740167,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=183&pitch=5&fov=90&pano=-N2FTCuD-oi0O7-bvq9lbA",
+      "observation": "Brick bands with white outlines cross John on both sides of the Green junction. The pale rear wall of First Baptist has a row of small basement windows on the left. Dorothea’s House stands to the right.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Added the house on the east side of John with its low arched bays, light walls, front hedge and lower wing. Aligned the church return to the bend south of Green. Added the black fence and hedge, the yellow return and green balcony, and the stepped connection at Dorothea’s House.",
+  "files": [
+    "green-street.js",
+    "first-baptist.js",
+    "west-landmarks.js",
+    "west-returns.js",
+    "john-north.js"
+  ],
+  "nextReview": "Check the small wing at 123 from a position just north of the foreground tree. Confirm how the lower arches line up with the railings and doorway."
+}

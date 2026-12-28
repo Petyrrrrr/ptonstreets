@@ -1,0 +1,85 @@
+{
+  "id": "oak-east",
+  "name": "Oak Lane housing rows",
+  "label": "Oak east",
+  "marker": [
+    -390.305,
+    -539.637
+  ],
+  "offset": [
+    0,
+    12
+  ],
+  "radius": 7.935,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -439.88,
+        -533.38
+      ],
+      [
+        -434.17,
+        -534.42
+      ],
+      [
+        -342.41,
+        -545.33
+      ],
+      [
+        -335.54,
+        -546.46
+      ]
+    ]
+  ],
+  "pose": [
+    -388.579,
+    -539.148,
+    0,
+    0.087266
+  ],
+  "scope": "The two rows east of the first Stanworth Lane turn. The cream frontages step in and out on the southern side. The longer northern lawn separates the sidewalk from the entrance paths.",
+  "remaining": "The eastern ends and the inner court are simplified. Sash spacing, porch dimensions, bicycle stands, rail counts, tree positions and private paths are estimates. The earlier height survey only applies to the south row.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Reverse side on South Stanworth Drive · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=nNoF9MErboOBK8o9a_LchQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -388.579,
+        -539.148,
+        0,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=90&pano=xFTft79TRJHO2EBw0MODrQ",
+      "observation": "A bicycle rail and broad lawn separate the road from two-storey cream houses with single attic windows over paired dark sashes. Narrow porch roofs stand on pale posts beside individual walks.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -388.579,
+        -539.148,
+        -3.141593,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=xFTft79TRJHO2EBw0MODrQ",
+      "observation": "The gabled cream row has twin entrances under a shared canopy. Black rails climb the short front steps and paired dark windows flank the doors.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Followed the mapped building edges, added a low ridge and several short canopies on the south, and grouped the northern entries under pale gables. Modeled the lawn-side bicycle stands and roadside trees. Extended the paired walks to the bend at 121 South Stanworth and varied the light behind the dark casements.",
+  "files": [
+    "oak-lane.js",
+    "bayard-lane.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Compare the end gable and canopy heights beside Stanworth Lane. Check the number and orientation of the bicycle stands from the opposite walk."
+}

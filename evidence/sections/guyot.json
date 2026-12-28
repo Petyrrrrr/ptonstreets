@@ -1,0 +1,105 @@
+{
+  "id": "guyot",
+  "name": "Guyot Avenue and Conte’s",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        37.2,
+        -1133.65
+      ],
+      [
+        37.55,
+        -1148.18
+      ],
+      [
+        37.76,
+        -1157.56
+      ],
+      [
+        38.51,
+        -1174.37
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    33.119,
+    -1144.981,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    37.48,
+    -1144.981
+  ],
+  "offset": [
+    52,
+    3
+  ],
+  "label": "Conte’s",
+  "scope": "The Witherspoon crossing at Guyot Avenue, Conte’s and the neighboring house to the north, with the school drive opposite.",
+  "remaining": "The shape of the parking area behind the restaurant and details behind the trees are estimates. Parked cars vary. The awning depth and steps are inferred from the oblique views.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        33.119,
+        -1144.981,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=VzOnYqweLEtVcMzxwjUoyA",
+      "observation": "The gabled entry at Conte’s stands forward of the taller tan building. Two white posts support the low green and red sign to the left. A hip roof with one central dormer rises beyond the parking area. The side street and the red building across it are on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        33.119,
+        -1144.981,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=VzOnYqweLEtVcMzxwjUoyA",
+      "observation": "The long low yellow school wall is partly visible through evergreens. The west sidewalk runs behind the trees and bends near the driveway to Community Park South.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Fitted the restaurant's freestanding sign and low glazed gable from two positions on Witherspoon. Added the older entry, tan upper floor, parked cars, dormer and shuttered porch house. Continued the west walk to the park.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-guyot.js",
+    "nassau-john.js",
+    "nassau-firehouse.js",
+    "nassau-community-park.js",
+    "nassau-boundaries.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Looking back toward Guyot Avenue",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=RQVetxPjDHCeddPlaaCjNw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Park entrance and verge",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=RQVetxPjDHCeddPlaaCjNw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Sign and entrance behind the hedge",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=86&pitch=4&fov=43&pano=RQVetxPjDHCeddPlaaCjNw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Glazed gable and narrow canopy",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=102&pitch=5&fov=48&pano=RQVetxPjDHCeddPlaaCjNw",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the gap between the projecting entry and the long dining room from a public view looking north on Guyot Avenue."
+}

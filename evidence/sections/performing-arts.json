@@ -1,0 +1,98 @@
+{
+  "id": "performing-arts",
+  "name": "Princeton High School Performing Arts Center",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        725.76,
+        -689.92
+      ],
+      [
+        726.3,
+        -706.25
+      ],
+      [
+        729.4,
+        -798.2
+      ],
+      [
+        730.02,
+        -817.85
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    728.022,
+    -762.825,
+    1.5707963267948966,
+    0.12217304763960307
+  ],
+  "marker": [
+    728.022,
+    -762.825
+  ],
+  "offset": [
+    11,
+    -6
+  ],
+  "label": "Performing Arts",
+  "scope": "West side of Walnut Lane from the planted classroom court to the parking entrance and tennis courts.",
+  "remaining": "The roof changes are estimated from the elevation grid. Service plant, window spacing and the exact shape of the auditorium behind the visible walls are approximate.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        728.022,
+        -762.825,
+        1.5707963267948966,
+        0.12217304763960307
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=7&fov=90&pano=ue_i39qnf7RpmTYhe_AwOA",
+      "date": "Jun 2026",
+      "observation": "A long low red brick wall with red window mullions ends beside a broad pale wall with the center name high on its right. A grey fly tower rises behind the turn. A paved path leads past bike racks to the lobby."
+    },
+    {
+      "dir": "East",
+      "pose": [
+        728.022,
+        -762.825,
+        -1.5707963267948966,
+        0.12217304763960307
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=7&fov=90&pano=ue_i39qnf7RpmTYhe_AwOA",
+      "date": "Jun 2026",
+      "observation": "A wooden utility pole stands beside the sidewalk in front of an open lawn with large deciduous trees. The brick Westminster buildings stand well behind them."
+    }
+  ],
+  "changes": "Separated the low brick wing, higher pale theatre wall, fly tower and recessed glass lobby. Added the adjacent fenced planting bed and the red-mullion classroom windows.",
+  "files": [
+    "public-schools.js",
+    "school-fields.js",
+    "nassau-side-streets.js",
+    "nassau-boundaries.js",
+    "road-markings.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Fenced planting court and three-storey classrooms",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=Nate_WkRe_I3ud7zucCCHQ"
+    },
+    {
+      "label": "Lobby, parking entrance and tennis screen",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=oxWrZnS9D1FdZ9H5ocr62w"
+    },
+    {
+      "label": "South service court and classroom return",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=ALDg4N5JAgxM0TC_RnTdEA"
+    }
+  ],
+  "nextReview": "Compare the lobby projection and return against a second view from the Walnut Lane crossing near the north drive."
+}

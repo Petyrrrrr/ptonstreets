@@ -118,10 +118,11 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Cut a deep arched Reformation entrance and modeled its returns and doors. Narrowed and detailed the hotel balcony bays. Added shutters, braced balconies, railings, planting and hanging baskets and muted the road paint.",
+  "changes": "Cut a deep arched Reformation entrance and modeled its returns and doors. Narrowed and detailed the hotel balcony bays. Added shutters, braced balconies, railings, planting and hanging baskets and muted the road paint. Moved the signposts behind both entry signs at the east crossing and removed the duplicate backing.",
   "files": [
     "hulfish.js",
-    "district.js"
+    "district.js",
+    "build.js"
   ],
   "nextReview": "Check the depth of the Reformation entrance against the balcony line. Walk past it to see whether the return wall stays visible."
 }

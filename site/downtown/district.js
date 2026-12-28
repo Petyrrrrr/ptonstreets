@@ -203,7 +203,7 @@ at(-105.2,-156.685);box(0,.046,0,10.22,.394,27.29,stone);floor(0,.444,0,10.22,27
 const playa=U.playa,[ex,en,er,es]=Z.east.bounds,[aw,ad,ah]=playa.arcade,ew=er-ex;
 at();
 // Setback at the doorway north of the gallery (R1568–R1572).
-for(const [x,z1,z2]of [[ex,en+ad,-116.45],[-52.69,-116.45,-112.4],[ex,-112.4,-107.86],[-56.19,-107.86,-104.94],[ex,-104.94,es]]){
+for(const [x,z1,z2]of [[ex,en+ad,-116.45],[ex,-112.4,-107.86],[-56.19,-107.86,-104.94],[ex,-104.94,es]]){
  box((x+er)/2,0,(z1+z2)/2,er-x,ah,z2-z1,0xf5daba,'brickwork',2.61);
  solids.push([x,z1,er,z2])
 }
@@ -431,13 +431,13 @@ for(let i=-10;i<=10;i++)box(i*.058,.045,0,.018,.015,.623,0x857667);
 for(let z of [-.31,-.15,0,.15,.31])box(0,.046,z,1.24,.019,.019,0x897a6c);
 lamp(...cafe.lamp);sign(-71.119,-174.42,PI,'Hulfish St','#10644c',1.24,2.604);
 at(-68.92,-172.05,PI);
-pole(0,.14,0,.04,2.585,0x77766e);box(0,2.02,0,.811,.811,.051,ivory);
+pole(0,.14,-.049,.04,2.585,0x77766e);box(0,2.02,0,.811,.811,.051,ivory);
 const wrong=canvas('do-not-enter',384,384,(c,w,h)=>{
  c.fillStyle='#bd3935';c.beginPath();c.arc(192,192,184,0,tau);c.fill();
  c.fillStyle='white';c.fillRect(49,166,286,52);c.textAlign='center';c.font='600 46px Helvetica';c.fillText('DO NOT',192,139);c.fillText('ENTER',192,279)
 },'leaf');pic(wrong,0,2.024,.811,.811,.034);
-at(-59.07,-172.361,PI);pole(0,.14,0,.04,2.439,0x77766e);box(0,2.072,0,.779,.779,.048,ivory);pic(wrong,0,2.077,.768,.768,.032);
-trunks.push([-59.07,-172.361,.049],[-68.92,-172.05,.049]);
+at(-59.07,-172.361,PI);pole(0,.14,-.049,.04,2.439,0x77766e);box(0,2.072,0,.779,.779,.048,ivory);pic(wrong,0,2.077,.768,.768,.032);
+trunks.push([-59.07,-172.312,.049],[-68.92,-172.001,.049]);
 streetAsset('litter',-68.996,-170.37);
 streetAsset('bench',-52.26,-168.71,PI/2,.69);
 for(let [x,z,a] of [[-76.01,-171.731,0],[-82.04,-170.031,.16],[-71.959,-169.7,PI/2],[-71.959,-165.7,PI/2],[-71.959,-162.71,PI/2],[-139,-192.16,0],[-145,-192.16,0],[-139,-189.21,0],[-142,-189.21,0],[-145,-189.21,0]]){
@@ -492,18 +492,8 @@ for(let x of [-117.27,-90.69,-71.48,-37.41])lamp(x,-185.23);
 at();
 hulfish(g,{arch,sash});
 at();
-// Low brick commercial building continuing toward Witherspoon, observed in B1654.
-block(-24.15,-158.977,33.45,24.043,4.555,0xc59879);
-for(let j=-2;j<=2;j++){
- at(-24.15+j*6.67,-171.006,PI);
- sash(-1.07,3.772,.62,2.415,.017,3,3,interior(j+2>3?0:j+2,(j+2)%3),black);
- sash(2.016,1.87,.24,2.83,.017,2,3,'display',black,true);
- box(0,3.3,.107,6.36,.651,.249,0x35312f);
- cornice(6.68,4.11,stone);
- lantern(-3.044,2.91)
-}
-at();curb(-20.435,-173.177,23.76,4.591);
-for(let x of [-30,-21.1,-12.4]){tree(x,-174.34,9.37,.86);lamp(x-2.37,-174.29)}
+// The Witherspoon corner and the north-facing shop returns now follow
+// the full Hulfish Building footprint. See witherspoon-west.js.
 // Stone portals and tracery for the church on Chambers. The recessed base is masonry.
 function gothic(x,w,y){
  box(x,.14,.193,w+.64,y+.041,.427,0x978777,'masonry',1.426);
@@ -527,14 +517,8 @@ for(let x of [-7,-3.36,3.31,7.14,11.4,13.3])box(x,.09,.341,.587,10.4,.93,0xc7baa
 at(-234,-18.25);gothic(0,3.31,2.976);
 at(-237.66,-24.78,-PI/2);gothic(1.38,2.36,2.73);
 for(let x of [-5.29,-2.31,4.94]){box(x,.14,.306,.688,10.34,.958,0xa19985,'masonry',1.66);bay(x+1.12,1.23,1.23,3.32)}
-at(-157.55,23,PI);gothic(0,3.56,2.82);
-for(let x of [-3.44,3.44])box(x,.121,.369,.75,19.92,.914,0xc4b399,'masonry',1.88);
 at(-69.42,-35.27,-PI/2);sash(0,3.54,.684,3,.061,3,3,"glazing",black);
 for(let i=0;i<4;i++)bay(0,4.4+3.4*i,1.89,2.51);
-at(10.2,-23.1,-PI/2);
-for(let x of [-6.71,-3.33,0,3.33,6.71]){
- sash(x,2.71,.58,2.71,.08,2,2,'display',black);
- for(let j=0;j<2;j++)bay(x,4.88+j*3.43,1.26,1.91,true);
-}
-cornice(17,3.84);cornice(17,12.21);
+// The Hamilton side is split between witherspoon.js (ground floor) and
+// nassau-pyne.js (oriels and roof). Keep the older window grid off the gables.
 }

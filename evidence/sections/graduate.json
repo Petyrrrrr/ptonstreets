@@ -30,8 +30,8 @@
     -3.09,
     0.005
   ],
-  "scope": "The 2026 view shows the stop sign, double yellow lines, the crossing at the street mouth, globe lamps and Sakrid’s pair of broad windows.",
-  "remaining": "The church and hotel wings beyond the walk are approximate. The stained-glass pattern and distant tower details are illustrative. Hours on the restriction plate are unreadable.",
+  "scope": "The 2026 view shows the stop sign, double yellow lines, crossing at the street mouth and globe lamps. Two broad Sakrid windows flank a smaller sash. A third valance appears farther up the block.",
+  "remaining": "The rear wings, leaded glass, window lighting and exact grate dimensions are approximate. The hotel entrance lies farther north on Chambers. Hours on the restriction plate are unreadable.",
   "photos": [
     {
       "label": "B1401",
@@ -60,6 +60,14 @@
     {
       "label": "Sakrid",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9y_pV8OwNeQdFdDyiohMg&heading=231.47&pitch=-2&fov=83"
+    },
+    {
+      "label": "Sakrid from 2 Chambers · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=84&pano=M9y_pV8OwNeQdFdDyiohMg"
+    },
+    {
+      "label": "Hotel entrance farther north · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=278&pitch=13&fov=90&pano=2psqt91WdAq6dcdGGsjGYA"
     }
   ],
   "pair": [
@@ -88,10 +96,11 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Added leaded lancets, the gabled church return, planting, hotel wing, framed hotel openings and coffee-shop grilles. Widened the walk, moved the stop post and bar away from the wall, aligned the yellow lines and relocated parked vehicles.",
+  "changes": "Added leaded lancets, the gabled church return, planting, hotel wing, framed hotel openings and coffee-shop grilles. Widened the walk, moved the stop post and bar away from the wall, aligned the yellow lines and relocated parked vehicles. A later check from the westward view separated the third coffee bay from the hotel entrance and extended the grating. The marquee is now opposite the transept.",
   "files": [
     "campus-returns.js",
-    "nassau-edge.js"
+    "nassau-edge.js",
+    "twenty-nassau.js"
   ],
-  "nextReview": "Compare the church buttress spacing and hotel wing height across Chambers. Check the stop sign sightline without guessing unreadable hours."
+  "nextReview": "Walk toward the lobby and compare the third café valance and downspout against the first tall hotel casement. Recheck the stop sign sightline without guessing unreadable hours."
 }

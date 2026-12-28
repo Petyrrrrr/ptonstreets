@@ -1,0 +1,86 @@
+{
+  "id": "bayard-junction",
+  "name": "The Bayard Lane junction",
+  "label": "Bayard junction",
+  "marker": [
+    -427.91,
+    -8.212
+  ],
+  "offset": [
+    -12,
+    -19
+  ],
+  "radius": 8.092,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -428.811,
+        -18.571
+      ],
+      [
+        -427.91,
+        -16
+      ],
+      [
+        -427.91,
+        0
+      ]
+    ]
+  ],
+  "pose": [
+    -425.02,
+    -6.563,
+    -3.141593,
+    0.10472
+  ],
+  "scope": "Where Bayard turns into Stockton. The junction separates the gray house and its lower wing from the iron gate and red brick wall around Palmer House.",
+  "remaining": "The width of the gray front and its eave height are reconstructed from the street. Tree cover hides portions of the roof. The rear walls, wing depth, flower boxes and boundary treatment are estimates. No separate address is assigned to this door.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "White rails and lower wing · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=126&pitch=4&fov=82&pano=suuQlWCtymlWRCNRPgF9yA"
+    },
+    {
+      "label": "Palmer House gate · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=50&pitch=-3&fov=72&pano=suuQlWCtymlWRCNRPgF9yA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        -425.02,
+        -6.563,
+        -3.141593,
+        0.10472
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=6&fov=85&pano=suuQlWCtymlWRCNRPgF9yA",
+      "observation": "The gray two-storey house has five shuttered windows across its upper floor. A brick chimney rises at the left of the dark roof. Pale pilasters frame the center door above three low steps. A lower wing stands behind three white fence rails.",
+      "date": "Jun 2026",
+      "horizontalFov": 85
+    },
+    {
+      "dir": "North",
+      "pose": [
+        -425.02,
+        -6.563,
+        0,
+        0.10472
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=85&pano=suuQlWCtymlWRCNRPgF9yA",
+      "observation": "Grass borders both sides of Bayard Lane. The walk on the right wraps around the brick wall at the Palmer House gate. Tall trees line the avenue beyond the crossing.",
+      "date": "Jun 2026",
+      "horizontalFov": 85
+    }
+  ],
+  "changes": "Replaced a narrower background building with a five-bay clapboard front, taller left chimney, stepped entrance and recessed wing. Left the opening to the next Stockton house clear and kept the fence behind the south sidewalk.",
+  "files": [
+    "stockton-houses.js",
+    "mercer-fork.js",
+    "stockton.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Compare the door axis, rear edge of the low wing and the gap beyond the tree from the Stockton approach."
+}

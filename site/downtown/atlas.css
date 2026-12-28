@@ -1,0 +1,98 @@
+#atlas{width:min(1130px,95vw);height:min(790px,92dvh);max-width:none;max-height:none;padding:0;overflow:hidden}
+#atlas[open]{display:grid;grid-template-columns:286px minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.atlasIndex{padding:28px 17px 17px 22px;display:flex;flex-direction:column;min-height:0;min-width:0}
+.atlasIndex .eyebrow{font-size:10px;letter-spacing:1.6px;color:#527365}
+#atlasTitle{margin:7px 0 16px}
+#findStreet{width:100%;font:inherit;padding:12px 14px;border:1px solid #bccac2;border-radius:11px;color:#173c2d;background:#fff;user-select:text}
+#findStreet:focus-visible{outline:2px solid #427762;outline-offset:1px}
+#atlasList{margin:11px 0;overscroll-behavior:contain;overflow:auto;scrollbar-width:thin;flex:1}
+#atlasList h3{color:#607066;font-size:10px;text-transform:uppercase;letter-spacing:1.6px;margin:18px 6px 5px}
+#atlasList h3:first-child{margin-top:8px}
+#atlasList button{display:flex;width:100%;align-items:center;padding:10px 6px;border-bottom:1px solid #244a4222;text-align:left;gap:7px;font-weight:550}
+#atlasList button:hover,#atlasList button:focus-visible{background:#deede5;border-radius:6px;outline-offset:-2px}
+#atlasList button small{margin-left:auto;font-size:11px;font-weight:400;color:#63736c;white-space:nowrap}
+#atlasList button b{font-weight:400;color:#638875}
+#atlasList p{color:#556960;font-size:13px;margin:12px 6px}
+.atlasTour{padding:13px 15px 14px;border-radius:13px;background:#1b4239;color:#fffcf3}
+.atlasTour strong{display:block;font-size:15px;margin-bottom:3px}
+.atlasTour span{display:block;color:#bdd7cb;font-size:12px}
+.atlasTour div{display:flex;gap:5px;margin-top:11px}
+.atlasTour button{background:#ffda9d;color:#1b3933;font-size:12px;font-weight:600;flex:1;padding:8px 3px;border-radius:7px}
+.atlasTour button:hover{background:#fff3d7}
+.atlasSheet{position:relative;background:#193338;color:#f7f6ed;min-height:0;min-width:0;user-select:none;overflow:hidden}
+#atlasMap{display:block;width:100%;height:100%;cursor:crosshair;touch-action:none}
+#atlasMap:active{cursor:grabbing}
+.atlasPills,.atlasZoom,#atlasHint{display:flex;align-items:center;position:absolute;background:#102528e8;backdrop-filter:blur(5px);border:1px solid #ffffff36;border-radius:22px;box-shadow:0 2px 6px #0002;padding:4px}
+.atlasPills{top:14px;left:14px}
+.atlasPills button,.atlasZoom button{display:grid;place-items:center;border-radius:22px;font-size:13px;height:30px;padding:0 15px}
+.atlasZoom{right:14px;bottom:35px;flex-direction:column;gap:2px}
+.atlasZoom button{font:23px/1 sans-serif;width:30px;padding:0}
+#atlasHint{left:13px;bottom:14px;font-size:12px;padding:8px 14px;color:#fdf4d8;pointer-events:none}
+.atlasCredit{position:absolute;right:12px;bottom:10px;font-size:10px;color:#b1c0bf;text-shadow:0 1px 5px #000}
+.atlasCredit a{text-decoration:underline}
+#atlas .circle{background:#102528e8;color:#fff;width:39px;height:39px;border:1px solid #ffffff36}
+#atlas .circle:hover{background:#304e4a}
+@media(max-width:970px){nav{gap:6px}.shopBtn{padding:0 12px}.segmented button{padding:0 11px}#atlas[open]{grid-template-columns:246px minmax(0,1fr)}.atlasIndex{padding:22px 14px 15px}}
+@media(max-width:805px){#atlas[open]{grid-template-columns:215px minmax(0,1fr)}.atlasTour{padding:11px}.atlasTour button{font-size:11px}#findStreet{font-size:13px;padding:10px}#atlasHint{bottom:27px}}
+@media(max-width:670px) and (orientation:portrait){
+ #atlas[open]{grid-template-columns:minmax(0,1fr);grid-template-rows:49% 51%;height:94dvh}
+ .atlasSheet{grid-row:1}
+ .atlasIndex{display:grid;grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;padding:12px 15px}
+ .atlasIndex .eyebrow,#atlasTitle{display:none}
+ #findStreet{font-size:16px}
+ #atlasList{margin:6px 0}
+ #atlasList h3{margin-top:10px}
+ .atlasTour strong{display:inline;font-size:13px}.atlasTour span{display:inline;margin-left:8px;font-size:11px}
+ .atlasTour div{margin-top:6px}
+ .atlasTour button{font-size:13px}
+}
+@media(max-width:530px),(max-height:520px){
+ .atlasPills{top:9px;left:9px}.atlasPills button{font-size:11px;padding:0 10px}
+ #atlas form{right:9px;top:9px}
+ #atlasHint{left:9px;font-size:11px;padding:6px 9px}
+ .atlasZoom{right:9px;bottom:26px}
+}
+@media(max-width:430px){nav{gap:3px}.shopBtn{padding:0 10px}.segmented button{padding-inline:8px}#info{width:34px;height:34px}}
+@media(max-width:374px){header{left:9px;right:9px}.shopBtn{padding:0 8px}.segmented button{padding-inline:6px}.segmented button,.shopBtn{font-size:10px}}
+@media(max-height:520px){.atlasIndex{padding:9px}.atlasIndex .eyebrow,#atlasTitle{display:none}.atlasTour span{display:none}.atlasTour{padding:9px}.atlasTour div{margin-top:5px}}
+@media(max-width:650px) and (orientation:landscape){.atlasPills button{padding:0 7px}.atlasZoom{bottom:25px}#atlas[open]{grid-template-columns:180px minmax(0,1fr)}}
+
+/* The tour player shares the stop strip. Keep every transport control
+   available on touch screens, where the small map is hidden. */
+.atlasTour #squareWalk{width:100%;margin-top:6px;background:#ffffff12;color:#e5f4ec}
+.atlasTour #squareWalk:hover{background:#ffffff23}
+#journey{display:flex;align-items:center;gap:3px;border-radius:32px;width:min(518px,94vw);padding:7px 9px;pointer-events:auto}
+#journey button{display:grid;place-items:center;width:37px;height:37px;flex:none;border-radius:50%;color:#fffdf9}
+#journey button:disabled{opacity:.34;cursor:default;background:none}
+#journey svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+#journey #playWalk{width:40px;height:40px;background:#ffda9d;color:#173530}
+#journey #playWalk:hover{background:#fff1d0}
+#playWalk svg{stroke-width:2.85}
+#playWalk.paused path{fill:currentColor;stroke-width:1.3}
+.walkTime{margin:0 7px 0 10px;flex:1;min-width:0}
+.walkTime div{display:flex;align-items:baseline;justify-content:space-between;gap:6px;white-space:nowrap}
+#nextBlock{font-size:12px;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+#walkReadout{font-size:11px;font-variant-numeric:tabular-nums;color:#fbd594}
+#walkSeek{display:block;width:100%;cursor:pointer;height:19px;accent-color:#ffda9d;margin:3px 0 -2px;touch-action:pan-y}
+#center:has(#journey:not([hidden])) :is(#stops,#hint){display:none}
+@media(max-width:520px){
+ #journey{padding:6px 5px;gap:0}
+ #journey button{width:33px;height:39px}
+ .walkTime{margin:0 4px 0 9px}
+ #nextBlock{font-size:11px}
+ #walkReadout{font-size:10px}
+ #walkSeek{margin:1px 0 -3px;height:24px}
+ .atlasTour #squareWalk{padding:5px;font-size:12px}
+}
+@media(max-width:432px){#walkReadout{display:none}}
+@media(max-height:430px){.atlasTour #squareWalk{padding-block:4px}#center:has(#journey:not([hidden])){bottom:24px}}
+
+#hud:has(#journey:not([hidden])) #mapBox > div{display:none}
+@media(max-height:535px) and (min-width:806px){
+ header{flex-direction:row;gap:12px}
+ nav{width:auto;gap:8px;flex-shrink:0}
+ .eyebrow{white-space:nowrap}
+}
+@media(max-width:805px) and (min-height:536px){
+ #hud:has(#journey:not([hidden])) #mapBox{bottom:119px}
+}

@@ -1,0 +1,86 @@
+{
+  "id": "robeson-west",
+  "name": "Paul Robeson Place by the YMCA and Lewis School",
+  "label": "Lewis School",
+  "marker": [
+    -400.23,
+    -329.917
+  ],
+  "offset": [
+    -15,
+    7
+  ],
+  "radius": 7.64,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -428.818,
+        -330.811
+      ],
+      [
+        -424.02,
+        -330.85
+      ],
+      [
+        -382.97,
+        -329.25
+      ],
+      [
+        -333.3,
+        -328.971
+      ]
+    ]
+  ],
+  "pose": [
+    -409.999,
+    -327.547,
+    0,
+    0.069813
+  ],
+  "scope": "The two Y buildings stand across Paul Robeson Place from the Lewis School. The barrel roof and high glass band of the eastern building are visible farther along the street.",
+  "remaining": "The roof heights come from a 2015 grid. The west building has since been renovated. The spacing of mullions, porch depths, screen openings, smaller wings and several trees remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Barrel roof and clerestory · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=Lc5ne-rpkJDH_lfNvV-INQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -409.999,
+        -327.547,
+        0,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=Wuh_dLy_tSpHzbHST94nrw",
+      "observation": "Two large oaks frame an open lawn and a low brick building. A dark metal edge caps the wall. Perforated brick panels, a white arched canopy and bright posters mark the eastern end.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -409.999,
+        -327.547,
+        -3.141593,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=Wuh_dLy_tSpHzbHST94nrw",
+      "observation": "A tall buff stone building has a gambrel with paired white attic sash. The lower stepped face beside it has a broad round arch above a group of three windows.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Added connected low brick wings, a white entrance canopy and an arched roof over dark upper lights. Modeled the rear elevations of the school with gambrels, rounded bays, paired windows and a triple sash. Added fence, service wires and lawn.",
+  "files": [
+    "west-landmarks.js",
+    "robeson-field.js",
+    "bayard.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the relative height of the two gambrels and the location of the round window from a second point east of the main school wing."
+}

@@ -113,7 +113,7 @@ export function innStreet(g){
  sign(-59.008,-99.52,.21,hotel,true);sign(-59.27,-112.25,PI-.31,hotel,true);
  sign(-59.23,-92.89,-.44,parking);sign(-59.13,-86.25,-.68,parking);
  sign(-69.07,-114.71,1.052,parking);sign(-59.1,-126.17,-.65,parking);
- streetAsset('bike',-58.928,-113.705,-.157,.406);
+ streetAsset('bike',-58.928,-113.227,-.157,.406);
  streetAsset('bike',-69.354,-93.98,-.813,.682);
  // Woven basket secured to the approach bike.
  at(-69.354,-93.98,-.813);

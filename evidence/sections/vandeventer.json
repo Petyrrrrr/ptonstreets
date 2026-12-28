@@ -1,0 +1,122 @@
+{
+  "id": "vandeventer",
+  "name": "Vandeventer at Spring and Park Place",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        232.36,
+        -55.79
+      ],
+      [
+        232.11,
+        -69.67
+      ],
+      [
+        232.06,
+        -72.43
+      ],
+      [
+        231.28,
+        -116.37
+      ],
+      [
+        231.02,
+        -123.31
+      ],
+      [
+        230.27,
+        -143.46
+      ],
+      [
+        229.51,
+        -182.37
+      ]
+    ]
+  ],
+  "radius": 7,
+  "pose": [
+    232.42,
+    -140.584,
+    0,
+    0.06981317007977318
+  ],
+  "marker": [
+    230.38,
+    -140.584
+  ],
+  "offset": [
+    -72,
+    -3
+  ],
+  "label": "Vandeventer",
+  "scope": "The June 2026 views at Spring and the closer cross-street pair near 9 Vandeventer show the succession of porches, bay windows and drives between Nassau and Park Place. The modeled lots follow the mapped building outlines and earlier roof returns.",
+  "remaining": "The upper gallery bounds come from one frontal image. Paint, window divisions, rear facades, planting, porch depths and stair runs are estimates. Trees interrupt the view of the northeast side and the ends of the paired gables. Private paths and gardens are scenery. The return and garage use sightlines from two stations. Platforms above the roof and the small rear extension remain partly hidden.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        232.42,
+        -140.584,
+        0,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=9Ne8QawLPCbDldey2JuXng",
+      "observation": "The white porch on the left has a conspicuous run of steps. Near the corner a one-way arrow points right below a red Do Not Enter sign. Trees, wooden poles and overhead wires line the left verge. Beyond the trimmed hedge on the right are dark shutters and pale blue siding.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        232.42,
+        -140.584,
+        -3.141592653589793,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=9Ne8QawLPCbDldey2JuXng",
+      "observation": "A large tree stands before a cream house with pale green shutters on the left. A ladder crossing leads across Vandeventer near Park Place. On the right the pale yellow pair has two gables, a white porch valance and two runs of front steps. Blue gables follow toward Nassau.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the raised paired porches, separate steps and twin front gables on the west side. A deep charcoal house has an open upper gallery with three French windows, a lower porch and a two-storey faceted bay. Across from it a lighter clapboard house has a low shed dormer, gray shutters, a hedge and a red path. The cinema return has a green side door with a fanlight, a tall blind arch above a stone base and a curved wall below a wooden deck. Added the reddish drive, white garage, trees and screen beside the dormer house. Grounded the raised porch stair on the slope past Park Place and kept the eaves level.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-residential.js",
+    "nassau-lots.js",
+    "nassau-vandeventer.js",
+    "nassau-porches.js",
+    "nassau-stoops.js",
+    "nassau-boundaries.js",
+    "nassau-central-buildings.js",
+    "nassau-methodist.js",
+    "nassau-garden.js",
+    "nassau-yards.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Upper gallery and bay at 9 Vandeventer",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=7nmgB_EbO0qrhg7maFJ0Hg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Back of the cinema and the dormer across the drive",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=7nmgB_EbO0qrhg7maFJ0Hg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Vandeventer side door and garage beyond the red drive",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=YjOWXcvFT-Lq64itDrFnSQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Wood rail and braces above the two wall lights",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=222&pitch=6&fov=49&pano=7nmgB_EbO0qrhg7maFJ0Hg",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "From near the corner of Park Place, check the paired steps and identify which side of the cream house has the main entrance."
+}

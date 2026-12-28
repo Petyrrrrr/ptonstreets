@@ -1,0 +1,97 @@
+{
+  "id": "bank-street",
+  "name": "Bank Street at Nassau",
+  "label": "Bank St",
+  "marker": [
+    -301.45,
+    -38.15
+  ],
+  "offset": [
+    -14,
+    6
+  ],
+  "radius": 4.064,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -299.67,
+        -13.4
+      ],
+      [
+        -299.67,
+        -27
+      ],
+      [
+        -302.59,
+        -45.26
+      ],
+      [
+        -304.96,
+        -65.86
+      ]
+    ]
+  ],
+  "pose": [
+    -300.492,
+    -33.378,
+    0.05236,
+    0.017453
+  ],
+  "scope": "On Bank Street the flush western shops face a raised eastern walk and projecting window band. Two parking entrances separate the Nassau buildings from the first porches.",
+  "remaining": "The lettering on the investment office is partly hidden. The lane straightens over its first 14 m. Rear doors and widths are estimated. The two parking entrances use 2019 details that may have changed since work on the hotel.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Bank Street from Nassau · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=6&pitch=13&fov=57&pano=FC7JfPCR9KNQEdpQ0287MA"
+    },
+    {
+      "label": "Rear stair, looking south · Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=154&pitch=0&fov=88&pano=ygv_ICYY1opqNu7g0GjiCQ"
+    },
+    {
+      "label": "Western parking court · Aug 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=244&pitch=2&fov=90&pano=X7BiFcg3P4GPi3zKFsFzkA"
+    },
+    {
+      "label": "Eastern brick piers · Aug 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=64&pitch=2&fov=90&pano=X7BiFcg3P4GPi3zKFsFzkA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -300.492,
+        -33.378,
+        0.05236,
+        0.017453
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=337&pitch=1&fov=88&pano=inH5BBAZljWPTY_AJNjqnw",
+      "observation": "The left wall sits on the asphalt. The taller painted wall at right has a projecting band of dark framed windows over a narrow walk. A white speed sign and downpipes break up the long return.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -300.492,
+        -33.378,
+        -3.089233,
+        0.017453
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=157&pitch=1&fov=88&pano=inH5BBAZljWPTY_AJNjqnw",
+      "observation": "The strip of railing and a hanging investment office sign lead to a clipped corner on the left. Low displays and pale stucco continue toward Nassau on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Opened the bank corner, modeled its railing and narrowed the collision rectangles along the angled wall. Added the window band, hanging sign, speed plate, rear steel stair, brick piers, pickets, warning board, mirror and two small parking courts.",
+  "files": [
+    "bank-street.js",
+    "bank-details.js",
+    "bayard.js",
+    "west-returns.js",
+    "walking.js"
+  ],
+  "nextReview": "Check how the white corner bay meets the railing from the opposite side of Nassau, then walk north to the start of the western curb."
+}

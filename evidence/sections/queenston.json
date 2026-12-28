@@ -1,0 +1,146 @@
+{
+  "id": "queenston",
+  "name": "Barsky Court and Queenston Place",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1016.87,
+        0
+      ],
+      [
+        1191.87,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    1080.657,
+    2.213,
+    0.096,
+    0.113
+  ],
+  "marker": [
+    1102.56,
+    0
+  ],
+  "offset": [
+    -24,
+    -21
+  ],
+  "label": "Queenston",
+  "scope": "The north side from the west lot line of 298 to Evelyn Place. The historic district inventory, building outlines and LiDAR profiles distinguish a close yellow frontage, two deep lawns and a screened corner. July 2023 supplies the paired directions. A September 2019 angle shows the earlier appearance of 298.",
+  "remaining": "Street trees hide parts of the buildings, and the Queenston corner has substantial image blur. The inventories help establish roof shapes and window types, but cannot confirm current paint, hedges or individual porch dimensions. Side and rear doors are approximate. Exact colors in the heavy summer shade, porch depth and the secondary roofs behind the southern houses are uncertain. The 2015 survey predates renovations at 310. The April views of the south side and the measured cornice heights leave a vertical discrepancy near Evelyn. The paired review stays at the July station. The shape of the driveway and upper central wall at 302 are visual estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The west wing and picket fence at 298",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=88&pano=KJ0kNA0piPixVLV4o0LAHQ"
+    },
+    {
+      "label": "Gables and hedge at 310",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=88&pano=OXIBvGsuN5XTcu9YcBFKzQ"
+    },
+    {
+      "label": "Brown gable, white garage doors and the opening in the hedge near Evelyn",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=84&pano=d3P24NmC85giXjEsaiqFow"
+    },
+    {
+      "label": "Pale mint siding, fanlight and central walk at 301",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=H_uU37rbsYegLxBklJXAHg&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "Blue-gray house, twin doors and the screened porch at 303",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rCNh5pGxO2FHY2lsC8HTpw&heading=160&pitch=6&fov=90"
+    },
+    {
+      "label": "Arched entrance between 321 and 319",
+      "date": "Apr 2025",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KTAaADluNkYECbTqjW8wXg&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "East return of 298, the step back to the rear wing and distant 302",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JqwJGgJnmH-boprnrVk4ow&heading=340&pitch=5&fov=88"
+    },
+    {
+      "label": "Three levels of white porch posts partly concealed behind the hedge at 306",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cJ0WATrQzPi7I65dy0iR0Q&heading=312&pitch=5&fov=71"
+    },
+    {
+      "label": "Mint front at 301 and side garden next to Princeton Avenue",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cJ0WATrQzPi7I65dy0iR0Q&heading=223&pitch=5&fov=82"
+    },
+    {
+      "label": "Two shuttered windows beneath a low gable at 310. The higher semicircular light is behind it",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OXIBvGsuN5XTcu9YcBFKzQ&heading=335&pitch=6&fov=31"
+    },
+    {
+      "label": "Front of 315. The eave faces Nassau. Oval lights appear over the porch at 303",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OXIBvGsuN5XTcu9YcBFKzQ&heading=160&pitch=6&fov=79"
+    },
+    {
+      "label": "Chimney and two attic lights on the west wall of 315, screens and columns by 303",
+      "date": "Jul 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rCNh5pGxO2FHY2lsC8HTpw&heading=115&pitch=7&fov=42"
+    },
+    {
+      "label": "Shallow roof visible over the arch at a level pitch",
+      "date": "Apr 2025",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KTAaADluNkYECbTqjW8wXg&heading=160&pitch=0&fov=90"
+    },
+    {
+      "label": "The broad eave of 302. A tree hides the center",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JqwJGgJnmH-boprnrVk4ow&heading=340&pitch=5&fov=26"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1100.83,
+        3.81,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=88&pano=cJ0WATrQzPi7I65dy0iR0Q",
+      "observation": "Grass verges separate the road from heavy foliage. The houses stand behind the trees. Blur beside the street sign obscures the corner. Flags project above on slender poles.",
+      "date": "Jul 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1100.83,
+        3.81,
+        -4.71238898038469,
+        0.05235987755982988
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=3&fov=88&pano=cJ0WATrQzPi7I65dy0iR0Q",
+      "observation": "A bench and dark waste basket stand on pale paving beside a dense hedge. Bicycle markings repeat along the carriageway. The deep lawns leave the houses much farther from the road than the preceding yellow frontage.",
+      "date": "Jul 2023"
+    }
+  ],
+  "changes": "Added the lower west wing, fanlight, pickets and stepped east return of 298. Across the deeper lawns at 302 and 306, the three porch levels show through the hedge. At 310 the low front gable now stands in front of a taller gable with a half-round light. Across Nassau, a screened central porch and oval windows at 303 lead to a yellow house with a side gable at 315. The higher east half of 319–321 and the paired casements to the west share an arched passage with a dipping picket gate. The rear wing of 298 turns perpendicular to the street. At 302 the broad roof and stepped cross gable face a curved drive. At 306 a deep projecting porch roof masks the slope behind it. The chimney on the west wall of 315 continues to the ground. Removed the hidden sash panels from the inner walls of the gate passage. The yellow halves of 319–321 share a level cornice and arch while the approach follows the slope.",
+  "files": [
+    "east-queenston.js",
+    "east-houses.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-princeton.js",
+    "east-context-lots.js",
+    "east-residences.js"
+  ],
+  "nextReview": "Check the eaves, stoop and rear slope of 321 against a measured section through the street and a second view below the tree canopy."
+}

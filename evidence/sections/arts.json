@@ -1,0 +1,108 @@
+{
+  "id": "arts",
+  "name": "Arts Council and Green Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        4.439,
+        -276.75
+      ],
+      [
+        4.778,
+        -288.523
+      ],
+      [
+        6.311,
+        -299.269
+      ],
+      [
+        6.763,
+        -325.236
+      ],
+      [
+        7.226,
+        -333.49
+      ]
+    ]
+  ],
+  "radius": 7,
+  "pose": [
+    4.778,
+    -288.523,
+    1.5882496193148399,
+    0.13962634015954636
+  ],
+  "marker": [
+    5.25,
+    -293.8
+  ],
+  "offset": [
+    -40,
+    -6
+  ],
+  "label": "Arts Council",
+  "scope": "The Witherspoon façade of the Paul Robeson Center, its split entry stairs, the studio courtyard and the west approach to Green Street. The entry canopy faces the Robeson and Wiggins intersection.",
+  "remaining": "The trees obscure the top of the entrance. The radius of the blue brick drum, entrance glazing, stairs, rail heights and courtyard furniture use visual estimates. The art on display is represented by original abstract shapes. The concealed west wall is background.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        4.778,
+        -288.523,
+        1.5882496193148399,
+        0.13962634015954636
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=249&pitch=8&fov=90&pano=5QkGtxqtMRPWFqdn17tPwA",
+      "observation": "Two flights of concrete stairs wrap around a shallow bowed brick bed. A red post supports a dark flat canopy over a blue brick cylinder. A rectangular upper window with red mullions projects above three vertical posters. Narrow trees hide some of the entrance.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        4.778,
+        -288.523,
+        -1.5533430342749535,
+        0.13962634015954636
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=69&pitch=8&fov=90&pano=5QkGtxqtMRPWFqdn17tPwA",
+      "observation": "The black fence and a row of mature trees separate the sidewalk from the cemetery. Stones are visible just behind the fence. The library stands to the right of a Wiggins Street blade beneath a black mast arm.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced a single building with the south brick wing, curved glazed entry and canopy, projecting red gallery window, recessed lobby and pitched rear studio. Added the raised forecourt and tree beds, a pair of benches along the sidewalk and the left turn markings north of the intersection. Aligned the flower stalks with their planting bed by the sidewalk at Green. They previously inherited a second offset from the nearby litter bin.",
+  "files": [
+    "arts-council.js",
+    "nassau-central.js",
+    "nassau-central-buildings.js",
+    "road-markings.js",
+    "roadside.js",
+    "nassau-cemetery.js"
+  ],
+  "panoramas": [
+    {
+      "label": "South canopy and diagonal paving toward Paul Robeson Place",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=202&pitch=7&fov=90&pano=5QkGtxqtMRPWFqdn17tPwA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Studio terrace and corner on Green Street",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=iMRR--GvzAPPQaRCI4GHnw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Six window groups, basement lights and wooden benches",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=208&pitch=7&fov=88&pano=iMRR--GvzAPPQaRCI4GHnw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Southbound turn lane and the cemetery curb",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-4&fov=85&pano=iMRR--GvzAPPQaRCI4GHnw",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the passage behind the poster wall from the Green Street end of the terrace. A view from the corner would help locate the break between the two stair flights to the studio."
+}

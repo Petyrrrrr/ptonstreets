@@ -1,0 +1,132 @@
+{
+  "id": "valley-road",
+  "name": "Valley Road and Mount Lucas Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        52.61,
+        -1313.8
+      ],
+      [
+        54.83,
+        -1320.91
+      ],
+      [
+        58.85,
+        -1334.54
+      ],
+      [
+        62.49,
+        -1345.99
+      ]
+    ],
+    [
+      [
+        26.75,
+        -1347.99
+      ],
+      [
+        54.79,
+        -1346.37
+      ],
+      [
+        62.49,
+        -1345.99
+      ],
+      [
+        71.18,
+        -1345.66
+      ],
+      [
+        111.43,
+        -1344.868
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    57.217,
+    -1342.605,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    61.4,
+    -1342.605
+  ],
+  "offset": [
+    64,
+    4
+  ],
+  "label": "Valley Road",
+  "scope": "The north end of Witherspoon, the crossing at Valley Road and the first aid station on the west side of Mount Lucas Road.",
+  "remaining": "The 2015 roof survey predates the rescue station and the newer house. The tilt of the station roof, end walls and lawn sign placement are estimates. The west view shows only part of the row of bays. The tan building was under construction in June. The finish, site boundaries and address assignment are unresolved.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        57.217,
+        -1342.605,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=JjNueBf0cyc4xMgAEcVu7w",
+      "observation": "On the right, banks of pale windows run along the red brick classroom wing beyond a lawn. A dark metal shelter has a shallow peaked roof. Across Valley Road is a light two-story building with dark-framed windows.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        57.217,
+        -1342.605,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=JjNueBf0cyc4xMgAEcVu7w",
+      "observation": "The first aid station comes into view at the right edge. A pale base and bands cross red brick beneath the high strip of glazing. A turn toward Mount Lucas Road reveals the full row of dark red apparatus doors.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the five apparatus doors and bollards, high windows, medical emblem and stepped side elevations. Defined the sloped roof and the concrete apron. Placed the bus shelter and grouped the classroom windows across the lawn. Added the new tan shingle building, deep projecting roof and lower beige house facing Valley Road. Extended the projecting bay below the medical emblem to meet the sloping apron.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-valley.js",
+    "nassau-rescue.js",
+    "nassau-avalon.js",
+    "nassau-firehouse.js",
+    "nassau-henry.js"
+  ],
+  "panoramas": [
+    {
+      "label": "First aid station at the crossing",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=326&pitch=6&fov=90&pano=JjNueBf0cyc4xMgAEcVu7w",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Doors and clerestory",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=319&pitch=6&fov=49&pano=JjNueBf0cyc4xMgAEcVu7w",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Classroom wing and north side of Valley Road",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=64&pano=JjNueBf0cyc4xMgAEcVu7w",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Tan house under construction and lower beige house",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=90&pano=9ouebfB71GnjvHIWwbca-Q",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Raking view of the red roof edge",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=285&pitch=5&fov=72&pano=9ouebfB71GnjvHIWwbca-Q",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Use a second position on Valley Road facing north to check the western entrance projection, emblem height and depth of the concrete apron."
+}

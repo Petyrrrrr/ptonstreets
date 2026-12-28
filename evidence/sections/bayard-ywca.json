@@ -1,0 +1,94 @@
+{
+  "id": "bayard-ywca",
+  "name": "Bayard Lane north of Paul Robeson Place",
+  "label": "YWCA lawn",
+  "marker": [
+    -481.154,
+    -424.261
+  ],
+  "offset": [
+    -17,
+    3
+  ],
+  "radius": 8.38,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -471.89,
+        -349.15
+      ],
+      [
+        -473.08,
+        -358.2
+      ],
+      [
+        -473.33,
+        -358.65
+      ],
+      [
+        -481.59,
+        -427.93
+      ],
+      [
+        -483.98,
+        -444.89
+      ],
+      [
+        -485.981,
+        -460.04
+      ]
+    ]
+  ],
+  "pose": [
+    -483.164,
+    -425.157,
+    0.122173,
+    0.069813
+  ],
+  "scope": "North of Hodge Road a broad lawn on the east side replaces the old Bramwell House. The low west wing of the childcare center is visible across the play area.",
+  "remaining": "The cleared ground is based on the June 2026 street view. The play area, remnant driveway, fence length, west bank and partly screened house by Hodge are approximate. The future building is outside the modeled date.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Former Bramwell House site · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=63&pitch=4&fov=90&pano=HS72WZE_M8bl6vhBekGeig"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -483.164,
+        -425.157,
+        0.122173,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=333&pitch=4&fov=90&pano=HS72WZE_M8bl6vhBekGeig",
+      "observation": "An ivy-covered bank and trees line the left. On the right a mature tree stands by the former drive, followed by a pale wooden fence. Utility wires follow the east side.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -483.164,
+        -425.157,
+        -3.01942,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=153&pitch=4&fov=90&pano=HS72WZE_M8bl6vhBekGeig",
+      "observation": "Open grass occupies the former building site. Trees and a smaller play area lead toward the long low brick building and the turn at Paul Robeson Place.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Suppressed the obsolete house footprint, added the open lawn, fence, drive remnant, play equipment, sloping ivy and a stepped house on the opposite side.",
+  "files": [
+    "bayard-grounds.js",
+    "bayard-lane.js",
+    "robeson-field.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the lawn and drive when the YWCA confirms a new building on this site."
+}

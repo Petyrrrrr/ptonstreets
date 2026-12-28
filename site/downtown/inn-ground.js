@@ -435,7 +435,7 @@ export function innGround(g,U){
  at(-71.9,-84.94,PI/2);
  box(0,.14,.048,19.851,7.373,.128,0xfff9f5,brick,2.56);
  box(0,.14,.129,19.951,1.18,.214,0xaba699,'masonry',1.644);
- for(let x of [3.03,5.78,8.37]){
+ for(let x of [3.56,5.78,8.37]){
   if(x===5.78){
    box(x,1.181,.197,1.53,2.879,.101,cream);
    box(x,1.243,.269,1.218,2.692,.089,0xdfdace);
@@ -561,7 +561,9 @@ export function innGround(g,U){
  }
  lantern(0,3.94);
  // Open service alley between the gallery and the terraced shop.
- at(-52.69,-114.428,-PI/2);
+ // The service door is on the return. Keep the mapped walk clear
+ // between the gallery and the terraced shop (OSM 1328149124).
+ at(-51.71,-112.4,PI);
  box(0,0,.105,4.022,4.251,.204,0xffffff,brick,2.56);
  box(0,.148,.216,1.27,2.349,.116,0x594c3c);
  grid(0,1.223,.952,1.097,.279,3,3,0x403b33,'glazing');

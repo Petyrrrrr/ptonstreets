@@ -18,12 +18,15 @@ For a ZIP handoff without Git, send the maintainer a [street report](.github/ISS
 
 ## Where changes go
 
+For the expanded street network, read the [survey and field guide](evidence/nassau-network.md) first. The normal build combines the base extract with [network inputs](evidence/network/). The optional Python tools are only for replacing the source surveys. Keep the original route, shop destinations and photo matches intact when changing a junction.
+
 | Change | Edit here |
 |---|---|
 | Evidence, camera pair, map limits and open questions | One [section JSON](evidence/sections/) per street. Add a new ID to [map.json](evidence/map.json) to extend coverage. |
 | Dated survey observations and photographic materials | [frames.json](evidence/frames.json), [patches.json](evidence/patches.json) and [source notes](SOURCES.md) |
 | Units, addresses and building bounds | [compile.mjs](tools/survey/compile.mjs), [inn.mjs](tools/survey/inn.mjs), [nassau.mjs](tools/survey/nassau.mjs) |
 | Storefronts and street details | The section record's `files` array. [build.js](site/downtown/build.js) provides common helpers and assembles the scene. |
+| Street and storefront search | [finder.js](site/downtown/finder.js), [streets.js](site/downtown/streets.js) and [atlas.js](site/downtown/atlas.js). Use a pedestrian viewpoint for a finder jump. Keep the dated station camera separate. |
 | Walking, camera and traffic | [main.js](site/downtown/main.js), [terrain.js](site/downtown/terrain.js), [traffic.js](site/downtown/traffic.js) and [pedestrians.js](site/downtown/pedestrians.js) |
 | UI and source links | [coverage.js](site/downtown/coverage.js), [bearings.js](site/downtown/bearings.js), [index.html](site/downtown/index.html) and [sources.html](site/downtown/sources.html) |
 | Blender props and lighting | [streetscape.py](tools/scene/streetscape.py), [people.py](tools/scene/people.py) and [shading.py](tools/scene/shading.py) |
@@ -35,7 +38,7 @@ The included [base extract](site/streets/town.json) is the input to the compilat
 Use [west.json](evidence/sections/west.json) as a worked example. Keep existing IDs stable because URLs use them. Choose a short unique lowercase ID with hyphens for a new section. Add its label to [the schematic](tools/diagram.mjs), check for collisions, and extend the routes in [surfaces.mjs](tools/survey/surfaces.mjs) for new walkable ground.
 
 - `segments` follows local street centerlines. `radius` sets how far the map looks for a matching section. Place `marker` and a `pose` or numbered `stop` on that section. The map label `offset` uses display pixels.
-- `pair` holds two views from the same point, with opposite headings, a dated observation for each and stable panorama links. Use the existing local axes. The current checks support North, South, East and West. To add a diagonal, extend the viewer labels and heading checks together.
+- `pair` holds two views from the same point, with opposite headings, a dated observation for each and stable panorama links. Use the existing local axes. The original 17 stations retain their cardinal bearings. Other stations can also use the diagonal labels in [the heading checks](tools/assets.mjs). The numeric heading must match the model pose.
 - `photos` holds local review frames with a source link, date and label. Preserve capture IDs and explain any cropping. `changes` records what was modeled. `remaining` lists what a reviewer cannot confirm. Keep precise claims tied to a specific view.
 - `nextReview` names one concrete follow-up that a new contributor can check, such as a doorway depth with a useful second angle. Replace a completed task with a remaining question or a specific regression to recheck. The CLI and the generated index both read this field. The live task owner belongs in the issue.
 - `partial` means reviewed from photos. `audited` needs a real local image, a named stop and a reproducible camera in `views`. Include landmark checks when claiming a fit. A camera pair alone does not qualify. Use `base` for context. Do not promote a block just because its path tests passed.

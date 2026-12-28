@@ -1,0 +1,99 @@
+{
+  "id": "michelle-mews",
+  "name": "Michelle Mews on Paul Robeson Place",
+  "label": "Michelle Mews",
+  "marker": [
+    -73.634,
+    -290.785
+  ],
+  "offset": [
+    12,
+    7
+  ],
+  "radius": 7.4,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -101.35,
+        -293.24
+      ],
+      [
+        -76.63,
+        -291.4
+      ],
+      [
+        -63.7,
+        -288.73
+      ],
+      [
+        -51.17,
+        -284.44
+      ],
+      [
+        -43.97,
+        -281.01
+      ]
+    ]
+  ],
+  "pose": [
+    -73.634,
+    -292.198,
+    -3.141593,
+    0.122173
+  ],
+  "scope": "The raised courtyard stair and oriels face the curved street. The westward view links these to the lower gables and domes. The next position to the east shows the paired windows around the bend and a gap in the north fence.",
+  "remaining": "The terrace and step levels, exact tread count and side windows are estimated. Inland wings and the elevated courtyard use simplified plans. The stair and path beyond the north gate are scenery and access is unverified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "West toward Esther Plaza · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=210&pitch=4&fov=90&pano=_R13NMnuRK5bzBPVAXcpJA"
+    },
+    {
+      "label": "End wall at the turn · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=KuRQEP-Y6w78zQCnIdnixg"
+    },
+    {
+      "label": "North fence and gate · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=90&pano=KuRQEP-Y6w78zQCnIdnixg"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        -73.634,
+        -292.198,
+        -3.141593,
+        0.122173
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=7&fov=90&pano=_R13NMnuRK5bzBPVAXcpJA",
+      "observation": "A wide stair rises through a brick arch marked 600 Michelle Mews, with a black railing across the terrace above. A two-level cream oriel projects below a gabled balcony on the left. A hydrant, round lamps and a parking meter follow the curb.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "North",
+      "pose": [
+        -73.634,
+        -292.198,
+        0,
+        0.122173
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=7&fov=90&pano=_R13NMnuRK5bzBPVAXcpJA",
+      "observation": "A green chain-link fence follows the bend. Narrow evergreens and shrubs line the far side, with a large deciduous tree to the right. Overhead wires and paired parking meters are visible.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Opened a sightline under the terrace and added the rising stair, lanterns, entrance plaque, paired oriels, pale upper storeys, Juliet balconies and the angled end wall. Extended the fence, planted screen and curb fixtures around the bend.",
+  "files": [
+    "palmer-residences.js",
+    "robeson-edge.js",
+    "robeson-place.js",
+    "west-landmarks.js",
+    "bayard.js"
+  ],
+  "nextReview": "Use a closer view across the street to check the stair width, position of the handrails and how the terrace parapet meets both gables."
+}

@@ -2,29 +2,34 @@
 
 [![Verify Princeton Walk](https://github.com/Petyrrrrr/ptonstreets/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Petyrrrrr/ptonstreets/actions/workflows/check.yml)
 
-Walk a **396 m route** from Nassau Street through Palmer Square to Hulfish Street. The model includes side streets, 57 shop destinations and 34 review cameras. Help improve it one street section at a time.
+Walk **Nassau Street from Bayard Lane to North Harrison Street** in either direction. Explore the streets to the north, from US 206 across the Witherspoon neighborhood and school grounds toward Ewing Street. Palmer Square retains the original 396 m route and 17 review stations. All 57 original finder names remain searchable. Morning Glory and Milk & Cookies now lead to Pink Little Cake, and PROOF leads to Ooika. The expanded walk has 237 finder entries and 100 review stations with two views apiece.
+
+The [field guide](evidence/nassau-network.md) explains the different levels of detail, the terrain, how to reproduce the survey and where the estimates begin. Nassau and its first side streets have individual storefronts. Farther blocks combine mapped footprints with height estimates and repeated architectural features.
 
 **Agents start in [AGENTS.md](AGENTS.md).** Run `npm run brief` to see a suggested task for each section. Run `npm run brief -- arhaus` to get one task with its model cameras, dated sources, local images, editable files and overlaps. Replace `arhaus` with any section ID. Check [open issues](https://github.com/Petyrrrrr/ptonstreets/issues) and [pull requests](https://github.com/Petyrrrrr/ptonstreets/pulls) before starting.
 
 [Choose a section](evidence/README.md) · [Contributor guide](CONTRIBUTING.md) · [How the model evolved](evidence/HISTORY.md) · [Latest checks](evidence/checks.json) · [Source credits](SOURCES.md) · [Assign work](MAINTAINERS.md)
 
-[![Schematic of all 17 review sections. Green marks sections that include a matched photo view.](evidence/route.svg)](evidence/README.md)
+[![Palmer Square in detail and an overview of the expanded review stations](evidence/route.svg)](evidence/README.md)
 
 ## Walk it locally
 
 Use **Node.js 24** with npm. The viewer, images and baked lighting are included. There are no npm dependencies, API keys or Blender setup steps for a first walk. If you already have the project, run only `npm start` from its root.
 
 ```sh
-git clone https://github.com/Petyrrrrr/ptonstreets.git
-cd ptonstreets
 npm start
 ```
 
 Open [the walk](http://127.0.0.1:8788/downtown/) in a WebGL 2 browser. Use `npm start -- 8790` if port 8788 is taken. Stop the server with `Ctrl+C`. These links point to your running copy. A ZIP recipient should extract the folder first.
 
+**Running both editions locally?** Keep the original on 8788. Open the [expanded map on 8790](http://127.0.0.1:8790/downtown/?map=1) and use `npm run brief -- garden --port 8790` for links to that copy. The index links assume the standalone default port. Use this checkout or its archive for the expanded walk.
+
 | To do this | Use |
 |---|---|
 | Move and look | WASD and drag. Shift runs. Arrow keys give finer control. |
+| Explore the neighborhood | G opens the street map. Search by street or choose a point on the map. |
+| Tour Nassau | Open Map and choose Eastbound or Westbound. Pause with Space, drag the progress bar or skip to a crossing. |
+| Start at a shop | Add `?shop=` and the name, as in [Princeton Violins](http://127.0.0.1:8790/downtown/?shop=Princeton%20Violins). The example uses the separate expanded player above. |
 | Get oriented | Space follows the route. M finds a shop. Keys 1–8 jump to stops. |
 | Review a street | C opens the audit map. Choose a section and a direction. Expand **Field notes**. |
 | Check the other side | Switch direction. **Street View ↗** opens the linked panorama in a new tab. Esc resumes walking. |
@@ -65,6 +70,6 @@ Run `npm test` from a clean checkout. It works offline with the included assets.
 
 ## How much is verified?
 
-Every section has two directional review records. The two green markers indicate specific photo matches on Nassau and at the inn. Orange markers indicate visual review. Unmarked scenery is approximate. A match applies only near the recorded camera and direction. Fifteen pairs use June 2026 panoramas. Arhaus and Palmer Square South use December 2021 views with newer supporting imagery. The route photos also include January 2020 and July 2024.
+Every section has two directional review records. The two green markers indicate specific photo matches on Nassau and at the inn. The other 98 stations have visual reviews. Unmarked scenery is approximate. A match applies only near the recorded camera and direction. Of the 100 pairs, 87 use June 2026 panoramas. The other views span August 2011 to July 2023. Arhaus and Palmer Square South use December 2021 views with newer supporting imagery. The route photos also include January 2020 and July 2024.
 
 See the [recorded baseline](evidence/checks.json) for the exact sample counts. The counts can change with the walkable area. Investigate a reduction even when tests still pass.

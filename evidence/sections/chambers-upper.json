@@ -1,0 +1,81 @@
+{
+  "id": "chambers-upper",
+  "name": "Chambers Street above Hulfish",
+  "label": "Chambers row",
+  "marker": [
+    -225.84,
+    -238.66
+  ],
+  "offset": [
+    -16,
+    7
+  ],
+  "radius": 8.046,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -229.18,
+        -181.33
+      ],
+      [
+        -228.22,
+        -187.56
+      ],
+      [
+        -225.97,
+        -233.52
+      ],
+      [
+        -224.89,
+        -276.13
+      ]
+    ]
+  ],
+  "pose": [
+    -225.898,
+    -228.058,
+    -0.05236,
+    0.05236
+  ],
+  "scope": "The Hulfish corner turns into an attached row of six street houses. A fenced property edge separates the opposite walk from the Greenholm grounds.",
+  "remaining": "The oriels, stoops, gate and wall breaks are visual estimates. Trees obscure part of the western house and the street view cannot resolve the individual roofs inside the block.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -225.898,
+        -228.058,
+        -0.05236,
+        0.05236
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=343&pitch=3&fov=90&pano=i91J-peZoFaID0kfTB3qMA",
+      "observation": "Brick townhouses line the right side beyond a hydrant and black lamps. A projecting two-storey bay sits above paired sash beside a raised door. A green hedge on the left gives way to a brick wall.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -225.898,
+        -228.058,
+        3.089233,
+        0.05236
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=163&pitch=3&fov=90&pano=i91J-peZoFaID0kfTB3qMA",
+      "observation": "A green parking arrow, service gate and dumpster sit by the brick building on the left. A light house with dark shutters stands behind a green chain-link fence on the right.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Added the six Chambers units, paired sash, projecting bays, upper railings, entrance steps, lamps and a service return. Added chain links, hedge and ivy beside the older brick wall.",
+  "files": [
+    "robeson-place.js",
+    "west-landmarks.js",
+    "hulfish-west.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the townhouse doors and projecting bays in a side-on view near 79 Chambers. Compare the hedge height across the street with the brick wall near the turn."
+}

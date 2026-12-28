@@ -1,0 +1,96 @@
+{
+  "id": "john-quarry",
+  "name": "John Street approaching Quarry",
+  "label": "John near Quarry",
+  "marker": [
+    -170.668,
+    -406.621
+  ],
+  "offset": [
+    12,
+    7
+  ],
+  "radius": 5.435,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -171.122,
+        -385.625
+      ],
+      [
+        -170.668,
+        -406.621
+      ],
+      [
+        -170.212,
+        -428.337
+      ]
+    ]
+  ],
+  "pose": [
+    -172.606,
+    -406.621,
+    -1.570796,
+    0.087266
+  ],
+  "scope": "Porches alternate with narrow drives between the lawn on John and the approach to Quarry. At the north end an additional storey separates the taller tan front from its blue neighbor.",
+  "remaining": "The rear wings, stair widths, planting and lot lines are estimates. The plans west of the street merge some structures. The labels in the panorama and the municipal inventory differ on some numbers.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Balcony on the approach from the north · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=161&pitch=4&fov=90&pano=QINWkF5UuzarrWEZl7qsGw"
+    },
+    {
+      "label": "Porch with doors at the ends · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=88&pano=e88cAZ7PfgZVwnXN8_n7yw"
+    },
+    {
+      "label": "Tall bay and brick stair · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=88&pano=e88cAZ7PfgZVwnXN8_n7yw"
+    },
+    {
+      "label": "Porch at 125 through the trees · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=88&pano=CLbOOtjZ50rb3yp2HeEI2w"
+    },
+    {
+      "label": "Yellow return beside the driveway · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=88&pano=CLbOOtjZ50rb3yp2HeEI2w"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -172.606,
+        -406.621,
+        -1.570796,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=88&pano=QINWkF5UuzarrWEZl7qsGw",
+      "observation": "The white two-storey house has three dark upper sashes, two flanking the black door, and smaller basement lights. Thin railings rise to a pale gabled portico with a dark metal roof.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -172.606,
+        -406.621,
+        1.570796,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=88&pano=QINWkF5UuzarrWEZl7qsGw",
+      "observation": "The light blue upper wall at 130 ends at a flat cornice. Three sashes sit over a covered full-width porch with stone behind it, a door on the left and two windows to its right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Fitted the cross-street pair to the center and side openings. Added the taller tan bay, metal awning and brick steps opposite the full white porch, and the low returns behind the gables.",
+  "files": [
+    "john-north.js",
+    "green-street.js",
+    "bayard-lane.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Walk back from Quarry and check the tall west bay, the canopy over the brick steps and the number of doors shared by the blue-gray frontage."
+}

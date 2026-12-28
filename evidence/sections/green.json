@@ -25,8 +25,8 @@
     11
   ],
   "label": "The Green",
-  "scope": "Compared the east drive, railing, tiger, paving, J.Crew sidewalk and corner near the post office. The western drive has its own record.",
-  "remaining": "The van obscures the base of the stairs. The courtyard is scenery and the tiger is an approximation.",
+  "scope": "Compared the east drive, railing, tiger, paving, J.Crew sidewalk and corner near the post office. The western drive has its own record. The drive-facing views resolve the projecting blade, the signed bank return and eight steps beside the planted wall. The earlier view from Nassau shows a continuous paved incline.",
+  "remaining": "The rise, stair widths and grade toward Nassau are inferred. Parked vehicles hide the join at the sidewalk. The tiger and the positions of the plaza trees and flower beds are approximate.",
   "photos": [
     {
       "label": "F1449",
@@ -63,6 +63,30 @@
       "src": "../streets/img/B1483.jpg",
       "source": "https://kartaview.org/details/9194649/1483",
       "date": "2024-07"
+    },
+    {
+      "label": "F1437",
+      "src": "../streets/img/F1437.jpg",
+      "source": "https://kartaview.org/details/9194681/1437",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1444",
+      "src": "../streets/img/F1444.jpg",
+      "source": "https://kartaview.org/details/9194681/1444",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1457",
+      "src": "../streets/img/R1457.jpg",
+      "source": "https://kartaview.org/details/9194665/1457",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1459",
+      "src": "../streets/img/R1459.jpg",
+      "source": "https://kartaview.org/details/9194665/1459",
+      "date": "2024-07"
     }
   ],
   "pair": [
@@ -87,14 +111,36 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=88&pano=PIhwsvjjtF6LHBcj7bOfVg",
-      "observation": "The steps and planted terrace sit beside the kiosk. Across the lane, the path and tiger pedestal are visible over the low hedge.",
+      "observation": "The steps and planted terrace sit beside the kiosk. Across the lane, the path and tiger pedestal are visible over the low hedge. Parked vehicles conceal part of the bottom tread.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Moved J.Crew above the restaurant and added the stair plaza, railings and planters. Opened views across the lawn and shifted turn arrows clear of parking.",
+  "changes": "Moved J.Crew above the restaurant and added the stair plaza, railings and planters. Opened views across the lawn and shifted turn arrows clear of parking. Connected the plaza to the public walk with an eight-riser stair, a shorter three-riser flight and a continuous incline. Raised the J.Crew doors above the terrace, moved the finder to that approach and added the kiosk destination.",
   "files": [
     "green-drive.js",
-    "green-south.js"
+    "green-south.js",
+    "build.js",
+    "palmer-court.js",
+    "palmer-kiosk.js",
+    "nassau-pnc.js"
   ],
-  "nextReview": "Locate the bottom of the J.Crew stairs using an unobstructed second view. Check the railing, planter and walking line together."
+  "nextReview": "From the curb beside the kiosk, count the short flight, locate its landing relative to the tree and measure the slope toward the J.Crew terrace.",
+  "panoramas": [
+    {
+      "label": "Stair and newsstand roof · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=90&pitch=5&fov=82&pano=PIhwsvjjtF6LHBcj7bOfVg"
+    },
+    {
+      "label": "J.Crew blade, shop entrance and PNC sign · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=90&pitch=4&fov=44&pano=PIhwsvjjtF6LHBcj7bOfVg"
+    },
+    {
+      "label": "Planting beside the steps · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=130&pitch=5&fov=82&pano=PIhwsvjjtF6LHBcj7bOfVg"
+    },
+    {
+      "label": "Paved approach from Nassau · Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=296&pitch=3&fov=54&pano=zqezT1RG_GDrFX327Ndd1Q"
+    }
+  ]
 }

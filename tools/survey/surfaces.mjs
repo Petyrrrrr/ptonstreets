@@ -1,3 +1,8 @@
+import {makeWalk} from '../../site/downtown/walking.js';
+import {checkBayard} from './bayard-check.mjs';
+import {checkCentralPaths} from './nassau-central-check.mjs';
+import {checkWitherspoon} from './witherspoon-check.mjs';
+import {checkRelief} from './relief-check.mjs';
 // Run from site/downtown. Sample all allowed ground, including
 // unmarked edges and side streets, in local model metres. This checks for
 // unsupported surfaces and blocked paths, not curb heights or photo accuracy.
@@ -13,35 +18,26 @@ const ctx=new Proxy({createLinearGradient:()=>gradient,createRadialGradient:()=>
 global.document={createElement:()=>({getContext:()=>ctx})};
 T.TextureLoader.prototype.load=()=>new T.Texture();
 const scene=new T.Scene();
-const {solids,trunks}=build(scene,JSON.parse(fs.readFileSync('town.json')));
+const town=JSON.parse(fs.readFileSync('town.json'));
+const {solids,trunks,walks,directory}=build(scene,town);
 const {areas:segments}=JSON.parse(fs.readFileSync('coverage.json'));
-const src=fs.readFileSync('main.js','utf8');
-const start=src.indexOf('const areas='),end=src.indexOf('\n}',src.indexOf('function allowed(',start));
-assert(start>=0&&end>start,'Missing walk boundary or collision function');
-const {areas,allowed}=new Function('solids','trunks','abs',
- src.slice(start,end+2)+';return {areas,allowed}')(solids,trunks,Math.abs);
-
+const {allowed,scan}=makeWalk(solids,trunks,town.network,walks);
 import {terrain} from '../../site/downtown/terrain.js';
 const heightAt=terrain(scene),supported=(x,z)=>Number.isFinite(heightAt(x,z));
-const spacing=.15,seen=new Set(),holes=new Set();
+checkBayard({heightAt,allowed,directory,scene,town});
+checkCentralPaths({heightAt,allowed,directory});
+checkWitherspoon({heightAt,allowed,directory,network:town.network});
+checkRelief(scene,town.neighborhood,heightAt);
+const spacing=.15,holes=new Set();
 const counts=Object.fromEntries([...segments.map(a=>[a.id,0]),['context',0]]);
 const X=i=>(i+.5)*spacing;
 const id=(i,j)=>i*65536+j;
 let tested=0;
-for(const [l,n,r,s] of areas){
- for(let i=Math.floor(l/spacing);i<=Math.floor(r/spacing);i++){
-  for(let j=Math.floor(n/spacing);j<=Math.floor(s/spacing);j++){
-   const key=id(i,j);
-   if(seen.has(key))continue;
-   seen.add(key);
-   const x=X(i),z=X(j);
-   if(!allowed(x,z))continue;
-   tested++;
-   counts[locateArea(segments,x,z)?.id||'context']++;
-   if(!supported(x,z))holes.add(key)
-  }
- }
-}
+scan(spacing,(x,z,i,j)=>{
+ tested++;
+ counts[locateArea(segments,x,z)?.id||'context']++;
+ if(!supported(x,z))holes.add(id(i,j))
+});
 // Report each contiguous patch once. Bounds are sample centres.
 const unsupported=holes.size,gaps=[];
 const round=v=>Number(v.toFixed(3));
@@ -57,6 +53,23 @@ for(const key of holes){
 }
 gaps.sort((a,b)=>b.total-a.total);
 const routes={
+ dohmAlley:[[39.35,-9.85],[39.35,-38]],
+ readingRoom:[[345.7,-8],[345.7,-35]],
+ portico188:[[394.53,-8],[394.53,-23]],
+ court190:[[402.29,-8],[402.29,-27.87]],
+ hillierCourt:[[15.06,-611.157],[12.33,-611.157],[4.931,-611.414],[-5.113,-611.414],[-6.533,-615.014]],
+ steps192:[[414.03,-8],[414.03,-12.87]],
+ stPauls:[[517.91,-7.1],[517.91,-25.65]],
+ bankStreet:[[-299.67,-8],[-299.67,-27],[-302.59,-45.26],[-317.65,-176.36]],
+ tulane:[[112,-8],[112,-38],[114.24,-42.84],[117.99,-140.88]],
+ // Walk each through lane. The new pedestrian signs stand in the median.
+ fullNassau:[[-427.91,0],[101.1,0],[105.2,1.06],[107.4,1.06],[111.7,0],[371,0],[374.6,1.06],[377.1,1.06],[380.8,0],
+  [478,0],[480.3,1.06],[483.35,1.06],[486.6,0],[519,0],[522,1.06],[524.37,1.06],[527.37,0],
+  [807.42,0],[810,1.06],[813.03,1.06],[816.4,0],[898.4,0],[901.75,1.06],[904,1.06],[908,0],[1297.39,0]],
+ nassauEastbound:[[-427.91,2.91],[1297.39,2.91]],
+ nassauWestbound:[[1297.39,-2.91],[-427.91,-2.91]],
+ newNassauWest:[[-427.91,-10.8],[-288,-10.8]],
+ newNassauEast:[[23.95,-10.8],[237.74,-10.8],[310,-8.3],[1297.39,-8.3]],
  westLeftTurn:[[-118.49,-52],[-118.49,-10]],
  westRightTurn:[[-121.62,-52],[-121.62,-10]],
  witherspoonLane:[[0,-34.2],[0,-8.55]],
@@ -102,6 +115,8 @@ else process.exitCode=1;
 const stairLevels=[...Array(7)].map((_,j)=>heightAt(-134.866+j*.352,-116.55));
 for(let i=0;i<7;i++)assert(Math.abs(stairLevels[i]-(.146+(i+1)*.128))<.006,'West step '+i+' at '+stairLevels[i]);
 assert(Math.abs(heightAt(-121,-116.55)-.59)<.02,'Garden path slope');
+for(const [z,h] of [[-11.8,.246],[-12.2,.389],[-12.77,.532]])
+ assert(Math.abs(heightAt(414.03,z)-h)<.004,'192 Nassau tread at '+z);
 console.log('All seven steps and the garden slope checked.');
 // Ground clearance is independent of collisions. Non-solid foliage can cover
 // a lane even when every sampled walking position has support.

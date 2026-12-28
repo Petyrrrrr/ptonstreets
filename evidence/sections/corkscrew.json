@@ -1,0 +1,86 @@
+{
+  "id": "corkscrew",
+  "name": "Hulfish at the garage exit",
+  "label": "Corkscrew",
+  "marker": [
+    -201.86,
+    -180.98
+  ],
+  "offset": [
+    -10,
+    -25
+  ],
+  "radius": 10.691,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -229.18,
+        -181.33
+      ],
+      [
+        -173.15,
+        -180.61
+      ],
+      [
+        -155,
+        -180
+      ]
+    ]
+  ],
+  "pose": [
+    -200.8,
+    -182.03,
+    0,
+    0.087266
+  ],
+  "scope": "The garage turns onto Hulfish opposite the forecourt between Chambers Street and the covered return at maman. The paired views face the wine shop and the garage exit.",
+  "remaining": "The portal and arcade widths, recesses, suite divisions, upper windows and movable furnishings are estimates. Displays and the dark garage lane are illustrative. The office number follows the plan. The new tenant at 45 is documented after the June reference.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Recess next to the wine shop · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=89&pano=LXMVAz_mhDOwpSNZ6XNkaA"
+    },
+    {
+      "label": "maman and brick arcade · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=89&pano=sGXRj8sMwhBgoOc0NvAjKw"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -200.8,
+        -182.03,
+        0,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=90&pano=HR0EawT5F5D0IxdrboTkKA",
+      "observation": "Three dark lettered awnings shelter the projecting wine shop displays and recessed doors. A barrel, square planters, brick paving and paired meters are visible below cream-trimmed sash.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -200.8,
+        -182.03,
+        -3.141593,
+        0.05236
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=HR0EawT5F5D0IxdrboTkKA",
+      "observation": "A red brick gable interrupts the long concrete bands of the garage. A three-pane window, coping and lanterns stand over the single barrier. Low clipped planting flanks the driveway.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Replaced a blank block with projecting wings, a recessed gabled entrance and four storefronts. Added splayed windows, meters, baskets, benches, shields and the bakery arcade. Aligned the garage apron, lamps, parked vehicles and double yellow line. The hanging basket now clears the bakery sign from the shop approach.",
+  "files": [
+    "hulfish.js",
+    "hulfish-west.js",
+    "west-returns.js",
+    "bayard.js"
+  ],
+  "nextReview": "Check the white arcade from the terrace east of maman. Measure the depth of the covered return and locate the angled sides of the wine shop windows from a pedestrian view."
+}

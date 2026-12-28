@@ -1,3 +1,4 @@
+import {makeWalk} from '../../site/downtown/walking.js';
 // From site/downtown run node --no-warnings ../../tools/survey/inn-check.mjs.
 // The two marked photographs constrain screen-space framing only. Visibility
 // and walkability are separate checks against the built, static scene.
@@ -14,7 +15,7 @@ T.TextureLoader.prototype.load=path=>{
 };
 const town=JSON.parse(fs.readFileSync('town.json','utf8'));
 const scene=new T.Scene();
-const {landmarks,solids,trunks,directory}=build(scene,town);
+const {landmarks,solids,trunks,walks,directory}=build(scene,town);
 scene.updateMatrixWorld();
 const model=landmarks.inn,inn=town.survey.inn;
 const problems=[];
@@ -23,9 +24,7 @@ const round=n=>Number(n.toFixed(2));
 const report={area:'Nassau Inn',limitPx:15,frames:{},routes:{},overhead:{},entrance:{},problems};
 const source=fs.readFileSync('main.js','utf8');
 // Same player footprint and static exclusions as the production walk.
-const allowed=new Function('solids','trunks','abs','pi','max','min',
- source.slice(source.indexOf('const areas='),source.indexOf('function sidewalk'))+';return allowed'
-)(solids,trunks,Math.abs,Math.PI,Math.max,Math.min);
+const {allowed}=makeWalk(solids,trunks,town.network,walks);
 function camera([x,z,yaw,pitch],height,fov,aspect,roll=0){
  const eye=new T.PerspectiveCamera(fov,aspect,.052,490);
  eye.position.set(x,height,z);eye.rotation.set(pitch,yaw,roll,'YXZ');eye.updateMatrixWorld();

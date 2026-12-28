@@ -1,0 +1,109 @@
+{
+  "id": "witherspoon-hall",
+  "name": "Witherspoon Hall and Valley Road School",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        40.97,
+        -1241.44
+      ],
+      [
+        41.64,
+        -1254.79
+      ],
+      [
+        42.09,
+        -1263.44
+      ],
+      [
+        44.45,
+        -1278.56
+      ],
+      [
+        47.84,
+        -1296.06
+      ],
+      [
+        52.61,
+        -1313.8
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    39.468,
+    -1275.436,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    43.97,
+    -1275.436
+  ],
+  "offset": [
+    -73,
+    5
+  ],
+  "label": "Witherspoon Hall",
+  "scope": "The west walk from the park to the municipal forecourt and the older school facade on the east, up to the bend before Valley Road.",
+  "remaining": "The tree cover hides the ends of the school, the top of the municipal entrance and much of the courtyard. The rear wings, rise of the side stairs, turn of the ramp, planting and upper parapets remain approximate. The raised court and interiors are scenery.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        39.468,
+        -1275.436,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=Xe4zkJ0Bu9tmkfZR2o7mqw",
+      "observation": "The old brick school has a high front gable and a pointed stone arch at the head of the steps. A white flagpole stands to the right. Beyond it a pale handrail slopes toward a smaller arched door. Large trees hide most of the flanking windows.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        39.468,
+        -1275.436,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=Xe4zkJ0Bu9tmkfZR2o7mqw",
+      "observation": "The municipal forecourt opens between tall trees. Two broad flights and metal rails lead past green parasols toward a glazed entrance divided by narrow red brick piers. A bin and a crossing sign stand by the west walk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Aligned the two entrances across Witherspoon. Added the school gable, high louver, Gothic arches and ramp, municipal court, stairs, benches, glass bays and brick returns. The path continues north beyond the foot of the municipal steps. Set the side stairs of the old school on separate footings for the north and south approaches. Kept the curb clear opposite the public entrance so the walk and the finder have the same open approach.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-valley.js",
+    "nassau-porches.js",
+    "nassau-boundaries.js",
+    "nassau-avalon.js",
+    "nassau-firehouse.js",
+    "roadside.js"
+  ],
+  "panoramas": [
+    {
+      "label": "School gable, flag and arch",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=53&pano=Xe4zkJ0Bu9tmkfZR2o7mqw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Pilasters and the two flights",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=7&fov=54&pano=Xe4zkJ0Bu9tmkfZR2o7mqw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "School wing from the corner",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=64&pano=JjNueBf0cyc4xMgAEcVu7w",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "From a public view near the Valley Road crossing, check how the rounded corner of the municipal building meets its long northern roof."
+}

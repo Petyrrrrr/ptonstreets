@@ -48,6 +48,9 @@ h2{font-size:34px;margin-top:12px}h3{font-size:16px;margin:21px 0 5px}p{line-hei
 #shopList{max-height:45vh;min-height:90px;overflow:auto;margin:10px 0 14px;border-bottom:1px solid #324f4126}
 #shopList button{font-size:14px;width:100%;padding:13px 6px;text-align:left;border-bottom:1px solid #39534824;display:flex;align-items:center;justify-content:space-between;gap:14px;color:#243b33;font-weight:600}
 #shopList button span{white-space:nowrap;font-size:12px;color:#56675b;font-weight:400}
+#shopList strong{font:inherit}
+#shopList strong small{display:block;font-size:11px;letter-spacing:.02em;font-weight:500;margin-top:4px}
+#shopList button:focus-visible{outline:2px solid #336a54;outline-offset:-2px}
 #shopList button:hover{background:#13413112}
 #search{border:1px solid #18372b3b;background:white;border-radius:9px;font:inherit;height:41px;width:100%;padding:0 12px;margin:6px 0;color:#223831}
 #shops small{color:#53695b;line-height:1.55}
@@ -111,4 +114,6 @@ body:has(#bearings) #restore{display:none}
 #stationNotes p{font-size:13px;margin:3px 0 12px}
 #stationNotes summary+p{margin-top:10px}
 #stationNotes strong{font-size:12px}
+#stationNotes label{display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13px}
+#stationNotes input{accent-color:#ffda98}
 @media(max-width:480px){#bearings{display:grid;grid-template-columns:1fr 1fr auto auto;border-radius:17px;width:94vw;bottom:9px}#bearings select{grid-column:1/5;font-size:14px;background:#ffffff15;text-align:center}#stationNotes{top:10px;left:3vw;max-height:calc(100dvh - 126px)}}

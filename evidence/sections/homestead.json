@@ -1,0 +1,81 @@
+{
+  "id": "homestead",
+  "name": "Homestead and the former Packet building",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        29.75,
+        -933.78
+      ],
+      [
+        31.94,
+        -989.94
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    30.1,
+    -966.324,
+    -1.5707963267948966,
+    0.10471975511965977
+  ],
+  "marker": [
+    30.968,
+    -966.324
+  ],
+  "offset": [
+    -55,
+    2
+  ],
+  "label": "Homestead",
+  "scope": "Witherspoon north of Henry Avenue. The paired views concentrate on the former newspaper building and the setback studio opposite. The additional view shows two porches and the drive between them.",
+  "remaining": "The studio sign is too small to read. The finder uses the address. Parked cars, furniture, concealed openings and the side entrance of the former printing building are estimates.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        30.1,
+        -966.324,
+        -1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=me6LCbkFaSCyMWsxuThTGg",
+      "observation": "A low white storefront, dark window openings and outdoor furniture sit well back behind wheel stops and parked cars. A tree screens the porch and pale dormer to the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        30.1,
+        -966.324,
+        1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=me6LCbkFaSCyMWsxuThTGg",
+      "observation": "The blue Homestead sign sits on the gray stone half of the facade. Six vertical panels of dark-framed glass fill the other half. A flag projects beyond the right edge and low pink flowers line the base.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the long west wing behind Homestead, the stone and glass front, a walk to the north entrance, the studio at 287 and two houses past the drive. Distinguished the center dormer of the hipped roof from the gambrel and two attic vents beyond it. Leveled the long parapet above the rear loading doors.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-henry.js",
+    "nassau-leigh.js",
+    "nassau-porches.js",
+    "nassau-yards.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Two porches beside the drive",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=Y2BQo0052tmI1VUap9pR2A",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the northwest corner of Homestead from the driveway to fix the distance from Witherspoon to the customer doors."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "peacock-inn",
+  "name": "The Peacock Inn and the Palmer House drive",
+  "label": "Peacock Inn",
+  "marker": [
+    -444.997,
+    -124.776
+  ],
+  "offset": [
+    -23,
+    2
+  ],
+  "radius": 8.38,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -442.189,
+        -103.784
+      ],
+      [
+        -446.26,
+        -134.19
+      ],
+      [
+        -446.4,
+        -135.22
+      ],
+      [
+        -451.64,
+        -177.44
+      ]
+    ]
+  ],
+  "pose": [
+    -446.042,
+    -123.783,
+    0.10472,
+    0.069813
+  ],
+  "scope": "The inn has a raised white veranda opposite the Palmer House wall. Its upper central bay faces the two flights of steps. A drive separates the inn from the next white house.",
+  "remaining": "The upper porch profile and dormers combine the 2015 survey with partial views through foliage. The canopy, steps, placement of the banner and garden walls are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Veranda and terraces · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=244&pitch=7&fov=90&pano=xVzQZ3H-hRsmiEIlDTr3wg"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -446.042,
+        -123.783,
+        0.10472,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=334&pitch=4&fov=90&pano=xVzQZ3H-hRsmiEIlDTr3wg",
+      "observation": "A white house beyond the drive has two end chimneys, dark shutters and a shallow roof. The hedge runs beside the walk. Across the road, ivy crosses the brickwork between projecting piers.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -446.042,
+        -123.783,
+        -3.036873,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=154&pitch=4&fov=90&pano=xVzQZ3H-hRsmiEIlDTr3wg",
+      "observation": "The estate wall and overhead wires follow the road on the left. A blue parking sign and red patio umbrellas stand on the right under the trees.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Modeled the gambrel, projecting bay, porch, low walls, umbrellas and planted terrace. Added the separate gabled house beyond the drive and a finder view from the road.",
+  "files": [
+    "bayard-lane.js",
+    "bayard-inn.js",
+    "bayard-grounds.js",
+    "bayard.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Look back from the north driveway to verify the porch return and the position of the second stair relative to the square bay."
+}

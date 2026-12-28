@@ -26,3 +26,27 @@ The [Depth Anything V2 Small model](https://huggingface.co/onnx-community/depth-
 Street View informed visual reviews. [Section records](evidence/sections/) contain external panorama links, dates, camera estimates and observations. Google imagery is outside the asset licenses. No Google panoramas, screenshots, browser sessions, credentials or API keys are bundled. Stop 7 retains historic framing measurements. Its original private reference picture is excluded. A link may change or stop resolving. Replace stale links with a dated, reviewed source.
 
 For contributions, use field measurements, images you have permission to distribute and appropriately licensed source data. Record the creator, source URL, capture date, permitted uses and changes. Keep private or unlicensed pictures out of commits, issues and pull requests. Check faces, plates, EXIF and location details before contributing an image. Use external links to reference Google imagery and review [Google’s terms](https://www.google.com/help/terms_maps/) and [geographic content guidance](https://about.google/brand-resource-center/products-and-services/geo-guidelines/) before any additional use. A passing check does not establish redistribution rights.
+
+## Expanded neighborhood
+
+The [survey guide](evidence/nassau-network.md) describes the processing, limitations and optional rebuild. The expanded edition uses the following separate inputs.
+
+- Streets, building outlines, driveways, footpaths and land use in [network data](evidence/network/) and the compiled [town](site/downtown/town.json) include **© OpenStreetMap contributors**. The derived database is available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [OpenStreetMap attribution and terms](https://www.openstreetmap.org/copyright). Local coordinates follow Nassau and the original walking model. Widths, sidewalk offsets and lane markings may be estimated.
+- Additional footprint rings in gaps come from [FEMA USA Structures](https://www.arcgis.com/home/item.html?id=ce0adecb9bc3495babfed7e831e01b45), through the [public feature layer](https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0). An `f` prefix on an automatic outline identifies this source. An `r` prefix denotes an OpenStreetMap relation. The [NJOGIS composite parcels](https://www.nj.gov/njgin/edata/parcels/) supplied a separate check on site boundaries and street numbers. No owner records are needed.
+- Ground, roof and tree estimates use [DVRPC 2015 LiDAR via NOAA](https://www.fisheries.noaa.gov/inport/item/60138), [LAZ tile index](https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9119/index.html). This older surface survey can retain construction or earlier buildings. The survey guide lists exceptions and smoothing.
+- Dated Google Street View panoramas open on Google Maps. The [section records](evidence/sections/), [Witherspoon notes](evidence/witherspoon.md) and [neighborhood notes](evidence/nassau-network.md) give viewing positions and the limits of the visual estimates. The project includes no panorama downloads, imagery tiles or screenshots of third-party maps. Check business names against the date in the relevant note.
+
+### Optional local survey inputs
+
+The bounded OpenStreetMap XML extracts use the [map API](https://api.openstreetmap.org/api/0.6/map) with the following `bbox` values in west, south, east, north order. The downloaded XML, LAZ and intermediate raster files stay outside the tracked tree. The portable data for normal builds are already included.
+
+| Local file | Bounds in degrees |
+|---|---|
+| `nassau.osm` | -74.666,40.346,-74.644,40.357 |
+| `north.osm` | -74.672,40.357,-74.644,40.378 |
+| `bank.osm` | -74.672,40.346,-74.666,40.357 |
+| `further.osm` | -74.644,40.348,-74.639,40.376 |
+
+For `structure-rings.json`, use the public feature layer above with an intersecting envelope of `-74.671,40.345,-74.641,40.374`. Input and output are EPSG 4326 at seven decimal places. Page in ascending OBJECTID order. Store an object keyed by the decimal OBJECTID with each value equal to its geometry's rings array. No other attributes are required.
+
+Under `lidar/`, use the seven tiles named `20150419_DelawareValley_HD_18TWK<code>.copc.laz` with codes 526467, 528465, 528467, 528468, 529465, 529467 and 529468. The source coordinates used by the converter are EPSG 6347. A newer map extract may change centerline nodes, break fixed joins or change exclusions. Recheck these against the dated field records before adopting new inputs.

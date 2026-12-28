@@ -1,0 +1,103 @@
+{
+  "id": "stockton",
+  "name": "Stockton Street beside Monument Park",
+  "label": "Stockton Street",
+  "marker": [
+    -496.254,
+    32.791
+  ],
+  "offset": [
+    -11,
+    8
+  ],
+  "radius": 8.148,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -427.91,
+        0
+      ],
+      [
+        -444.03,
+        11.12
+      ],
+      [
+        -449.06,
+        13.66
+      ],
+      [
+        -491.42,
+        31.14
+      ],
+      [
+        -566.35,
+        56.7
+      ]
+    ]
+  ],
+  "pose": [
+    -495.69,
+    26.734,
+    -1.22173,
+    0.10472
+  ],
+  "scope": "The Stockton frontage turns past the three houses and Trinity Church. The park between the road and Monument Hall leads straight to the Princeton Battle Monument.",
+  "remaining": "The 2011 view locates the entrance to the gravel walk. A large tree obscures much of the monument from Stockton. The plaza, hall, limestone relief, shaded porch details and church returns are estimates. No close photographic alignment is claimed inside the park.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Porches, stone tower and lawn · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=134&pitch=14&fov=90&pano=HC1fFVU7Wk4gru5Q13skOw"
+    },
+    {
+      "label": "Tree across the monument sightline · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=295&pitch=5&fov=90&pano=HC1fFVU7Wk4gru5Q13skOw"
+    },
+    {
+      "label": "Approach to the gravel walk · Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=3&fov=90&pano=3MJx_Y8oZGCBLbovVPkpqQ"
+    },
+    {
+      "label": "Back toward Nassau · Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=90&pano=3MJx_Y8oZGCBLbovVPkpqQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        -495.69,
+        26.734,
+        -1.22173,
+        0.10472
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=50&pitch=6&fov=90&pano=HC1fFVU7Wk4gru5Q13skOw",
+      "observation": "Toward Nassau the roadway widens. A black lantern and grass verge edge the park, with benches under the double row of elms. The ivory house has a pedimented bay, red chimneys, green shutters and a covered porch.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        -495.69,
+        26.734,
+        1.919862,
+        0.10472
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=230&pitch=6&fov=90&pano=HC1fFVU7Wk4gru5Q13skOw",
+      "observation": "An iron fence follows the far side of Stockton Street. The lawn beyond it opens the view toward the brown stone church and its long gray roof.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Modeled the corner properties, fence, church tower and bluestone path. Connected the tree-lined drive to a second route past Monument Hall, the flagged court and the Stockton walk. Added an original simplified stone relief and the four entrance bollards.",
+  "files": [
+    "stockton.js",
+    "stockton-houses.js",
+    "battle-monument.js",
+    "trinity.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the turn by the iron gate from the south pavement. A view from the middle of Monument Drive would constrain the width of the upper pylon and the shape of the plaza."
+}

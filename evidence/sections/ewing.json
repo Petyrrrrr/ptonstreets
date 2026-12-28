@@ -1,0 +1,218 @@
+{
+  "id": "ewing",
+  "name": "Ewing Street to Franklin and North Harrison",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1070.14,
+        -665.91
+      ],
+      [
+        1071.06,
+        -659.71
+      ]
+    ],
+    [
+      [
+        1071.06,
+        -659.71
+      ],
+      [
+        1083.2,
+        -593.91
+      ]
+    ],
+    [
+      [
+        1083.2,
+        -593.91
+      ],
+      [
+        1096.11,
+        -523.97
+      ]
+    ],
+    [
+      [
+        1096.11,
+        -523.97
+      ],
+      [
+        1098.75,
+        -519.48
+      ]
+    ],
+    [
+      [
+        1098.75,
+        -519.48
+      ],
+      [
+        1102.61,
+        -516.28
+      ]
+    ],
+    [
+      [
+        1102.61,
+        -516.28
+      ],
+      [
+        1107.4,
+        -514.37
+      ]
+    ],
+    [
+      [
+        1107.4,
+        -514.37
+      ],
+      [
+        1193.28,
+        -510.91
+      ]
+    ],
+    [
+      [
+        1193.28,
+        -510.91
+      ],
+      [
+        1202.05,
+        -510.04
+      ]
+    ]
+  ],
+  "radius": 7.49,
+  "pose": [
+    1129.058,
+    -513.497,
+    -1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1129.058,
+    -513.497
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Ewing",
+  "scope": "The short leg of Ewing east of the bend, the brick apartment courts extending toward Franklin and the return opposite the lower houses. The view from North Harrison adds the houses facing the back of the apartment court. A separate view from Franklin records the low courtyard house across from the apartments.",
+  "remaining": "The service courts are partially hidden. Door spacing there and the garage at the rear of 145 are estimates. Three nearby panoramas project to the south sidewalk. Their common offset and the placement of the renovated front are explained in the eastern source notes. The doors, porch spans, drive lengths and exterior paint away from the three visible houses are contextual. The upper part of 139 is behind leaves. Its front windows and the junction between the two roofs are estimates. The low wall, tree locations and exact drive curvature at 278 Franklin are estimates. A second pair of bearings puts the smaller gable several meters closer to Ewing than the adjusted road position allows. Its setback remains an estimate. The awning colors on Hawthorne reflect August 2011.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Paired green doors and walkways across the lawn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Do1_8BNmWwaOr3Hvz0eteA&heading=340&pitch=5&fov=90"
+    },
+    {
+      "label": "Low yellow house, white garage and dark front door",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Do1_8BNmWwaOr3Hvz0eteA&heading=160&pitch=4&fov=90"
+    },
+    {
+      "label": "The stepped front at 145, with two flights of steps",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y6AIzRf6cdHYzVJlhPiMcA&heading=340&pitch=5&fov=90"
+    },
+    {
+      "label": "Wall, fence and ivy opposite 145",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y6AIzRf6cdHYzVJlhPiMcA&heading=160&pitch=4&fov=90"
+    },
+    {
+      "label": "Second position east of the white house, looking back toward the apartments",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PfgoCSrC7WBufTXYh2uduQ&heading=283&pitch=4&fov=90"
+    },
+    {
+      "label": "Door surrounds and brickwork of the northern rows, seen from Franklin",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=X0mdrvAvv8aaZqLOleASaQ&heading=162&pitch=5&fov=90"
+    },
+    {
+      "label": "Raised red entrance and the next two houses toward Ewing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qLNBCikb89WlwRYm6ONeCg&heading=70&pitch=6&fov=90"
+    },
+    {
+      "label": "At 139 North Harrison. Low yellow front, curving stone approach and wood fence beneath mature trees. White siding and navy shutters to the left",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sXn8awfduTe4EeROjbJsxg&heading=65&pitch=5&fov=90"
+    },
+    {
+      "label": "278 Franklin. Brick wings, a long white fascia under the green gable, low court wall, covered drive and mature trees",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PrKMC3lcpe2zBfXp07lVjQ&heading=340&pitch=5&fov=90"
+    },
+    {
+      "label": "206 and 208 Ewing. The first house has a pale overhanging upper floor, dark green shutters and broad windows below. A lower yellow bungalow has a recessed porch",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vrtBEmgSKQ_4F0-yYezcIw&heading=250&pitch=5&fov=90"
+    },
+    {
+      "label": "West toward 152 North Harrison. Two low gables under a shingled upper wall. A white extension and an ivy-covered fence to the left",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=irYQFDs2q7LkmMCf5yJvBA&heading=245&pitch=5&fov=90"
+    },
+    {
+      "label": "Across North Harrison. Taller rear gable behind the roof terrace at 145 Ewing and an opening in the trees",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CtlgORi466nLSzdyDg3KZQ&heading=249&pitch=6&fov=90"
+    },
+    {
+      "label": "246 and 248 Hawthorne. Tan porch house with central dormer, flag and yellow awnings on the left. Striped awnings and brick porch piers on the right",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SPek7KFYwuF9cpWt7idKiQ&heading=340&pitch=5&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1129.058,
+        -513.497,
+        -1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Do1_8BNmWwaOr3Hvz0eteA&heading=70&pitch=4&fov=90",
+      "observation": "Looking east toward the junction, the grass verge and walk are on the left. A low stone wall, shrubs, utility lines and a wooden fence follow the right curb.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1129.058,
+        -513.497,
+        -4.71238898038469,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Do1_8BNmWwaOr3Hvz0eteA&heading=250&pitch=4&fov=90",
+      "observation": "A parked car and tall pine are on the right in front of the brick apartments. The street bends past a white house with a deep porch. Shrubbery surrounds a weathered fence to the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Split four mapped building outlines into hipped wings, added paired entrances, service windows, stairs and paths. Set the projecting porch at the bend and the garage opposite the apartments. Estimated the stepped front of 145 from two bearings. The camera follows the mapped road center, about 4.7 m north of the projected panorama location. Added a mature pine beside the bend using the June 2026 westward view and the 2015 crown heights. The trunk position is approximate. The paired addresses 143–167 now follow the individual mapped angles and local roof profiles. The front at 155 has a brick base, white upper floor, black shutters and a red door above brick steps. Added the low entrance, raised base, curving approach and lower side wing of the yellow house at 139. Replaced a single tall roof at 278 Franklin with two shallow gables and a rear cross wing. Retained the opening behind the entrance and added a flat carport and curved drive. Widened the three parts of the Ewing front and shifted the driveway east after comparing both camera angles at the corrected field of view. Separated the rear ridge of 145 Ewing using two westward views. Added the recessed porch and overhang at 208 and 206, the low paired gables at 152 North Harrison and the two porch houses at 246 and 248 Hawthorne.",
+  "files": [
+    "east-ewing.js",
+    "east-ewing-corners.js",
+    "east-palisade.js",
+    "east-houses.js",
+    "east-residences.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-canopy.js",
+    "east-harrison-block.js",
+    "east-harrison-north.js",
+    "east-franklin.js",
+    "east-tree-streets.js"
+  ],
+  "nextReview": "Measure the present front setback at 145 independently of the panorama positions, using a public plan with a clear street line."
+}

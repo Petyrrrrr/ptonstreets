@@ -1,0 +1,89 @@
+{
+  "id": "green-street",
+  "name": "Green Street near John",
+  "label": "Green Street",
+  "marker": [
+    -142.697,
+    -349.122
+  ],
+  "offset": [
+    12,
+    7
+  ],
+  "radius": 5.435,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -171.89,
+        -351.19
+      ],
+      [
+        -166.24,
+        -350.77
+      ],
+      [
+        -125.876,
+        -347.945
+      ]
+    ]
+  ],
+  "pose": [
+    -142.697,
+    -349.466,
+    -3.141593,
+    0.069813
+  ],
+  "scope": "The two sides of Green have distinctive porch openings and different roof profiles. The corner at John frames the white and gray houses on the north. The pyramid roof on the south belongs to the same parcel as First Baptist.",
+  "remaining": "The survey predates these views. Dormer dimensions, porch depths, rear additions and some window divisions are estimated. Mature trees distort the roof returns over number 30 and the next house to the east.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach from the corner · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=183&pitch=5&fov=90&pano=-N2FTCuD-oi0O7-bvq9lbA"
+    },
+    {
+      "label": "White porch at 29 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=82&pano=HP3cHyLK4_lEKGUwP_koLA"
+    },
+    {
+      "label": "Facing the glazed porch · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=6&fov=82&pano=HP3cHyLK4_lEKGUwP_koLA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        -142.697,
+        -349.466,
+        -3.141593,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=fVCl5KMSeAcxdVA70jEmPQ",
+      "observation": "A hipped roof with a broad central dormer rises over a full white porch. Paired columns and a railing frame the steps up to the centered glazed door. At left the next house has brown porch frames with white fanlights.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "North",
+      "pose": [
+        -142.697,
+        -349.466,
+        0,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=fVCl5KMSeAcxdVA70jEmPQ",
+      "observation": "A gray house at left has an enclosed porch with white radial glazing. A large tree partly hides the white gable behind it, with a small roof over the dark door to the left. Dark shutters and a light porch are visible across a drive on the right.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Built the opposite groups to their individual plans, including the hipped roof and dormer, paired columns, two glazed porches, cross gables, the small hood at 31 and a tree between the street and the white gable. A closer view shows a full porch, three upper sashes and a second large tree at number 29.",
+  "files": [
+    "green-street.js",
+    "bayard-lane.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the porch returns from the east, including the exact position of the left door and the depth of the dormer above 30."
+}

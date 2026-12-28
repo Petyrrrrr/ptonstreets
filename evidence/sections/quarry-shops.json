@@ -1,0 +1,105 @@
+{
+  "id": "quarry-shops",
+  "name": "Witherspoon from Quarry to Shirley Court",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        12.75,
+        -425.67
+      ],
+      [
+        12.84,
+        -430.19
+      ],
+      [
+        12.94,
+        -435.16
+      ],
+      [
+        13.28,
+        -452.38
+      ],
+      [
+        14.01,
+        -490.21
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    12.5,
+    -457.72,
+    0,
+    0.06981317007977318
+  ],
+  "marker": [
+    13.38,
+    -457.72
+  ],
+  "offset": [
+    -42,
+    -18
+  ],
+  "label": "Chapin",
+  "scope": "Views toward Shirley Court and Quarry Street supplement the nearer views of 144, 145 and the paired white lettering at 146. The municipal inventory helps separate two pairs of attached houses south of 144. A closer westward view covers the combined shop addition at 148–152.",
+  "remaining": "Tree cover affects the roof estimates near Quarry. Porch heights, stair widths and the upper walk are approximate. No public business name is visible on 145. The projecting shop block follows its mapped width. A recent view pairs the upstairs windows differently from the older survey. The earlier gabled roof is estimated from the height grid.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        12.5,
+        -457.72,
+        0,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=gSB_xUBaEf5gAfTO4nG_xQ",
+      "observation": "Chapin and the neighboring white shop stand on the left. Poles, meters and small trees lead to a crosswalk. On the right, a short porch spans a red brick building. A newer buff building appears beyond it.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        12.5,
+        -457.72,
+        -3.141592653589793,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=gSB_xUBaEf5gAfTO4nG_xQ",
+      "observation": "A pointed fence, pink and white flowers and mature trees line the cemetery on the left. On the right, the light-colored twin houses and porch stand in front of the white church beyond Quarry Street. Wires cross the view.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the twin houses, central steps and north chimney at 144, raised shop pavement and splayed entrance at Chapin. Placed a six-pier porch, two white doors and low shrubs at the brick building opposite. Modeled the shared raised entrance of Moneybag and La Mexicana Grocery under two pairs of windows with green surrounds.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-witherspoon-north.js",
+    "nassau-stoops.js",
+    "nassau-cemetery.js",
+    "nassau-boundaries.js",
+    "nassau-porches.js",
+    "nassau-shirley.js"
+  ],
+  "panoramas": [
+    {
+      "label": "144 to 148 · stair and shop windows",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=281&pitch=5&fov=90&pano=gSB_xUBaEf5gAfTO4nG_xQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "145 · porch and paired doors",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=gSB_xUBaEf5gAfTO4nG_xQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "148–152 · signs and shared steps",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=4TifP0_7B0aKviYAUOwmrw",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Compare the landing and north return of the paired shops from the far sidewalk near Shirley Court. Check whether their roof extends all the way to the earlier roof ridge."
+}

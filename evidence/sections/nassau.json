@@ -45,8 +45,8 @@
     31
   ],
   "label": "Nassau St",
-  "scope": "Compared the turn pocket, crosswalks, curb uses, coach, pedestrian sign and banner lamps with capture 1415 and nearby frames.",
-  "remaining": "The road markings, pedestrian sign, shelter and coach still use the earlier drive sequence as well as this pair. The fanlight proportions, sign lettering and partially hidden campus buildings are approximate.",
+  "scope": "The turn pocket, crossings, coach, pedestrian sign and banner lamps use F1415 and nearby frames. The western shop survey uses two September 2019 angles for the pediment and low block, local 2020 and 2024 frames and June 2026 views of the museum bay and taller sash group. June 2026 views facing campus show a recessed white church door, two Ionic columns, five steps and an open grass border on the Elm Drive side. The newsstand uses F1437, R1457 and two views from Nassau. The copper-coloured cap seen in July 2024 and June 2026 differs from the green finish in E24. F1430 through F1437 separate the pole, shelter and globe.",
+  "remaining": "Trees and a truck limit the June view of 46 Nassau. Its grey awning and the square planters use the 2024 drive. Mapped corners guide the angled fronts. Display widths, sash spacing, corner chimney height, fanlight, sign lettering, PNC roof and campus skyline are estimates. The road furniture and coach span multiple dates. The standing coach can block the church side door. Heights use the 2015 return grid. The west rooms, sign and planting behind the lawn are approximate. The kiosk corner cut, ribs and benches are estimated. A 2011 east view guides the newspaper windows behind the trees. A bus hides the base of the tree west of the kiosk. Its height and the rack spacing are estimates. The F1415 lens supports their spacing relative to the PNC corner, whose absolute position in the frame remains approximate.",
   "photos": [
     {
       "label": "F1415",
@@ -71,6 +71,78 @@
       "src": "../streets/img/E24.jpg",
       "source": "https://kartaview.org/details/2069430/24",
       "date": "2020-01"
+    },
+    {
+      "label": "B1422",
+      "src": "../streets/img/B1422.jpg",
+      "source": "https://kartaview.org/details/9194649/1422",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1425",
+      "src": "../streets/img/B1425.jpg",
+      "source": "https://kartaview.org/details/9194649/1425",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1428",
+      "src": "../streets/img/B1428.jpg",
+      "source": "https://kartaview.org/details/9194649/1428",
+      "date": "2024-07"
+    },
+    {
+      "label": "E21",
+      "src": "../streets/img/E21.jpg",
+      "source": "https://kartaview.org/details/2069430/21",
+      "date": "2020-01"
+    },
+    {
+      "label": "W610",
+      "src": "../streets/img/W610.jpg",
+      "source": "https://kartaview.org/details/2069550/610",
+      "date": "2020-01"
+    },
+    {
+      "label": "W611",
+      "src": "../streets/img/W611.jpg",
+      "source": "https://kartaview.org/details/2069550/611",
+      "date": "2020-01"
+    },
+    {
+      "label": "F1435",
+      "src": "../streets/img/F1435.jpg",
+      "source": "https://kartaview.org/details/9194681/1435",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1437",
+      "src": "../streets/img/F1437.jpg",
+      "source": "https://kartaview.org/details/9194681/1437",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1457",
+      "src": "../streets/img/R1457.jpg",
+      "source": "https://kartaview.org/details/9194665/1457",
+      "date": "2024-07"
+    },
+    {
+      "label": "W607",
+      "src": "../streets/img/W607.jpg",
+      "source": "https://kartaview.org/details/2069550/607",
+      "date": "2020-01"
+    },
+    {
+      "label": "F1425",
+      "src": "../streets/img/F1425.jpg",
+      "source": "https://kartaview.org/details/9194681/1425",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1430",
+      "src": "../streets/img/F1430.jpg",
+      "source": "https://kartaview.org/details/9194681/1430",
+      "date": "2024-07"
     }
   ],
   "views": [
@@ -91,7 +163,7 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=BAXi9iS1JBSQ2LhNyIOhAg",
-      "observation": "The cream kiosk, clay-tile roof, pale beds along the Green and church stair rails are distinctive. Lamp brackets are bare at the Green in this June 2026 view. The staged coach sits on a different side of the model road.",
+      "observation": "The cream kiosk, copper-coloured roof, pale beds along the Green and church stair rails are distinctive. Lamp brackets are bare at the Green in this June 2026 view. The staged coach sits on a different side of the model road.",
       "date": "Jun 2026"
     },
     {
@@ -107,11 +179,82 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Framed and re-glazed the Nassau museum storefront, connected the pediment and roof to the drive facade, added stair rails, ornamental grasses and layered campus trees. Left two banner brackets bare.",
+  "changes": "Angled 46–56 Nassau from John Street to the museum and moved the planter collisions with the display cases. Restored six sash across each building, the pedimented door, three green blinds across the party line and a single narrow museum bay. Joined the fanlight and stacks to the return. Raised the green roof over the PNC glazing. Preserved the beds and two bare lamp brackets. Restored the narrower portico between projecting side walls, five treads, four rails and diamond paving. Opened the east lawn and added the low iron gate across Elm Drive. Shifted the kiosk back to its mapped site, clipped its display corner and replaced the tiled cap with raised seams and paired guards. Moved the tree off the PNC door axis and added the cycle stands to its west. Placed the glass shelter between the curved banner mast and a shorter globe with flowers. Rotated the collision boundary of each parked car with the vehicle. The old test guessed the orientation from the distance to the centerline, which obstructed the walk by Jammin’ Crepes.",
   "files": [
     "nassau.js",
     "nassau-edge.js",
-    "campus-returns.js"
+    "campus-returns.js",
+    "build.js",
+    "palmer-front.js",
+    "bayard.js",
+    "green-drive.js",
+    "west-campus.js",
+    "nassau-presbyterian.js",
+    "maclean-house.js",
+    "holder-hall.js",
+    "palmer-kiosk.js",
+    "palmer-court.js",
+    "nassau-pnc.js",
+    "walking.js",
+    "finder.js"
   ],
-  "nextReview": "Compare the museum fanlight width and stairs with the shop bays. Check the sightline from the pedestrian refuge using F1415 and F1420."
+  "nextReview": "Compare the pediment and the two groups of six windows from opposite 46 Nassau. A view clear of the nearest tree would help check the flanking brick reveals and depth of the first green blind.",
+  "panoramas": [
+    {
+      "label": "Single museum bay beside the green blind · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=7&fov=85&pano=GdT-tE0FjgHmbKuPAUav4g"
+    },
+    {
+      "label": "Pediment and older white blind · Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=13&fov=89&pano=RHggXOpNb1CAzzJFKixugA"
+    },
+    {
+      "label": "Drive corner and pitched brick end · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=274&pitch=11&fov=78&pano=BAXi9iS1JBSQ2LhNyIOhAg"
+    },
+    {
+      "label": "Fanlight and paired stacks · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=300&pitch=10&fov=82&pano=BAXi9iS1JBSQ2LhNyIOhAg"
+    },
+    {
+      "label": "Blind and cornice break east of the pediment · Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=6&pitch=11&fov=89&pano=RHggXOpNb1CAzzJFKixugA"
+    },
+    {
+      "label": "Six upper sash and east stack · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=306&pitch=32&fov=85&pano=GdT-tE0FjgHmbKuPAUav4g"
+    },
+    {
+      "label": "Church and side entry · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=10&fov=76&pano=UOkXometsrmDdyv7367gLA"
+    },
+    {
+      "label": "Ionic columns and steps · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=10&fov=40&pano=UOkXometsrmDdyv7367gLA"
+    },
+    {
+      "label": "Church offices and lawn notice · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=183&pitch=8&fov=46&pano=UOkXometsrmDdyv7367gLA"
+    },
+    {
+      "label": "East lawn and Elm Drive · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=131&pitch=2&fov=80&pano=UOkXometsrmDdyv7367gLA"
+    },
+    {
+      "label": "Copper roof above a bus · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=70&pano=hl8j-FQF3COnUHFw9DeHFQ"
+    },
+    {
+      "label": "Kiosk display seen across the plaza · Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=306&pitch=4&fov=22&pano=zqezT1RG_GDrFX327Ndd1Q"
+    },
+    {
+      "label": "Young tree west of the kiosk · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=309&pitch=4&fov=70&pano=hl8j-FQF3COnUHFw9DeHFQ"
+    },
+    {
+      "label": "PNC entrance and trees at the curb · Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=70&pano=zqezT1RG_GDrFX327Ndd1Q"
+    }
+  ]
 }

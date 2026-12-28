@@ -1,0 +1,98 @@
+{
+  "id": "walnut-fields",
+  "name": "Athletic fields opposite Princeton Middle School",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        730.02,
+        -817.85
+      ],
+      [
+        733.79,
+        -920.24
+      ],
+      [
+        736.91,
+        -1004.22
+      ],
+      [
+        739.54,
+        -1081.06
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    732.104,
+    -942.06,
+    1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    732.104,
+    -942.06
+  ],
+  "offset": [
+    11,
+    -6
+  ],
+  "label": "Athletic fields",
+  "scope": "Walnut Lane alongside the high-school athletic grounds and the middle school classroom wings.",
+  "remaining": "The outline of the stands predates their 2025 replacement. The lane count, fence heights and exact red-door placement are visual estimates.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        732.104,
+        -942.06,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=90&pano=_W2VUGZWKjs7G1hOAxWwMw",
+      "date": "Jun 2026",
+      "observation": "A low dark chain-link fence and young trees frame the grass. The football uprights, blue skirting, silver bleachers and a white press box are visible beyond the near practice pitch."
+    },
+    {
+      "dir": "East",
+      "pose": [
+        732.104,
+        -942.06,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=_W2VUGZWKjs7G1hOAxWwMw",
+      "date": "Jun 2026",
+      "observation": "A utility pole crosses the entrance to the middle school wing. Pale tan wall panels flank an upright grid of glazing, with red doors below and a path toward the field."
+    }
+  ],
+  "changes": "Removed secondary outlines that formed buildings on the track and courts. Added terraced stands, a press box, perimeter mesh, goalposts, oval track and the paired school buildings.",
+  "files": [
+    "public-schools.js",
+    "school-fields.js",
+    "nassau-side-streets.js",
+    "nassau-boundaries.js",
+    "road-markings.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Longer lens on the track and replacement bleachers",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=3&fov=48&pano=qQTYtHVWzVSMFzUgjeoWAQ"
+    },
+    {
+      "label": "Brick classroom return and yellow curb hatching",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=qQTYtHVWzVSMFzUgjeoWAQ"
+    },
+    {
+      "label": "North edge of the playing field",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=110&pitch=4&fov=84&pano=oKIn0wXaX4TnLCSMOl_LSQ"
+    }
+  ],
+  "nextReview": "Check the outside lane and the western bleacher stair spacing against a clear view from Guyot Avenue."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "madison",
+  "name": "Madison Street porches",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        339.31,
+        -114.41
+      ],
+      [
+        339.18,
+        -118.87
+      ],
+      [
+        333.57,
+        -289.85
+      ],
+      [
+        333.32,
+        -297.1
+      ]
+    ]
+  ],
+  "radius": 7,
+  "pose": [
+    333.96,
+    -206.28,
+    0,
+    0.05235987755982988
+  ],
+  "marker": [
+    336.31,
+    -206.28
+  ],
+  "offset": [
+    55,
+    0
+  ],
+  "label": "Madison",
+  "scope": "The August 2011 pair gives a limited view of the porch types, paint contrast and trees in the central part of Madison. The lot widths and approximate eaves use the mapped footprints and later airborne survey.",
+  "remaining": "The imagery predates the 2015 height survey. Later siding, rebuilding and tree removal may differ. Details on the central houses are interpreted from oblique views, while the ends of the block use estimated residential elevations.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        333.96,
+        -206.28,
+        0,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=90&pano=jeCLVn8fJtlb8tGtqxep6w",
+      "observation": "A dark green, two-and-a-half-story frame house with pale porch rails stands to the west. Across the street the siding and shutters are lighter. The roofs overlap at the close spacing between lots.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        333.96,
+        -206.28,
+        -3.141592653589793,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=jeCLVn8fJtlb8tGtqxep6w",
+      "observation": "Looking toward Park Place, much of the view is under tree cover. A white enclosed porch projects on the left. The tree canopy obscures the farther entrances.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Added individual houses along Madison, with dark frame siding and pale rails on the west, lighter shutters on the east and an enclosed porch on the return toward Park Place. Kept the upper storeys and porch frames level above the change in grade along Madison.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-lots.js",
+    "nassau-residential.js"
+  ],
+  "nextReview": "Find a later street-level view of the white enclosed porch. Check its position relative to the dark green house across Madison and verify which entry is enclosed."
+}

@@ -1,0 +1,108 @@
+{
+  "id": "chambers-garage",
+  "name": "Chambers Street at the garage",
+  "label": "Chambers bend",
+  "marker": [
+    -239.82,
+    -151.36
+  ],
+  "offset": [
+    -16,
+    -4
+  ],
+  "radius": 8.561,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -243.65,
+        -94
+      ],
+      [
+        -243.65,
+        -111
+      ],
+      [
+        -242.7,
+        -133
+      ],
+      [
+        -240.71,
+        -139.71
+      ],
+      [
+        -240.44,
+        -146.6
+      ],
+      [
+        -239.82,
+        -151.36
+      ],
+      [
+        -238.73,
+        -155.38
+      ],
+      [
+        -236.85,
+        -160.33
+      ],
+      [
+        -231.06,
+        -175.07
+      ],
+      [
+        -229.18,
+        -181.33
+      ]
+    ]
+  ],
+  "pose": [
+    -238.752,
+    -161.74,
+    -0.174533,
+    0
+  ],
+  "scope": "The street passes the offices opposite the garage and bends to meet Hulfish and Bank. The parking entrance is separate from the pedestrian route.",
+  "remaining": "The office windows, garage ramp depth and low commercial façades are approximations. Parked cars, trees and the tall wall obscure parts of the side entrances.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Garage and passage · Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=90&pano=joTsBYOWeBY98eIWgH0YZQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -238.752,
+        -161.74,
+        -0.174533,
+        0
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=350&pitch=0&fov=88&pano=hi0pLVqZyitzPikaj5uPKQ",
+      "observation": "The rounded curb on the left carries an acorn lamp and bench before a gray fence. Crossings meet a low yellow yield marker. Blue awnings and dormers rise across the intersection.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -238.752,
+        -161.74,
+        2.96706,
+        0
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=170&pitch=0&fov=88&pano=hi0pLVqZyitzPikaj5uPKQ",
+      "observation": "A white gabled building with dark green shutters and raised steps faces the garage. Two long dark bands in the deck disappear behind ivy and a tree toward the brick entry and projecting green parking sign.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added separate office masses and garden gaps, a shuttered gable, the curved approach to the garage, two dark parking bands, a brick entry, payment canopy and the paved path toward John Street Alley.",
+  "files": [
+    "west-returns.js",
+    "chambers-street.js",
+    "palmer-passage.js",
+    "hulfish-west.js"
+  ],
+  "nextReview": "Recheck the height of 22 Chambers from the garage entrance and the exact width of the pedestrian link next to the vehicle lanes."
+}

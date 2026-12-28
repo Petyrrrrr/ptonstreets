@@ -1,0 +1,331 @@
+{
+  "id": "westminster",
+  "name": "Hamilton Avenue at Westminster",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        483.78,
+        -305.81
+      ],
+      [
+        681.01,
+        -371.32
+      ]
+    ],
+    [
+      [
+        681.01,
+        -371.32
+      ],
+      [
+        690.26,
+        -373.16
+      ]
+    ],
+    [
+      [
+        690.26,
+        -373.16
+      ],
+      [
+        700.06,
+        -374.16
+      ]
+    ],
+    [
+      [
+        700.06,
+        -374.16
+      ],
+      [
+        707.84,
+        -374.04
+      ]
+    ],
+    [
+      [
+        707.84,
+        -374.04
+      ],
+      [
+        715.1,
+        -372.34
+      ]
+    ],
+    [
+      [
+        715.1,
+        -372.34
+      ],
+      [
+        721.9,
+        -370.79
+      ]
+    ],
+    [
+      [
+        721.9,
+        -370.79
+      ],
+      [
+        749.61,
+        -364.53
+      ]
+    ],
+    [
+      [
+        749.61,
+        -364.53
+      ],
+      [
+        767.12,
+        -360.93
+      ]
+    ],
+    [
+      [
+        767.12,
+        -360.93
+      ],
+      [
+        784.84,
+        -359.01
+      ]
+    ],
+    [
+      [
+        784.84,
+        -359.01
+      ],
+      [
+        805.72,
+        -357.8
+      ]
+    ],
+    [
+      [
+        805.72,
+        -357.8
+      ],
+      [
+        824.03,
+        -358.1
+      ]
+    ],
+    [
+      [
+        824.03,
+        -358.1
+      ],
+      [
+        844.38,
+        -359.02
+      ]
+    ],
+    [
+      [
+        844.38,
+        -359.02
+      ],
+      [
+        862.02,
+        -361.74
+      ]
+    ],
+    [
+      [
+        862.02,
+        -361.74
+      ],
+      [
+        881.88,
+        -366.8
+      ]
+    ],
+    [
+      [
+        881.88,
+        -366.8
+      ],
+      [
+        922.34,
+        -379.6
+      ]
+    ],
+    [
+      [
+        922.34,
+        -379.6
+      ],
+      [
+        937.2,
+        -383.97
+      ]
+    ],
+    [
+      [
+        937.2,
+        -383.97
+      ],
+      [
+        947.95,
+        -385.82
+      ]
+    ],
+    [
+      [
+        947.95,
+        -385.82
+      ],
+      [
+        958.2,
+        -386.43
+      ]
+    ],
+    [
+      [
+        958.2,
+        -386.43
+      ],
+      [
+        967.72,
+        -386.29
+      ]
+    ],
+    [
+      [
+        967.72,
+        -386.29
+      ],
+      [
+        983.13,
+        -385.6
+      ]
+    ],
+    [
+      [
+        983.13,
+        -385.6
+      ],
+      [
+        990.18,
+        -385.3
+      ]
+    ]
+  ],
+  "radius": 9.249,
+  "pose": [
+    814.34,
+    -357.7,
+    -1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    814.34,
+    -357.7
+  ],
+  "offset": [
+    -44,
+    -21
+  ],
+  "label": "Westminster",
+  "scope": "The north side of Hamilton from Moore Street through the campus lawn toward Linden Lane. The park and houses to the south provide context, with individual fronts at 1 and 3 Hamilton.",
+  "remaining": "The front group is more than a hundred meters from Hamilton. Interior elevations and smaller service buildings follow the municipal inventory and survey heights with estimated finishes. The view does not establish access or future use. The Moore end of Hamilton was checked in October 2019 imagery. Present paint, signage, small dormer shapes, the height of the vane and planting may differ. The roof at 20 and the garage behind the tree are partly hidden. Trees obscure the dormer and the east end of number 8. Seabrook’s west entrance is estimated from the path endpoint and the inventory photo. The frame, hardware and paving are illustrative.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The campus lawn and pines. White house on the right and brick halls beyond",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c2W-uS33KgGpfnxRHESVvQ&heading=340&pitch=5&fov=90"
+    },
+    {
+      "label": "West from 3 Hamilton. Conical turret and weather vane, round attic light, pale green gable, gold trim and rust rails on the wraparound porch",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bIto4C_Lw2MfUFQGqzfH2Q&heading=250&pitch=5&fov=90"
+    },
+    {
+      "label": "East from 3 Hamilton. Large trunks on both sides. White siding and silver roof, then a blue front with a dormer and small turret",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bIto4C_Lw2MfUFQGqzfH2Q&heading=70&pitch=5&fov=90"
+    },
+    {
+      "label": "Across Hamilton. Gray-green former parsonage, white house with dark green shutters and a lawn gate, white house with a brown stoop, then blue-gray siding",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bIto4C_Lw2MfUFQGqzfH2Q&heading=340&pitch=5&fov=90"
+    },
+    {
+      "label": "Toward Moore. Tall clipped hedge, iron fence and dense trees at the corner",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ncJOsgOutXUkGsLVD6ZDJA&heading=24&pitch=6&fov=90"
+    },
+    {
+      "label": "South from Moore. Kimble entrance, brick wings and lawn monument. Open lawn behind the walk",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ncJOsgOutXUkGsLVD6ZDJA&heading=125&pitch=5&fov=85"
+    },
+    {
+      "label": "South at 3. White double garage, pale upper siding, blue door and low brick on the right",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bIto4C_Lw2MfUFQGqzfH2Q&heading=170&pitch=5&fov=90"
+    },
+    {
+      "label": "At 20 Hamilton. White gable with paired attic windows at far left, then a cream ranch behind white pickets with a large conifer to the right",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=I-ciXtyLK1km8w76KFG5Uw&heading=340&pitch=5&fov=90"
+    },
+    {
+      "label": "Toward the houses near 15 Hamilton. The mature tree and younger street tree hide much of the front",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EutUtbbG1rQrb6YR0Hm2cg&heading=320&pitch=8&fov=90"
+    },
+    {
+      "label": "House west of the double drive. Five upper windows, white fanlight door and six brick steps descending east",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EutUtbbG1rQrb6YR0Hm2cg&heading=293&pitch=7&fov=58"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        814.34,
+        -357.7,
+        -1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c2W-uS33KgGpfnxRHESVvQ&heading=70&pitch=4&fov=90",
+      "observation": "East along Hamilton, a double yellow line and bicycle markings follow the bend. A long open lawn and tall pines rise at left. Parked cars and overhead lines are on the south side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        814.34,
+        -357.7,
+        -4.71238898038469,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c2W-uS33KgGpfnxRHESVvQ&heading=250&pitch=4&fov=90",
+      "observation": "Looking west, the crossing sign is visible through a tunnel of large trees. Narrow grass strips separate the walk from the street.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Set the clock tower behind the taller central ridge. Modeled the separate dormered buildings to either side and the white house across the lawn. Replaced two broad crowns with pine silhouettes at the measured peaks. West of Walnut the former parsonage has a separate corner cone, a porch that turns the corner and a tall rear ridge. Added the lower wings at Kimble, kept the open lawn and separated the taller and lower parts of the houses toward the bend. Turned the brick stoop of number 6 toward the drive and carried the tall side gable over the two attic windows. Brought the pickets at 20 closer to the walk and set a mature tree in front of number 8 where the canopy reaches about 23 m. The library, performance hall and barrel roof now keep level fascias across the rising campus. The buildings facing the lawn, the chapel, dining hall and four residential blocks now each have level rooflines. The rear stair heights and lower glazing adjust independently to the differences in grade. Connected the east apron of Scheide to the path beside it, retaining a planting bed for the tree at the end wall. The west approach at Seabrook ends at a glazed entrance just north of center.",
+  "files": [
+    "east-westminster.js",
+    "east-canopy.js",
+    "east-houses.js",
+    "east-residences.js",
+    "east-parks.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-palisade.js",
+    "east-hamilton.js",
+    "east-lots.js"
+  ],
+  "nextReview": "Compare the apparent height of the clock above the front ridge from the bend at the Walnut entrance when the trees have lost their leaves."
+}

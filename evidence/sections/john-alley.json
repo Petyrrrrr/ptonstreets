@@ -1,0 +1,89 @@
+{
+  "id": "john-alley",
+  "name": "John Street Alley behind the Nassau shops",
+  "label": "John Alley",
+  "marker": [
+    -176.274,
+    -68.53
+  ],
+  "offset": [
+    11,
+    1
+  ],
+  "radius": 3.71,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -177.49,
+        -13.32
+      ],
+      [
+        -177.49,
+        -52
+      ],
+      [
+        -173.15,
+        -111
+      ],
+      [
+        -173.15,
+        -180.61
+      ]
+    ]
+  ],
+  "pose": [
+    -177.49,
+    -29.437,
+    0,
+    0.017453
+  ],
+  "scope": "The service lane runs between the two Nassau corner stores. A narrow gap with raised planter edges leads into the garage wall and the service decks behind Palmer Square West.",
+  "remaining": "The centerline is adjusted slightly west of the map to clear the existing Palmer Square corners. Mechanical equipment, working doors, balcony spans and the far lot are representative.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Open lot and first garage edge · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=343&pitch=2&fov=90&pano=9QT-NopS6yMdFgIR_4MaxA"
+    },
+    {
+      "label": "Service railings and hedge · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=342&pitch=2&fov=90&pano=_58xGnSh28Q27uvAtFEBUQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -177.49,
+        -29.437,
+        0,
+        0.017453
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=1&fov=88&pano=6Q-1n_k7RsCD3tH94dH5jg",
+      "observation": "Three blind openings and a low flat cap stand on the left before the lot. Across the lane, rows of white sash, downpipes and a vent rise over a narrow foundation lip. There are no raised walks at this end.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -177.49,
+        -29.437,
+        -3.141593,
+        0.017453
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=1&fov=88&pano=6Q-1n_k7RsCD3tH94dH5jg",
+      "observation": "A lit clothing display and a projecting pale cap lead toward Nassau on the right. Opposite are a white arch, low blocked openings, high dark vents and the brick wall of the corner store.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Extended the service lane, replaced the low western wall and blind bays, added the eastern return and continued the shops with rails, stairs, air conditioners, service doors and bollards. Kept the original shop and gallery fronts.",
+  "files": [
+    "john-street.js",
+    "john-returns.js",
+    "west-returns.js",
+    "west-garden.js",
+    "palmer-west.js"
+  ],
+  "nextReview": "Check the transition between the lot and the first garage opening. Walk from the balcony behind the bent spoon to the alley crossing and compare the changing width."
+}

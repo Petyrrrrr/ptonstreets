@@ -1,0 +1,99 @@
+{
+  "id": "north-stanworth",
+  "name": "North Stanworth Drive at the courts",
+  "label": "North Stanworth",
+  "marker": [
+    -415.761,
+    -772.181
+  ],
+  "offset": [
+    5,
+    -14
+  ],
+  "radius": 5.395,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -479.27,
+        -774.217
+      ],
+      [
+        -463.24,
+        -773.46
+      ],
+      [
+        -383.06,
+        -771.3
+      ]
+    ]
+  ],
+  "pose": [
+    -415.761,
+    -774.332,
+    -3.141593,
+    0.069813
+  ],
+  "scope": "The stepped west row, mirrored courts on Stanworth Lane, split parking bays and the gables beyond the hedge.",
+  "remaining": "The street views date from September 2019 and December 2021. The row ends, stall counts, door colors and courtyard wings are approximate. The height survey predates the rebuilt townhouses. Views of Leigh Avenue show only the tops of roofs and rear walls.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Oblique view of cross gable · Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=216&pitch=4&fov=90&pano=HPpgquyHtgCcXczYokegng"
+    },
+    {
+      "label": "End of the parking row · Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=90&pano=HPpgquyHtgCcXczYokegng"
+    },
+    {
+      "label": "Double front gables across Stanworth Lane · Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=125&pitch=5&fov=90&pano=krUxy12BYrDQeWzv0mabKA"
+    },
+    {
+      "label": "Blades, lamp and crossing on Stanworth Lane · Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=170&pitch=5&fov=90&pano=krUxy12BYrDQeWzv0mabKA"
+    },
+    {
+      "label": "Toward the crossing · Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=90&pano=HPpgquyHtgCcXczYokegng"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        -415.761,
+        -774.332,
+        -3.141593,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=HPpgquyHtgCcXczYokegng",
+      "observation": "Behind the perpendicular parking bays, two pale gables face the road. The two-storey walls have cream siding and dark windows in groups of two or three. Short hedges flank the shallow shed roofs above the paired doors.",
+      "date": "Dec 2021",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "North",
+      "pose": [
+        -415.761,
+        -774.332,
+        0,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=HPpgquyHtgCcXczYokegng",
+      "observation": "White stripes separate the spaces on each side of a grass island. A tall row of tapered evergreens screens the lots beyond. A pale gable and a dormered roof show above the hedge. A tree and wooden lattice stand to the right.",
+      "date": "Dec 2021",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Replaced the flat building models with a stepped row of paired gables, a cross gable facing the path and two courts. Added steel rails, muted bronze porch roofs, dark casements, clipped planting, brown street blades and parking cuts. Kept both public walking strips clear. Shaped the distant roofs over the hedge.",
+  "files": [
+    "north-stanworth.js",
+    "oak-lane.js",
+    "bayard-stanworth.js",
+    "bayard-lane.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the ends of the parking rows and the step count at the corner from a newer view on the west side of Stanworth Lane."
+}

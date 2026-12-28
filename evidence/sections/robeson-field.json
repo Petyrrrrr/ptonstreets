@@ -1,0 +1,91 @@
+{
+  "id": "robeson-field",
+  "name": "Basketball court on Paul Robeson Place",
+  "label": "Court and field",
+  "marker": [
+    -271.835,
+    -328.84
+  ],
+  "offset": [
+    -15,
+    8
+  ],
+  "radius": 7.428,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -333.3,
+        -328.971
+      ],
+      [
+        -311.96,
+        -328.85
+      ],
+      [
+        -244.95,
+        -328.84
+      ],
+      [
+        -234.78,
+        -328.86
+      ]
+    ]
+  ],
+  "pose": [
+    -248.191,
+    -326.241,
+    -1.570796,
+    0.069813
+  ],
+  "scope": "The outdoor court and play area line the north side between the east drive into the YMCA grounds and the turn for Chambers.",
+  "remaining": "The ground survey predates the new goals. Fence depth, wire height, play equipment and the site tent are estimates. The white tent may be seasonal. The public walk ends at the roadside in this section.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Play pavilion behind the court · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=EEXvhegLzWBNeOKFT3zGtg"
+    },
+    {
+      "label": "Court, fence gate and open pavilion from 34 Paul Robeson Place",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=75&pano=69J9QonKL4iXyp2Edm8bPQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -248.191,
+        -326.241,
+        -1.570796,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=90&pano=EEXvhegLzWBNeOKFT3zGtg",
+      "observation": "Dark mesh on the left reveals a blue court. Trees, a grass verge, hydrangeas and a low brick edge on dark timber lead toward the Chambers turn. Wires follow the street.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -248.191,
+        -326.241,
+        1.570796,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=90&pano=EEXvhegLzWBNeOKFT3zGtg",
+      "observation": "Tall wood fencing and capped posts line the left under cables. Across the double yellow, black links, mature trees and a narrow verge separate the walk from the field.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Added six baskets inside the mapped court, dark mesh, blue surfacing, a pavilion and slide, a white tent and a picnic table. Added capped timber posts, a lower brick return with flowers and the utility line. Removed two estimated houses behind the court. Two June views show the open apron, low pavilion and playground. Placed the roadside fence, gate and two mature trees by sighting along the curb.",
+  "files": [
+    "robeson-field.js",
+    "west-landmarks.js",
+    "robeson-place.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the east end of the fence from the Chambers turn. Locate the change to brick and flowering shrubs relative to the last timber post."
+}

@@ -1,0 +1,152 @@
+{
+  "id": "st-pauls",
+  "name": "St. Paul Church and School",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        491.24,
+        0
+      ],
+      [
+        626.78,
+        0
+      ]
+    ]
+  ],
+  "radius": 14,
+  "pose": [
+    517.91,
+    1.9,
+    0.022,
+    0.22
+  ],
+  "marker": [
+    538,
+    0
+  ],
+  "offset": [
+    -24,
+    -21
+  ],
+  "label": "St. Paul",
+  "scope": "The north side from Moore Street to Moran Avenue. The church, school and central paver path follow mapped outlines. The parish documents an 88-foot bell tower and a 10-foot statue. June 2026 views guide the rose window, entrance arches, approach and school courtyard. Across Nassau, the June 2026 views show the Charlton showroom and upper gables. The June 2011 views show white and yellow porches east of Charlton and part of the office row beyond them. June 2026 shows the dormers, porch openings and the side of each brick entry. Opposite Moore Street the two June 2026 angles distinguish the narrow two-storey bay with a centered dormer at 199 from the brick and stone entrance at 201.",
+  "remaining": "The exterior tracery, statue, glass colors and upper landing are approximations. Mature trees obscure the edge of the school’s east wing. The service drive, rear wings and fenced grounds are background. Branches obscure the eastern end of the roof over the tile showroom. Secondary doors and service buildings are approximate. The carved relief on 201 is illustrative. The papered windows may be temporary. The west edge of the showroom is constrained by the mapped walk beside Charlton. The shop’s west display bay may be narrower here than in the June 2026 view. The interior of the arch at 215, the 217 entrance and the flight count on the exterior stair are estimates. Only part of the sign at 225 is visible.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Bell tower and portals",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=307&pitch=18&fov=86&pano=WDLewRRKi_nMPSsarJCj3w"
+    },
+    {
+      "label": "School atrium and front lawn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=88&pano=D0QETLBFhMaOmOInzbo7MQ"
+    },
+    {
+      "label": "The tile showroom and fanlight at 203–205",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WDLewRRKi_nMPSsarJCj3w&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "Higher angle on the shingled gables",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_GdUXlPFYvZ1B9mCfasIMQ&heading=157&pitch=22&fov=80"
+    },
+    {
+      "label": "Charlton corner return",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_GdUXlPFYvZ1B9mCfasIMQ&heading=211&pitch=13&fov=66"
+    },
+    {
+      "label": "Earlier white gable and paired yellow porches",
+      "date": "Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1JMt1_GFoQDj18wduo8-rw&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "Copper hoods beyond a bus",
+      "date": "Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h3Cy92oEvBL2d4wUvEurnQ&heading=160&pitch=7&fov=90"
+    },
+    {
+      "label": "199 and 201 from across the road",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_-nkwcb8O_0s7sBOY_8K2w&heading=160&pitch=9&fov=90"
+    },
+    {
+      "label": "199 dormer and side of the angled bay from the service lane entrance",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ztu2s-Gkp19dnZLWvApbSA&heading=114&pitch=8&fov=89"
+    },
+    {
+      "label": "White gable and low porch east of the drive",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WDLewRRKi_nMPSsarJCj3w&heading=115&pitch=9&fov=70"
+    },
+    {
+      "label": "The paired yellow porch and dormers at 211–213 and the higher red brick cornice at 215",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4t4MX8ZdGONBaDfu3bx88g&heading=160&pitch=6&fov=90"
+    },
+    {
+      "label": "The open arches across the porch at 215, viewed past the drive",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4t4MX8ZdGONBaDfu3bx88g&heading=106&pitch=6&fov=76"
+    },
+    {
+      "label": "The school wings frame the gray atrium wall behind the fence",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4t4MX8ZdGONBaDfu3bx88g&heading=340&pitch=6&fov=90"
+    },
+    {
+      "label": "The outside iron stair, brick offices and two copper hoods across the drive",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Nh3YcyTF3ReHJp-iQ6lDQA&heading=160&pitch=6&fov=90"
+    },
+    {
+      "label": "Part of the Craft Cleaners entrance. A tree conceals the left side",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MRfwqKEDqzj9Bvte387jxQ&heading=188&pitch=4&fov=52"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        538.5,
+        1.93,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=88&pano=WDLewRRKi_nMPSsarJCj3w",
+      "observation": "Two mature trees stand in front of the school’s buff walls and recessed courtyard. A close-cut hedge and a line of meters continue down the sidewalk. A white gable and pale yellow porches stand across the street.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        538.5,
+        1.93,
+        -4.71238898038469,
+        0.05235987755982988
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=3&fov=88&pano=WDLewRRKi_nMPSsarJCj3w",
+      "observation": "A crossing and a school pedestrian sign precede the clipped lawn hedge. The approach is set well back on the right. The separate 307° view turns toward the rose window and the open tower to its left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the granite gable, rose and seven narrow lights, two door arches, figure, open belfry and paver approach. The drive separates the church from a school with two projecting wings and a glazed link. Added both sides of the Charlton corner, the raised display and shingle gables at 203, the porch row, three-story offices and cleaners across the parking court. At 199 the six steps now lead to a left-hand French door. A three-sided bay, angled blinds, fishscale shingles and gray shutters cover the right side. The hipped brick building alongside now has three upper sash, a papered ground-floor pair to the left and a carved arch above the double door to the right. A closer comparison from Charlton moves the small tree to the east of both church portals, raises the rose within its surround and separates the front parapet from the roof. Across Nassau, the five upper sash, fanlight, two adjacent dormers and recessed shop entrance now align with two independent sight lines. The gables over the showroom meet near the head of the cornice. The next white house east of the driveway has a shallow hip over the ground-floor porch. At 209 a second ridge runs across the gable seen from Charlton. The white porch of 211–213 sits below two dormers. A pair of open fan transoms replaces the enclosed bay at 215. At 219 the white-framed entrance moved to the right. Both projecting windows at 221–223 sit to the right of a red door. The closer angle and parcel description support a single storey at 225 with tall glazing. The church, school wings and glazed link now have independent level thresholds. The public pavement and the path toward the doors still follow the slope. The side sash on each school wing also follow the floor level across the courtyard.",
+  "files": [
+    "east-st-pauls.js",
+    "east-details.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-charlton.js",
+    "east-offices.js",
+    "east-houses.js",
+    "east-parish.js",
+    "east-residences.js"
+  ],
+  "nextReview": "Compare the width of the church steps and their side rails from a second position on Moore Street. Check the alignment of the paved path with the two doors."
+}

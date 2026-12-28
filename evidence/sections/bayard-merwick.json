@@ -1,0 +1,98 @@
+{
+  "id": "bayard-merwick",
+  "name": "Bayard Lane at Merwick",
+  "label": "Merwick",
+  "marker": [
+    -489.322,
+    -485.278
+  ],
+  "offset": [
+    -17,
+    4
+  ],
+  "radius": 9.031,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -485.981,
+        -460.04
+      ],
+      [
+        -489.57,
+        -487.17
+      ],
+      [
+        -494.38,
+        -519.64
+      ],
+      [
+        -495.5,
+        -527.3
+      ]
+    ]
+  ],
+  "pose": [
+    -489.095,
+    -464.939,
+    0.174533,
+    0.069813
+  ],
+  "scope": "US 206 between the YWCA lawn and Oak Lane. A warm white three-storey wing with shutters and a covered entry faces the stepped retaining wall and spruce trees across the road.",
+  "remaining": "The tree canopy, hedge heights and cover behind the retaining wall are visual estimates. The center window pattern, porch depth and Cleveland Lane returns are less certain than the street-facing outlines.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "84 Bayard Lane and spruces · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=240&pitch=5&fov=90&pano=RNmif1oz4UX1PRA3Qw2g3A"
+    },
+    {
+      "label": "White clapboard, canopy and rail fence · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=60&pitch=5&fov=90&pano=RNmif1oz4UX1PRA3Qw2g3A"
+    },
+    {
+      "label": "Cream plaster at 2 Cleveland Lane · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=240&pitch=4&fov=90&pano=zv0Qxh9xqxpABU5n4p8EHw"
+    },
+    {
+      "label": "Oak and the rail fence · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=60&pitch=4&fov=90&pano=zv0Qxh9xqxpABU5n4p8EHw"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -489.095,
+        -464.939,
+        0.174533,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=330&pitch=4&fov=90&pano=RNmif1oz4UX1PRA3Qw2g3A",
+      "observation": "A white wall steps up beside the drive on the left. On the right a pole and wires follow the verge. A dashed line leads to the turn pocket and a yellow warning sign stands ahead.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -489.095,
+        -464.939,
+        -2.96706,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=150&pitch=4&fov=90&pano=RNmif1oz4UX1PRA3Qw2g3A",
+      "observation": "A yellow hatched area points back toward Robeson. On the left a low rail fence gives way to a much taller pale wood screen.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Built the Merwick apartment block with a lower roof on Oak, the low retaining wall and spruces at 84 Bayard and the recessed porch, four-light projection, paired cream stacks and clipped shrubs at 2 Cleveland Lane. Shortened the outer upper sash under the falling eave.",
+  "files": [
+    "bayard-stanworth.js",
+    "bayard-gatehouse.js",
+    "bayard-lane.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Recheck the offset between the square posts and four-light upper projection from Cleveland Lane, clear of the hedge."
+}

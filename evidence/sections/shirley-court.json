@@ -1,0 +1,100 @@
+{
+  "id": "shirley-court",
+  "name": "Shirley Court and Torrey Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        14.01,
+        -490.21
+      ],
+      [
+        14.32,
+        -498.04
+      ],
+      [
+        16.12,
+        -540.83
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    13.744,
+    -498.048,
+    0,
+    0.06981317007977318
+  ],
+  "marker": [
+    14.32,
+    -498.04
+  ],
+  "offset": [
+    46,
+    -7
+  ],
+  "label": "Shirley",
+  "scope": "The offset street entrances share a short approach on Witherspoon. Side views distinguish 156, the porch beyond Torrey Lane and the green awning across the road.",
+  "remaining": "The northern edge of 156 was shortened for the walk. The roof behind the balcony, size of the newer building, glass colors and entrances on the side streets are estimates. Older doorway and bay arrangements differ in the municipal record. The two sightlines constrain the apparent garage width better than its setback.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        13.744,
+        -498.048,
+        0,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=0XVnKZGvQ5TNq4USUs0eOQ",
+      "observation": "Torrey Lane opens to the left near a one-way sign. Projecting porch, leafy tree and dark glass storefront follow. At the right edge, a green restaurant awning is followed by a tan pair of gables above a brick base. Painted bicycle symbols follow the double yellow lines.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        13.744,
+        -498.048,
+        -3.141592653589793,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=0XVnKZGvQ5TNq4USUs0eOQ",
+      "observation": "A cream brick building with a roof rail stands across Shirley Court at the left by two gray garage doors. A crossing leads toward the west sidewalk. Two lamps and a pole stand beside its raised walk, with a cream corner house on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the twin gables and balconies at 156, a tree and porch north of the lane, and dark brick with full-height glazing at 160. The east side has the restaurant in a red gable, a low brick base under tan siding and a modern garage across Shirley Court. The two visible garage doors face Shirley Court, past the corner of the cream brick block.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-shirley.js",
+    "nassau-porches.js",
+    "nassau-stoops.js",
+    "nassau-witherspoon-north.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Looking east · Hunan and Shirley Court",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=0XVnKZGvQ5TNq4USUs0eOQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Looking west · two balconies beside Torrey Lane",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=0XVnKZGvQ5TNq4USUs0eOQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Looking southwest · the corner at 156",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=203&pitch=6&fov=90&pano=0XVnKZGvQ5TNq4USUs0eOQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Looking northwest · porch and glass shop",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=302&pitch=5&fov=90&pano=0XVnKZGvQ5TNq4USUs0eOQ",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Look back across the Shirley Court driveway from several meters to the east to check the depth of the modern stair tower relative to its garage doors."
+}

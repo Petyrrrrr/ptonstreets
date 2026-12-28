@@ -1,0 +1,124 @@
+{
+  "id": "tulane-south",
+  "name": "South Tulane and the Record Exchange",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        112,
+        -13.4
+      ],
+      [
+        112,
+        -38
+      ],
+      [
+        114.24,
+        -42.84
+      ],
+      [
+        114.92,
+        -65.99
+      ],
+      [
+        116.02,
+        -90.09
+      ],
+      [
+        117.99,
+        -140.88
+      ]
+    ]
+  ],
+  "radius": 6,
+  "pose": [
+    116.35,
+    -72.6,
+    0,
+    0.05235987755982988
+  ],
+  "marker": [
+    115.22,
+    -72.6
+  ],
+  "offset": [
+    57,
+    -4
+  ],
+  "label": "S Tulane",
+  "scope": "The June pair covers the narrow lane between Nassau and Spring. The west-facing oblique shows a second business under the Record Exchange gable, with a green hood at number 18, a white garage door and the dark record shop sign beyond.",
+  "remaining": "The exact sign design, poster arrangement and entry dimensions are estimates. The vehicles and cable runs illustrate the court. Stall counts and upper-level stair dimensions remain unverified. A van hides the lower door from the June corner view. The delivery interior, exact canopy projections, position of each tread and rear walls on Lincoln Court are estimates.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        116.35,
+        -72.6,
+        0,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=90&pano=IQNmbizl1ApgpsMYS_RdOg",
+      "observation": "Looking toward Spring, a cream and brick multistory frontage and the garage close the view. A dark metal stair, dormered roof, utility lines and parked cars are visible near the far end. A plain red brick wall flanks the parking area on the east.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        116.35,
+        -72.6,
+        -3.141592653589793,
+        0.05235987755982988
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=IQNmbizl1ApgpsMYS_RdOg",
+      "observation": "Looking toward Nassau, a parking lot opens beside the lane. A pale, tiled two-story building on the west precedes a yellow wall with bent lamp arms. The Record Exchange sign is clearer in the separate view across the street.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Continued the shop returns up South Tulane and separated the salon at 18 from the record shop at 20. Added the shallow gable, green canopy, painted wave panel, overhead door, black rails and sloping entrance. The two businesses have separate finder destinations. Marked two courts behind Nassau and placed utility poles along the east edge of South Tulane. Set the roof ridges at 14 and 18–20 on fixed elevations above the sloping lots. The market at Spring has a recessed corner entrance with the arch and flag visible below its projecting white canopy. Recessed the delivery bay south of the blank market wall. The long shop run has three awnings separated by white lights. Moved the iron stair at 41 Spring onto its short return. Across Lincoln Court, the left landing serves two white doors and the right serves one. Closed the outer ends of the iron landings, separated the wall lamps from the storefront glass and removed a projecting brick edge between two awnings. Set the two globe lights apart along the west walk. Moved the South Tulane and No Outlet signs toward the Lincoln Court corner and added the overhead line.",
+  "files": [
+    "nassau-central.js",
+    "nassau-window-atlas.js",
+    "nassau-side-streets.js",
+    "nassau-spring.js",
+    "nassau-yards.js",
+    "nassau-dohm.js",
+    "nassau-central-buildings.js",
+    "nassau-civic.js",
+    "nassau-residential.js",
+    "nassau-lots.js",
+    "nassau-edge.js",
+    "roadside.js",
+    "approaches.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Record Exchange and Studio Copacabana",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=291&pitch=5&fov=90&pano=IQNmbizl1ApgpsMYS_RdOg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Service bay and deli awning",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=s-p8cJNXjOLRdKAa-g_51w",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Across to Lincoln Court",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=s-p8cJNXjOLRdKAa-g_51w",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Two flights at Lincoln Court",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=69&pano=s-p8cJNXjOLRdKAa-g_51w",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Lamp and young trees north of the market",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=284&pitch=4&fov=44&pano=rZdE1P8VvxZp6-VSN2_GIw"
+    }
+  ],
+  "nextReview": "Check the width of the garage door against the gap between the salon and record shop. Look south from the Spring Street end to resolve the metal stair and exposed east wall."
+}

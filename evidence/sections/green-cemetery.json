@@ -1,0 +1,133 @@
+{
+  "id": "green-cemetery",
+  "name": "Witherspoon from Green to Quarry",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        7.99,
+        -269.22
+      ],
+      [
+        8.14,
+        -274.11
+      ],
+      [
+        8.25,
+        -278.06
+      ],
+      [
+        9.25,
+        -316.58
+      ],
+      [
+        9.71,
+        -330.19
+      ],
+      [
+        10.04,
+        -338.59
+      ],
+      [
+        10.41,
+        -346.15
+      ],
+      [
+        10.71,
+        -352.3
+      ],
+      [
+        11.43,
+        -381.94
+      ],
+      [
+        12.47,
+        -416.22
+      ],
+      [
+        12.75,
+        -425.67
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    9.49,
+    -355.13,
+    0,
+    0.06981317007977318
+  ],
+  "marker": [
+    10.78,
+    -355.13
+  ],
+  "offset": [
+    -49,
+    -23
+  ],
+  "label": "Robeson",
+  "scope": "The June 2026 pair at the cemetery entrance looks along Witherspoon. Views across the street show the turned gate piers and Paul Robeson House. Two additional positions show the paired doors at 116–118, the porch and nine brackets at 120 and the church near Quarry.",
+  "remaining": "The west porch depths, basement exposure, gate dimensions and height of the steeple are estimates. The north approach to Quarry is less clear. Monument sizes and spacing beyond the fence are illustrative.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        9.49,
+        -355.13,
+        0,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=h4fV3pQawCc5xn65AXkdvA",
+      "observation": "The mausoleum, pine and shrubs edge the cemetery on the right. The narrow dark shingled shop on the left has a white front and a bright OPEN sign beneath its gable. The porches and utility poles continue past parked cars.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        9.49,
+        -355.13,
+        -3.141592653589793,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=h4fV3pQawCc5xn65AXkdvA",
+      "observation": "At Green, crosswalks span both streets. The high yellow porch over brick and red hydrant lead to a glimpse of the brick arts building on the right. On the left the iron fence stands above a low stone wall by the lamps.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Built the masonry gate, mausoleum, iron fence and low retaining course near Green. Added six individual frontages on the opposite sidewalk, including the raised porches, a narrow storefront and the pediment and belfry of Witherspoon Street Presbyterian Church.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-witherspoon-north.js",
+    "nassau-boundaries.js",
+    "nassau-cemetery.js",
+    "nassau-stoops.js",
+    "nassau-porches.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Stone gate posts and the side of the mausoleum",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=h4fV3pQawCc5xn65AXkdvA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Paul Robeson House to the row north of 114",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=7&fov=90&pano=h4fV3pQawCc5xn65AXkdvA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Hipped porch at number 120",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=8&fov=90&pano=ozSoWRIBIJj0AA1AGLT57A",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Church pediment and white porch",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=8&fov=90&pano=ZFdsXb-fvMPBu8eLqR2Ejw",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the height of the porch deck relative to the Green Street sidewalk from the southwest corner of the intersection."
+}

@@ -1,0 +1,135 @@
+{
+  "id": "first-baptist",
+  "name": "First Baptist Church and Dorothea’s House",
+  "label": "First Baptist",
+  "marker": [
+    -179.702,
+    -330.583
+  ],
+  "offset": [
+    12,
+    7
+  ],
+  "radius": 5.45,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -207.14,
+        -317.4
+      ],
+      [
+        -202.87,
+        -322.42
+      ],
+      [
+        -199.19,
+        -326.48
+      ],
+      [
+        -195.82,
+        -328.67
+      ],
+      [
+        -189.25,
+        -330.58
+      ],
+      [
+        -181.01,
+        -330.51
+      ],
+      [
+        -176.72,
+        -330.75
+      ],
+      [
+        -173.89,
+        -332.91
+      ],
+      [
+        -172.29,
+        -335.87
+      ],
+      [
+        -172.05,
+        -345.15
+      ]
+    ]
+  ],
+  "pose": [
+    -179.702,
+    -331.506,
+    -2.286381,
+    0.087266
+  ],
+  "scope": "John Street curves between the two buildings and meets Green Street to the north. Oblique views from Paul Robeson Place resolve the stair, cupola and five tall windows on the south side.",
+  "remaining": "The entrance rails, precise height of each tread, path edges, notice lettering and metal garden marker are estimates. The interior and the completed work at Dorothea’s House are outside this review. The masonry behind that stair and the west end of the back wall remain partly hidden.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Cupola and southern elevation · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=37&pitch=8&fov=90&pano=dqi_5rva-zmHA6eLh28_tA"
+    },
+    {
+      "label": "Splayed main stair · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=43&pitch=4&fov=46&pano=dqi_5rva-zmHA6eLh28_tA"
+    },
+    {
+      "label": "Garden from Paul Robeson Place · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=7&fov=90&pano=dqi_5rva-zmHA6eLh28_tA"
+    },
+    {
+      "label": "Silver marker · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=342&pitch=0&fov=24&pano=dqi_5rva-zmHA6eLh28_tA"
+    },
+    {
+      "label": "Dorothea’s House from the divided approach · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=90&pano=Y_-zAFBFt96h1qywzLwRrQ"
+    },
+    {
+      "label": "Sidewalk west of the stair · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=115&pitch=8&fov=66&pano=PidHvVZzHVEqPBWtHRe1TQ"
+    },
+    {
+      "label": "Rear landing on the John Street side · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=208&pitch=8&fov=64&pano=CLbOOtjZ50rb3yp2HeEI2w"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -179.702,
+        -331.506,
+        -2.286381,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=111&pitch=5&fov=90&pano=FA92yctKHwS0pCXyOsz1UA",
+      "observation": "The white church has a green cap and cross above a louvred belfry, overlapping slate gables, dark timber brackets and two lower entrance gables. A notice board stands left of the smaller glazed door. The main stair fans out below a covered landing.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -179.702,
+        -331.506,
+        0.855211,
+        0.087266
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=291&pitch=5&fov=90&pano=FA92yctKHwS0pCXyOsz1UA",
+      "observation": "The opposite cream gable has red masonry at the openings and a darker stone base. Steps on the side face John Street. Part of the property is fenced for work.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Built the church and its additions, bracketed gables, octagonal belfry, separate entrances and eight rising treads. Linked the exterior landing to the street walk. Added two old pines, low edging and a small silver garden marker opposite the stair. A narrow steel stair continues up the rear wall at Dorothea’s House. Seated the three shrubs at the John Street stair according to the size of each crown.",
+  "files": [
+    "first-baptist.js",
+    "west-landmarks.js",
+    "bayard-lane.js",
+    "bayard.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the northern return of the main stair, railing positions and connection to the lower door from a position on the front walk. Revisit Dorothea’s House when the work fence is gone."
+}

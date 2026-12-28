@@ -25,8 +25,8 @@
     31
   ],
   "label": "Chambers St",
-  "scope": "Checked the Graduate roofline, alley opening, street crossings and campus edge in both directions. The signal farther west is at Bank Street. Chambers has a stop sign.",
-  "remaining": "The escape geometry, hotel dormer spacing and campus skyline are estimated. The camera is on the straightened street axis. Parked vehicles are representative.",
+  "scope": "Checked the Graduate roofline, alley opening, street crossings and campus edge in both directions. The signal farther west is at Bank Street. Chambers has a stop sign. The June 2026 cross-street views resolve the Madison entrance, office ramp, projecting oriel, four high corner pinnacles and open arch into Holder Court.",
+  "remaining": "The iron escape, hotel dormer widths and campus skyline are estimates. A bus, street trees and oblique views obscure portions of 20 Nassau. The bakery suite is inferred from its pink display, local photos and published address. Kipos appears on a window notice. The supplemental ramp view uses the map station at (−229.27, 2.13) m. The existing east and west review poses retain the earlier calibration at (−226, 3.5) m.",
   "photos": [
     {
       "label": "E17",
@@ -45,6 +45,24 @@
       "src": "../streets/img/W621.jpg",
       "source": "https://kartaview.org/details/2069550/621",
       "date": "2020-01"
+    },
+    {
+      "label": "B1394",
+      "src": "../streets/img/B1394.jpg",
+      "source": "https://kartaview.org/details/9194649/1394",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1395",
+      "src": "../streets/img/B1395.jpg",
+      "source": "https://kartaview.org/details/9194649/1395",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1397",
+      "src": "../streets/img/B1397.jpg",
+      "source": "https://kartaview.org/details/9194649/1397",
+      "date": "2024-07"
     },
     {
       "label": "F1398",
@@ -99,15 +117,65 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=V-VeMN4PHxXC-fdp4AftFw",
-      "observation": "The Graduate blade is readable down the street, with plain upper windows and dormers against the roof. On the campus side, parked cars and broad tree crowns frame a lawn where the model showed a long stone wall.",
+      "observation": "The Graduate blade is readable down the street, with plain upper windows and small dormers against a dark roof. The traffic signal stands farther west at Bank Street. On the campus side parked cars and broad crowns frame a lawn where the model once showed a long wall.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Added the ZOË fire escape, bench and board, double-sided Graduate lettering, a tapered median border, campus parking and a deeper canopy. The false campus wall and hotel shutters were removed.",
+  "changes": "Added the ZOË fire escape, bench, board, tapered median, campus parking and deeper canopy. Removed the false campus wall and hotel shutters. Rebuilt the hotel with eleven main bays, a copper mansard and a double-sided blade. Restored the doorway and shop order at 20 Nassau with earlier names in the finder. Replaced the repeated campus shells with the six tall Madison windows, recessed ramp, Holder Tower and daylight through the passage. Shifted the nearest trees to clear the entrances.",
   "files": [
     "nassau-edge.js",
     "campus-returns.js",
-    "nassau.js"
+    "nassau.js",
+    "bayard.js",
+    "bank-street.js",
+    "twenty-nassau.js",
+    "build.js",
+    "west-campus.js",
+    "college-stone.js",
+    "madison-hall.js",
+    "holder-hall.js"
   ],
-  "nextReview": "Count visible hotel dormers and compare their spacing to the window bays. Check the fire escape silhouette from the other approach."
+  "nextReview": "Check the depth of the recessed entrance at 20 Nassau and the bakery sign between Jammin’ Crepes and Nassau Barbers from the opposite sidewalk without a bus in front.",
+  "panoramas": [
+    {
+      "label": "Chase and the old bank façade · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=328&pitch=13&fov=68&pano=AgOQZyJBKuCw1CNjFcC5Qw"
+    },
+    {
+      "label": "Graduate roofline · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=15&pitch=12&fov=66&pano=AgOQZyJBKuCw1CNjFcC5Qw"
+    },
+    {
+      "label": "20 Nassau door sequence · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=299&pitch=5&fov=63&pano=e4kHb-TcBbCqZmAo-gOX7w"
+    },
+    {
+      "label": "Jammin’ Crepes to Nassau Barbers · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=286&pitch=1&fov=24&pano=e4kHb-TcBbCqZmAo-gOX7w"
+    },
+    {
+      "label": "Greek Bites and Sakrid · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=317&pitch=1&fov=33&pano=e4kHb-TcBbCqZmAo-gOX7w"
+    },
+    {
+      "label": "Madison Hall entrance · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=12&fov=78&pano=e4kHb-TcBbCqZmAo-gOX7w"
+    },
+    {
+      "label": "Rockefeller College office ramp · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=183&pitch=12&fov=90&pano=V-VeMN4PHxXC-fdp4AftFw"
+    },
+    {
+      "label": "Holder Tower and west oriel · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=29&fov=86&pano=srChNZWAdVQErrw9L4D0Nw"
+    },
+    {
+      "label": "Tower base · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=144&pitch=5&fov=46&pano=srChNZWAdVQErrw9L4D0Nw"
+    },
+    {
+      "label": "Open arch toward Holder Court · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=6&fov=66&pano=dpiDNkkV-TaKbcdYJt0ucg"
+    }
+  ]
 }

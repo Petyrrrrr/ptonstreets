@@ -30,8 +30,8 @@
     31
   ],
   "label": "Witherspoon",
-  "scope": "Checked the Hamilton gables, bank arches, campus gate and the signal arms with paired signs. Tested lanes and crossings through the intersection.",
-  "remaining": "The paired view does not resolve every sign, poster, interior or distance to the gate. Tree sizes and stationary traffic are staged.",
+  "scope": "Checked the Hamilton gables, bank arches, campus gate and the signal arms with paired signs. Tested lanes and crossings through the intersection. The June 2011 view of Maclean House shows five upper windows, a four-column white porch and a flagstone path through the low fence. The front-facing view shows a shared upper wall over 80–84, a projecting bay over 86 and four levels above the arches at 90. The older PNC view and E24–26 show six windows per row. The 84 Nassau tenant follows the October 2026 opening report.",
+  "remaining": "The paired view does not resolve every sign, poster, interior or distance to the gate. Tree sizes and stationary traffic are staged. The house view predates the other panoramas. The dormer depth, ramp alignment, garden edge and exact fence height are estimates. Number 84 had a dark, partly blank fascia in June. Its later graphics are estimates. The 2025 proposal informs the left lobby door at 90. The June view does not establish completion. Window depths, diners’ tables and the side clerestory remain approximate.",
   "photos": [
     {
       "label": "W606",
@@ -80,6 +80,42 @@
       "src": "../streets/img/W616.jpg",
       "source": "https://kartaview.org/details/2069550/616",
       "date": "2020-01"
+    },
+    {
+      "label": "W605",
+      "src": "../streets/img/W605.jpg",
+      "source": "https://kartaview.org/details/2069550/605",
+      "date": "2020-01"
+    },
+    {
+      "label": "E24",
+      "src": "../streets/img/E24.jpg",
+      "source": "https://kartaview.org/details/2069430/24",
+      "date": "2020-01"
+    },
+    {
+      "label": "E25",
+      "src": "../streets/img/E25.jpg",
+      "source": "https://kartaview.org/details/2069430/25",
+      "date": "2020-01"
+    },
+    {
+      "label": "E27",
+      "src": "../streets/img/E27.jpg",
+      "source": "https://kartaview.org/details/2069430/27",
+      "date": "2020-01"
+    },
+    {
+      "label": "F1430",
+      "src": "../streets/img/F1430.jpg",
+      "source": "https://kartaview.org/details/9194681/1430",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1435",
+      "src": "../streets/img/F1435.jpg",
+      "source": "https://kartaview.org/details/9194681/1435",
+      "date": "2024-07"
     }
   ],
   "pair": [
@@ -92,7 +128,7 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=-2&fov=88&pano=CuU2mE41_-TQ7z_DbyrBKA",
-      "observation": "At 84 Nassau the corner bank has three prominent pale arches, greenish fanlights and dark inset glazing. The Tudor corner shows beyond it. Curb fixtures include urns and a colorful posting cabinet. The render had four arches.",
+      "observation": "At 90 Nassau the corner bank has three prominent pale arches, greenish fanlights and dark inset glazing. The Tudor corner shows beyond it. Curb fixtures include urns and a colorful posting cabinet. The render had four arches.",
       "date": "Jun 2026"
     },
     {
@@ -108,11 +144,55 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Corrected the bank arch count and side massing, added a wall of lobby glazing, gate piers, curb urns, poster cylinder and tree cover. Removed the extra ONLY legend in the turn lane.",
+  "changes": "Corrected the bank arch count and side massing, added a wall of lobby glazing, gate piers, curb urns, poster cylinder and tree cover. Removed the extra ONLY legend in the turn lane. Opened the Maclean path west of the stone gate and replaced the stock brick block with a yellow house, white entrance and central dormer. Gave PNC a central porch, spaced six sashes across each floor and wrapped the upper glazing round the corner. Joined the terracotta strip above Kung Fu Tea, The Nassau Diner and Ooika. Retained PROOF as a former name for 84. Restored the oriel at 86, the five-storey bank and its continuous dark cornice. Spaced the younger trees and acorn lights below the corner oriel and along the diner frontage using the views from both streets.",
   "files": [
     "witherspoon.js",
     "nassau.js",
-    "campus-returns.js"
+    "campus-returns.js",
+    "west-campus.js",
+    "maclean-house.js",
+    "nassau-edge.js",
+    "build.js",
+    "nassau-tea.js",
+    "nassau-ninety.js",
+    "nassau-pnc.js",
+    "nassau-pyne.js",
+    "witherspoon-west.js"
   ],
-  "nextReview": "Check gate pier spacing and the position of the signal signs from both approaches. Separate permanent signs from posters."
+  "nextReview": "Check both outer arches of 90 Nassau at sidewalk height to distinguish the approved lobby doors from the older glazing and locate the steps or panels below the left bay.",
+  "panoramas": [
+    {
+      "label": "Maclean House porch and gate · Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=6&fov=65&pano=zqezT1RG_GDrFX327Ndd1Q"
+    },
+    {
+      "label": "Four doors and the bank cornice · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=11&fov=78&pano=CuU2mE41_-TQ7z_DbyrBKA"
+    },
+    {
+      "label": "Shared upper wall and corner gable · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=25&fov=55&pano=CuU2mE41_-TQ7z_DbyrBKA"
+    },
+    {
+      "label": "Numbers 82 and 84 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=321&pitch=1&fov=45&pano=CuU2mE41_-TQ7z_DbyrBKA"
+    },
+    {
+      "label": "Green reflections and recessed doors · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=10&pitch=1&fov=32&pano=CuU2mE41_-TQ7z_DbyrBKA"
+    },
+    {
+      "label": "PNC fascia through the trees · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=288&pitch=9&fov=62&pano=CuU2mE41_-TQ7z_DbyrBKA"
+    },
+    {
+      "label": "PNC porch, six windows and clerestory · Jun 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=18&fov=84&pano=zqezT1RG_GDrFX327Ndd1Q"
+    },
+    {
+      "label": "Trees and oriel from Witherspoon",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=18&fov=84&pano=Kq0k2dlAHssqNsvis0sObA"
+    }
+  ]
 }

@@ -1,0 +1,115 @@
+{
+  "id": "wiggins-west",
+  "name": "Princeton Cemetery on Wiggins",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        7.99,
+        -269.22
+      ],
+      [
+        15.56,
+        -269.09
+      ],
+      [
+        55.62,
+        -271.78
+      ],
+      [
+        101.13,
+        -276.56
+      ],
+      [
+        131.91,
+        -279.8
+      ],
+      [
+        139.49,
+        -280.58
+      ],
+      [
+        189.19,
+        -287.61
+      ]
+    ],
+    [
+      [
+        101.13,
+        -276.56
+      ],
+      [
+        101.53,
+        -270.44
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    101.94,
+    -270.15,
+    -1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    101.13,
+    -276.56
+  ],
+  "offset": [
+    48,
+    -28
+  ],
+  "label": "Wiggins gate",
+  "scope": "The June 2026 pair looks along Wiggins from the eastern end of Sylvia Beach Way. The separate north-facing view shows the diagonals on the cemetery gate. Another station across from number 15 shows its brick panel pattern.",
+  "remaining": "The stones are illustrative. Trees hide parts of the drives and the utility yard is scenery. Temporary fencing and line equipment are omitted. The library elevation is only partly visible.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        101.94,
+        -270.15,
+        -1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=90&pano=VcyeANzOHPra2hl2GEjU-g",
+      "observation": "The cemetery runs along the left behind a grass buffer and a narrow dark fence. Taller monuments appear between trees. Utility wires lead toward a crossing sign and a one-way side street on the right. A fence obscures part of the gray-blue house.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        101.94,
+        -270.15,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=90&pano=VcyeANzOHPra2hl2GEjU-g",
+      "observation": "The brick utility building and its cream cornice rise on the left. A tall dark fence turns inward along its return. Beyond the wooden pole, white stones and mature trees follow the curve on the opposite side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the low iron enclosure, gate and clustered stones along the verge. Replaced the generic front at 15 Wiggins with a single entrance at the east end and three closed panels. Adjusted the library return toward Wiggins. The masonry panels share one cornice height above the sloping utility yard.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-civic.js",
+    "nassau-boundaries.js",
+    "nassau-cemetery.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Wiggins gate and the east family enclosure",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=90&pano=VcyeANzOHPra2hl2GEjU-g",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "The brick panels at 15 Wiggins",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=8&fov=90&pano=87IwjBp3rDp2_esS7VxmWA",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Compare the slope and stone enclosure east of the diagonally braced gate from the north walk at North Tulane."
+}

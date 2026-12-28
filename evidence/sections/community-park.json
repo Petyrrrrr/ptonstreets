@@ -1,0 +1,74 @@
+{
+  "id": "community-park",
+  "name": "Community Park Elementary School",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        33.61,
+        -1046.06
+      ],
+      [
+        37.2,
+        -1133.65
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    30.572,
+    -1082.453,
+    -1.5707963267948966,
+    0.10471975511965977
+  ],
+  "marker": [
+    35.094,
+    -1082.453
+  ],
+  "offset": [
+    -69,
+    2
+  ],
+  "label": "Community Park",
+  "scope": "The Witherspoon approach north of John Street to Guyot Avenue, the school frontage, sidewalk through the lawn and houses opposite.",
+  "remaining": "The view does not establish the text on the garden sign, the depth of the beds or the obscured main entrance. A vehicle and vegetation hide some porch details. The model reflects visible street elevations during the school renovations.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        30.572,
+        -1082.453,
+        -1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=5DaDsztxL5meXZK3h906hg",
+      "observation": "The blue-gray house opposite the school has a red door between white columns, shutters and flower boxes. To the left are the paired dark upper windows on a gray house and a brick return. The cream house to the right has a hip roof, two dormers and a porch.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        30.572,
+        -1082.453,
+        1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=5DaDsztxL5meXZK3h906hg",
+      "observation": "A low tan building with a deep green roof edge and a small square clerestory stands beyond a garden. A dark fence, planting beds, a white board and a small shed occupy the foreground. The path angles toward an entrance on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Split the angled school building into lower and higher flat-roofed wings. Added the long window bands, clerestory, garden and approach, the west sidewalk and the different roof and porch forms opposite.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-john.js",
+    "nassau-community-park.js",
+    "nassau-boundaries.js",
+    "nassau-porches.js"
+  ],
+  "nextReview": "After renovations, check how much of the garden and green roofline remains visible from the public crossing at Guyot Avenue."
+}

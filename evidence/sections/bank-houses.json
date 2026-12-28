@@ -1,0 +1,100 @@
+{
+  "id": "bank-houses",
+  "name": "Residential Bank Street",
+  "label": "Bank homes",
+  "marker": [
+    -311.13,
+    -119.75
+  ],
+  "offset": [
+    -14,
+    -4
+  ],
+  "radius": 6.643,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -304.96,
+        -65.86
+      ],
+      [
+        -317.65,
+        -176.36
+      ],
+      [
+        -316.49,
+        -178.87
+      ],
+      [
+        -313.86,
+        -180.41
+      ]
+    ]
+  ],
+  "pose": [
+    -308.304,
+    -83.538,
+    0.10472,
+    0
+  ],
+  "scope": "Detached and paired houses lead to the sharp bend. The three narrow southern houses face Bank with high gables. Many twins have a long ridge parallel to the street, with lower gables over the porch or clipped bays.",
+  "remaining": "The two main views date to 2011. Later views confirm only some colors and bays. The widths follow mapped roofs, with porch positions adjusted to keep the walk open. Obscured rear walls and roof intersections are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Teal gable and metal fence · Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=154&pitch=0&fov=88&pano=ygv_ICYY1opqNu7g0GjiCQ"
+    },
+    {
+      "label": "Blue-green paired frontage · Jul 2018",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=64&pitch=0&fov=88&pano=XM6XRXyfXewKwSSFMNK0ig"
+    },
+    {
+      "label": "Yellow and pale sage bays · Jul 2018",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=244&pitch=0&fov=88&pano=XM6XRXyfXewKwSSFMNK0ig"
+    },
+    {
+      "label": "Blue-gray and peach porches at the bend · Jul 2018",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=334&pitch=5&fov=90&pano=6HQKpldKqQtOzyio2Hs_hA"
+    },
+    {
+      "label": "White lattice and curb parking looking back · Jul 2018",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=154&pitch=5&fov=90&pano=6HQKpldKqQtOzyio2Hs_hA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -308.304,
+        -83.538,
+        0.10472,
+        0
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=334&pitch=0&fov=88&pano=8Qcp2NsPOUv9ct-2iRbo5g",
+      "observation": "A pale yellow house with a red sash surround and turned white porch stands on the left, followed by a cool gray projecting bay. Narrow walks, poles and parked cars accentuate the close spacing.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -308.304,
+        -83.538,
+        -3.036873,
+        0
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=154&pitch=0&fov=88&pano=8Qcp2NsPOUv9ct-2iRbo5g",
+      "observation": "A white gable with red trim faces the street on the left. Across the lane are a white porch frieze and a teal gable. Beyond a fenced gap the bank has a dark fire escape.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Rebuilt sixteen roof groups, turned the longer ridges, differentiated the three full-width porches near the bend and added rear openings facing the parking aisle. Added flower boxes, shingled gables, railings, poles, cables, east-side parking and trees.",
+  "files": [
+    "bank-houses.js",
+    "bank-details.js",
+    "bank-street.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check the two porch entrances and the color of the first house north of the west parking lot in a more recent view than 2019."
+}

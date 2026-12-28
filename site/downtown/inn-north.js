@@ -40,7 +40,7 @@ export function innNorth(zone,g,ref,sash){
  for(let a of [mid+1.169,mid+2.301,right-.062])
   box(a,.238,-reach+.203,.077,3.182,.176,0xddd8c8);
  for(let y of [.811,2.124,3.167])box(mid+2.276,y,-reach+.202,2.33,.079,.121,0xddd8c8);
- title('Reformation',mid+2.153,3.284,-reach+.241,1.83,.23,'#f3efdf','#322e27',500,'Georgia');
+ title('Reformation',mid+2.153,3.284,-reach+.306,1.83,.23,'#f3efdf','#322e27',500,'Georgia');
  for(let a of [left-.249,right+.277])lantern(a,2.983);
  const gallery=ref.span[1]-X;
  between(right+.634,gallery-.134,.127,.05,3.417,.145,cream);

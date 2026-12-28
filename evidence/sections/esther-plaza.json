@@ -1,0 +1,91 @@
+{
+  "id": "esther-plaza",
+  "name": "Paul Robeson Place at Esther Plaza",
+  "label": "Esther Plaza",
+  "marker": [
+    -135,
+    -295.745
+  ],
+  "offset": [
+    12,
+    7
+  ],
+  "radius": 7.4,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -169.69,
+        -298.32
+      ],
+      [
+        -138.29,
+        -295.99
+      ],
+      [
+        -101.35,
+        -293.24
+      ]
+    ]
+  ],
+  "pose": [
+    -134.995,
+    -297.261,
+    -3.141593,
+    0.10472
+  ],
+  "scope": "The ground-level entrance from Paul Robeson Place separates the west row from the garage and gabled residences to the east. The opposing view checks the fence and the small outbuilding.",
+  "remaining": "Dome radii, brick pier spacing, the grade inside the promenade and the shape of the upper walls are estimates. Trees obscure part of the north lot. The view does not establish access through the court.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Gables east of the walk · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=125&pitch=3&fov=90&pano=pXZsPSogyPVQQZkV7Dfqvg"
+    },
+    {
+      "label": "Vehicle entrance · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=5&fov=90&pano=-UxuQdV_gk5DNuGiM1LCyQ"
+    },
+    {
+      "label": "Fenced lawn opposite the garage · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=5&fov=90&pano=-UxuQdV_gk5DNuGiM1LCyQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        -134.995,
+        -297.261,
+        -3.141593,
+        0.10472
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=6&fov=90&pano=pXZsPSogyPVQQZkV7Dfqvg",
+      "observation": "Two polygonal brick bays with pale domed roofs flank a ground-level walk between brick piers. Low beds with stone edges follow the path. Round white lamps on black standards and paired meters stand along the curb.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "North",
+      "pose": [
+        -134.995,
+        -297.261,
+        0,
+        0.10472
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=6&fov=90&pano=pXZsPSogyPVQQZkV7Dfqvg",
+      "observation": "A low white gable stands just behind a green mesh fence. The white church is at left. A paired meter, timber pole, overhead wires and a large tree cross the view.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Replaced a single rounded end with two octagonal bays and curved roof profiles. Added the open court entrance, beds, benches, paired meters, globe lamps and white gable. Built a separate recessed vehicle door under a shallow arch farther east.",
+  "files": [
+    "palmer-residences.js",
+    "robeson-edge.js",
+    "robeson-place.js",
+    "west-landmarks.js",
+    "bayard.js"
+  ],
+  "nextReview": "Compare the two roof peaks and the width of the planted walk from the opposite curb. Check how far the garage door sits behind its arch from the angled view."
+}

@@ -1,0 +1,96 @@
+{
+  "id": "john-street",
+  "name": "Witherspoon and John Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        31.94,
+        -989.94
+      ],
+      [
+        33.23,
+        -1033.22
+      ],
+      [
+        33.39,
+        -1038.57
+      ],
+      [
+        33.61,
+        -1046.06
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    32.132,
+    -1028.775,
+    -1.5707963267948966,
+    0.10471975511965977
+  ],
+  "marker": [
+    33.23,
+    -1033.22
+  ],
+  "offset": [
+    52,
+    2
+  ],
+  "label": "John St",
+  "scope": "Both sides of Witherspoon from the driveway opposite the Packet building to the crossing just north of John Street. Additional views toward 299 show the earlier porch, a partly concealed house and the west-side path behind trees.",
+  "remaining": "The large tree and hedge obscure the elevation at 299. Its old roof form is an estimate. The plan at 303 has changed since the height survey. Only the street end is constrained by both views. Rear additions and hidden porch details remain approximate.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        32.132,
+        -1028.775,
+        -1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=XOJ5X_689TwL0DBBwdZuMA",
+      "observation": "A tall blue front with a white balcony and steep gable fills the center. A sash sits under the peak and a second roof shows behind it. Across the drive to the left a white side-gabled building has a long glass porch and a pale roof over the entrance.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        32.132,
+        -1028.775,
+        1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=XOJ5X_689TwL0DBBwdZuMA",
+      "observation": "Two large trees stand in the green strip. A wooden pole and acorn light mark the south side of the turn. The walk curves around John Street toward a two-story ochre wing of the school with long bands of white-trimmed windows.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the walk through the green strip, acorn lights, trees, the paired balcony and enclosed porch. Adjusted the setback at 303 against two positions. Added the higher John Street end of the school. Aligned the ends of the balcony from two camera stations and distinguished the white porch edge from the house return. The short walk from the enclosed porch beside 303 bends around the trunk in the front yard. Trimmed the concrete ends of the west walk to leave all six crossing bars visible.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-john.js",
+    "nassau-henry.js",
+    "nassau-community-park.js",
+    "nassau-porches.js",
+    "nassau-boundaries.js",
+    "road-markings.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Blue balcony north of 299",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=j98SrU2aYIwHWN-s_8JuKA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "West walk through the trees",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=j98SrU2aYIwHWN-s_8JuKA",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Check the date and extent of work behind the tree at 299 from a leafless public view or a later street-facing photograph."
+}

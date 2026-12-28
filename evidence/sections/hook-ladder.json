@@ -1,0 +1,165 @@
+{
+  "id": "hook-ladder",
+  "name": "North Harrison to the Hook and Ladder Company",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1297.39,
+        -9.5
+      ],
+      [
+        1297.39,
+        -11.6
+      ]
+    ],
+    [
+      [
+        1297.39,
+        -11.6
+      ],
+      [
+        1288.46,
+        -45.64
+      ]
+    ],
+    [
+      [
+        1288.46,
+        -45.64
+      ],
+      [
+        1282.3,
+        -73.92
+      ]
+    ],
+    [
+      [
+        1282.3,
+        -73.92
+      ],
+      [
+        1277.09,
+        -97.66
+      ]
+    ],
+    [
+      [
+        1277.09,
+        -97.66
+      ],
+      [
+        1270.31,
+        -126.68
+      ]
+    ]
+  ],
+  "radius": 8.11,
+  "pose": [
+    1278.9,
+    -97.72,
+    0.22689280275926285,
+    0.06981317007977318
+  ],
+  "marker": [
+    1278.9,
+    -97.72
+  ],
+  "offset": [
+    18,
+    -19
+  ],
+  "label": "Hook & Ladder",
+  "scope": "The first straight stretch north from Nassau. The 1957 firehouse is the main landmark. Low offices, a row of dormers at 14 and a raised lawn on the west side frame the two directions. Additional views at Spruce Circle document the approach to the public path toward Quarry Park.",
+  "remaining": "The municipal photograph predates the street view. Side windows, service areas and the exact size of the garage and steps opposite are estimates. The views show the building before any proposed replacement. Window layouts and paths through the interior gardens are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Three doors under a brick gable and distant cupola",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HfA4xnJZAmdfWl3R-VHoIg&heading=75&pitch=8&fov=90"
+    },
+    {
+      "label": "Bronze inscription and lamps over the doors",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HfA4xnJZAmdfWl3R-VHoIg&heading=66&pitch=11&fov=35"
+    },
+    {
+      "label": "The setback and garden fence farther north at Queenston Common",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=chY3uf1HPRqnAonSNgaYtw&heading=60&pitch=4&fov=90"
+    },
+    {
+      "label": "Looking across Harrison toward the low cream roof and taller wing of Lloyd Terrace",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qDJmLNNrvhEn99-6wcBDHQ&heading=249&pitch=5&fov=90"
+    },
+    {
+      "label": "Clipped hedge on the rise south of the shelter",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yVGkJmuoEBb1c7kZYXR4iA&heading=249&pitch=5&fov=90"
+    },
+    {
+      "label": "Entrance to Spruce Circle with brick gables, pale siding and a hanging sign",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pGfDGXopQ19h74x8danCVA&heading=249&pitch=5&fov=88"
+    },
+    {
+      "label": "Offset roof on the long low north row and the path behind the buildings",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=G1O80wvKraH9thoAtCkuSA&heading=249&pitch=5&fov=88"
+    },
+    {
+      "label": "Turning island, parking stripes and the fenced path toward Quarry Park",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FhMwyGYWUSy4z5Y621-Wdw&heading=250&pitch=5&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1278.9,
+        -97.72,
+        0.22689280275926285,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HfA4xnJZAmdfWl3R-VHoIg&heading=327&pitch=4&fov=90",
+      "observation": "A double yellow line climbs between narrow grass verges beneath overhead wires. At right a flagpole and low capped wall lead to a sloping roof and a tree by a bend in the walk. At left a pale clapboard house and garage gable rise behind shrubs and steps.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1278.9,
+        -97.72,
+        -2.9146998508305306,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HfA4xnJZAmdfWl3R-VHoIg&heading=147&pitch=4&fov=90",
+      "observation": "The station apron at left opens onto a parking area and a beige single story with dark glass. A large tree stands in front. On the right, white dormers interrupt the copper-colored mansard of a brick building behind the utility pole. Traffic lights mark Nassau in the distance.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Modeled the different slopes over the three-door hall and lower attached wing, the cupola set back along the ridge, the apron and flagstaff. Added the office to the south and the dormered roof opposite. Modeled the planted bank opposite and the lower garage gable behind it. A separate comparison farther north identifies the brick piers, weathered boards and garden planting at Queenston Common. Two additional views farther north show the low cream frontage at Lloyd Terrace and the hedge below it. The street-facing roofs now sit well below the brick courtyard wings. Rebuilt the offset roof at the entrance, added the painted island, parking bays and screening, and narrowed the collision spans at the north corner and outer bend. Each row at Queenston Common now steps down with the terrain. The Spruce Circle island has a continuous curb across the change in grade. The service wing and engine doors have separate levels so that all three garage openings sit in the apron. A garden tree sits beside the drive to the south on the side away from the public walk. Rear parking remains an estimate. The long wings at Lloyd Terrace now step individually down the slope, with low windows visible on the north side of the drive.",
+  "files": [
+    "east-firehouse.js",
+    "east-jugtown.js",
+    "east-harrison.js",
+    "east-residences.js",
+    "east-lots.js",
+    "east-details.js",
+    "east-houses.js",
+    "east-finishes.js",
+    "nassau-east.js",
+    "east-common.js",
+    "east-common-lots.js",
+    "east-palisade.js",
+    "east-lloyd.js",
+    "east-spruce-circle.js",
+    "east-parks.js"
+  ],
+  "nextReview": "Check a winter view toward the west at 24 and 32 North Harrison to distinguish the nearest gable from any detached garage behind it."
+}

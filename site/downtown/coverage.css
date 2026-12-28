@@ -17,7 +17,12 @@
 #coverage .circle:hover,#coverage .auditTools button:hover{background:#d9e1da}
 #coverage .auditIntro{color:#4a605a;margin:6px 30px 19px 0;font-size:14px}
 .auditLayout{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,34%);gap:24px}
-.auditChart{background:#1b2b2f;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.auditChart{background:#1b2b2f;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;align-self:start;position:sticky;top:0}
+.auditRegion{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 17px 11px 12px;border-bottom:1px solid #ffffff24}
+#auditRegion{min-width:0;font:600 15px -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:#fffef7;cursor:pointer;padding:6px 10px;background:#34484a;color-scheme:dark;border:1px solid #ffffff32;border-radius:8px}
+#auditTotal{color:#c2d7d3;font-size:12px;white-space:nowrap}
+.auditLayers{position:relative;isolation:isolate}
+#auditBase{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.56}
 #auditMap{display:block;width:100%;height:auto;stroke:none;stroke-linecap:round;stroke-linejoin:round;user-select:none;margin:auto}
 #auditMap text{font:600 16px -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;letter-spacing:.1px;fill:#f9f8f0;text-anchor:middle}
 #auditMap .auditTag,#auditMap .auditArea{cursor:pointer}
@@ -67,7 +72,10 @@
  #coverageTitle{font-size:28px}
  #coverage .auditIntro{margin:5px 24px 10px 0;font-size:12px}
  .auditLayout{display:block}
- .auditChart{border-radius:10px}
+ .auditChart{border-radius:10px;position:static}
+ .auditRegion{padding:7px 10px;gap:6px}
+ #auditTotal{font-size:11px}
+ #auditRegion{font-size:13px}
  .auditLegend{font-size:11px;gap:5px;padding:9px 5px}
  .auditLegend span{gap:4px}
  .auditLegend span:before{width:11px}

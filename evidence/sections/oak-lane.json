@@ -1,0 +1,110 @@
+{
+  "id": "oak-lane",
+  "name": "Oak Lane at Merwick",
+  "label": "Oak Lane",
+  "marker": [
+    -466.76,
+    -530.081
+  ],
+  "offset": [
+    0,
+    12
+  ],
+  "radius": 7.935,
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -495.5,
+        -527.3
+      ],
+      [
+        -489.15,
+        -527.1
+      ],
+      [
+        -486.23,
+        -527.54
+      ],
+      [
+        -480.01,
+        -528.46
+      ],
+      [
+        -446.71,
+        -532.54
+      ],
+      [
+        -439.88,
+        -533.38
+      ]
+    ]
+  ],
+  "pose": [
+    -458.95,
+    -531.7,
+    -1.570796,
+    0.069813
+  ],
+  "scope": "Oak Lane between US 206 and the first entrance to Stanworth Lane. White pergolas and clipped hedges line the southern return of the Merwick corner. Paired cream gables rise behind the lawn on the north side.",
+  "remaining": "Several crowns obscure the building line. The canopy spacing, angle of the timber rails, depth of the porches and number of roof lights are estimates. The north row postdates the 2015 survey.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "House and low side roof · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=15&pitch=3&fov=90&pano=fU6pnAIgwMnjLNlKwZfosA"
+    },
+    {
+      "label": "Repeated gables from the junction · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=45&pitch=4&fov=90&pano=fU6pnAIgwMnjLNlKwZfosA"
+    },
+    {
+      "label": "Timber rails and crossing · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=285&pitch=3&fov=90&pano=fU6pnAIgwMnjLNlKwZfosA"
+    },
+    {
+      "label": "Individual walks · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=8Dj74a4lGmNw-YHMNkFAIg"
+    },
+    {
+      "label": "French doors and white trellis · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=8Dj74a4lGmNw-YHMNkFAIg"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -458.95,
+        -531.7,
+        -1.570796,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=90&pano=8Dj74a4lGmNw-YHMNkFAIg",
+      "observation": "Two marked crossings and a yellow pedestrian sign stand at the first turn. A hydrant is beyond them on the right. Trees and parallel parking stripes lead to the cream gables.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -458.95,
+        -531.7,
+        1.570796,
+        0.069813
+      ],
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=90&pano=8Dj74a4lGmNw-YHMNkFAIg",
+      "observation": "Clipped trees and a broad lawn lead back to the wood rails beside Bayard. A stop sign and white crossing bars mark the junction.",
+      "date": "Jun 2026",
+      "horizontalFov": 90
+    }
+  ],
+  "changes": "Replaced the low garage facing Oak with twin gables and a tan canopy over recessed doors. Turned the low screened bays toward Bayard. Lowered the opposite eave to meet the pergolas and added French doors, clipped hedges and verge trees.",
+  "files": [
+    "oak-lane.js",
+    "bayard-stanworth.js",
+    "bayard-lane.js",
+    "west-returns.js"
+  ],
+  "nextReview": "Check how the paired white porch walkways meet the public sidewalk between the trees, then compare the south canopy from the first marked crossing."
+}

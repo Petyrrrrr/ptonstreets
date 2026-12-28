@@ -1,0 +1,110 @@
+{
+  "id": "birch",
+  "name": "Witherspoon at Birch and Henry",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        27.17,
+        -866.45
+      ],
+      [
+        27.52,
+        -874.98
+      ],
+      [
+        27.98,
+        -897.59
+      ],
+      [
+        28.18,
+        -903.62
+      ],
+      [
+        29.75,
+        -933.78
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    22.628,
+    -890.973,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    27.98,
+    -897.59
+  ],
+  "offset": [
+    51,
+    3
+  ],
+  "label": "Birch",
+  "scope": "From Pauline Drive north to the Henry Avenue turn. The pair shows the glass and brick buildings opposite the residential side of Birch. A separate view records the parking structure farther east on Henry.",
+  "remaining": "The restaurant was rebuilt after the height survey. Its parapet and office sightlines use the two angled views. Garage level changes, the hidden sides, service entries and individual window sizes remain estimates. The names at 277 and 281 have address-level sources. Only The Meeting House lettering is legible here. The frontage tree is set back to keep the street and sidewalk clear. Its base sits higher in the frame than in the June view. Neither plate is legible.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        22.628,
+        -890.973,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=GB7y6cwEDwMZ0dCEOWLVkQ",
+      "observation": "The orange frame of The Meeting House encloses a dark glazed wall at right. Closed parasols stand behind a hedge above the stairs. At left, three long bands of dark windows cross the brick offices behind a low retaining wall.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        22.628,
+        -890.973,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=GB7y6cwEDwMZ0dCEOWLVkQ",
+      "observation": "A yellow house with a white porch and brick bases stands behind a hedge at the south corner of Birch. The view across the junction is screened by dark evergreen foliage.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Separated the two restaurant and office elevations at the glazed link. Added the terrace, stairs, office window rhythm, brick wall and directory, the houses across the street and the open bands of the garage on Henry. The two office wings now have level rooflines. Separated the garage into a lower run along Henry and a higher return. Both approach the same landing at Albert Way, with the projecting corner, signs, large tree and pale walk visible from the west. Reduced the ivy height along Henry so both parking decks show between the trunks. Placed the island tree at the garage and paired two transformer cans on a single utility pole.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-henry.js",
+    "nassau-leigh.js",
+    "nassau-porches.js",
+    "nassau-yards.js",
+    "roadside.js",
+    "approaches.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Terrace facing Birch",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=91&pitch=11&fov=65&pano=GB7y6cwEDwMZ0dCEOWLVkQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Office wing and directory",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=43&pitch=10&fov=72&pano=GB7y6cwEDwMZ0dCEOWLVkQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Parking structure at Carnahan Place",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=6&fov=88&pano=uNilokQd98QRaM613Qt-qA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Albert Way corner from Henry",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=114&pitch=5&fov=80&pano=RTqgLWm9o4zIitsaUwH2Tw",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Use a public view along Pauline from Albert Way to check the length of the south terrace and locate the second restaurant entrance."
+}

@@ -1,4 +1,5 @@
 import * as T from '../streets/three.js';
+import {roadFrame} from './relief.js';
 
 // Reuse the car models and paint shader. Keep moving transforms separate from
 // the parked cars in the Blender bake and the cached directional shadow map.
@@ -21,7 +22,7 @@ const {PI,min,max,hypot,sin,cos,abs}=Math;
 const start=-352,end=141,length=end-start;
 const wrap=x=>start+((x-start)%length+length)%length;
 const smooth=u=>u*u*(3-2*u);
-export function traffic(scene,D){
+export function traffic(scene,D,grade){
  const cars=[];
  function lane(direction,positions){
   positions.forEach(([home,key,color,v])=>cars.push({home,key,color,v,direction,z:direction*3.77,yaw:-direction*PI/2}))
@@ -82,12 +83,12 @@ export function traffic(scene,D){
    for(const car of cars)car.x=wrap(car.x+car.step)
   }
   all.forEach(({batch,slot,x:a,z:b,yaw},i)=>{
-   matrix.makeRotationY(yaw);
+   const y=roadFrame(matrix,a,b,yaw,grade);
    // The camera can teleport or walk into a parked/paused vehicle.
    if(abs((x-a)*cos(yaw)-(z-b)*sin(yaw))<1.12&&abs((x-a)*sin(yaw)+(z-b)*cos(yaw))<2.56)
     matrix.makeScale(0,0,0);
-   batch.setMatrixAt(slot,matrix.setPosition(a,.017,b));
-   shade.setMatrixAt(i,matrix.setPosition(a,.045,b))
+   batch.setMatrixAt(slot,matrix.setPosition(a,y+.017,b));
+   shade.setMatrixAt(i,matrix.setPosition(a,y+.045,b))
   });
   for(const b of batches)b.instanceMatrix.needsUpdate=true;
   return person

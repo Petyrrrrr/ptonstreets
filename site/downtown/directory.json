@@ -1,59 +1,5 @@
 [
  {
-  "name": "Jammin’ Crepes",
-  "x": -281.9736842105263,
-  "z": -13.7,
-  "nx": 0,
-  "nz": 1,
-  "width": 10.000631578947365,
-  "address": "20 Nassau St"
- },
- {
-  "name": "MORNING GLORY",
-  "x": -273.42894736842106,
-  "z": -13.7,
-  "nx": 0,
-  "nz": 1,
-  "width": 6.984842105263156,
-  "address": "20 Nassau St"
- },
- {
-  "name": "NASSAU BARBERS",
-  "x": -267.3973684210527,
-  "z": -13.7,
-  "nx": 0,
-  "nz": 1,
-  "width": 4.974315789473683,
-  "address": "20 Nassau St"
- },
- {
-  "name": "MILK & COOKIES",
-  "x": -261.8684210526316,
-  "z": -13.7,
-  "nx": 0,
-  "nz": 1,
-  "width": 5.979578947368419,
-  "address": "20 Nassau St"
- },
- {
-  "name": "SAKRID COFFEE",
-  "x": -253.82631578947374,
-  "z": -13.7,
-  "nx": 0,
-  "nz": 1,
-  "width": 10.000631578947365,
-  "address": "20 Nassau St"
- },
- {
-  "name": "GRADUATE PRINCETON",
-  "x": -248.8,
-  "z": -28.3,
-  "nx": 1,
-  "nz": 6.123233995736766e-17,
-  "width": 5.2,
-  "address": "10 Chambers St"
- },
- {
   "name": "ZOË",
   "x": -205.25,
   "z": -12.3,
@@ -69,87 +15,123 @@
   "nx": 0,
   "nz": 1,
   "width": 12.147999999999989,
-  "address": "36 Nassau St"
+  "address": "36 Nassau St",
+  "view": [
+   -200.9,
+   -4.5,
+   -0.6142,
+   0.104
+  ]
  },
  {
   "name": "WARBY PARKER",
-  "x": -153.45,
-  "z": -13,
-  "nx": 0,
-  "nz": 1,
-  "width": 12.848000000000006,
+  "x": -157.046,
+  "z": -14.26784556,
+  "nx": -0.045811850943815256,
+  "nz": 0.9989500859968438,
+  "width": 6.674,
   "address": "46 Nassau St"
  },
  {
   "name": "POLO RALPH LAUREN",
-  "x": -142,
-  "z": -13,
-  "nx": 0,
-  "nz": 1,
-  "width": 9.947999999999997,
+  "x": -142.397,
+  "z": -13.59604242,
+  "nx": -0.045811850943815256,
+  "nz": 0.9989500859968438,
+  "width": 17.889,
   "address": "54 Nassau St"
  },
  {
   "name": "MUSEUM STORE",
-  "x": -133.2,
-  "z": -13,
-  "nx": 0,
-  "nz": 1,
-  "width": 7.547999999999997,
+  "x": -131.072,
+  "z": -13.07667792,
+  "nx": -0.045811850943815256,
+  "nz": 0.9989500859968438,
+  "width": 3.344,
   "address": "56 Nassau St"
  },
  {
+  "name": "The Kiosk",
+  "address": "1 Palmer Square",
+  "x": -83.67,
+  "z": -15.646,
+  "nx": 0,
+  "nz": 1,
+  "width": 3.945,
+  "view": [
+   -89.021,
+   -10.875,
+   -0.603,
+   0.071
+  ]
+ },
+ {
   "name": "PNC BANK",
+  "address": "76 Nassau St",
   "x": -60.5,
   "z": -14.4,
   "nx": 0,
   "nz": 1,
-  "width": 22.17,
-  "address": "76 Nassau St"
+  "width": 22.2
  },
  {
   "name": "KUNG FU TEA",
-  "x": -44.65,
+  "x": -44.89,
   "z": -14.4,
   "nx": 0,
   "nz": 1,
-  "width": 9.448,
-  "address": "80 Nassau St"
+  "width": 5.996,
+  "address": "80 Nassau St",
+  "view": [
+   -44.97,
+   -10.39,
+   -0.0199,
+   0.079
+  ]
  },
  {
-  "name": "PROOF",
-  "x": -35,
+  "name": "The Nassau Diner",
+  "x": -37.951,
   "z": -14.4,
   "nx": 0,
   "nz": 1,
-  "width": 9.747999999999998,
-  "address": "84 Nassau St"
+  "width": 6.478,
+  "address": "82 Nassau St"
+ },
+ {
+  "name": "Ooika",
+  "x": -32.798,
+  "z": -14.4,
+  "nx": 0,
+  "nz": 1,
+  "width": 3.497,
+  "address": "84 Nassau St",
+  "aliases": [
+   "PROOF"
+  ]
  },
  {
   "name": "MTea",
-  "x": -27.4,
+  "x": -27.375,
   "z": -14.4,
   "nx": 0,
   "nz": 1,
-  "width": 5.3480000000000025,
+  "width": 4.965,
   "address": "86 Nassau St"
  },
  {
-  "name": "HAMILTON",
-  "x": 17.2,
-  "z": -14.6,
+  "name": "J.CREW",
+  "x": -85.092,
+  "z": -37.314,
   "nx": 0,
   "nz": 1,
-  "width": 13.948,
-  "address": "92 Nassau St"
- },
- {
-  "name": "J.CREW",
-  "x": -90.5,
-  "z": -52.43,
-  "nx": -1,
-  "nz": 0,
-  "width": 21.36,
+  "width": 5.37,
+  "view": [
+   -81.373,
+   -29.638,
+   0.451,
+   0.072
+  ],
   "address": "1 Palmer Square East"
  },
  {
@@ -273,7 +255,13 @@
   "nx": 0,
   "nz": 1,
   "width": 11,
-  "address": "15 Hulfish St"
+  "address": "15 Hulfish St",
+  "view": [
+   -89.39,
+   -181.149,
+   0.191,
+   0.131
+  ]
  },
  {
   "name": "BRANDY MELVILLE",
@@ -282,7 +270,13 @@
   "nx": 0,
   "nz": 1,
   "width": 18.939999999999998,
-  "address": "11 Hulfish St"
+  "address": "11 Hulfish St",
+  "view": [
+   -77.3,
+   -181.68,
+   -0.3299,
+   0.114
+  ]
  },
  {
   "name": "HALO PUB",
@@ -300,7 +294,13 @@
   "nx": 0,
   "nz": 1,
   "width": 7.899999999999999,
-  "address": "5 Hulfish St"
+  "address": "5 Hulfish St",
+  "view": [
+   -43.22,
+   -183.586,
+   -1.0094,
+   0.112
+  ]
  },
  {
   "name": "MEDITERRA",
@@ -372,7 +372,13 @@
   "nx": 1,
   "nz": 0,
   "width": 6.210000000000008,
-  "address": "53 Palmer Square West"
+  "address": "53 Palmer Square West",
+  "view": [
+   -147.92,
+   -124.325,
+   1.03,
+   0.116
+  ]
  },
  {
   "name": "MORGENTHAL FREDERICS",
@@ -432,7 +438,13 @@
   "nx": 1,
   "nz": 0,
   "width": 7.800000000000011,
-  "address": "73 Palmer Square West"
+  "address": "73 Palmer Square West",
+  "view": [
+   -149.22,
+   -172.6,
+   1.9661,
+   0.127
+  ]
  },
  {
   "name": "Madewell",
@@ -445,12 +457,18 @@
  },
  {
   "name": "URBAN OUTFITTERS",
-  "x": -167.57,
-  "z": -13,
-  "nx": 0,
-  "nz": 1,
-  "width": 15.34,
-  "address": "42 Nassau St"
+  "x": -167.87,
+  "z": -14.7642342,
+  "nx": -0.045811850943815256,
+  "nz": 0.9989500859968438,
+  "width": 14.740000000000009,
+  "address": "42 Nassau St",
+  "view": [
+   -167.972,
+   -10.5745,
+   -0.0244,
+   0.086
+  ]
  },
  {
   "name": "VERONICA BEARD",
@@ -513,7 +531,13 @@
   "nz": 0,
   "name": "LE LABO",
   "width": 5.900000000000006,
-  "address": "39 Palmer Square West"
+  "address": "39 Palmer Square West",
+  "view": [
+   -152.29,
+   -86.93,
+   1.5127,
+   0.062
+  ]
  },
  {
   "x": -155.9,
@@ -559,5 +583,2170 @@
   "nz": -1,
   "width": 24,
   "address": "1 Palmer Square"
+ },
+ {
+  "name": "Callaway Henderson Sotheby’s International Realty",
+  "address": "4 Nassau St",
+  "x": -326.28700000000003,
+  "z": -14.908000000000001,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.49
+ },
+ {
+  "name": "Coldwell Banker Realty",
+  "address": "10 Nassau St",
+  "x": -315.268,
+  "z": -13.46,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.696
+ },
+ {
+  "name": "Princeton Nails",
+  "address": "6 Nassau St",
+  "x": -321.415,
+  "z": -13.46,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.09
+ },
+ {
+  "name": "CHASE",
+  "address": "16 Nassau St",
+  "x": -283.235,
+  "z": -13.875,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.47
+ },
+ {
+  "name": "Jammin’ Crepes",
+  "address": "20 Nassau St",
+  "x": -276.359,
+  "z": -13.655999999999999,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.281,
+  "view": [
+   -274.296,
+   -10.008,
+   0.7986,
+   0.127
+  ]
+ },
+ {
+  "name": "Pink Little Cake",
+  "address": "20 Nassau St",
+  "x": -270.604,
+  "z": -13.655999999999999,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.23,
+  "aliases": [
+   "MORNING GLORY",
+   "MILK & COOKIES"
+  ]
+ },
+ {
+  "name": "NASSAU BARBERS",
+  "address": "20 Nassau St",
+  "x": -266.613,
+  "z": -13.655999999999999,
+  "nx": 0,
+  "nz": 1,
+  "width": 3.752
+ },
+ {
+  "name": "Greek Bites",
+  "address": "20 Nassau St · June 2026 sign",
+  "x": -258.806,
+  "z": -13.645,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.573
+ },
+ {
+  "name": "SAKRID COFFEE",
+  "address": "20 Nassau St",
+  "x": -252.16,
+  "z": -13.655999999999999,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.72
+ },
+ {
+  "name": "GRADUATE PRINCETON",
+  "address": "10 Chambers St",
+  "x": -248.53300000000002,
+  "z": -58.5,
+  "nx": 1,
+  "nz": 0,
+  "width": 8.63
+ },
+ {
+  "name": "Ajiten Japanese Restaurant",
+  "aliases": [
+   "Ajihei"
+  ],
+  "address": "11 Chambers St",
+  "x": -235.584,
+  "z": -72.987,
+  "nx": -1,
+  "nz": 0,
+  "width": 3.482
+ },
+ {
+  "name": "Princeton Corkscrew Wine Shop",
+  "address": "49 Hulfish St",
+  "x": -200.1890284936114,
+  "z": -192.29061969598544,
+  "nx": -0.04656315775084687,
+  "nz": 0.998915347935084,
+  "width": 12.546
+ },
+ {
+  "name": "SkinSpirit",
+  "address": "53 Hulfish St",
+  "x": -212.38884532324906,
+  "z": -192.80423878956572,
+  "nx": -0.04656315775084687,
+  "nz": 0.998915347935084,
+  "width": 11.274999999999999
+ },
+ {
+  "name": "[solidcore]",
+  "address": "45 Hulfish St",
+  "x": -178.1839859792559,
+  "z": -191.20982314186122,
+  "nx": -0.04656315775084687,
+  "nz": 0.998915347935084,
+  "width": 11.237000000000002
+ },
+ {
+  "name": "maman",
+  "address": "43 Hulfish St",
+  "x": -167.11829219803502,
+  "z": -191.14950407149945,
+  "nx": -0.04656315775084687,
+  "nz": 0.998915347935084,
+  "width": 10.737
+ },
+ {
+  "name": "Dorothea’s House",
+  "address": "120 John St",
+  "x": -190.2575,
+  "z": -339.777,
+  "nx": 0,
+  "nz": 1,
+  "width": 17.453000000000003,
+  "view": [
+   -188.921,
+   -327.784,
+   0.183,
+   0.268
+  ]
+ },
+ {
+  "name": "Princeton YMCA",
+  "address": "59 Paul Robeson Pl #1",
+  "x": -357.0925,
+  "z": -346.554,
+  "nx": 0,
+  "nz": 1,
+  "width": 31.10899999999998,
+  "view": [
+   -356.382,
+   -328.62,
+   0.036,
+   0.083
+  ]
+ },
+ {
+  "name": "YWCA Burke Foundation Early Childhood Center",
+  "address": "59 Paul Robeson Pl",
+  "x": -401.664,
+  "z": -360.211,
+  "nx": 0,
+  "nz": 1,
+  "width": 24.331,
+  "aliases": [
+   "YWCA Princeton",
+   "YWCA Central New Jersey"
+  ],
+  "view": [
+   -409.999,
+   -327.547,
+   -0.181,
+   0.069
+  ]
+ },
+ {
+  "name": "Princeton Battle Monument",
+  "address": "Monument Dr at Stockton St",
+  "x": -557.337,
+  "z": -2.733,
+  "nx": 1,
+  "nz": 0,
+  "width": 10.303,
+  "view": [
+   -538.721,
+   -2.131,
+   1.538,
+   0.254
+  ]
+ },
+ {
+  "name": "Monument Hall",
+  "address": "1 Monument Dr",
+  "aliases": [
+   "Princeton Borough Hall"
+  ],
+  "x": -545.61,
+  "z": -26.372,
+  "nx": 0,
+  "nz": 1,
+  "width": 35.9,
+  "view": [
+   -540.745,
+   -15.55,
+   0.423,
+   0.147
+  ]
+ },
+ {
+  "name": "12 Stockton Street",
+  "address": "12 Stockton St",
+  "x": -457.92181697647527,
+  "z": 35.710627621557904,
+  "nx": -0.3578832396077564,
+  "nz": -0.933766344867846,
+  "width": 13.022,
+  "view": [
+   -468.86,
+   21.683,
+   -2.718,
+   0.214
+  ]
+ },
+ {
+  "name": "Trinity Church",
+  "address": "33 Mercer St",
+  "x": -508.416,
+  "z": 94.082,
+  "nx": -0.22115632900475726,
+  "nz": -0.9752383699081674,
+  "width": 46.42,
+  "view": [
+   -504.376,
+   35.91,
+   3.072,
+   0.238
+  ]
+ },
+ {
+  "name": "First Church of Christ, Scientist",
+  "address": "16 Bayard Ln",
+  "x": -464.566,
+  "z": -91.88,
+  "nx": 0.9935472363560802,
+  "nz": -0.11341908626503407,
+  "width": 14.424,
+  "view": [
+   -442.335,
+   -92.426,
+   1.642,
+   0.157
+  ]
+ },
+ {
+  "name": "The Peacock Inn",
+  "address": "20 Bayard Ln",
+  "aliases": [
+   "The Perch at Peacock Inn"
+  ],
+  "x": -467.332,
+  "z": -120.795,
+  "nx": 0.9951386567587114,
+  "nz": -0.09848377442232571,
+  "width": 15.993,
+  "view": [
+   -449.356,
+   -122.571,
+   1.669,
+   0.141
+  ]
+ },
+ {
+  "name": "Madison Hall",
+  "address": "10 University Pl",
+  "x": -253.108,
+  "z": 20.537,
+  "nx": 0,
+  "nz": -1,
+  "width": 44.46999999999997,
+  "view": [
+   -252.891,
+   8.87,
+   3.1229953293262707,
+   0.307
+  ],
+  "aliases": [
+   "Rockefeller College"
+  ]
+ },
+ {
+  "name": "Holder Memorial Tower",
+  "address": "55 Nassau St",
+  "x": -213.967,
+  "z": 21.813,
+  "nx": 0,
+  "nz": -1,
+  "width": 7.346,
+  "view": [
+   -219.68,
+   -10.13,
+   -2.9646140159843433,
+   0.431
+  ],
+  "aliases": [
+   "Holder Tower"
+  ]
+ },
+ {
+  "name": "Holder Hall",
+  "address": "55 Nassau St",
+  "x": -208.091,
+  "z": 21.833,
+  "nx": 0,
+  "nz": -1,
+  "width": 45.344,
+  "view": [
+   -208.073,
+   10.359,
+   3.1400238907142577,
+   0.215
+  ]
+ },
+ {
+  "name": "Nassau Presbyterian Church",
+  "address": "61 Nassau St",
+  "x": -102.411,
+  "z": 23.632,
+  "nx": 0,
+  "nz": -1,
+  "width": 20.591,
+  "view": [
+   -102.46300000000001,
+   9.836,
+   -3.1378234629730484,
+   0.276
+  ]
+ },
+ {
+  "name": "Maclean House",
+  "address": "73 Nassau St",
+  "x": -57.784,
+  "z": 38.407,
+  "nx": 0,
+  "nz": -1,
+  "width": 15.96,
+  "view": [
+   -57.28,
+   13.844,
+   3.121076866135902,
+   0.106
+  ],
+  "aliases": [
+   "President’s House"
+  ]
+ },
+ {
+  "name": "First Baptist Church of Princeton",
+  "address": "119 John St",
+  "x": -168.771,
+  "z": -312.358,
+  "nx": -0.9989966478308366,
+  "nz": -0.04478501560512637,
+  "width": 8.715,
+  "view": [
+   -185.268,
+   -330.461,
+   -2.271,
+   0.232
+  ]
+ },
+ {
+  "name": "HAMILTON",
+  "address": "92 Nassau St",
+  "x": 18.09,
+  "z": -14.6,
+  "nx": 0,
+  "nz": 1,
+  "width": 15.780000000000001
+ },
+ {
+  "name": "Starbucks Coffee",
+  "address": "100 Nassau St",
+  "x": 34.695,
+  "z": -14.77,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.310000000000002,
+  "view": [
+   34.665,
+   -10.41,
+   -0.0069,
+   0.102
+  ]
+ },
+ {
+  "name": "Claridge Wine & Liquor",
+  "address": "102 Nassau St",
+  "x": 43.835,
+  "z": -15.21,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.969999999999999
+ },
+ {
+  "name": "H1912",
+  "address": "104 Nassau St",
+  "x": 50.66,
+  "z": -15.21,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.979999999999997,
+  "view": [
+   50.79,
+   -11.125,
+   0.0318,
+   0.091
+  ]
+ },
+ {
+  "name": "Fleet Feet",
+  "address": "108 Nassau St",
+  "x": 58.335,
+  "z": -15.21,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.969999999999999
+ },
+ {
+  "name": "Tacoria",
+  "address": "110 Nassau St",
+  "x": 64.865,
+  "z": -14.79,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.089999999999996
+ },
+ {
+  "name": "Princeton University Store",
+  "address": "114 Nassau St",
+  "x": 73.71600000000001,
+  "z": -14.79,
+  "nx": 0,
+  "nz": 1,
+  "width": 11.13199999999999
+ },
+ {
+  "name": "Labyrinth Books",
+  "address": "122 Nassau St",
+  "x": 91.2465,
+  "z": -14.889,
+  "nx": 0,
+  "nz": 1,
+  "width": 12.146999999999991,
+  "view": [
+   92.1765,
+   -6.644,
+   0.1123,
+   0.127
+  ]
+ },
+ {
+  "name": "7th Street Burger",
+  "address": "124 Nassau St",
+  "x": 99.939,
+  "z": -14.867,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.238000000000014
+ },
+ {
+  "name": "Charles Schwab",
+  "address": "132 Nassau St",
+  "x": 125.13,
+  "z": -16.24,
+  "nx": 0,
+  "nz": 1,
+  "width": 20.060000000000002
+ },
+ {
+  "name": "Maruichi Japanese Food & Deli",
+  "address": "136 Nassau St",
+  "x": 140.805,
+  "z": -15.873,
+  "nx": 0,
+  "nz": 1,
+  "width": 11.289999999999992
+ },
+ {
+  "name": "MacLean Agency",
+  "address": "138 Nassau St",
+  "x": 148.264,
+  "z": -16.389,
+  "nx": 0,
+  "nz": 1,
+  "width": 3.6280000000000143
+ },
+ {
+  "name": "Wells Fargo Advisors",
+  "address": "138 Nassau St",
+  "x": 154.199,
+  "z": -16.389,
+  "nx": 0,
+  "nz": 1,
+  "width": 8.24199999999999
+ },
+ {
+  "name": "Alfalfa",
+  "address": "140 Nassau St",
+  "x": 161.832,
+  "z": -17.122,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.024000000000029
+ },
+ {
+  "name": "House of Cupcakes",
+  "address": "142 Nassau St",
+  "x": 170.758,
+  "z": -17.122,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.024000000000001
+ },
+ {
+  "name": "Princeton Convenience",
+  "address": "148 Nassau St",
+  "x": 176.9025,
+  "z": -16.312,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.264999999999986
+ },
+ {
+  "name": "Hotbirds",
+  "address": "150 Nassau St",
+  "x": 182.1175,
+  "z": -16.312,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.164999999999992
+ },
+ {
+  "name": "PJ’s Pancake House",
+  "address": "154 Nassau St",
+  "x": 189.06,
+  "z": -17.24,
+  "nx": 0,
+  "nz": 1,
+  "width": 8.719999999999999
+ },
+ {
+  "name": "Art@Bainbridge",
+  "address": "158 Nassau St",
+  "x": 203.67000000000002,
+  "z": -16.247,
+  "nx": 0,
+  "nz": 1,
+  "width": 13.200000000000017
+ },
+ {
+  "name": "Princeton Garden Theatre",
+  "address": "160 Nassau St",
+  "x": 217.39499999999998,
+  "z": -24.737,
+  "nx": 0,
+  "nz": 1,
+  "width": 10.018
+ },
+ {
+  "name": "Princeton United Methodist Church",
+  "address": "7 Vandeventer Ave",
+  "x": 256.196,
+  "z": -25.204,
+  "nx": 0,
+  "nz": 1,
+  "width": 2.6040000000000134
+ },
+ {
+  "name": "Greene Street Consignment",
+  "address": "162 Nassau St",
+  "x": 280.471,
+  "z": -12.56,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.001999999999953
+ },
+ {
+  "name": "The Mint",
+  "address": "164 Nassau St",
+  "x": 288.67,
+  "z": -15.928,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.899999999999977
+ },
+ {
+  "name": "Fruity Yogurt",
+  "address": "166 Nassau St",
+  "x": 299.895,
+  "z": -11.888,
+  "nx": 0,
+  "nz": 1,
+  "width": 8.629999999999995
+ },
+ {
+  "name": "Cosmo Bleu Salon",
+  "address": "170 Nassau St",
+  "x": 307.335,
+  "z": -11.617,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.25
+ },
+ {
+  "name": "CVS Pharmacy",
+  "address": "172 Nassau St",
+  "x": 324.5535,
+  "z": -11.31,
+  "nx": 0,
+  "nz": 1,
+  "width": 11.666999999999973
+ },
+ {
+  "name": "The UPS Store",
+  "address": "174 Nassau St",
+  "x": 335.744,
+  "z": -10.67,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.367999999999995,
+  "view": [
+   341.868,
+   -1.449,
+   0.5862,
+   0.13
+  ]
+ },
+ {
+  "name": "Christian Science Reading Room",
+  "address": "178 Nassau St",
+  "x": 342.029,
+  "z": -10.67,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.201999999999998
+ },
+ {
+  "name": "Taste of Mexico",
+  "address": "180 Nassau St",
+  "x": 349.2,
+  "z": -32.88,
+  "nx": -1,
+  "nz": 0,
+  "width": 5.202,
+  "view": [
+   345.682,
+   -26.552,
+   -0.507,
+   0.061
+  ]
+ },
+ {
+  "name": "Thai Delight",
+  "address": "180 Nassau St",
+  "x": 349.71799999999996,
+  "z": -10.81,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.935999999999979
+ },
+ {
+  "name": "Madras Dosa Company",
+  "address": "180 Nassau St",
+  "x": 355.633,
+  "z": -10.81,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.8940000000000055
+ },
+ {
+  "name": "Aspendos Mediterranean Cuisine",
+  "address": "182 Nassau St",
+  "x": 364.92499999999995,
+  "z": -10.43,
+  "nx": 0,
+  "nz": 1,
+  "width": 8.988
+ },
+ {
+  "name": "Citizens",
+  "address": "182 Nassau St",
+  "x": 372.5525,
+  "z": -10.43,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.266999999999996,
+  "view": [
+   375.9925,
+   -4.46,
+   0.5227,
+   0.175
+  ]
+ },
+ {
+  "name": "Courtyard at 190 Nassau",
+  "address": "190 Nassau St",
+  "x": 402.29,
+  "z": -28.745,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.2999999999999545,
+  "view": [
+   402.286,
+   -18.562,
+   0,
+   0.082
+  ]
+ },
+ {
+  "name": "Retirement Wisdom",
+  "address": "192 Nassau St",
+  "x": 414.03,
+  "z": -13.55,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.579999999999984
+ },
+ {
+  "name": "The Bank of Princeton",
+  "address": "194 Nassau St",
+  "x": 423.65700000000004,
+  "z": -13.961,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.674000000000035
+ },
+ {
+  "name": "Wells Fargo",
+  "address": "194 Nassau St",
+  "x": 437.293,
+  "z": -13.961,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.673999999999978
+ },
+ {
+  "name": "Ellinikon Espresso Bar Bakery",
+  "address": "200 Nassau St · former tenant",
+  "x": 455.46000000000004,
+  "z": -14.242,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.5400000000000205
+ },
+ {
+  "name": "Viburnum Designs",
+  "address": "202 Nassau St",
+  "x": 463.948,
+  "z": -12.365,
+  "nx": 0,
+  "nz": 1,
+  "width": 11.435999999999979
+ },
+ {
+  "name": "Tipple & Rose",
+  "address": "210 Nassau St",
+  "x": 476.698,
+  "z": -12.365,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.722000000000037,
+  "view": [
+   476.448,
+   -3.045,
+   -0.0268,
+   0.137
+  ]
+ },
+ {
+  "name": "Princeton Public Library",
+  "address": "65 Witherspoon St",
+  "x": 21.881999999999998,
+  "z": -202.163,
+  "nx": 0,
+  "nz": 1,
+  "width": 3.2600000000000016,
+  "view": [
+   22.013,
+   -188.613,
+   0,
+   0.257
+  ]
+ },
+ {
+  "name": "Witherspoon Grill",
+  "address": "57 Witherspoon St",
+  "x": 44.789,
+  "z": -186.4515,
+  "nx": -1,
+  "nz": 0,
+  "width": 18.865000000000002,
+  "view": [
+   38.854,
+   -185.84,
+   -1.467,
+   0.121
+  ]
+ },
+ {
+  "name": "Kristine’s",
+  "address": "51 Witherspoon St",
+  "x": 44.789,
+  "z": -173.2425,
+  "nx": -1,
+  "nz": 0,
+  "width": 7.312999999999999
+ },
+ {
+  "name": "Hinkson’s The Office Store",
+  "address": "28 Spring St",
+  "x": 78.362,
+  "z": -148.211,
+  "nx": 0,
+  "nz": 1,
+  "width": 11.179999999999993
+ },
+ {
+  "name": "Spring Street Garage",
+  "address": "24 Spring St",
+  "x": 93.2915,
+  "z": -148.211,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.908999999999992
+ },
+ {
+  "name": "Agricola Community Eatery",
+  "address": "11 Witherspoon St",
+  "x": 9.537,
+  "z": -42.86,
+  "nx": -1,
+  "nz": 0,
+  "width": 15.29
+ },
+ {
+  "name": "Godfrey Fitzgerald Salon",
+  "address": "15 Witherspoon St",
+  "x": 10.412,
+  "z": -70.305,
+  "nx": -1,
+  "nz": 0,
+  "width": 4.62
+ },
+ {
+  "name": "J.McLaughlin",
+  "address": "17 Witherspoon St",
+  "x": 11.926,
+  "z": -77.454,
+  "nx": -1,
+  "nz": 0,
+  "width": 8.938
+ },
+ {
+  "name": "Public Wine, Beer & Spirits",
+  "address": "23 Witherspoon St",
+  "x": 11.826,
+  "z": -97.181,
+  "nx": -1,
+  "nz": 0,
+  "width": 6.068
+ },
+ {
+  "name": "La Mezzaluna",
+  "address": "25 Witherspoon St",
+  "x": 12.199,
+  "z": -104.006,
+  "nx": -1,
+  "nz": 0,
+  "width": 6.84
+ },
+ {
+  "name": "Junbi",
+  "address": "27 Witherspoon St",
+  "x": 12.704,
+  "z": -111.625,
+  "nx": -1,
+  "nz": 0,
+  "width": 7.65
+ },
+ {
+  "name": "Mike’s Barber Shop",
+  "address": "33 Witherspoon St",
+  "x": 25.43530965967968,
+  "z": -132.2315734171418,
+  "nx": -0.028895977239830728,
+  "nz": -0.9995824240648403,
+  "width": 4.849
+ },
+ {
+  "name": "Hamilton Home",
+  "address": "33 Witherspoon St",
+  "x": 12.847703146121296,
+  "z": -123.69991472720972,
+  "nx": -0.9995824240648474,
+  "nz": -0.028895977239827175,
+  "width": 15.609
+ },
+ {
+  "name": "Ayat",
+  "address": "15 Spring St",
+  "x": 57.905999639010865,
+  "z": -133.2130379977137,
+  "nx": -0.01899885685396896,
+  "nz": -0.9998195054299686,
+  "width": 12.864
+ },
+ {
+  "name": "D’Angelo Italian Market",
+  "address": "35 Spring St",
+  "x": 97.36921580339654,
+  "z": -133.834521150893,
+  "nx": -0.0159993173420645,
+  "nz": -0.9998720027306547,
+  "width": 9.783000000000001,
+  "view": [
+   111.52,
+   -143.067,
+   2.697,
+   0.212
+  ]
+ },
+ {
+  "name": "Princeton Consignment",
+  "address": "21 Spring St",
+  "x": 73.86822425121551,
+  "z": -133.45847319608495,
+  "nx": -0.0159993173420645,
+  "nz": -0.9998720027306547,
+  "width": 17.200000000000003
+ },
+ {
+  "name": "illy at Earth’s End",
+  "address": "45 Spring St",
+  "x": 157.851,
+  "z": -130.384,
+  "nx": -0.02199822537627938,
+  "nz": -0.9997580097605123,
+  "width": 12.386
+ },
+ {
+  "name": "Xibei Cuisine",
+  "address": "43 Witherspoon St",
+  "x": 13.176,
+  "z": -158.44099999999997,
+  "nx": -1,
+  "nz": 0,
+  "width": 5.916
+ },
+ {
+  "name": "The Baked Bear",
+  "address": "41 Witherspoon St",
+  "x": 13.176,
+  "z": -153.35399999999998,
+  "nx": -1,
+  "nz": 0,
+  "width": 4.12
+ },
+ {
+  "name": "Village Silver",
+  "address": "39 Witherspoon St",
+  "x": 13.176,
+  "z": -149.2355,
+  "nx": -1,
+  "nz": 0,
+  "width": 4.004999999999999
+ },
+ {
+  "name": "Shop the World",
+  "address": "4 Spring St",
+  "x": 28.6785,
+  "z": -146.985,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.3629999999999995
+ },
+ {
+  "name": "Reunion Sweet Parlor",
+  "address": "6 Spring St",
+  "x": 37.078,
+  "z": -147.409,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.91
+ },
+ {
+  "name": "Chuck’s Spring Street Cafe",
+  "address": "16 Spring St",
+  "x": 58.2015,
+  "z": -147.573,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.917
+ },
+ {
+  "name": "Adriana Groza Art Studio & Gallery",
+  "address": "38 Spring St",
+  "x": 112.428,
+  "z": -147.829,
+  "nx": 0,
+  "nz": 1,
+  "width": 9.334
+ },
+ {
+  "name": "Princeton Barber Shop",
+  "address": "8 South Tulane St",
+  "x": 108.967,
+  "z": -43.3605,
+  "nx": 1,
+  "nz": 0,
+  "width": 7.711
+ },
+ {
+  "name": "The Little Chef Pastry Shop",
+  "address": "8 South Tulane St",
+  "x": 108.967,
+  "z": -50.3795,
+  "nx": 1,
+  "nz": 0,
+  "width": 6.146999999999999
+ },
+ {
+  "name": "J.S. Foodies Tokyo",
+  "address": "14 South Tulane St",
+  "x": 109.269,
+  "z": -65.074,
+  "nx": 1,
+  "nz": 0,
+  "width": 7.496
+ },
+ {
+  "name": "Studio Copacabana",
+  "address": "18 South Tulane St",
+  "x": 109.297,
+  "z": -72.669,
+  "nx": 1,
+  "nz": 0,
+  "width": 3.1800000000000006
+ },
+ {
+  "name": "Princeton Record Exchange",
+  "address": "20 South Tulane St",
+  "x": 109.297,
+  "z": -82.064,
+  "nx": 1,
+  "nz": 0,
+  "width": 7.0440000000000005
+ },
+ {
+  "name": "Copper River Salon & Spa",
+  "address": "6 Moore St",
+  "x": 476.1732959324673,
+  "z": -45.48900547537531,
+  "nx": 0.9993155780864527,
+  "nz": -0.03699155841118085,
+  "width": 7.008
+ },
+ {
+  "name": "Princeton Cemetery",
+  "address": "29 Greenview Ave",
+  "x": 157.5,
+  "z": -470.53,
+  "nx": 0.15605949500525185,
+  "nz": 0.9877476570555359,
+  "width": 5.378,
+  "view": [
+   159.274,
+   -459.491,
+   0.1567,
+   0.027
+  ]
+ },
+ {
+  "name": "Firestone Library",
+  "address": "1 Washington Rd",
+  "x": 227.679,
+  "z": 23.232999999999997,
+  "nx": 0,
+  "nz": -1,
+  "width": 7.146,
+  "view": [
+   242.68,
+   12.19,
+   2.34,
+   0.119
+  ]
+ },
+ {
+  "name": "Aaron Burr Hall",
+  "address": "Nassau St at Washington Rd",
+  "x": 269.825,
+  "z": 20.925,
+  "nx": -0.12762779042134298,
+  "nz": -0.991822134816605,
+  "width": 30.479255240244957,
+  "view": [
+   267.42,
+   0.83,
+   -3.029,
+   0.202
+  ]
+ },
+ {
+  "name": "Morford & Dodds Realty",
+  "address": "163 Nassau St",
+  "x": 312.41499999999996,
+  "z": 12.525,
+  "nx": -0.011124157134531742,
+  "nz": -0.9999381246497432,
+  "width": 8.090500602558508
+ },
+ {
+  "name": "Survey Research Center",
+  "address": "169 Nassau St",
+  "x": 325.14,
+  "z": 12.085,
+  "nx": -0.03980582460980031,
+  "nz": -0.9992074340831998,
+  "width": 12.309756293282181
+ },
+ {
+  "name": "New York Camera",
+  "address": "173 Nassau St",
+  "x": 337.7592796362517,
+  "z": 11.681101965523313,
+  "nx": -0.039439768107286,
+  "nz": -0.9992219496646602,
+  "width": 6
+ },
+ {
+  "name": "Hedy Shepard, Ltd.",
+  "address": "175 Nassau St",
+  "x": 343.8485381975081,
+  "z": 11.440756018677481,
+  "nx": -0.039439768107286,
+  "nz": -0.9992219496646602,
+  "width": 6,
+  "view": [
+   347.04,
+   1.06,
+   2.897,
+   0.185
+  ]
+ },
+ {
+  "name": "Nassau Sushi",
+  "address": "179 Nassau St",
+  "x": 358.9737893823444,
+  "z": 11.183547418423455,
+  "nx": -0.03314392878678518,
+  "nz": -0.9994505890661003,
+  "width": 9.668000000000001
+ },
+ {
+  "name": "Thomas Sweet Ice Cream",
+  "address": "183 Nassau St",
+  "x": 368.9859252767573,
+  "z": 11.398824174739138,
+  "nx": -0.03314392878678518,
+  "nz": -0.9994505890661003,
+  "width": 9.577
+ },
+ {
+  "name": "Lewis Center for the Arts",
+  "address": "185 Nassau St",
+  "x": 443.8,
+  "z": 24.124,
+  "nx": 0,
+  "nz": -1,
+  "width": 8.452,
+  "view": [
+   439.39,
+   4.411,
+   -2.965,
+   0.208
+  ]
+ },
+ {
+  "name": "Zoq Designs",
+  "address": "195 Nassau St, Suite 110",
+  "x": 475.9625,
+  "z": 11.56,
+  "nx": 0,
+  "nz": -1,
+  "width": 2.475
+ },
+ {
+  "name": "Kumon of Princeton",
+  "address": "195 Nassau St, Suite 2",
+  "x": 477.852,
+  "z": 10.152000000000001,
+  "nx": 0,
+  "nz": -1,
+  "width": 1.504
+ },
+ {
+  "name": "Corcoran Sawyer Smith",
+  "address": "195 Nassau St, Suite 10",
+  "x": 480.83849999999995,
+  "z": 12.047,
+  "nx": 0,
+  "nz": -1,
+  "width": 3.835
+ },
+ {
+  "name": "Paul Robeson House",
+  "address": "108–110 Witherspoon St",
+  "x": -3.195,
+  "z": -350.335,
+  "nx": 0.9977563395044151,
+  "nz": 0.06694988408315794,
+  "width": 11.786,
+  "view": [
+   10.017,
+   -349.921,
+   1.535,
+   0.196
+  ]
+ },
+ {
+  "name": "Conexion Latina Multiservices",
+  "address": "114 Witherspoon St",
+  "x": -1.0184052904583878,
+  "z": -366.9760171219672,
+  "nx": 0.9978882436713012,
+  "nz": 0.06495423883478679,
+  "width": 5.368
+ },
+ {
+  "name": "Witherspoon Street Presbyterian Church",
+  "address": "124 Witherspoon St",
+  "x": -0.82,
+  "z": -408.305,
+  "nx": 0.9978882436713011,
+  "nz": 0.06495423883478679,
+  "width": 14.461,
+  "view": [
+   14.37,
+   -405.93,
+   1.42,
+   0.272
+  ]
+ },
+ {
+  "name": "Chapin Restaurant",
+  "address": "146 Witherspoon St",
+  "x": 6.269667596194267,
+  "z": -466.60637899170695,
+  "nx": 0.9996355221428361,
+  "nz": 0.026996719619603482,
+  "width": 4.313
+ },
+ {
+  "name": "Moneybag",
+  "address": "148 Witherspoon St",
+  "x": 6.377859228840158,
+  "z": -471.1060224369088,
+  "nx": 0.999608025609998,
+  "nz": 0.027996341476750786,
+  "width": 3.4050000000000002,
+  "view": [
+   13.6459,
+   -467.3611,
+   1.095,
+   0.156
+  ]
+ },
+ {
+  "name": "La Mexicana Grocery",
+  "address": "150 Witherspoon St",
+  "x": 6.523326389963436,
+  "z": -476.0498877571855,
+  "nx": 0.9996080256099971,
+  "nz": 0.027996341476750786,
+  "width": 6.225
+ },
+ {
+  "name": "Studio ONE60",
+  "address": "160 Witherspoon St",
+  "x": 6.026930332242064,
+  "z": -513.178682975406,
+  "nx": 0.9991181296463765,
+  "nz": 0.04198765308910879,
+  "width": 7.606
+ },
+ {
+  "name": "Hunan Chinese Restaurant",
+  "address": "157 Witherspoon St",
+  "x": 21.462051260457887,
+  "z": -500.36239567534653,
+  "nx": -0.9998195054299792,
+  "nz": -0.018998856854011592,
+  "width": 6.252
+ },
+ {
+  "name": "Mt. Pisgah AME Church",
+  "address": "172 Witherspoon St",
+  "x": 6.979034400775728,
+  "z": -553.6269041972622,
+  "nx": 0.9991596177334454,
+  "nz": 0.04098851413209559,
+  "width": 10.351,
+  "view": [
+   16.176,
+   -553.647,
+   1.5707963267948966,
+   0.292
+  ]
+ },
+ {
+  "name": "Douglass Hall",
+  "address": "184 Witherspoon St",
+  "x": 7.047502346616741,
+  "z": -580.5857946541742,
+  "nx": 0.9998720027306431,
+  "nz": 0.015999317342107133,
+  "width": 5.992
+ },
+ {
+  "name": "Studio Hillier",
+  "address": "190 Witherspoon St",
+  "x": -7.817734571766485,
+  "z": -614.2151492273263,
+  "nx": 0.9994555494115813,
+  "nz": 0.032994010826087106,
+  "width": 9.479,
+  "view": [
+   14.912,
+   -611.193,
+   1.455,
+   0.058
+  ]
+ },
+ {
+  "name": "Hiltons Princeton",
+  "address": "221 Witherspoon St",
+  "x": 28.569634315417844,
+  "z": -669.5297115420101,
+  "nx": -0.9992001066609788,
+  "nz": -0.0399893341865436,
+  "width": 11.278
+ },
+ {
+  "name": "Tiger's Deli",
+  "address": "266 Witherspoon St",
+  "x": 15.641975084415668,
+  "z": -856.2713728255884,
+  "nx": 0.9997795081032574,
+  "nz": -0.02099845653401644,
+  "width": 5.724
+ },
+ {
+  "name": "Avalon Princeton",
+  "address": "100 Albert Way",
+  "x": 49.30652481866735,
+  "z": -813.5363038095828,
+  "nx": -0.9992001066609788,
+  "nz": -0.03998933418665729,
+  "width": 11.724
+ },
+ {
+  "name": "The Meeting House",
+  "address": "277 Witherspoon St",
+  "x": 42.62013769157613,
+  "z": -884.7514302597639,
+  "nx": -0.9995737102905906,
+  "nz": -0.02919585066217678,
+  "width": 14.042,
+  "view": [
+   26.349,
+   -884.661,
+   -1.5707963267948966,
+   0.166
+  ]
+ },
+ {
+  "name": "Elite Five Sushi & Grill",
+  "address": "277 Witherspoon St",
+  "x": 55.563817423022144,
+  "z": -876.8106434436005,
+  "nx": -0.02919585066222652,
+  "nz": 0.9995737102906332,
+  "width": 18.106
+ },
+ {
+  "name": "Herring Properties",
+  "address": "281 Witherspoon St, Suite 105",
+  "x": 44.44505996218677,
+  "z": -906.965855778372,
+  "nx": -0.9995164339777105,
+  "nz": -0.031094986870584762,
+  "width": 18.506,
+  "view": [
+   28.893,
+   -905.557,
+   -1.4817963267948966,
+   0.167
+  ]
+ },
+ {
+  "name": "Homestead Princeton",
+  "address": "300 Witherspoon St",
+  "x": 16.775317269355348,
+  "z": -968.1494942778749,
+  "nx": 0.9996328174727012,
+  "nz": -0.027096683036575087,
+  "width": 14.481,
+  "view": [
+   27.734,
+   -968.116,
+   1.5707963267948966,
+   0.143
+  ]
+ },
+ {
+  "name": "Locomotion",
+  "address": "287 Witherspoon St",
+  "x": 52.86382245662201,
+  "z": -959.2456827312491,
+  "nx": -0.9976888907533592,
+  "nz": -0.06794760678144485,
+  "width": 12.242999999999999,
+  "view": [
+   35.108,
+   -962.298,
+   -1.744,
+   0.082
+  ]
+ },
+ {
+  "name": "Fellowship in Prayer",
+  "address": "291 Witherspoon St",
+  "x": 45.912976876730944,
+  "z": -977.9441202309397,
+  "nx": -0.9995500337489815,
+  "nz": -0.02999550020240349,
+  "width": 11.006,
+  "view": [
+   33.24,
+   -978.21,
+   -1.5707963267948966,
+   0.124
+  ]
+ },
+ {
+  "name": "Community Park Elementary School",
+  "address": "372 Witherspoon St",
+  "x": -14.109720989287542,
+  "z": -1085.75394164475,
+  "nx": 0.8461910448161643,
+  "nz": -0.532879644641298,
+  "width": 28.205,
+  "view": [
+   22.613,
+   -1082.341,
+   1.488,
+   0.043
+  ]
+ },
+ {
+  "name": "Conte's Pizza and Bar",
+  "address": "339 Witherspoon St",
+  "x": 54.65622742989229,
+  "z": -1146.6528865124958,
+  "nx": -0.9989421865475094,
+  "nz": -0.04598377904949302,
+  "width": 5.646,
+  "view": [
+   35.548,
+   -1153.096,
+   -1.8647963267948966,
+   0.082
+  ]
+ },
+ {
+  "name": "Tiger Garage",
+  "address": "343 Witherspoon St",
+  "x": 58.608119773834865,
+  "z": -1181.188473522722,
+  "nx": -0.999315578086474,
+  "nz": -0.036991558411045844,
+  "width": 12.166,
+  "view": [
+   37.261,
+   -1181.581,
+   -1.5707963267948966,
+   0.112
+  ]
+ },
+ {
+  "name": "Princeton Fire Department",
+  "address": "363 Witherspoon St",
+  "x": 60.364232580614306,
+  "z": -1215.5976856866494,
+  "nx": -0.9991181296463765,
+  "nz": -0.04198765308910879,
+  "width": 24.880000000000003,
+  "view": [
+   39.976,
+   -1215.456,
+   -1.5707963267948966,
+   0.075
+  ]
+ },
+ {
+  "name": "Valley Road School",
+  "address": "25 Valley Rd",
+  "x": 69.31986313260505,
+  "z": -1275.5649350366061,
+  "nx": -0.9976204443135117,
+  "nz": -0.06894526153223524,
+  "width": 14.716999999999999,
+  "view": [
+   43.861,
+   -1275.339,
+   -1.5707963267948966,
+   0.117
+  ]
+ },
+ {
+  "name": "Witherspoon Hall",
+  "address": "400 Witherspoon St",
+  "x": 0.47180166978509286,
+  "z": -1276.5603267106649,
+  "nx": 0.9991596177334445,
+  "nz": 0.04098851413209559,
+  "width": 11.53,
+  "view": [
+   40.998,
+   -1275.427,
+   1.5707963267948966,
+   0.079
+  ]
+ },
+ {
+  "name": "Princeton High School Performing Arts Center",
+  "address": "Walnut Ln",
+  "x": 708.23,
+  "z": -772.89,
+  "nx": 0.945778340202537,
+  "nz": 0.32481276330190667,
+  "width": 14,
+  "view": [
+   728.022,
+   -762.825,
+   0.987,
+   0.12217
+  ]
+ },
+ {
+  "name": "Princeton High School",
+  "address": "151 Moore St",
+  "x": 576.212,
+  "z": -690.003,
+  "nx": -1,
+  "nz": 0,
+  "width": 12.762,
+  "view": [
+   494.08,
+   -704.655,
+   -1.969,
+   0.066
+  ]
+ },
+ {
+  "name": "Princeton Middle School",
+  "address": "217 Walnut Ln",
+  "x": 819.935,
+  "z": -1065.495,
+  "nx": 0.06535214365874253,
+  "nz": -0.9978622637013359,
+  "width": 9.52,
+  "view": [
+   838.447,
+   -1086.32,
+   2.415,
+   0.08727
+  ]
+ },
+ {
+  "name": "Princeton First Aid & Rescue Squad",
+  "address": "2 Mount Lucas Rd",
+  "x": 36.15510208352439,
+  "z": -1370.161082537298,
+  "nx": -0.3693588608296139,
+  "nz": 0.9292868405000263,
+  "width": 29.72,
+  "view": [
+   57.217,
+   -1342.605,
+   0.367,
+   0.108
+  ]
+ },
+ {
+  "name": "Small World Coffee",
+  "address": "14 Witherspoon St",
+  "x": -8.669999999999996,
+  "z": -61.435500000000005,
+  "nx": 1,
+  "nz": 0,
+  "width": 10.541000000000004
+ },
+ {
+  "name": "Chez Alice",
+  "address": "14–16 Witherspoon St",
+  "x": -8.549999999999995,
+  "z": -76.7915,
+  "nx": 1,
+  "nz": 0,
+  "width": 8.055000000000007,
+  "view": [
+   -3.971,
+   -75.5885,
+   1.3139,
+   0.081
+  ]
+ },
+ {
+  "name": "Jules Thin Crust",
+  "address": "18 Witherspoon St",
+  "x": -8.400999999999994,
+  "z": -86.1845,
+  "nx": 1,
+  "nz": 0,
+  "width": 5.669000000000011
+ },
+ {
+  "name": "Mamoun’s Falafel",
+  "address": "20 Witherspoon St",
+  "x": -8.400999999999994,
+  "z": -92.1105,
+  "nx": 1,
+  "nz": 0,
+  "width": 6.046999999999997
+ },
+ {
+  "name": "Olives",
+  "address": "22 Witherspoon St",
+  "x": -8.143999999999995,
+  "z": -100.4255,
+  "nx": 1,
+  "nz": 0,
+  "width": 9.808999999999997
+ },
+ {
+  "name": "Mandalay Trading Co.",
+  "address": "26 Witherspoon St",
+  "x": -8.143999999999993,
+  "z": -108.0665,
+  "nx": 1,
+  "nz": 0,
+  "width": 5.320999999999998,
+  "view": [
+   -4.649,
+   -106.9595,
+   1.2641,
+   0.034
+  ]
+ },
+ {
+  "name": "The Alchemist & Barrister",
+  "address": "28 Witherspoon St",
+  "x": -7.618999999999993,
+  "z": -119.09100000000001,
+  "nx": 1,
+  "nz": 0,
+  "width": 11.122
+ },
+ {
+  "name": "Purinsu Ramen",
+  "address": "32 Witherspoon St",
+  "x": -7.289999999999992,
+  "z": -127.3715,
+  "nx": 1,
+  "nz": 0,
+  "width": 4.817000000000007,
+  "view": [
+   -0.44,
+   -131.2215,
+   2.0828,
+   0.145
+  ]
+ },
+ {
+  "name": "O’Bagel",
+  "address": "34 Witherspoon St",
+  "x": -7.022999999999992,
+  "z": -134.79000000000002,
+  "nx": 1,
+  "nz": 0,
+  "width": 9.265999999999991
+ },
+ {
+  "name": "Dvaraka Indian Cuisine",
+  "address": "36 Witherspoon St",
+  "x": -7.022999999999991,
+  "z": -143.44299999999998,
+  "nx": 1,
+  "nz": 0,
+  "width": 5.518000000000001
+ },
+ {
+  "name": "Paper Source",
+  "address": "42 Witherspoon St",
+  "x": -6.63999999999999,
+  "z": -158.39,
+  "nx": 1,
+  "nz": 0,
+  "width": 5.858000000000004
+ },
+ {
+  "name": "Casa Aziz Salon",
+  "address": "4 Hulfish St",
+  "x": -6.499999999999989,
+  "z": -167.5165,
+  "nx": 1,
+  "nz": 0,
+  "width": 3.812999999999988
+ },
+ {
+  "name": "Lan Ramen",
+  "address": "4 Hulfish St",
+  "x": -28.889,
+  "z": -171.43,
+  "nx": 0,
+  "nz": -1,
+  "width": 3.91
+ },
+ {
+  "name": "Mistral",
+  "address": "66 Witherspoon St",
+  "x": -16.904,
+  "z": -214.047,
+  "nx": 0,
+  "nz": 1,
+  "width": 3.5279999999999987
+ },
+ {
+  "name": "Elements",
+  "address": "66 Witherspoon St",
+  "x": -4.430999999999987,
+  "z": -220.8055,
+  "nx": 1,
+  "nz": 0,
+  "width": 2.086999999999989
+ },
+ {
+  "name": "A Little Taste of Cuba",
+  "address": "70 Witherspoon St",
+  "x": -4.4139999999999855,
+  "z": -228.882,
+  "nx": 1,
+  "nz": 0,
+  "width": 1.9279999999999973
+ },
+ {
+  "name": "Arts Council of Princeton",
+  "address": "102 Witherspoon St",
+  "x": -6.730999999999982,
+  "z": -290.06,
+  "nx": 1,
+  "nz": 0,
+  "width": 7.220000000000027
+ },
+ {
+  "name": "Santé Integrative Pharmacy",
+  "address": "234 Nassau St",
+  "x": 655.73,
+  "z": -10.29,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.17,
+  "view": [
+   662.225,
+   -1.894,
+   0.626,
+   0.121
+  ]
+ },
+ {
+  "name": "Varsity Liquors",
+  "address": "234 Nassau St",
+  "x": 662.58,
+  "z": -10.28,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.52
+ },
+ {
+  "name": "Theo’s of Princeton Salon",
+  "address": "236 Nassau St",
+  "x": 677.14,
+  "z": -10.387,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.62,
+  "view": [
+   681.98,
+   -2.49,
+   0.55,
+   0.127
+  ]
+ },
+ {
+  "name": "SC House",
+  "address": "238 Nassau St",
+  "x": 699.74,
+  "z": -14.151,
+  "nx": 0,
+  "nz": 1,
+  "width": 10.96,
+  "view": [
+   697.638,
+   1.05,
+   -0.136,
+   0.121
+  ]
+ },
+ {
+  "name": "Princeton Violins",
+  "address": "240 Nassau St",
+  "x": 714.526,
+  "z": -14.524,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.318,
+  "view": [
+   707.877,
+   1.595,
+   -0.39,
+   0.11
+  ]
+ },
+ {
+  "name": "Hoagie Haven",
+  "address": "242 Nassau St",
+  "x": 721.424,
+  "z": -9.768,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.635,
+  "view": [
+   719.734,
+   1.896,
+   -0.144,
+   0.175
+  ]
+ },
+ {
+  "name": "Pizza Den",
+  "address": "242 1/2 Nassau St",
+  "x": 728.943,
+  "z": -9.815,
+  "nx": 0,
+  "nz": 1,
+  "width": 6.171,
+  "view": [
+   727.517,
+   1.124,
+   -0.127,
+   0.102
+  ]
+ },
+ {
+  "name": "Fresh Ó Tea",
+  "address": "244 Nassau St",
+  "x": 734.838,
+  "z": -10.19,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.128,
+  "view": [
+   734.139,
+   1.072,
+   -0.066,
+   0.118
+  ]
+ },
+ {
+  "name": "BurgerRunn",
+  "address": "246 Nassau St",
+  "x": 744.673,
+  "z": -9.418,
+  "nx": 0,
+  "nz": 1,
+  "width": 5.583,
+  "view": [
+   739.7,
+   -2.57,
+   -0.628,
+   0.132
+  ]
+ },
+ {
+  "name": "Ivy Inn",
+  "address": "248 Nassau St",
+  "x": 757.725,
+  "z": -20.558,
+  "nx": 0,
+  "nz": 1,
+  "width": 17.36,
+  "view": [
+   758.711,
+   0.826,
+   -0.144,
+   0.046
+  ]
+ },
+ {
+  "name": "Tiger Noodles",
+  "address": "252 Nassau St",
+  "x": 776.932,
+  "z": -12.01,
+  "nx": 0,
+  "nz": 1,
+  "width": 11.651,
+  "view": [
+   778.961,
+   0.68,
+   0.158,
+   0.139
+  ]
+ },
+ {
+  "name": "Small World Coffee – Nassau Café",
+  "address": "254 Nassau St",
+  "x": 785.414,
+  "z": -11.996,
+  "nx": 0,
+  "nz": 1,
+  "width": 3.991,
+  "view": [
+   782.88,
+   -2.43,
+   -0.259,
+   0.095
+  ]
+ },
+ {
+  "name": "Nassau Street Seafood & Produce Co.",
+  "address": "256 Nassau St",
+  "x": 789.714,
+  "z": -11.941,
+  "nx": 0,
+  "nz": 1,
+  "width": 4.514,
+  "view": [
+   791.3,
+   -2.06,
+   0.159,
+   0.083
+  ]
+ },
+ {
+  "name": "Blue Point Grill",
+  "address": "258 Nassau St",
+  "x": 795.982,
+  "z": -11.973,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.354,
+  "view": [
+   791.57,
+   -2.38,
+   -0.407,
+   0.091
+  ]
+ },
+ {
+  "name": "Amazing Thai",
+  "address": "260 Nassau St",
+  "x": 817.544,
+  "z": -12.315,
+  "nx": 0,
+  "nz": 1,
+  "width": 7.837,
+  "view": [
+   819.055,
+   1.331,
+   0.115,
+   0.129
+  ]
+ },
+ {
+  "name": "Nassau Liquors Grape & Grain",
+  "address": "264 Nassau St",
+  "x": 843.142,
+  "z": -22.58,
+  "nx": 0,
+  "nz": 1,
+  "width": 14.058,
+  "view": [
+   840.132,
+   0.496,
+   -0.061,
+   0.115
+  ]
+ },
+ {
+  "name": "TD Bank",
+  "address": "255 Nassau St",
+  "x": 810.108,
+  "z": 24.426,
+  "nx": 0,
+  "nz": -1,
+  "width": 17.931,
+  "view": [
+   808.316,
+   3.13,
+   3.225592653589793,
+   0.092
+  ]
+ },
+ {
+  "name": "7-Eleven",
+  "address": "259 Nassau St",
+  "x": 855.391,
+  "z": 25.271,
+  "nx": 0,
+  "nz": -1,
+  "width": 16.996,
+  "view": [
+   855.39,
+   7.961,
+   -3.141592653589793,
+   0.157
+  ]
+ },
+ {
+  "name": "Jay’s Cycles",
+  "address": "249 Nassau St",
+  "x": 761.742,
+  "z": 19.693,
+  "nx": 0,
+  "nz": -1,
+  "width": 26.256,
+  "view": [
+   761.244,
+   2.314,
+   3.170592653589793,
+   0.088
+  ]
+ },
+ {
+  "name": "Efes Mediterranean Grill",
+  "address": "235 Nassau St",
+  "x": 683.44,
+  "z": 11.512,
+  "nx": 0,
+  "nz": -1,
+  "width": 5.814,
+  "view": [
+   684.846,
+   1.264,
+   3.004592653589793,
+   0.13
+  ]
+ },
+ {
+  "name": "Thai Village",
+  "address": "235 Nassau St",
+  "x": 689.391,
+  "z": 11.512,
+  "nx": 0,
+  "nz": -1,
+  "width": 5.809,
+  "view": [
+   686.76,
+   2.99,
+   3.440592653589793,
+   0.135
+  ]
+ },
+ {
+  "name": "Garden State Tile",
+  "address": "203 Nassau St",
+  "x": 526.597,
+  "z": 10.332,
+  "nx": 0,
+  "nz": -1,
+  "width": 5.361,
+  "view": [
+   527.221,
+   -0.963,
+   3.0875926535897933,
+   0.131
+  ]
+ },
+ {
+  "name": "Craft Cleaners",
+  "address": "225 Nassau St",
+  "x": 623.067,
+  "z": 28.753,
+  "nx": 0,
+  "nz": -1,
+  "width": 11.583,
+  "view": [
+   623.728,
+   4.916,
+   3.113592653589793,
+   0.113
+  ]
+ },
+ {
+  "name": "United Gas",
+  "address": "271 Nassau St",
+  "x": 884.573,
+  "z": 14.31,
+  "nx": 0,
+  "nz": -1,
+  "width": 10.355,
+  "view": [
+   881.684,
+   -0.474,
+   3.334592653589793,
+   0.077
+  ]
+ },
+ {
+  "name": "Sunoco",
+  "address": "273 Nassau St",
+  "x": 938.673,
+  "z": 18.107,
+  "nx": 0,
+  "nz": -1,
+  "width": 9.069,
+  "view": [
+   935.71,
+   2.33,
+   3.327592653589793,
+   0.069
+  ]
  }
 ]

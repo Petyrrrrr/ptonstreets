@@ -36,6 +36,9 @@ export function nassau(town){
   paintIslands:[[-232,-203,-1],[-174,-139,1],[-103,-78,1]],
   // North- and south-side stall rows stop before intersections and bus bays.
   parking:[[-291,-268,-1],[-231.5,-184,-1],[-171,-133,-1],[-66.2,-14.2,-1],[14,66,-1],[-287,-258,1],[-231,-144,1],[-73,-27,1],[15,67,1]],
-  lamps:[[-278,-253,-222,-196,-169,-142,-104.25,-77.8,-58,-34,-12,17,42],[-283,-256,-235,-207,-181,-155,-117,-91.7,-69,-46,-24,13,37]],
-  coach:[-113.04,7.035,13.55],shelter:[-81,-10.11],pedestrianMarker:[-91.41,1.164]};
+  lamps:[[-278,-253,-222,-196,-169,-142,-104.25,-85.05,-58,-12,17,42],[-283,-256,-235,-207,-181,-155,-117,-91.7,-69,-46,-24,13,37]],
+  // F1415, F1435 and F1437 place the waiting shelter between the
+  // curved banner mast and the lower globe with a flower basket.
+  coach:[-113.04,7.035,13.55],shelter:[-78.45,-10.11],shelterLamp:[-74.57,-9.45],
+  pedestrianMarker:[-91.41,1.164]};
 }

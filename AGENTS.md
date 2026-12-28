@@ -1,6 +1,6 @@
 # Working on Princeton Walk
 
-This repository contains a walkable 3D model of 396 m of downtown Princeton, NJ, plus short side streets. Improve how recognizable the street is from a moving pedestrian’s viewpoint. Preserve the existing route, real shop order, and clear distinctions between measured features, visual estimates and background scenery. Work within the 17 sections unless asked to expand them.
+This expanded checkout contains the original 396 m Palmer Square route, both directions of Nassau Street and the neighborhood to the north. Improve how recognizable the street is from a moving pedestrian’s viewpoint. Preserve the original 17 sections, real shop order, and clear distinctions between measured features, visual estimates and background scenery. Work within the 100 sections unless asked to expand them. See [the field guide](evidence/nassau-network.md) for the street and terrain pipeline.
 
 ## Start here
 

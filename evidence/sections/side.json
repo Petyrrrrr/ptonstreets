@@ -30,8 +30,8 @@
     -43
   ],
   "label": "Witherspoon N",
-  "scope": "At 5 Witherspoon the June 2026 view shows one northbound lane, gray pavers, a bike corral, inset trees and the bank’s arched return.",
-  "remaining": "Only the immediate corner is walkable. Beyond it the street wall is visual context. Farther storefronts, heights, furniture spacing and the depth of the block are inferred.",
+  "scope": "At 5 Witherspoon the June 2026 view shows one northbound lane, gray pavers, a bike corral, inset trees and the bank’s arched return. Looking across the street, three arched lights separate two pairs of rectangular ones. The charcoal oriel spans two floors. The lower office steps down to a plain wall below four windows. Additional June bearings show the dark stair band, a grey base, six bays divided by fine masonry joints and a seat beside the tree near Small World Coffee.",
+  "remaining": "The paired review covers the immediate corner. The walk continues north along Witherspoon. Farther setbacks, upper windows, signs and furniture spacing have separate uncertainty on each side of the street. The oriel projection, staircase lights, exact roof steps and canopy depth follow the oblique view and an older height survey. The height of the roof behind the stair, the projection beyond the coffee shop and the seat and cabinet positions are estimates. The rear roof infill follows the 2015 heights. Its surface finish is inferred.",
   "photos": [
     {
       "label": "E31",
@@ -43,6 +43,12 @@
       "label": "W603",
       "src": "../streets/img/W603.jpg",
       "source": "https://kartaview.org/details/2069550/603",
+      "date": "2020-01"
+    },
+    {
+      "label": "E28",
+      "src": "../streets/img/E28.jpg",
+      "source": "https://kartaview.org/details/2069430/28",
       "date": "2020-01"
     }
   ],
@@ -58,6 +64,26 @@
     {
       "label": "North",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Kq0k2dlAHssqNsvis0sObA&heading=333.38&pitch=-2&fov=83"
+    },
+    {
+      "label": "Bank return from the north · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=219&pitch=17&fov=78&pano=Kq0k2dlAHssqNsvis0sObA"
+    },
+    {
+      "label": "Three fans and two-level oriel · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=18&fov=84&pano=Kq0k2dlAHssqNsvis0sObA"
+    },
+    {
+      "label": "Stepped brick office and two-post entry · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=290&pitch=6&fov=74&pano=Kq0k2dlAHssqNsvis0sObA"
+    },
+    {
+      "label": "Stair band, masonry joints and four high lights · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=269&pitch=5&fov=79&pano=7OTvcopB8uouQtBH9WhZCA"
+    },
+    {
+      "label": "Seat and tree at the coffee-shop end · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=194&pitch=8&fov=55&pano=VwGJKQcQeub3ahHfiAuA9w"
     }
   ],
   "pair": [
@@ -86,10 +112,15 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Extended the paving and parking vista, built the columned office, restaurant frontage, Rolex valances and raised displays, added metal stair rails, hydrant, cone, seating, young trees and planters. Corrected the bank's depth.",
+  "changes": "Extended the paving and parking vista, built the columned office, restaurant frontage, Rolex valances and raised displays, added metal stair rails, hydrant, cone, seating, young trees and planters. Corrected the bank's depth. Carried the east building line through to the mapped block with a gabled, shuttered restaurant at 11 Witherspoon and retained the projecting blade. Restored the three return arches, the tiered oriel and surrounding sash, including the narrow slit. Connected the two-post entrance to the lower office roof. Aligned the four high lights over a single buff wall and moved the seat from the entrance to the tree bed. Closed the open roof end behind Lower Pyne that showed sky above Agricola from the coffee-shop side. Set the metal pole behind the green parking plate so that it no longer intersects the lettering.",
   "files": [
     "witherspoon.js",
-    "campus-returns.js"
+    "nassau-spring.js",
+    "campus-returns.js",
+    "nassau-ninety.js",
+    "build.js",
+    "witherspoon-west.js",
+    "nassau-pyne.js"
   ],
-  "nextReview": "Compare the bank return and the first storefront setback from the corner. Check the bike corral against the sidewalk edge."
+  "nextReview": "From the west walk compare the office roof step with the bank return, then check the seat and planter clearance on the approach to Small World Coffee."
 }

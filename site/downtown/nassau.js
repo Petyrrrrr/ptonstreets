@@ -29,13 +29,13 @@ function double(points){
 function curve(x1,z1,x2,z2,n=18){
  return Array.from({length:n+1},(_,i)=>{const u=i/n;return[x1+(x2-x1)*u,z1+(z2-z1)*u*u*(3-2*u)]});
 }
-function turn(x,z,dir=1,only=false){
+function turn(x,z,dir=1,only=false,bearing=-PI/2*dir){
  const key=canvas('road left',256,512,(c,w,h)=>{
   c.fillStyle='#fff';c.beginPath();c.moveTo(142,9);c.lineTo(142,84);
   c.bezierCurveTo(234,99,239,174,239,272);c.lineTo(239,495);c.lineTo(193,495);c.lineTo(193,275);
   c.bezierCurveTo(193,212,181,175,142,174);c.lineTo(142,247);c.lineTo(12,128);c.closePath();c.fill();
  },'leaf');
- at(x,z,-PI/2*dir);floor(0,.029,0,2.14,4.86,0xdedbce,key);
+ at(x,z,bearing);floor(0,.029,0,2.14,4.86,0xdedbce,key);
  if(only){
   const word=canvas('road ONLY',480,512,(c,w,h)=>{
    c.scale(1,2.69);c.fillStyle='white';c.textAlign='center';c.font='900 162px Helvetica';c.fillText('ONLY',240,147,471)
@@ -43,7 +43,7 @@ function turn(x,z,dir=1,only=false){
  }
  at()
 }
-function sharrow(x,z,d){
+function sharrow(x,z,d,bearing=-PI/2*d){
  const key=canvas('shared lane',384,512,c=>{
   c.strokeStyle='white';c.fillStyle='white';c.lineWidth=17;
   for(let y of [18,98]){
@@ -55,7 +55,7 @@ function sharrow(x,z,d){
    c.beginPath();for(const [a,b] of s)c.lineTo(a,b);c.stroke()
   }
  },'leaf');
- at(x,z,-PI/2*d);floor(0,.029,0,1.33,3.46,0xc5c3b8,key);at()
+ at(x,z,bearing);floor(0,.029,0,1.33,3.46,0xc5c3b8,key);at()
 }
 at();
 // Resurfacing patches, drainage edges and sealant under the striping.
@@ -79,7 +79,9 @@ for(let start of [-278,-229,-174,-118,-80,-43]){
  }
 }
 // The lane between the through lanes opens up at junctions and closes with diagonal paint.
-double([[-354,0],[-314,0],...curve(-314,0,-292,-1.58),[-253,-1.58]]);
+double([[-354,0],[-314.72,0]]);
+double(curve(-311.35,0,-296.16,-1.58));
+double([[-292.81,-1.58],[-253,-1.58]]);
 double([[-233,-1.58],[-218,-1.58],[-184,-1.58]]);
 double([[-174,-1.58],[-129.43,-1.58]]);
 double([[-122.88,-1.58],[-97,-1.58]]);
@@ -152,8 +154,9 @@ for(const [a,b,side] of D.parking){
   if(i===n||i===2&&a===-171||i===4&&side<0||rand()>.902)continue;
   const u=x+l*.5+(rand()-.5)*.62,z=side*(7.134+rand()*.133);
   const k=a===-171&&i===n-1?'delivery':rand()<.53?'estate':'sedan';
-  models.push([k,u,.018,z,-side*PI/2+(rand()-.5)*.041,k==='delivery'?0xf3ede7:colors[Math.floor(rand()*colors.length)]]);
-  shadow(u,.031,z,6.52,3.49);shadow(u,.032,z,5.8,2.61);trunks.push([u,z,1.27])
+  const yaw=-side*PI/2+(rand()-.5)*.041;
+  models.push([k,u,.018,z,yaw,k==='delivery'?0xf3ede7:colors[Math.floor(rand()*colors.length)]]);
+  shadow(u,.031,z,6.52,3.49);shadow(u,.032,z,5.8,2.61);trunks.push([u,z,1.27,yaw])
  }
 }
 // 2 Chambers, June 2026. Curb parking is opposite Sakrid. The row
@@ -169,7 +172,7 @@ for(const [i,c] of [0x232631,0x525661,0x292c36,0xf1efe9,0x34484e,0x4a413e].entri
 for(let [i,x] of [-254.3,-247.95,-241.61,-235.28].entries()){
  models.push([i%2?'estate':'sedan',x,.012,7.096,-PI/2,[0xdcdfe1,0x27303c,0xa8a4a3,0x383a39][i]]);
  strip([x-3.125,6.178],[x-3.125,7.92],.091);
- shadow(x,.031,7.096,6.47,3.28);shadow(x,.032,7.096,5.63,2.64);trunks.push([x,7.096,1.27])
+ shadow(x,.031,7.096,6.47,3.28);shadow(x,.032,7.096,5.63,2.64);trunks.push([x,7.096,1.27,-PI/2])
 }
 const [cx,cz,cl]=D.coach;
 models.push(['coach',cx,.01,cz,-PI/2,0xe0ded8]);
@@ -339,8 +342,8 @@ function banner(i){
   print(c,'PRINCETON',160,591,277,47);print(c,'NEW JERSEY',160,638,212,25)
  })
 }
-for(let side of [-1,1])for(let [idx,x]of D.lamps[side<0?0:1].entries()){
- const z=side*9.07,a=side>0?-PI/2:PI/2;
+function curvedLamp(x,z,idx=0,withBanner=true){
+ const side=Math.sign(z),a=side>0?-PI/2:PI/2;
  at(x,z,a);trunks.push([x,z,.184]);shadow(0,.153,0,1.792,1.514);
  for(const [base,r,h,q] of [[.143,.228,.107,.216],[.244,.196,.319,.121],[.554,.127,.644,.101],[1.184,.121,.088,.121],[1.245,.084,6.922,.053],[8.14,.091,.142,.031]])pole(0,base,0,r,h,dark,q,12);
  let p=[0,7.149,0];
@@ -350,6 +353,7 @@ for(let side of [-1,1])for(let [idx,x]of D.lamps[side<0?0:1].entries()){
  }
  box(-3.021,7.592,0,.844,.132,.393,galv);box(-3.128,7.532,0,.632,.076,.352,0xffefd3);
  box(-2.921,7.712,0,.561,.061,.302,0x565c5b);
+ if(!withBanner){at();return}
  for(let s of [-1,1]){
   const k=side>0?2:idx%2;at(x,z,a+(s<0?PI:0));
   if(x!==-104.25&&x!==-117)wall(-s*.507,4.433,.015,.83,1.921,linen,banner(k));
@@ -359,6 +363,9 @@ for(let side of [-1,1])for(let [idx,x]of D.lamps[side<0?0:1].entries()){
  if(idx%3===0)face(parking,0,2.35,.08,.347,.515,.028)
 }
 // Mast arms, louvers and pedestrian heads at Witherspoon.
+for(let side of [-1,1])for(let [idx,x]of D.lamps[side<0?0:1].entries()){
+ curvedLamp(x,side*9.07,idx)
+}
 mats.set('LED',new T.MeshBasicMaterial({vertexColors:true,side:T.DoubleSide}));
 function head(x,y,z,go){
  box(x,y,z,.557,1.388,.366,0x333532);box(x,y,z+.17,.582,1.384,.063,0xc58b36);
@@ -448,19 +455,31 @@ function shelter(x,z,angle){
  solids.push([x-1.618,z-.615,x+1.618,z+.615])
 }
 shelter(...D.shelter,0);
-streetAsset('bike',-75.1,-9.537,PI*.45,.62);
-streetAsset('litter',-77.732,-9.489);
+streetAsset('bike',-71.624,-9.537,PI*.45,.62);
+streetAsset('litter',-81.137,-9.489);
 streetAsset('bench',-103.42,-11.132,0,.54);
 streetAsset('bench',-111.15,-11.132,0,.54);
 streetAsset('hydrant',-96.61,9.356,0,.269);
-for(let [x,z] of [[-106.86,-9.53],[-78.34,-10.09],[-114.32,-9.66],[-84.655,-10.095]]){
+for(let [x,z,light] of [[-106.86,-9.53],[...D.shelterLamp,true],[-114.32,-9.66],[-84.655,-10.095]]){
  at(x,z);
- pole(0,.142,0,.214,.187,dark);pole(0,.317,0,.151,.456,iron,.076);
- pole(0,.731,0,.128,.262,dark,.354);pole(0,.974,0,.369,.062,dark);
- plant(x,z,1.134,.443,0x9dae73,13);
+ // The planter at the shelter is carried by the globe post.
+ const lift=light?.44:0;
+ pole(0,.142,0,.214,.187,dark);pole(0,.317,0,.151,.456+lift,iron,.076);
+ pole(0,.731+lift,0,.128,.262,dark,.354);pole(0,.974+lift,0,.369,.062,dark);
+ if(light){
+  shadow(0,.157,0,1.227,1.114);
+  pole(0,1.315,0,.074,2.061,dark,.055);
+  pole(0,3.328,0,.113,.187,dark,.168);
+  for(let j=0;j<8;j++){
+   const a=(j/8-.5)*PI,b=((j+1)/8-.5)*PI;
+   pole(0,3.806+.312*sin(a),0,.206*cos(a),.312*(sin(b)-sin(a)),0xfff2d7,.206*cos(b),10)
+  }
+  pole(0,4.079,0,.084,.106,dark,.024)
+ }
+ plant(x,z,1.134+lift,.443,0x9dae73,13);
  for(let i=0;i<32;i++){
    const r=.21+rand()*.201,a=TAU*rand();
-   pole(cos(a)*r,1.103+rand()*.218,sin(a)*r,.056,.064,i%3?0xfff4f2:0xd65e77,.072,6)
+   pole(cos(a)*r,1.103+lift+rand()*.218,sin(a)*r,.056,.064,i%3?0xfff4f2:0xd65e77,.072,6)
  }
  trunks.push([x,z,.261])
 }
@@ -493,4 +512,8 @@ for(let [x,s] of [[-257,1],[-233,-1],[-181,1],[-130,-1],[-98,1],[-75,-1],[-23,1]
  floor(x,.027,8.126*s,.998,.521,0x27292b);
  for(let j=-6;j<=6;j++)floor(x+.071*j,.033,8.126*s,.024,.512,0x736860)
 }
+// The extensions use the same paint wear, type and traffic hardware.
+return {strip,trace,double,curve,turn,sharrow,standard,face,nameplate,notice,plate,print,
+ tube,head,hand,parking,ped,alleyArrow,doNotEnter,oneWay,speed,mustTurn,bus,schedule,
+ parkingGuide,noParking,stopChambers,loading,banner,curvedLamp,yellow,white,wear,colors}
 }

@@ -25,3 +25,36 @@ for(let edge=.06;edge<1.2;edge+=.01){
  assert.ok(d<=edge&&edge-d<=.091,'Passed through a thin blocker at '+edge)
 }
 console.log('Keyboard speed and collision checks passed. WASD 5.46 m/s, Shift + WASD 14.20 m/s. Diagonals and arrow speed checked.');
+
+import {walkTarget} from '../../site/downtown/walking.js';
+// At low elevations the old global plane sent a click behind the camera.
+// Use the analytic intersection on a slope, with a raised sidewalk.
+for(const offset of [-23,0,17])for(const gx of [-.14,0,.11]){
+ const origin={x:11,z:-53,y:offset+1.63+.144},d={x:.8,y:-.6,z:0};
+ const [x,z]=walkTarget(origin,d,u=>offset+gx*(u-11),()=>.144);
+ assert.ok(Math.abs(x-11-.8*1.63/(.6+.8*gx))<.001&&z===-53,'Tap on hill sent player to '+x);
+}
+assert.deepEqual(walkTarget({x:12,y:-15,z:2},{x:0,y:-.04,z:-1},()=>-18,()=>-Infinity),[12,-26]);
+assert.equal(walkTarget({},{y:.05}),null);
+console.log('Tap to walk checked above and below the original street elevation.');
+
+import {itinerary,waypoint} from '../../site/downtown/tour.js';
+import {avenueLength,avenuePose} from '../../site/downtown/streets.js';
+for(const reverse of [null,true,false]){
+ const route=itinerary(reverse),end=route.at(-1)[0];
+ assert.equal(end,reverse===null?396:avenueLength);
+ assert.equal(waypoint(route,0,-1)[0],0);
+ assert.equal(waypoint(route,end,1)[0],end);
+ for(let i=1;i<route.length;i++){
+  const prev=route[i-1][0],now=route[i][0];
+  assert.ok(now>prev);
+  assert.equal(waypoint(route,prev,1)[0],now);
+  assert.equal(waypoint(route,now,-1)[0],prev);
+  if(reverse!==null){
+   const [x]=avenuePose(now,reverse);
+   const opposite=itinerary(!reverse).find(([,name])=>name===route[i][1]);
+   assert.ok(Math.abs(x-avenuePose(opposite[0],!reverse)[0])<.001)
+  }
+ }
+}
+console.log('Forward, reverse and Palmer Square intersection skips checked.');

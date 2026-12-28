@@ -84,7 +84,7 @@
       "date": "Dec 2021"
     }
   ],
-  "changes": "Separated the rounded island from the Green and added its bypass, signs, paved crossings, lawn path, parking, benches and glazed roof band.",
+  "changes": "Separated the rounded island from the Green and added its bypass, signs, paved crossings, lawn path, parking, benches and glazed roof band. Kept the Miya lanterns beside the lettering and centered them on the two inner display windows.",
   "files": [
     "green-south.js",
     "west-garden.js"

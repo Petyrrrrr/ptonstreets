@@ -1,3 +1,4 @@
+import {makeWalk} from '../../site/downtown/walking.js';
 // Run from site/downtown. Verify the review records against the
 // actual street scene. This cannot establish photographic accuracy.
 import {strict as assert} from 'node:assert';
@@ -13,15 +14,14 @@ const context=new Proxy({createLinearGradient:()=>gradient,createRadialGradient:
  {get:(obj,key)=>obj[key]||noop});
 global.document={createElement:()=>({getContext:()=>context})};
 T.TextureLoader.prototype.load=()=>new T.Texture();
-const {solids,trunks}=build(new T.Scene(),town);
+const {solids,trunks,walks}=build(new T.Scene(),town);
 
 // Same approach as checkshops.mjs. Use the walk's own stop definitions and
 // collision test so coverage links cannot silently drift after a rebuild.
 const script=fs.readFileSync('main.js','utf8');
 const definition=(a,b)=>script.slice(script.indexOf(a),script.indexOf(b));
-const {stops,allowed}=new Function('town','solids','trunks','abs','pi','max','min',
- definition('const stops=','const lenses=')+definition('const areas=','function sidewalk')+
- ';return {stops,allowed}')(town,solids,trunks,Math.abs,Math.PI,Math.max,Math.min);
+const {allowed}=makeWalk(solids,trunks,town.network,walks);
+const stops=new Function('town',definition('const stops=','const lenses=')+';return stops')(town);
 const ids=new Set();
 let refs=0;
 for(const a of areas){
@@ -66,6 +66,13 @@ for(const [i,[key,x,z]] of poses.entries()){
 console.log('Camera position, heading and four linked west panoramas checked.');
 // Review stops are often distinct from the original walking stops. E.g. the
 // John Street panorama looks through the alley from the Nassau carriageway.
+import {reviewLens} from '../../site/downtown/bearings.js';
+// At 1280 by 720 the right corner of the museum shifts from x=639
+// to x=781 when turning from 340 to 320 degrees (85 degree lens).
+const f=360/Math.tan(reviewLens(85,16/9)*Math.PI/360);
+assert(Math.abs(f*Math.tan(Math.PI/9)-142)<3,'Check browser panorama field of view');
+assert(Math.abs(reviewLens(90,16/9,true)-58.7155)<.01,'Check original camera framing');
+assert.equal(reviewLens(98,16/9),90,'Maps clamps wider requests on desktop');
 for(const area of areas){
  assert.equal(area.pair.length,2,area.id);
  const [a,b]=area.pair;
@@ -86,3 +93,34 @@ for(const area of areas){
  }
 }
 console.log(areas.length*2,'camera locations and opposite bearings checked.');
+
+// The original 330 m inset clipped every distant review out of sight.
+// Exercise every district, including long north–south sequences and the
+// clustered shop markers, using the same layout as the browser.
+import {reviewSheets,chartLayout} from '../../site/downtown/audit-areas.js';
+const districts=reviewSheets(areas),displayed=districts.flatMap(group=>group.rows.map(item=>item.id));
+assert.deepEqual(displayed.slice().sort(),[...ids].sort(),'Review group omissions or duplicates');
+assert.equal(new Set(areas.map(a=>a.name)).size,areas.length,'Ambiguous review picker name');
+for(const {name,rows} of districts){
+ const {X,Y,labels,meters,f}=chartLayout(rows);
+ assert(f>0&&meters*f<=110,name+' scale');
+ for(const {id,pair} of rows){
+  const camera=pair[0].pose;
+  const active=chartLayout(rows,[],camera);
+  assert.equal(active.f,f,'Camera changed the scale of '+name);
+  for(const {area,u,v,w,h} of active.labels){
+   const dx=Math.abs(X(camera[0])-u),dy=Math.abs(Y(camera[1])-v);
+   assert(dx>=w/2+12||dy>=h/2+12,id+' camera covers the label at '+area.id)
+  }
+ }
+ for(const {area:a,u,v,w,h} of labels){
+  assert(u>=w/2&&u+w/2<=660&&v>=h/2&&v+h/2<=450,a.id+' clipped label');
+  for(const b of labels)if(a!==b.area){
+   assert(Math.abs(b.u-u)>(b.w+w)/2||Math.abs(b.v-v)>(b.h+h)/2,a.id+' overlaps '+b.area.id)
+  }
+  for(const [x,z] of [a.marker,...a.segments.flat(),...(a.views||[])]){
+   assert(X(x)>=0&&X(x)<=660&&Y(z)>=0&&Y(z)<=450,a.id+' outside '+name)
+  }
+ }
+}
+console.log(displayed.length,'labels inside',districts.length,'review maps without overlap.');

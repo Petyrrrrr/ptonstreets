@@ -1,0 +1,102 @@
+{
+  "id": "elements",
+  "name": "Elements and the public library",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        3.616,
+        -204.67
+      ],
+      [
+        4.071,
+        -218.044
+      ],
+      [
+        4.282,
+        -230.47
+      ],
+      [
+        4.582,
+        -238.428
+      ],
+      [
+        4.663,
+        -258.872
+      ]
+    ]
+  ],
+  "radius": 7,
+  "pose": [
+    4.071,
+    -218.044,
+    1.5707963267948966,
+    0.10471975511965977
+  ],
+  "marker": [
+    4.071,
+    -218.044
+  ],
+  "offset": [
+    -42,
+    -8
+  ],
+  "label": "Elements",
+  "scope": "The stone pier and glazed dining room face Witherspoon. Mistral and Elements have the same number but different entrances. The western terrace and the east-side reading room are visible from the same station.",
+  "remaining": "The map outline falls behind the face of the upper glazing. The stepped front and roof envelope use the height grid and a visual fit. The side stair, shade fabric and furnishings are estimates. Only the color and character of the mural are represented.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        4.071,
+        -218.044,
+        1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=5nnDIBUo-6UTYWrsw-kX3A",
+      "observation": "A gray-blue glazed box with a narrow strip of blue and olive panels sits above a recessed timber wall. A vertical sign meets a tall stone pier on the right. Four folded blue shades and rust-colored planters occupy the terrace. Two benches stand further left at the fence.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        4.071,
+        -218.044,
+        -1.5707963267948966,
+        0.10471975511965977
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=5nnDIBUo-6UTYWrsw-kX3A",
+      "observation": "Round red brick piers alternate with large grids of glass. The library has three levels, with a horizontal band under the top row and an open metal frame over the corner at 65. Young narrow trees, meters and three parked vehicles stand in front.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a projecting upper floor with staggered lights, colored panels and a stone return. Set the wood entrance and sign behind a row of four tables and folded blue shades. Replaced the adjoining blocks with the ochre shop and the paired displays and raised doors at 72–74. Extended the paved path along the mural.",
+  "files": [
+    "griggs.js",
+    "nassau-central.js",
+    "nassau-civic.js",
+    "nassau-central-buildings.js",
+    "nassau-window-atlas.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Ochre shop north of the stone pier",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=7&fov=90&pano=Xaf6bpStgMlY2dUxU7EGCQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Raised center door and window shades",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=S3zFLb4EbprZ8tElM0aAPg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Return wall and path toward Robeson",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=mz3a-jNErHdlLojQcFr7nA",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Use a position on the library walk opposite 70 to check the distance between the restaurant pier and the recessed door. Confirm the attachment of the sign above the canopy."
+}

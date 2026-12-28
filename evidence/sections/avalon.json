@@ -1,0 +1,115 @@
+{
+  "id": "avalon",
+  "name": "Avalon Princeton and Leigh Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        22.791,
+        -762
+      ],
+      [
+        22.9,
+        -777.89
+      ],
+      [
+        22.92,
+        -784.19
+      ],
+      [
+        23.71,
+        -822.22
+      ],
+      [
+        25.92,
+        -829.38
+      ],
+      [
+        27.17,
+        -866.45
+      ]
+    ]
+  ],
+  "radius": 8,
+  "pose": [
+    20.665,
+    -781.914,
+    -1.5707963267948966,
+    0.08726646259971647
+  ],
+  "marker": [
+    22.92,
+    -784.19
+  ],
+  "offset": [
+    -53,
+    4
+  ],
+  "label": "Avalon",
+  "scope": "The two residences and projecting end of the apartment block seen across Witherspoon. Additional opposing curb views farther north show the entrance and the small corner shop at 266.",
+  "remaining": "The 2015 height survey predates the apartments. The rear wings, material breaks, dormer pattern, railing heights and garden paths are estimates. The steel form is an approximate silhouette. The older name over the loading bay is visible from a narrower angle. Its present use is unclear. Within the former construction site one high ground sample is interpolated from adjacent elevations.",
+  "photos": [],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        20.665,
+        -781.914,
+        -1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=9N_tO2s-wLsBWqYxIm06-Q",
+      "observation": "Blue-gray siding and red brick rise above a cream base. The three main stories nearest the street have large divided windows, white trim, taller corners and mixed dormers. Parking meters and lamps run along the curb. A dark-framed glass shelter is on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        20.665,
+        -781.914,
+        1.5707963267948966,
+        0.08726646259971647
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=9N_tO2s-wLsBWqYxIm06-Q",
+      "observation": "A dark gray house has a projecting front gable behind a hedge near a speed sign. A wide drive separates it from a white house with a long porch. Two low shed dormers flank a gabled dormer.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the separate west houses, paired apartment blocks and raised bridge over Albert Way. Curved walks surround a freestanding steel form and lead toward an arched entrance. North of Leigh Avenue the white loading wall steps forward at a small brick tower before the deli and its benches. The loading entrance retains separate lettering and date plaques. Each wing has a level roof and upper window rows over short ground floor sections at local grade. On the west side the dormers sit on a level roof and the front steps meet the porch above the driveway. Kept the pole with the 20 mph sign and parked cars clear of the drive across the road. Smoothed the anomalous height sample from the construction period under the apartments.",
+  "files": [
+    "nassau-central.js",
+    "nassau-side-streets.js",
+    "nassau-leigh.js",
+    "nassau-avalon.js",
+    "nassau-boundaries.js",
+    "nassau-porches.js",
+    "nassau-yards.js",
+    "roadside.js",
+    "relief.js"
+  ],
+  "panoramas": [
+    {
+      "label": "Looking east · steel sculpture and arched entry",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=uld2EcgXf2I9w7Rz6_A2bg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Looking west · loading bay and deli",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=B__Yso5q5BBslDzFFxxyoA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Looking southwest · old lettering at 266",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=229&pitch=12&fov=27&pano=B__Yso5q5BBslDzFFxxyoA",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Wood pole by the 248 driveway",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=90&pano=9N_tO2s-wLsBWqYxIm06-Q"
+    }
+  ],
+  "nextReview": "Check the height of the bridge and the layout of entrances from Albert Way itself, then compare the shop setback at 266 from the north corner."
+}
