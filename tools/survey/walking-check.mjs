@@ -18,9 +18,11 @@ console.log('Walking compass bearings, direction changes and spoken labels check
 
 const src=fs.readFileSync('main.js','utf8');
 const logic=src.slice(src.indexOf('const held='),src.indexOf('let last=performance.now()'));
-const simulate=new Function('keys','dt','frames','edge',`
+const simulate=new Function('keys','dt','frames','edge','pace=1','input={}',`
  const {cos,sin,hypot,abs,max,min}=Math;
- let x=0,z=0,yaw=0,stride=0,bob=0,elevation=0,goal=null,joyX=0,joyY=0,mode=false,tour=false;
+ let x=0,z=0,yaw=0,stride=0,bob=0,elevation=0,joyX=0;
+ let {goal=null,joyY=0,mode=false,tour=false}=input;
+ const tourStep=elapsed=>{x+=elapsed};
  const allowed=(u,v)=>!(v< -edge&&v> -edge-.19),sidewalk=()=>0,redraw=()=>{};
  ${logic}
  for(let i=0;i<frames;i++)update();
@@ -36,8 +38,19 @@ for(const rate of [15,30,60,120]){
   }
  }
 }
-for(let edge=.06;edge<1.2;edge+=.01){
- const d=simulate(new Set(['w','shift']),.082,4,edge);
+for(const pace of [.25,.5,.75,1,1.25,1.5,2])for(const sprint of [false,true]){
+ const keys=new Set(sprint?['shift']:[]);
+ const rate=pace*(sprint?7.1/2.73:1);
+ for(const [input,speed] of [[{joyY:-1},2.73],[{goal:[0,-40]},3.55],[{tour:true},1]]){
+  const d=simulate(keys,1/60,60,Infinity,pace,input);
+  assert.ok(Math.abs(d-speed*rate)<1e-6,'Pace mismatch at '+pace+'×')
+ }
+ assert.ok(Math.abs(simulate(keys,1/60,60,Infinity,pace,{tour:true,mode:true})-1)<1e-6);
+ keys.add('w');
+ assert.ok(Math.abs(simulate(keys,1/60,60,Infinity,pace)-5.46*rate)<1e-6)
+}
+for(const pace of [1,2])for(let edge=.06;edge<1.2;edge+=.01){
+ const d=simulate(new Set(['w','shift']),.082,4,edge,pace);
  assert.ok(d<=edge&&edge-d<=.091,'Passed through a thin blocker at '+edge)
 }
 console.log('Keyboard speed and collision checks passed. WASD 5.46 m/s, Shift + WASD 14.20 m/s. Diagonals and arrow speed checked.');

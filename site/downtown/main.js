@@ -69,6 +69,26 @@ const lenses={F:'Ahead',R:'Right rear',B:'Left rear',E:'Eastbound',W:'Westbound'
 let x,z,yaw,pitch,lens='F',s=0,idx=-1,mode=false,origin=null,side=false,goal=null,dt=0;
 let elevation=0,stride=0,bob=0,panX=0,panY=0,lean=0,slideX=0,slideY=0,joyX=0,joyY=0;
 const keys=new Set();
+const paces=[.25,.5,.75,1,1.25,1.5,2];
+let pace=1,savedPace=.5;
+function setPace(value){
+ pace=value;
+ if(pace!==1)savedPace=pace;
+ $('slower').disabled=pace===paces[0];
+ $('faster').disabled=pace===paces.at(-1);
+ $('paceValue').textContent=pace+'×';
+ const next=pace===1?savedPace:1;
+ $('paceToggle').title='Switch to '+next+'× (X)';
+ $('paceToggle').setAttribute('aria-label','Speed '+pace+'×. Switch to '+next+'×')
+}
+const stepPace=step=>setPace(paces[clamp(paces.indexOf(pace)+step,0,paces.length-1)]);
+const togglePace=()=>setPace(pace===1?savedPace:1);
+$('slower').onclick=()=>stepPace(-1);
+$('faster').onclick=()=>stepPace(1);
+$('paceToggle').onclick=togglePace;
+// Pointer adjustments should leave Space available for the route player.
+$('pace').onclick=e=>{if(e.detail)e.target.closest('button')?.blur()};
+setPace(1);
 for(const rows of Object.values(town.photos))rows.sort((a,b)=>a[0]-b[0]);
 const footpath=[[-284,0,0],[-95.5,0,188],[-95,-66.5,253],[-64,-66.5,284],[-64,-180,396]];
 function point(d,branch=false){
@@ -382,6 +402,7 @@ const jumpBtns=stops.map(([n],i)=>{
  let b=btn($('stops'),n,()=>jump(i));b.title='Jump to '+n+' ('+(i+1)+')';return b;
 });
 function viewButtons(){
+ $('pace').hidden=mode;
  const label=reviewPose?'Review station. Drag to look. Escape returns to the street.':
   mode?'Street photos. W and S move along the route. A and D change lenses.':
   (riding?'Ride with the pelican':'Walk at eye level')+'. W A S D to move. Drag to look. V switches to '+(riding?'walking.':'riding.');
@@ -601,7 +622,7 @@ function cycle(dir){let a=options();setLens(a[(a.indexOf(lens)+a.length+dir)%a.l
 window.addEventListener('keydown',e=>{
  if(e.metaKey||e.altKey||e.ctrlKey||atlasDialog.open||auditDialog.open||guide.open||shops.open||proof.open||overlay.open)return;
  const k=e.key.toLowerCase();
- if(e.target.closest?.('#journey button')&&k===' ')return;
+ if(e.target.closest?.('#journey button,#pace button')&&k===' ')return;
  if(review.current){
   if(k==='escape'){review.quit();return}
   if(k==='v'){review.quit();changeView(true);return}
@@ -612,6 +633,11 @@ window.addEventListener('keydown',e=>{
  }
  if(k.startsWith('arrow'))e.preventDefault();
  if(e.repeat)return;
+ if(!mode&&!review.current){
+  if(k==='-'||k==='_'){stepPace(-1);return}
+  if(k==='+'||k==='='){stepPace(1);return}
+  if(k==='x'){togglePace();return}
+ }
  if(k===' '){e.preventDefault();toggleTour();return}
  if(k==='escape'&&(tour||paused)){endTour();return}
  if(['arrowup','arrowdown','w','s','a','d'].includes(k)||mode&&['arrowleft','arrowright'].includes(k))endTour();
@@ -629,7 +655,7 @@ window.addEventListener('keydown',e=>{
  if(k==='g'){e.preventDefault();openAtlas();return}
  if(/^[1-8]$/.test(k)){jump(+k-1);return}
  if(!['arrowup','arrowdown','arrowleft','arrowright','w','s','a','d','shift'].includes(k))return;
- hideHint();goal=null;
+ hideHint();if(k!=='shift')goal=null;
  if(mode){
   if(['a','arrowleft','d','arrowright'].includes(k)){cycle(k==='a'||k==='arrowleft'?-1:1);return}
   if(k!=='shift')holdShot={idx,key:k,sign:k==='w'||k==='arrowup'?1:-1};
@@ -681,9 +707,11 @@ stick.onpointermove=joystick;
 stick.onpointercancel=stick.onpointerup=()=>{joyX=joyY=0;stick.firstChild.style.transform=''};
 const held=(...keysToCheck)=>Number(keysToCheck.some(k=>keys.has(k)));
 function update(){
- if(tour){tourStep();return}
- let forward=held('w','arrowup')-held('s','arrowdown')-joyY;
  const sprint=held('shift');
+ // Keep the original 1× keyboard speeds and a constant boost at every pace.
+ const rate=pace*(sprint?7.1/2.73:1);
+ if(tour){tourStep(mode?dt:dt*rate);return}
+ let forward=held('w','arrowup')-held('s','arrowdown')-joyY;
  if(mode){
   if(forward){
    const d=forward*(lens==='W'?-1:1),r=town.photos[lens],gap=abs((r[idx+d]||r[idx])[0]-r[idx][0]);
@@ -707,7 +735,7 @@ function update(){
  const l=hypot(a,b);
  if(l>.001){
   const wasd=held('w','a','s','d')&&!goal;
-  const speed=(sprint?7.1:goal?3.55:2.73)*(wasd?2:1);
+  const speed=(goal?3.55:2.73)*(wasd?2:1)*rate;
   const d=min(goal?l:Infinity,speed*dt*(goal?1:min(l,1)));
   let ox=x,oz=z;
   // Keep the collision probe shorter than narrow poles and stair treads.

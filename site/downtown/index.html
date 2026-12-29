@@ -41,6 +41,14 @@
   <button class="glass circle" id="info" title="Controls and sources" aria-label="Controls and sources">?</button>
  </nav>
 </header>
+<div id="pace" class="glass" role="group" aria-label="Movement speed">
+ <button id="slower" aria-label="Slower" aria-keyshortcuts="-" title="Slower (−)">−</button>
+ <button id="paceToggle" aria-keyshortcuts="x" title="Toggle speed (X)">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18a10 10 0 1 1 18 0M12 4v2M5 9l1.5 1M19 9l-1.5 1M12 14l4-6"/><circle cx="12" cy="14" r="1.5"/></svg>
+  <span id="paceValue" aria-live="polite">1×</span>
+ </button>
+ <button id="faster" aria-label="Faster" aria-keyshortcuts="=" title="Faster (+)">+</button>
+</div>
 <div id="mapBox" class="glass">
  <button id="auditOpen" aria-haspopup="dialog" aria-controls="coverage" aria-keyshortcuts="c" title="Audit map (C)"><span>Audit map</span><span id="auditHUD"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></button>
  <canvas id="map" width="394" height="256" aria-label="Clickable map of the walk"></canvas>
@@ -150,7 +158,8 @@
 <p>Press <strong>Space</strong> to start, pause or resume the original 396 m walk from Nassau through Palmer Square to Hulfish. Open <strong>Map</strong> to take the longer Nassau tour in either direction. Drag the slider or skip between intersections. You can pause to look around. Walking takes you off the tour.</p>
 <p>Press <strong>M</strong> to find a shop. At Lindt, press <strong>7</strong> to return to the camera position and <strong>P</strong> to open its review notes and external panorama. Use Walk for the original pedestrian view. On the original route P opens the closest available street photographs.</p>
 <h3>Ride or walk</h3>
-<p>Drag to look around the pelican. The gold hand shows where you’re looking. North stays at the top. Use <strong>W A S D</strong> to move, the arrows for finer control or tap the ground. Hold <strong>Shift</strong> to go faster. On touchscreens use the lower-left stick.</p>
+<p>Drag to look around the pelican. The gold hand shows where you’re looking. North stays at the top. Use <strong>W A S D</strong> to move, the arrows for finer control or tap the ground. On touchscreens use the lower-left stick.</p>
+<p>Use <strong>−</strong> and <strong>+</strong> to change speed in Ride and Walk. Press <strong>X</strong> or tap the speed readout to switch between 1× and your chosen speed. Hold <strong>Shift</strong> for a temporary boost.</p>
 <p>Press <strong>V</strong> to switch between the bicycle and eye level. Photo comparisons and review stations keep their original cameras. Press <strong>Esc</strong> to leave a station.</p>
 <h3>Street photos</h3>
 <p>Press <strong>9</strong> for the hotel door and <strong>0</strong> for Teresa Caffé. At <strong>4 · Inn arch</strong>, press <strong>P</strong> to compare two camera positions. Choose Hotel entrance to see the door under the arch. The 360° link opens the June 2026 Street View at the Inn. <strong>B</strong> shows or hides the parked coach.</p>

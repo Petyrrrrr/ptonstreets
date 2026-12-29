@@ -14,6 +14,19 @@ header{position:absolute;top:28px;left:32px;right:30px;display:flex;justify-cont
 #compass{position:fixed;top:88px;right:30px;width:89px;display:grid;justify-items:center;gap:2px;pointer-events:none;filter:drop-shadow(0 2px 6px #091d2440)}
 #compass svg{width:100%;height:auto;font-size:13px;font-weight:750;overflow:visible}
 #needle{transform-origin:50% 50%}
+#pace{position:absolute;bottom:74px;right:26px;border-radius:24px;padding:3px;display:flex;align-items:center}
+#pace button{border-radius:20px;height:34px;min-width:34px;font-size:19px;line-height:1}
+#pace button:disabled{opacity:.35;cursor:default;background:transparent}
+#pace #paceToggle{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;font-weight:650;min-width:68px;color:var(--accent);font-variant-numeric:tabular-nums}
+#paceToggle svg{width:16px;height:16px}
+@media(max-width:1080px){#pace{bottom:112px;right:14px}}
+@media(pointer:coarse),(max-width:805px){#pace{bottom:152px;right:14px}}
+@media(max-width:805px) and (min-height:536px){
+ #hud:has(#journey:not([hidden])) #pace{bottom:165px}
+}
+@media(max-height:535px){#pace{bottom:82px;right:14px}}
+@media(max-height:330px){#pace button{height:28px}}
+@media(max-width:525px) and (max-height:535px){#pace{bottom:124px}}
 #degrees{color:#fffbe9;background:#102724dd;border:1px solid #ffffff30;border-radius:14px;padding:3px 9px;font-size:12px;font-weight:650;font-variant-numeric:tabular-nums}
 @media(max-width:870px){#compass{right:15px;top:75px;width:74px}}
 @media(max-width:550px),(max-height:535px){#compass{width:68px;top:69px;right:12px}#degrees{font-size:10px;padding:2px 6px}}

@@ -2,12 +2,15 @@ import {pelican,axle} from './pelican.js';
 
 const {cos,sin,hypot,atan2,max,min,exp}=Math;
 const clamp=(x,a,b)=>max(a,min(b,x));
+const scale=.6,halfBase=axle*scale;
+const turnRate=Math.PI/2; // Radians per second, independent of pace and frame rate.
 
 // Player position and navigation stay at the tyre contacts. Orbiting only
 // changes the camera. Pedalling, steering and banking use actual travel,
 // so a collision, pause or map jump cannot spin the wheels in place.
 export function followRider(scene,shade,grade,ground,clear){
  const {root,pose}=pelican(scene,shade);
+ root.scale.setScalar(scale);
  let lastX,lastZ,heading,lean=0,speed=0,total=0,reach=0;
  function surface(x,z){
   return grade(x,z)+clamp(ground(x,z),0,1.058)
@@ -17,7 +20,8 @@ export function followRider(scene,shade,grade,ground,clear){
  }
  function follow(eye,x,z,yaw,pitch,dt,time){
   const dx=x-lastX,dz=z-lastZ,travel=hypot(dx,dz);
-  const reset=lastX===undefined||travel>1.3;
+  // At 2× pace with Shift, a full 82 ms frame can cover 2.33 m.
+  const reset=lastX===undefined||travel>max(1.3,dt*29);
   lastX=x;lastZ=z;
   if(reset){
    heading=yaw-.83;speed=lean=0
@@ -27,7 +31,8 @@ export function followRider(scene,shade,grade,ground,clear){
    if(moving){
     const delta=atan2(-dx,-dz)-heading;
     turn=atan2(sin(delta),cos(delta));
-    heading+=turn*(1-exp(-13*dt));
+    const limit=turnRate*dt;
+    heading+=clamp(turn*(1-exp(-9*dt)),-limit,limit);
     total+=travel
    }
    const ease=1-exp(-10*dt);
@@ -35,12 +40,13 @@ export function followRider(scene,shade,grade,ground,clear){
    lean+=(clamp(turn,-.21,.21)*speed-lean)*ease
   }
   root.visible=true;
-  const u=axle*sin(heading),v=axle*cos(heading);
+  const u=halfBase*sin(heading),v=halfBase*cos(heading);
   const front=surface(x-u,z-v),rear=surface(x+u,z+v);
   const y=(front+rear)/2;
   root.position.set(x,y,z);
-  root.rotation.set(atan2(front-rear,2*axle),heading,0,'YXZ');
-  pose(total,speed,lean,time);
+  root.rotation.set(atan2(front-rear,2*halfBase),heading,0,'YXZ');
+  // The local wheel radius and crank lengths are in unscaled model units.
+  pose(total/scale,speed,lean,time);
 
   // Pull in immediately in front of a wall and ease back out on exit.
   // A steeper view in narrow alleys keeps the rider and the ground in view.
@@ -56,7 +62,7 @@ export function followRider(scene,shade,grade,ground,clear){
   reach=reset?limit:min(limit,reach+(limit-reach)*(1-exp(-7*dt)));
   const rise=-radius*sin(tilt)+max(0,radius*cos(tilt)-reach)*.68;
   const cx=x+sx*reach,cz=z+sz*reach;
-  const focus=y+1.276,cy=max(focus+rise,surface(cx,cz)+.45);
+  const focus=y+1.276*scale,cy=max(focus+rise,surface(cx,cz)+.45);
   eye.position.set(cx,cy,cz);
   eye.rotation.set(atan2(focus-cy,reach),yaw,0,'YXZ');
   // Finish coasting and recovering the camera even with the crowd paused.

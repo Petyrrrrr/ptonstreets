@@ -8,7 +8,8 @@ Run `npm start` from this folder with **Node.js 24** and npm. Open [the player](
 
 | Action | Controls |
 | --- | --- |
-| Move and look | WASD or tap the ground. Drag to look around. Shift speeds up. North stays up on the dial. The gold hand points where you’re looking. |
+| Move and look | WASD or tap the ground. Drag to look around. North stays up on the dial. The gold hand points where you’re looking. |
+| Change speed | − and + set the pace from 0.25× to 2×. X or a tap on the speed readout toggles between 1× and your chosen pace (initially 0.5×). Hold Shift for a boost. |
 | Switch views | V toggles Ride and [Walk](http://127.0.0.1:8788/downtown/?view=walk). Photo reviews use their saved cameras. |
 | Explore | G opens the street map. M searches 282 shops and landmarks. Keys 1–8 jump to stops. H hides the controls. |
 | Take a tour | Space starts or pauses the original route. Choose either direction on Nassau from the map. |
