@@ -1,0 +1,85 @@
+{
+  "id": "linden-x-07",
+  "name": "Linden Lane at the picket fences north of Franklin",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1002.593,
+        -683.007
+      ],
+      [
+        988.432,
+        -805.189
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    995.757,
+    -744.925,
+    0.12217304763960307,
+    0.06981317007977318
+  ],
+  "marker": [
+    995.757,
+    -744.925
+  ],
+  "offset": [
+    -80,
+    -12
+  ],
+  "label": "White pickets",
+  "scope": "The bend on the north side of Franklin and the paired lawns at 155 and 158.",
+  "remaining": "Picket spacing, gate breaks and driveway positions are visual estimates. The model keeps a west sidewalk where the photos show grass extending to the road.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "158 Linden. The white pickets curve between taller posts beside the east path and end at the hedge.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dTVEit-fg0RlRvsm71PGbQ&heading=153&pitch=1&fov=90"
+    },
+    {
+      "label": "139 Linden. South toward nine bars across the near side, with a stop on the right. Both side crossings and the far zebra remain visible.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jkxjTnwjmiCjRjikh3enkg&heading=155&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        995.757,
+        -744.925,
+        0.12217304763960307,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JRXditem18HKsBRaqdz1dw&heading=333&pitch=4&fov=90",
+      "observation": "White pickets trace the right walk past a stone-faced upper gable. Wires follow the same side of the road. Tall evergreens screen much of the opposite frontage.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        995.757,
+        -744.925,
+        3.2637657012293966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JRXditem18HKsBRaqdz1dw&heading=153&pitch=4&fov=90",
+      "observation": "A short gate gives way to a clipped hedge on the left. Low white houses sit beyond open grass on the right. The stop and stripes at Franklin close the view.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added scalloped pickets behind the east path and a pole with a transformer and cables. Gaps in the pickets line up with the modeled footpaths and drives.",
+  "files": [
+    "linden-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js"
+  ],
+  "nextReview": "Check the drive between 155 and 158 from directly opposite and align the picket returns with the gate posts."
+}

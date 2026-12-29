@@ -9,6 +9,8 @@
   },
   "scripts": {
     "brief": "node tools/brief.mjs",
+    "coverage": "node tools/coverage.mjs",
+    "gaps": "node tools/review-gaps.mjs",
     "start": "node tools/serve.mjs",
     "build": "node tools/run.mjs build",
     "test": "node tools/run.mjs test",

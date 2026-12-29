@@ -29,6 +29,7 @@ function details({xyz,quad,box,wall,canvas,floor,boards,slates,rake}){
   const panel=glass==='lite'?0x364141:0xbfbcaa;
   wall(x,y+.35,z+.101,w-.12,h-.48,panel,glass,1,1,.58);
   wall(x,y+.02,z+.113,w-.12,.25,0x514d48);
+  box(x,y+.06,z+.116,w-.14,.175,.022,0xb8965d,'brass');
   box(x+w*.35,y+.83,z+.16,.036,.48,.056,0xc29966,'brass');
   box(x,y,z+.139,w+.26,.059,.34,stone)
  }
@@ -259,7 +260,9 @@ function whiteGable(h){
  mark('realty',a,3.528,2.014,2.215,.218);
  for(const s of [-1,1]){
   box(s*1.024,.174,1.856,.242,2.827,.416,0x4f534f);
-  box(s*1.024,2.979,1.881,.378,.177,.49,pewter)
+  box(s*1.024,2.979,1.881,.378,.177,.49,pewter);
+  box(s*1.024,2.04,2.11,.15,.30,.12,iron);
+  wall(s*1.024,2.08,2.175,.095,.21,0xffe4b3)
  }
  door(0,.148,1.638,1.446,2.411,0x363934,'lite');
  fanlight(0,2.609,1.802,.687,.364,0x8a887f);
@@ -289,6 +292,11 @@ function whiteGable(h){
  at();floor(-313.652,.144,-13.549,20.6,.098,0xe8dfd2,'concrete',12,.1)
 }
 
+// The door faces Nassau from a short recess at the head of the light well.
+// Bank Street runs toward decreasing Z. Keep the casing inside the railing.
+const bankWall=-295.95,railX=-296.487,wellEnd=-27.721,officeDoor=-29.021,alcove=-295.19;
+const buff=0xe3c9aa,painted='Pale painted brick'; // nassau-side-streets.js
+
 // William E. Stone's former bank at 12 Nassau. The 2015 returns resolve
 // the projecting stepped front above the ridge, with a separate roof
 // farther up Bank Street. The raised reliefs are simplified in stone.
@@ -297,7 +305,8 @@ function dutchBank(h){
   shade,mark,solids}=h;
  const x=-291.21,z=-15.452,W=9.48,d=16.49;
  const warm=0xefd8be,sand=0xe7d4b8,brick=0xe7c0a3,bronze=0x6d6253;
- shell(-295.95,-286.47,z-d,z,9.697,brick,'redbrick',2.08);
+ shell(bankWall,-286.47,wellEnd,z,9.697,brick,'redbrick',2.08);
+ shell(alcove,-286.47,z-d,wellEnd,9.697,buff,painted,1.77);
  shell(-295.95,-290.27,-48.247,z-d,11.911,0xe8cab4,'brickwork');
  shell(-290.27,-286.47,-48.247,z-d,8.618,0xc8afa1,'brickwork');
  shell(-295.95,-290.25,-53.1,-48.247,8.41,0xd2c6b1,'brickwork');
@@ -402,18 +411,67 @@ function dutchBank(h){
  solids.push([x+1.61,z,x+4.12,z+1.409]);
  shadow(0,.154,1.078,11.5,4.294);
 
- // Bank Street is narrow. Set all return trim close to the wall.
- at(x-W/2,-21.226,-PI/2);
- for(const [y,t] of bands)box(0,y,.052,11.548,t,.126,sand);
- for(let u of [-4.212,-1.418,1.418,4.212]){
-  for(let y of [1.357,6.31]){
-   sash(u,y,1.46,y<2?2.969:2.058,.142,{cols:3,rows:4,col:bronze});
-   box(u,y-.156,.147,1.899,.165,.312,stone)
-  }
-  fanlight(u,8.427,.303,.748,.539,sand,3)
- }
+ bankBay(h,bands,sand);
+ lightWell(h);
  investmentSign(h);
  officeReturn(h);
+}
+
+// Seen from Nassau and again at 1 Bank. The lower light spans the
+// three transoms above it. Both short returns are glazed and splayed.
+function bankBay({at,box,wall,sash,rake,xyz,quad},bands,sand){
+ const center=-19.116,back=2.436,face=1.563,depth=.421;
+ const tan=0xba9f7e,trim=0xd1b797,edge=0x8e7963;
+ at(bankWall,center,-PI/2);
+ // Only the corner pier carries the lower Nassau stripes. Above
+ // the bay the pale courses continue to the change of brickwork.
+ for(const [y,t] of bands){
+  if(y<5)box(3.34,y,.038,.648,t,.115,sand);
+  else if(y<6.3||y>9)box(0,y,.037,7.328,t,.131,sand)
+ }
+ sash(0,6.566,1.19,2.065,.01,{cols:1,rows:2,col:smoke,depth:.078,shade:.4});
+ for(const y of [.917,5.704]){
+  quad(xyz(-back,y,0),xyz(-face,y,depth),xyz(face,y,depth),xyz(back,y,0),edge)
+ }
+ for(const s of [-1,0,1]){
+  const w=s?Math.hypot(back-face,depth):face*2,n=s?1:3;
+  at(bankWall-(s?depth/2:depth),center+s*(face+back)/2,-PI/2+s*Math.atan2(depth,back-face));
+  // A continuous timber apron and a stepped fascia wrap both corners.
+  box(0,.917,-.069,w,4.787,.138,tan);
+  for(const [y,h] of [[.923,.046],[1.541,.071],[4.003,.064],[4.305,.048],[5.214,.061],[5.62,.071]]){
+   box(0,y,.026,w+.034,h,.096,trim)
+  }
+  for(let i=0;i<n*8;i++)box(w*((i+.5)/(n*8)-.5),5.115,.018,.064,.109,.077,edge);
+  for(const d of [-1,1])box((w/2-.033)*d,1.604,.016,.096,3.511,.093,tan);
+  wall(0,1.607,.008,w-.141,2.398,edge);
+  wall(0,1.671,.014,w-.217,2.269,s?0x979f99:0x979380,'lite');
+  if(s)wall(0,2.577,.02,w-.217,1.363,0xb7b8ab,'lite');
+  else{
+   // Ironwork behind the glass, simplified to paired scrolls.
+   wall(0,2.514,.019,w-.217,1.426,0x768678,'lite');
+   for(let i=-7;i<=7;i++)wall(i*.181,2.58,.023,.018,1.291,iron);
+   for(let y of [2.55,2.658,3.774,3.878])wall(0,y,.027,2.648,.027,iron);
+   for(let d of [-1,1])for(let f of [-1,1]){
+    const point=i=>{
+     const a=i*PI/7,r=1-.039*i;
+     return [d*(.739-.595*r*cos(a)),3.225+f*(.188+.386*r*sin(a))]
+    };
+    for(let i=0;i<17;i++)rake(...point(i),...point(i+1),.031,.029,iron);
+    rake(.144*d,3.225+.188*f,.034*d,3.225,.032,.031,iron)
+   }
+  }
+  const span=(w-.128)/n;
+  for(let j=0;j<n;j++){
+   const u=(j-(n-1)/2)*span;
+   box(u,4.365,.008,span-.104,.732,.049,edge);
+   wall(u,4.407,.037,span-.191,.633,0xa7b4b3,'lite');
+   for(let i=1;i<5;i++){
+    wall(u+(i/5-.5)*(span-.191),4.407,.042,.014,.633,smoke);
+    wall(u,4.407+i*.126,.044,span-.191,.014,smoke)
+   }
+   if(j<n-1)box(u+span/2,4.344,.023,.118,.779,.117,trim)
+  }
+ }
 }
 
 function chase(h){
@@ -439,6 +497,10 @@ function chase(h){
  }
  door(0,.146,1.282,1.613,2.617,0x7d8482);
  box(0,.216,1.429,.052,2.492,.081,0x999894);
+ for(const s of [-1,1]){
+  box(s*1.02,2.08,1.33,.13,.28,.11,iron);
+  wall(s*1.02,2.115,1.39,.08,.19,0xffe4b3)
+ }
  box(0,3.724,1.119,W+.103,.227,1.186,stone);
  const edge=shade(0,2.766,1.412,5.776,1.125,.444,0x252327,.418);
  mark('chase',-.184,2.778,edge,1.953,.395);
@@ -453,22 +515,23 @@ function chase(h){
 // side has a raised walk here. Follow both straight reaches of the bend.
 const bankAxis=z=>z>=-27?-299.67:z>=-45.26?-299.67+(z+27)*2.92/18.26:-302.59+(z+45.26)*15.06/131.1;
 
-function returnWall(h,side,n,s,back,height,col){
+function returnWall(h,side,n,s,back,height,col,finish=side>0?'base':'stucco'){
  const {at,quad,box,solids}=h;
  const edge=z=>bankAxis(z)+(side>0?-2.34:3.698);
  // A smooth cool finish on the west distinguishes it from the more
  // strongly mottled tan return across the street.
- const finish=side>0?'base':'stucco';
  const a=edge(n),b=edge(s),length=Math.hypot(s-n,b-a);
  const panel=(x,z,y)=>[x,y,z];
  // Close the narrow gap between the rectangular core and the angled wall.
  for(const [x,z] of [[a,n],[b,s]]){
-  quad(panel(back,z,0),panel(x,z,0),panel(x,z,height),panel(back,z,height),col,finish)
+  const tiled=finish===painted;
+  quad(panel(back,z,0),panel(x,z,0),panel(x,z,height),panel(back,z,height),col,finish,
+   tiled?Math.abs(back-x)/1.77:1,tiled?height/1.77:1)
  }
  quad([back,height,s],[b,height,s],[a,height,n],[back,height,n],0x8f8c86);
- // On the eastern sidewalk, a coarse rectangle near the two bends
- // can pinch the middle of the narrow walk after the player margin.
- const count=Math.max(1,Math.ceil(Math.abs(b-a)/(side>0?.32:.049)));
+ // A wide rectangle pinches the route through the bend after the player
+ // margin. Follow the flush west wall as closely as the raised east walk.
+ const count=Math.max(1,Math.ceil(Math.abs(b-a)/(side>0?.035:.049)));
  for(let i=0;i<count;i++){
   const z=n+(s-n)*i/count,q=n+(s-n)*(i+1)/count;
   solids.push([Math.min(back,edge(z),edge(q)),z,Math.max(back,edge(z),edge(q)),q])
@@ -480,86 +543,188 @@ function returnWall(h,side,n,s,back,height,col){
 }
 
 function whiteReturn(h){
- const {at,box,wall,pole,sash}=h;
- const lilac=0xddd9e0,trim=0x969893;
- returnWall(h,1,-27,-15.21,-302.798,7.934,lilac);
- for(let j=-1;j<=1;j++){
-  const u=3.39*j;
-  sash(u,4.782,1.077,2.135,.008,{rows:6,shutter});
-  sash(u,.854,1.888,2.117,.019,{cols:2,rows:2,col:trim,shade:.357})
+ const {at,box,wall,pole,sash,xyz,quad,rake}=h;
+ const lilac=0xddd9e0,trim=0x969893,casing=0x59615f;
+ // From 1 Bank the two broad curtains are continuous around the corner
+ // with the draped Nassau shop. Farther north the sash is much smaller.
+ function drape(u,y,w,height,folds,col){
+  const point=(i,top)=>xyz(u+w*(i/(2*folds)-.5),y+height*top,.085+(i%2)*.023);
+  for(let i=0;i<2*folds;i++){
+   quad(point(i,0),point(i+1,0),point(i+1,1),point(i,1),col,'lite',1,1,i%2?.8:.98)
+  }
  }
- box(0,3.669,.066,11.899,.155,.216,trim);
- pole(-5.573,.142,.096,.069,7.686,smoke);
- for(let i=0;i<3;i++)wall(0,3.919+.062*i,.091,11.916,.036,iron);
- returnWall(h,1,-31.73,-27,-302.798,7.934,lilac);
- sash(-.33,4.793,1.067,2.157,.007,{rows:6,shutter});
- sash(-.93,1.09,1.191,1.842,.018,{cols:2,rows:3,col:trim});
- for(let i=0;i<3;i++)wall(0,3.919+.062*i,.091,4.81,.036,iron);
- pole(1.616,.073,.099,.069,7.762,smoke);
+ function single(u,y,w,height,rows=4){
+  box(u,y-.114,.023,w+.259,height+.239,.073,casing);
+  sash(u,y,w,height,.06,{cols:rows===2?1:3,rows,col:stone,depth:.035,sill:false,tone:0x6c797b});
+  box(u,y-.144,.082,w+.294,.059,.131,casing)
+ }
+ returnWall(h,1,-27,-15.21,-302.798,7.934,lilac);
+ // Local X now measures metres north of the Nassau axis.
+ at(-302.01,0,PI/2);
+ const display=16.039,pair=22.039;
+ box(display,.181,.021,4.584,3.439,.113,casing);
+ box(display,.622,.055,4.264,2.589,.054,stone);
+ for(const s of [-1,1]){
+  drape(display+s*1.043,.692,2.033,2.442,13,0xe0dbce);
+  box(display+s*2.218,.355,.109,.159,3.152,.107,casing)
+ }
+ box(display,.639,.126,.064,2.569,.052,smoke);
+ for(let y of [.275,.569,3.204,3.558])box(display,y,.083,4.653,.076,.211,casing);
+ box(pair,1.006,.013,2.023,2.36,.126,casing);
+ for(const s of [-1,1]){
+  const u=pair+s*.478;
+  box(u,1.113,.061,.808,2.135,.042,stone);
+  drape(u,1.195,.705,1.985,7,0x8c958b);
+  box(u,2.147,.119,.783,.051,.035,stone)
+ }
+ for(const y of [1.004,3.328])box(pair,y,.081,2.106,.062,.157,casing);
+ for(const u of [16.982,pair])single(u,4.735,.936,2.033);
+ single(24.52,5.333,.593,1.49,2);
+ single(26.071,1.117,1.027,1.967);
+ for(const u of [19.626,19.981,20.073,20.136])pole(u,.127,.063,.026,7.666,0xb5acac,.023,6);
+ box(20.446,3.716,.085,.181,.138,.124,stone);
+ pole(20.513,.092,.049,.017,4.177,trim);
+ wall(20.893,4.24,.062,.791,.038,trim);
+ // The wires loop just under the sill, then continue round the kink.
+ pole(24.977,.104,.045,.017,4.531,trim);
+ for(let i=0;i<2;i++){
+  rake(24.977,.978,25.876,.764-i*.043,.062,.019,smoke);
+  rake(25.876,.764-i*.043,27,.812-i*.043,.062,.019,smoke)
+ }
+ const bend=returnWall(h,1,-31.73,-27,-302.798,7.934,lilac);
+ single(-.395,4.735,.972,2.088);
+ single(.453,1.117,1.019,1.967);
+ for(let i=0;i<2;i++){
+  rake(-bend/2-.013,.812-i*.043,-1.191,.894-i*.041,.062,.019,smoke);
+  rake(-1.191,.894-i*.041,.272,.578-i*.106,.062,.019,smoke);
+  rake(.272,.578-i*.106,1.489,.693,.062,.019,smoke);
+  const turn=1.629+i*.196,top=3.919+.062*i;
+  rake(1.489,.693,turn,1.391,.062,.019,smoke);
+  rake(turn,1.391,bend/2-.126,top-.236,.062,.019,smoke);
+  rake(bend/2-.126,top-.236,bend/2-.034,top,.062,.019,smoke)
+ }
  const w=returnWall(h,1,-43.39,-31.73,-304.763,4.613,lilac);
  for(let i=-1;i<2;i++){
   const u=i*3.48;
   box(u,1.034,.022,1.819,2.149,.101,trim);
   sash(u,1.157,1.531,1.886,.083,{cols:3,rows:4,shade:i===0?.355:.09})
  }
- for(let i=0;i<2;i++)wall(0,3.919+.062*i,.089,w,.035,iron);
+ for(let i=0;i<2;i++)wall(-.022,3.919+.062*i,.062,w+.044,.035,smoke);
  box(0,4.239,.113,w+.112,.15,.379,white);
  pole(-w/2+.251,.09,.146,.073,4.374,smoke);
  at()
 }
 
-function investmentSign({at,box,pole,wall,mark,rake,trunks}){
- // The hanging sign is read along Bank Street. Its Nassau address and
- // business identity are corroborated separately in the source notes.
- const z=-24.578,x=-296.707;
- at(x,z);
- for(let j=0;j<16;j++){
-  const a=j/16,b=(j+1)/16;
-  rake(.782-1.535*a,3.633+.368*sin(a*PI),.782-1.535*b,3.633+.368*sin(b*PI),.017,.046,iron)
+function lightWell({at,box,pole,wall,rake,trunks,sash}){
+ // In this frame local X is world Z. North of the canted bay the brick
+ // is painted, with three tall windows and a shorter one by the joint.
+ at(bankWall,0,-PI/2);
+ const joint=-22.78,reveal=alcove-bankWall;
+ box((wellEnd+joint)/2,.002,-.042,joint-wellEnd,9.695,.116,buff,painted,1.77);
+ box(wellEnd-.012,0,-reveal/2,.046,3.487,reveal+.027,buff,painted,1.77);
+ box((wellEnd+officeDoor)/2,3.416,-reveal/2,wellEnd-officeDoor,6.281,reveal+.032,buff,painted,1.77);
+ for(const [u,w,h] of [[-27.128,.669,2.116],[-25.892,.746,2.116],[-24.812,.746,2.116],[-23.4,.609,1.531]]){
+  sash(u,2.402,w,h,.02,{cols:1,rows:2,col:smoke,shade:u< -24?.439:0,depth:.075,sill:false});
+  box(u,2.255,.075,w+.253,.115,.209,0xd2bd9f);
+  if(h>2)for(const s of [-1,1])rake(u,4.669,u+s*(w/2+.072),4.596,.095,.089,0xbda385)
  }
- box(0,3.583,0,1.544,.061,.083,iron);
- box(.684,3.194,0,.091,.677,.096,iron);
- for(const u of [-.468,.468])pole(u,3.29,0,.023,.308,iron,.023,6);
- box(0,2.594,0,1.252,.75,.094,0x272d2c);
- for(let a of [0,PI]){
-  at(x,z,a);
-  for(let y of [2.64,3.294])wall(0,y,.057,1.164,.014,0xc6b495);
-  mark('gund',0,2.859,.064,.877,.349);
-  mark('invest',0,2.688,.064,1.127,.143)
+ for(const [u,y] of [[-27.128,6.403],[-25.344,6.403],[-23.464,7.41]]){
+  sash(u,y,.886,8.544-y,.021,{cols:1,rows:2,col:smoke,depth:.065,shade:.39})
  }
- // Open railing at the sunken light well. Narrow blockers keep the
- // remaining pavement between the grating and curb usable.
- at(-295.95,-23.579,-PI/2);
- box(0,.129,.293,5.061,.139,.594,0x494845);
- for(let i=-15;i<=15;i++)box(i*.161,.267,.569,.023,.879,.03,iron);
- for(let y of [.341,1.116])box(0,y,.569,4.989,.057,.061,iron);
- for(let d of [-1,1]){
-  box(2.47*d,1.116,.285,.052,.057,.579,iron);
-  box(2.47*d,.263,.563,.081,.971,.081,iron)
+ pole(-26.533,.183,.114,.064,9.507,0xbca283);
+ rake(-26.533,4.979,-24.236,6.58,.109,.072,0xbca283);
+ box(-24.236,6.539,.086,.082,3.138,.083,0xbca283);
+ // The basement below pavement is scenery. Keep its dark recess behind
+ // the curb and the open ironwork, without lowering the public walk.
+ const south=-15.467,length=south-wellEnd,mid=(south+wellEnd)/2,d=bankWall-railX;
+ box(mid,.026,.037,length,.884,.105,0xd7bfa0,'stucco',1.73);
+ box(mid,.892,.071,length,.083,.141,0xdac5a7);
+ box(mid,.083,d/2,length,.082,d,0x353530);
+ for(const u of [-27.147,-25.259,-23.4,-20.35,-19.098,-17.841]){
+  box(u,.166,.099,.931,.698,.067,0x453f38);
+  wall(u,.176,.141,.819,.605,0x363836,'lite');
+  for(let i=-1;i<2;i++)wall(u+i*.201,.179,.145,.023,.604,iron)
  }
- for(let i=-5;i<=5;i++)trunks.push([-296.519,-23.579+.496*i,.056]);
+ box(mid,.13,d-.018,length,.151,.128,0xc7b9a2,'concrete',1.9);
+ for(let i=0;i<=6;i++){
+  const u=wellEnd+length*i/6;
+  box(u,.279,d,.055,.939,.062,iron);
+  if(i===6)break;
+  const w=length/6;
+  box(u+w/2,1.169,d,w,.043,.042,iron);
+  for(let j=1;j<14;j++)box(u+w*j/14,.278,d,.024,.903,.027,iron)
+ }
+ for(const u of [wellEnd,south]){
+  box(u,1.169,d/2,.045,.043,d,iron);
+  for(let i=1;i<4;i++)box(u,.242,d*i/4,.03,.935,.027,iron)
+ }
+ // A full wall collider would consume the narrow walk. Keep the same
+ // post radius and close up the gaps through both ends of the railing.
+ const count=Math.ceil((south-officeDoor)/.447);
+ for(let i=0;i<=count;i++)trunks.push([railX,officeDoor+(south-officeDoor)*i/count,.056])
+}
+
+function investmentSign({at,box,wall,mark,rake,quad,xyz}){
+ const x=(bankAxis(officeDoor)+3.698+alcove)/2,z=wellEnd+.069,run=z-officeDoor;
+ // The entrance faces Nassau across a small raised landing. Its curved
+ // canopy shelters the door and carries the two-sided office board.
+ at(x,officeDoor);
+ box((railX+alcove)/2-x,.053,run/2-.046,alcove-railX,.291,run-.026,0xc5b39c,'concrete',1.61);
+ box(0,.337,.043,.949,2.419,.105,iron);
+ wall(0,.582,.105,.821,2.023,0x56554e,'lite');
+ for(let j=-3;j<=3;j++)box(j*.124,.474,.129,.023,2.18,.033,iron);
+ box(0,1.16,.164,.865,.041,.053,iron);
+ const arc=i=>[.521*cos(i*PI/16),2.759+.564*sin(i*PI/16)];
+ for(let i=0;i<16;i++){
+  const a=arc(i),b=arc(i+1);
+  quad(xyz(...a,0),xyz(...b,0),xyz(...b,run),xyz(...a,run),0xc8b598);
+  for(const f of [run,.026])rake(...a,...b,f,.047,iron);
+  if(i%4===0)box(a[0],a[1],run/2,.03,.025,run,iron)
+ }
+ // The board is beside the entrance, clear of the projecting jamb.
+ const board=bankWall-.405;
+ at(board,z);
+ for(const side of [-1,1])box(.342*side,1.312,0,.034,1.476,.039,iron);
+ box(.343,2.756,0,1.645,.038,.055,iron);
+ box(0,1.359,0,.725,.986,.077,0x623a33);
+ for(const s of [-1,1])rake(.342*s,2.78,.057*s,3.325,.028,.031,iron);
+ for(let i=0;i<18;i++){
+  const p=j=>[.139*cos(j*PI/10+.338),3.447+.164*sin(j*PI/10+.338)];
+  rake(...p(i),...p(i+1),.028,.032,iron)
+ }
+ box(.086,3.43,.029,.198,.049,.039,iron);
+ for(const a of [0,PI]){
+  at(board,z,a);
+  wall(0,1.426,.042,.601,.848,0xf2dfbb);
+  mark('gund',0,1.885,.049,.46,.177);
+  mark('invest',0,1.716,.049,.573,.096);
+  for(const y of [1.535,2.169])wall(0,y,.051,.491,.021,0x70473c)
+ }
  at()
 }
 
 function officeReturn(h){
  const {at,box,wall,pole,mark,sash,rake,solids,trunks}=h;
  const paint=0xdcccb3,casing=0x756c60;
- const side=returnWall(h,-1,-31.942,-27,-295.95,9.697,paint);
- for(let i of [-1,1]){
-  sash(i*1.104,1.245,1.517,2.883,.006,{cols:2,rows:3,col:casing});
-  sash(i*1.104,6.378,1.253,1.841,.004,{cols:2,rows:4,col:casing})
- }
- box(0,5.113,.067,side,.197,.239,stone);
+ const side=returnWall(h,-1,-31.942,officeDoor,alcove,9.697,buff,painted);
+ sash(0,4.341,.661,.844,.012,{cols:1,rows:1,col:casing,depth:.074});
+ box(0,1.039,.033,side,.105,.14,buff);
  const w=returnWall(h,-1,-45.26,-31.942,-295.95,11.911,paint);
  // Seven dark windows in a long shallow projection with a high transom.
  box(0,.831,.094,w-.368,2.641,.191,casing);
+ const bayStep=(w-.472)/7,bayW=bayStep-.109;
+ const blindDrops=[.42,.78,.28,.56,.88,.34,.66];
  for(let i=-3;i<=3;i++){
-  const u=i*(w-.472)/7;
-  wall(u,.991,.206,(w-.472)/7-.109,2.347,0x394548,'lite',1,1,.74);
-  wall(u,2.82,.224,(w-.472)/7-.091,.044,0x968e7f);
+  const u=i*bayStep,drop=blindDrops[i+3];
+  wall(u,.991,.204,bayW,2.347,0x333e42,'lite',1,1,.74);
+  wall(u,2.82-drop,.211,bayW-.08,drop,0x8c877c);
+  box(u,.991,.216,.056,2.347,.062,0x3a3733);
+  box(u,2.815,.224,bayW+.04,.064,.078,0x968e7f);
+  if(i<3)box(u+bayStep/2,.991,.214,.095,2.347,.074,casing);
   for(let y of [4.785,8.359])sash(u,y,1.059,1.878,.011,{cols:2,rows:4,col:stone,shade:i===2?.58:.15})
  }
  for(let y of [.778,3.393])box(0,y,.111,w-.289,.142,.305,stone);
+ box(0,.736,.106,w-.26,.044,.25,0x58534b);
  for(let u of [-w/2+.129,w/2-.176])pole(u,.103,.096,.066,11.686,0x938675);
  returnWall(h,-1,-48.247,-45.26,-295.95,11.911,paint);
  for(let y of [1.172,4.75,8.42])sash(0,y,.919,1.883,.029,{cols:2,rows:4});
@@ -603,8 +768,8 @@ export function bankStreet(h){
  dutchBank(kit);
  chase(kit);
  h.at();
- // Fill the setback behind the new walk only. The older Chambers deck
- // already covers the area east of the seam at x = −288.
- h.floor(-291.975,.145,-14.477,7.95,1.954,0xe8dfd2,'concrete',4.58,1.127);
+ // Reach the Bank sidewalk at x = −296.10 (axis + 2.30 + 1.27).
+ // The older Chambers deck already covers the area east of x = −288.
+ h.floor(-292.05,.145,-14.477,8.1,1.954,0xe8dfd2,'concrete',4.67,1.127);
  h.walks?.push([-295.95,-14.741,-288,-13.213])
 }

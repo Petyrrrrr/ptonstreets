@@ -31,7 +31,7 @@
   ],
   "label": "Pine",
   "scope": "The north side of Nassau between the opening at Ivy Inn and the west side of Maple. The forecourt, restaurant row, cross street and corner house use mapped outlines with a separate dining enclosure. June 2026 views distinguish the street walls from the deeper vehicle courts. The view to the south locates the bay window and vehicle opening at 253 on the west side of the building. Two additional southward angles show the bicycle showroom and the change of scale across the parking drives east of the bank.",
-  "remaining": "A parked food truck hides some of the seating. The canopy frames, visible goods, number of tables, exact rise of the driveway and porch turn are estimates. An old language school tag at the corner has no clear matching storefront in the June 2026 views. The ramp geometry, balcony depth and small lettering are estimates. The Carnevale building postdates the height grid. Its garage, rear elevations and the exact balcony spacing are approximate. The kiosk has no confirmed current tenant. The island trees, parked cars and side rail spacing are illustrative. Only part of the hanging lettering was legible. The text, goods and packing boxes are illustrative.",
+  "remaining": "A parked food truck hides some of the seating. The canopy frames, visible goods, number of tables, exact rise of the driveway and porch turn are estimates. An old language school tag at the corner has no clear matching storefront in the June 2026 views. The ramp geometry, balcony depth and small lettering are estimates. The Carnevale building postdates the height grid. Its garage, rear elevations and the exact balcony spacing are approximate. The kiosk has no confirmed current tenant. The island trees, parked cars and side rail spacing are illustrative. Only part of the hanging lettering was legible. The text, goods and packing boxes are illustrative. The terrace depth, grid spacing and operable panels remain estimates.",
   "photos": [],
   "panoramas": [
     {
@@ -88,6 +88,16 @@
       "label": "Dark fascia, short transoms, green hanging panels and the bike display at 249",
       "date": "Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ivindExge8aaC1QFQqkuBQ&heading=160&pitch=4&fov=68"
+    },
+    {
+      "label": "Corner terrace and stair seen across the crossing from 262 Nassau",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GYtokgKg1Ns7dMzkO4rHLA&heading=279&pitch=6&fov=37"
+    },
+    {
+      "label": "Short side window and brick pier under the stair landing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_A4DO2RMP2IDrfUlzmJFjg&heading=203&pitch=12&fov=85"
     }
   ],
   "pair": [
@@ -100,7 +110,7 @@
         0.05235987755982988
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=88&pano=1uByGzI5no_V_W6sCz2cLQ",
-      "observation": "An open framed storefront appears behind a street tree. Across the reddish crossing, two raised parapet panels top a sandy brick building. Dark awnings and pale umbrellas shelter the pavement below.",
+      "observation": "A horizontal grid fills the last panel of the framed dining enclosure behind a street tree. Across the reddish crossing, two raised parapet panels top a sandy brick building. Dark awnings and pale umbrellas shelter the pavement below.",
       "date": "Jun 2026"
     },
     {
@@ -116,7 +126,7 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Added the walk between Ivy Inn’s outdoor tables, a striped peaked shelter, the stepped 252 front, the covered market with its Pine return, Amazing Thai and its garden, the stone shop above a sloping drive and the double porch at Maple. Modeled the projecting pediment, three-story brickwork, upper bay and ramp at 253. Added the two showroom wings and recessed entry at 249, stacked balconies at 255, and the low commercial block with green roof and awning at 259. The small kiosk has an octagonal roof, short cupola, papered windows and an adjoining two-step entrance to the plaza. Closed the gap between the pitched coping and the wall beneath it at 252, visible from the market frontage. The bank balconies have front and side rails. The planting beds beside the convenience store now have two small trees and a distinct pedestrian connection along the parking court. At 253 the black ramp rails with curved ends run toward the east side of the building. A low planter sits in front of the grille windows. The court by the garage and apartment door is level. The three-story block, garage wing and inset entrance share a grade reference. The bank, small kiosk and two store entries east of Pine have independent sills. Leveled the three cycle showroom roofs together, subdivided the transoms and changed the recessed sign to paired green hanging boards. The left forecourt has a denser bike display. Leveled the long shopfront at 252. The side opening meets the service lane at its lower elevation. Darker brick inside the garage passage at 253 helps distinguish it from the projecting bay. Closed small gaps at the bases of the Thai restaurant piers and between the convenience store entrance and its fascia.",
+  "changes": "Added the walk between Ivy Inn’s outdoor tables, a striped peaked shelter, the stepped 252 front, the covered market with its Pine return, Amazing Thai and its garden, the stone shop above a sloping drive and the double porch at Maple. Modeled the projecting pediment, three-story brickwork, upper bay and ramp at 253. Added the two showroom wings and recessed entry at 249, stacked balconies at 255, and the low commercial block with green roof and awning at 259. The small kiosk has an octagonal roof, short cupola, papered windows and an adjoining two-step entrance to the plaza. Closed the gap between the pitched coping and the wall beneath it at 252, visible from the market frontage. The bank balconies have front and side rails. The planting beds beside the convenience store now have two small trees and a distinct pedestrian connection along the parking court. At 253 the black ramp rails with curved ends run toward the east side of the building. A low planter sits in front of the grille windows. The court by the garage and apartment door is level. The three-story block, garage wing and inset entrance share a grade reference. The bank, small kiosk and two store entries east of Pine have independent sills. Leveled the three cycle showroom roofs together, subdivided the transoms and changed the recessed sign to paired green hanging boards. The left forecourt has a denser bike display. Leveled the long shopfront at 252. The side opening meets the service lane at its lower elevation. Darker brick inside the garage passage at 253 helps distinguish it from the projecting bay. Closed small gaps at the bases of the Thai restaurant piers and between the convenience store entrance and its fascia. Added gooseneck sign lamps and pendant/entry lighting across Ivy Inn, Tiger Noodles, the 254–258 dining pavilion, Amazing Thai, Nassau Liquors, Jay's Cycles, and 7-Eleven, plus stone window sills/lintels, entry sconces, and plaza light bollards at 253–255 Nassau. Joined the level front terrace to the Pine stair and shortened the side glazing to the corner window. Preserved the wider opening in front of the grill and the grid across the end panel.",
   "files": [
     "east-pine.js",
     "east-details.js",
@@ -125,5 +135,5 @@
     "east-plaza.js",
     "east-cycles.js"
   ],
-  "nextReview": "Look south along Pine from beyond the outdoor tables to check the depth of the dining enclosure and which panels open on the side wall."
+  "nextReview": "From a clear view across Nassau, check the spacing of fixed panels and openings in front of the seafood counter and coffee shop."
 }

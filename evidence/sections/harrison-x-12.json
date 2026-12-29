@@ -1,0 +1,111 @@
+{
+  "id": "harrison-x-12",
+  "name": "North Harrison around the Bunn Drive bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1004.32,
+        -1736.99
+      ],
+      [
+        1002.5,
+        -1742.26
+      ],
+      [
+        997.63,
+        -1754.58
+      ],
+      [
+        993.49,
+        -1763.25
+      ],
+      [
+        987.35,
+        -1774.87
+      ],
+      [
+        975.72,
+        -1791.89
+      ],
+      [
+        968.74,
+        -1799.23
+      ],
+      [
+        960.74,
+        -1806.8
+      ],
+      [
+        945.33,
+        -1820.13
+      ],
+      [
+        933.8772,
+        -1830
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    978.781,
+    -1787.41,
+    0.5934119456780721,
+    0.06981317007977318
+  ],
+  "marker": [
+    978.781,
+    -1787.41
+  ],
+  "offset": [
+    -85,
+    10
+  ],
+  "label": "Bunn Drive",
+  "scope": "The bend around the Bunn Drive island and the signal crossing. The projected panorama landed on the west walk behind a utility pole. Both model views use the closest point on the mapped road axis, 5.28 m across from that position.",
+  "remaining": "The turn marking and its receiving lane, the panel fence and its stone base, the red house and the island sign need closer measurements.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 462 a white chimney is visible against red siding. A yellow split warning sign stands on the grass island to the right.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VLGHkbbDA4y_kTYxzsytMQ&heading=320&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        978.781,
+        -1787.41,
+        0.5934119456780721,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Wm5W-jV6ImzlX-cIFrD0YQ&heading=306&pitch=4&fov=90",
+      "observation": "A white panel fence stands on dark stone by a pale walk on the left. The wooded right edge leads toward the signal and zebra, with a turn arrow and ONLY marking on the approach.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        978.781,
+        -1787.41,
+        3.735004599267865,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Wm5W-jV6ImzlX-cIFrD0YQ&heading=126&pitch=4&fov=90",
+      "observation": "Wires follow the curve past the dormers of a red house on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Compared the signal heads, zebra crossing, curve and side road from the panorama and the approach at 462. Kept the mapped crossing and pole positions. The model shows more lawn on the right than the wooded street view.",
+  "files": [
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "From the far side of the Bunn signal, identify the receiving lane for the turning arrow and its position relative to the crossing."
+}

@@ -1,0 +1,93 @@
+{
+  "id": "state-x-16",
+  "name": "State Road at Hill Top Drive",
+  "label": "Hill Top",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        546.603,
+        -2276.21
+      ],
+      [
+        577.89,
+        -2327.36
+      ]
+    ],
+    [
+      [
+        577.89,
+        -2327.36
+      ],
+      [
+        602.433,
+        -2366.314
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    577.489,
+    -2323.228,
+    -0.558505,
+    0.05236
+  ],
+  "marker": [
+    575.941,
+    -2324.174
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "The southeast residential approaches and the mouth of Hill Top Drive on the west.",
+  "remaining": "The gutter profile, utility spans and garden setbacks are approximate. The small east hydrant and low retaining steps visible farther south are unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Street blades and pole · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ztG1gfFNYzyzdGQRWINeHQ&heading=348&pitch=0&fov=33"
+    },
+    {
+      "label": "Approach from 237 County Road 533 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UpwOMpuXBHME3lCPvUTKCQ&heading=12&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        577.489,
+        -2323.228,
+        -0.558505,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ztG1gfFNYzyzdGQRWINeHQ&heading=12&pitch=3&fov=86",
+      "observation": "Green street name blades stand on the far side of the left junction. The double yellow breaks there. On the right a pale gutter passes clipped conifers.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        577.489,
+        -2323.228,
+        2.583087,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ztG1gfFNYzyzdGQRWINeHQ&heading=192&pitch=3&fov=86",
+      "observation": "A broad drive opens to the left and an old panel fence follows the right shoulder. A timber pole stands against houses farther up the bank.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Interrupted the center and white edge paint through the west turn. Moved the State and Hill Top blades to the west just north of the turn. Added a nearby pole and roadside fencing outside the house approaches.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate the east hydrant and stone steps in relation to the broad driveway."
+}

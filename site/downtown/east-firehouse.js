@@ -39,6 +39,11 @@ export function eastFirehouse(h,e){
   // The small dark fixtures over the doors are identical lamps. The
   // bronze inscription was legible at a narrower field of view.
   legend('1788    H O O K   &   L A D D E R   C O M P A N Y    1957',5.856,6.028,.056,15.342,.579,null,'#3c3224','700','Georgia');
+  // Red bay indicator beacons mounted on the brick piers between doors.
+  for(const px of [3.12,8.52]){
+   box(px,3.62,.12,.14,.24,.14,dark);
+   wall(px,3.67,.20,.09,.12,0xd83428);
+  }
   for(const x of [3.419,4.474,5.529,6.584,7.639]){
    const n=7-Math.round(Math.abs(x-5.529)*1.395);
    for(let i=0;i<n;i++)wall(x,7.431+i*.139,.034,.179,.085,0x643b2c);
@@ -51,6 +56,7 @@ export function eastFirehouse(h,e){
     wall(x,.233,-2.51,1.206,2.311,ivory);
     wall(x,1.216,-2.501,.949,1.062,0x4b666a,'lite');
     box(x,-.148,-2.202,1.661,.388,.805,0xd4cdbd);
+    e.light(x+.96,2.14,-2.42,dark);
    }else e.rearSash(x,1.166,2.312,1.501,ivory,-2.526,3,2);
   }
  });
@@ -66,6 +72,8 @@ export function eastFirehouse(h,e){
  paving([-9.042,.122,.113],[-2.873,.122,.113],[-2.873,.122,-1.633],[-9.042,.122,-1.633],0xcec9bd,'concrete',3.316,1);
  // Entry flag, set into the lawn. Leave its slender pole separate from
  // the thicker poles alongside the public footway.
+ box(-5.606,.02,6.071,.78,.32,.78,0xcac2b2,'concrete',1.4);
+ box(-5.606,.34,6.071,.86,.07,.86,ivory);
  pole(-5.606,.014,6.071,.079,8.42,0xddd7cb,.054,6);
  pole(-5.606,8.4,6.071,.102,.169,0xc4a872,.061,6);
  for(let i=0;i<13;i++){
@@ -152,11 +160,14 @@ function office(h,e){
    if(i===-1){
     e.door(x,.186,.109,1.173,2.412,dark);
     box(x,-.087,.154,1.524,.256,.456,0xc7beac);
+    box(x,2.68,.44,1.76,.1,.78,dark);
+    e.light(x+.88,2.14,.14,dark);
    }
    else{
     wall(x,1.037,.044,1.958,1.579,0x465859,'lite');
     wall(x,1.056,.059,.072,1.581,ivory);
     wall(x,1.926,.06,1.964,.045,ivory);
+    box(x,.96,.08,2.08,.09,.16,0xcbc3b2);
    }
   }
  });

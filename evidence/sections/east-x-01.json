@@ -1,0 +1,114 @@
+{
+  "id": "east-x-01",
+  "name": "East Stanworth Drive at the southern crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -252.15,
+        -628.73
+      ],
+      [
+        -246.33,
+        -631.19
+      ],
+      [
+        -240.5,
+        -635.15
+      ],
+      [
+        -235.13,
+        -640.87
+      ],
+      [
+        -231.26,
+        -646.48
+      ],
+      [
+        -227.78,
+        -653.74
+      ],
+      [
+        -225.23,
+        -660.62
+      ],
+      [
+        -223.52,
+        -668.03
+      ],
+      [
+        -223.11,
+        -680.27
+      ],
+      [
+        -223.348,
+        -692.115
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -226.02,
+    -657.26,
+    -0.29670597283903605,
+    0.05235987755982988
+  ],
+  "marker": [
+    -226.02,
+    -657.26
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Garage crossing",
+  "scope": "Crossing and garage approach. The panorama labels this North Stanworth Drive. This record follows the mapped eastern connector.",
+  "remaining": "The far face of the warning assembly is inferred. The hatch spacing and first hydrant position are estimates. The garage openings remain simple.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "South along the fence and garage bank",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XNvslx3i6toa3Sf96aum7Q&heading=159&pitch=3&fov=86"
+    },
+    {
+      "label": "Approach from South Stanworth Drive",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5oZB8vv0zXsdfix2D1thLQ&heading=75&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -226.02,
+        -657.26,
+        -0.29670597283903605,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9Zq3o-7_Q6J03nhDDkIWzA&heading=357&pitch=3&fov=86",
+      "observation": "Yellow pedestrian sign on right with arrow below by dark streetlamp before white crossing and opposite sign back. Diagonal white hatching in left lane just beyond. Tall timber fence to right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -226.02,
+        -657.26,
+        2.844886680750757,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9Zq3o-7_Q6J03nhDDkIWzA&heading=177&pitch=3&fov=86",
+      "observation": "Long bank of white garage doors in brick piers below gable roof on left. Short row of parallel parking right with red hydrant and narrow path beside fence.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added two pedestrian warning assemblies at the mapped crossing, white diagonal markings beyond it and a hydrant near the southern curve.",
+  "files": [
+    "east-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the extent of the diagonal markings from a view perpendicular to the garages."
+}

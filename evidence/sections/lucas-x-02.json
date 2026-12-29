@@ -1,0 +1,159 @@
+{
+  "id": "lucas-x-02",
+  "name": "Mount Lucas Road at Cherry Hill Road",
+  "label": "Cherry Hill",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        105.948,
+        -1451.71
+      ],
+      [
+        110.92,
+        -1463.53
+      ]
+    ],
+    [
+      [
+        110.92,
+        -1463.53
+      ],
+      [
+        112.1,
+        -1466.34
+      ]
+    ],
+    [
+      [
+        112.1,
+        -1466.34
+      ],
+      [
+        114.71,
+        -1471.8
+      ]
+    ],
+    [
+      [
+        114.71,
+        -1471.8
+      ],
+      [
+        121.82,
+        -1483.95
+      ]
+    ],
+    [
+      [
+        121.82,
+        -1483.95
+      ],
+      [
+        134.95,
+        -1501.07
+      ]
+    ],
+    [
+      [
+        134.95,
+        -1501.07
+      ],
+      [
+        155.55,
+        -1521.57
+      ]
+    ],
+    [
+      [
+        155.55,
+        -1521.57
+      ],
+      [
+        174.191,
+        -1540.211
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    129.794,
+    -1492.058,
+    -0.645772,
+    0.05236
+  ],
+  "marker": [
+    128.689,
+    -1492.906
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "The turn from Terhune past Cherry Hill Road to the bank drive.",
+  "remaining": "Canopy depth, column widths, sign setbacks, lane tapers and the wall returns are estimates. The small white sign and orange tab are unreadable. The west side of the bank and the signal equipment beyond the west arm retain their prior detail.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Southbound box and arrow · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=llyWC_qfbYLxoNHgxsdUMw&heading=197&pitch=-10&fov=80"
+    },
+    {
+      "label": "Three lanes toward the signals · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=llyWC_qfbYLxoNHgxsdUMw&heading=244&pitch=3&fov=86"
+    },
+    {
+      "label": "Do not block sign and yellow sweep · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z7ZKKLL-8rlvqGttjhy6mg&heading=339&pitch=3&fov=86"
+    },
+    {
+      "label": "Bank wall, gable and canopy · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=llyWC_qfbYLxoNHgxsdUMw&heading=340&pitch=0&fov=45"
+    },
+    {
+      "label": "Drive, yellow bollards and stop sign back · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=llyWC_qfbYLxoNHgxsdUMw&heading=315&pitch=2&fov=90"
+    },
+    {
+      "label": "Teller window and flat canopy · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=llyWC_qfbYLxoNHgxsdUMw&heading=275&pitch=2&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        129.794,
+        -1492.058,
+        -0.645772,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=llyWC_qfbYLxoNHgxsdUMw&heading=17&pitch=3&fov=86",
+      "observation": "On the left a low white wall with a pitched roof stands behind a bank drive sign and a planted strip. A striped crossing spans the drive, with two ONLY markings and arrows in the southbound lanes. On the right an asphalt walk runs below a stone wall and overhanging foliage.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        129.794,
+        -1492.058,
+        2.495821,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=llyWC_qfbYLxoNHgxsdUMw&heading=197&pitch=3&fov=86",
+      "observation": "White diagonals cross the intersection. The yellow two-way arrow on the left stands by the change from asphalt to concrete. Upright trees line the right side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the second box with dashed yellow, turn markings, warnings and the asphalt walk by the short stone wall. At the bank replaced the retail windows with a blank ivory wall and a gable. The mapped southern projection is open below a flat canopy on two posts. Added the teller window, signs, hydrant and driveway crossing.",
+  "files": [
+    "lucas-south.js",
+    "lucas-offices.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the two canopy posts and yellow bollards from the far side of the bank drive, especially the lane width between them."
+}

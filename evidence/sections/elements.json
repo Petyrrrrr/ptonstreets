@@ -43,7 +43,7 @@
   ],
   "label": "Elements",
   "scope": "The stone pier and glazed dining room face Witherspoon. Mistral and Elements have the same number but different entrances. The western terrace and the east-side reading room are visible from the same station.",
-  "remaining": "The map outline falls behind the face of the upper glazing. The stepped front and roof envelope use the height grid and a visual fit. The side stair, shade fabric and furnishings are estimates. Only the color and character of the mural are represented.",
+  "remaining": "The roof and stepped glazing combine the height grid with a visual fit. At the north edge of the stone pier, the roughly 1.6 m opening and the door about 1.3 m behind the shopfront are visual estimates. The lamp hides part of this recess. The sign fastenings, rail dimensions, shade fabric and furnishings remain uncertain. The mural is approximate.",
   "photos": [],
   "pair": [
     {
@@ -56,7 +56,7 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=5nnDIBUo-6UTYWrsw-kX3A",
-      "observation": "A gray-blue glazed box with a narrow strip of blue and olive panels sits above a recessed timber wall. A vertical sign meets a tall stone pier on the right. Four folded blue shades and rust-colored planters occupy the terrace. Two benches stand further left at the fence.",
+      "observation": "The upper glazing has a low strip of blue and olive panels. The vertical sign runs up a narrow strip beside the stone pier, past the canopy edge. Paired lights, two shallow steps and dark rails frame the recessed entrance. Four folded blue shades and rust-colored planters occupy the terrace. Two benches stand by the fence.",
       "date": "Jun 2026"
     },
     {
@@ -69,11 +69,11 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=5nnDIBUo-6UTYWrsw-kX3A",
-      "observation": "Round red brick piers alternate with large grids of glass. The library has three levels, with a horizontal band under the top row and an open metal frame over the corner at 65. Young narrow trees, meters and three parked vehicles stand in front.",
+      "observation": "Round brick piers alternate with large grids of glass at the library. A horizontal band runs below the top row, with an open metal frame over the corner at 65. Young trees, meters and three parked vehicles obscure the lower wall. This direction faces away from the restaurant recess.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Added a projecting upper floor with staggered lights, colored panels and a stone return. Set the wood entrance and sign behind a row of four tables and folded blue shades. Replaced the adjoining blocks with the ochre shop and the paired displays and raised doors at 72–74. Extended the paved path along the mural.",
+  "changes": "Kept the projecting dining room, four terrace tables and raised doors at 72–74. The June 2026 view from 70 shows the stone return and a separate dark door between the pier and the ochre shop. Pulled the shop back, narrowed its fascia and set its two displays on pale sills. Opened the paved recess up to the side door. Refined the stone courses, sign, soffit and rails at 66. The library and both review cameras are unchanged.",
   "files": [
     "griggs.js",
     "nassau-central.js",
@@ -98,5 +98,5 @@
       "date": "Jun 2026"
     }
   ],
-  "nextReview": "Use a position on the library walk opposite 70 to check the distance between the restaurant pier and the recessed door. Confirm the attachment of the sign above the canopy."
+  "nextReview": "From the west sidewalk looking north along the pier, measure the setback from the front corner of the stone to the dark side door beside 70. The view from the library side leaves that depth uncertain."
 }

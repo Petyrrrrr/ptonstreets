@@ -1,0 +1,84 @@
+{
+  "id": "harris-x-02",
+  "name": "Harris Road between Franklin and Henry avenues",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        264.234,
+        -799
+      ],
+      [
+        267.8827,
+        -895
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    264.573,
+    -850.964,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    264.573,
+    -850.964
+  ],
+  "offset": [
+    88,
+    0
+  ],
+  "label": "Harris verges",
+  "scope": "The residential block around 30 Harris and the approach to Henry.",
+  "remaining": "Tree height, vehicle positions and utility spans are visual estimates. Machinery hides parts of the drive returns. These houses still use generic facades.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Near end of the paired walks seen from 6 Harris",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vmS-BC24A3OwjOar9fQsXQ&heading=342&pitch=2&fov=82"
+    },
+    {
+      "label": "View south through the works at Henry",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B2Xg4dOyvNlJrQT4iVxSuQ&heading=162&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        264.573,
+        -850.964,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NiAUD8W655liinIar0w7lQ&heading=342&pitch=2&fov=82",
+      "observation": "A low pale ranch, clipped shrubs and tan chimney face a stone gable and white garage doors. Vans park on the right beneath wires. There is no center stripe between the two grass verges.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        264.573,
+        -850.964,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NiAUD8W655liinIar0w7lQ&heading=162&pitch=2&fov=82",
+      "observation": "Back toward Franklin a dark hedge and overhead lines run down the left edge. A drive cuts through the opposite concrete walk near a sapling. Cones and machinery occupy part of the road.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept both walks and the open unstriped lane. Added the pole run, curb trees, parking panels and representative parked cars. Temporary works are omitted.",
+  "files": [
+    "harris-review.js",
+    "road-markings.js",
+    "approaches.js",
+    "nassau-furniture.js"
+  ],
+  "nextReview": "Check the west drive beside the stone gable from across the road once there is an unobstructed reference."
+}

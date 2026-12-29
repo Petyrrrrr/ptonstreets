@@ -4,7 +4,7 @@ Start with [the walk and the checks](README.md). New to the project? A useful fi
 
 ## Work one section at a time
 
-Run `npm run brief` to see all suggested reviews. Check existing issues and PRs for work in progress. Use a [street report](https://github.com/Petyrrrrr/ptonstreets/issues/new?template=street-report.md) to coordinate or include a local report if you cannot post. Use the ID from the [index](evidence/README.md) in the title, for example `[west] Check the gallery setback at Highbar`. Mention the neighboring section if your work crosses a boundary. For the [detail pass](DETAILS.md), start from the expanded branch containing the 100 review stations. Keep unrelated formatting, building and traffic changes in separate pull requests.
+Run `npm run brief` to see all suggested reviews. Check existing issues and PRs for work in progress. Use a [street report](https://github.com/Petyrrrrr/ptonstreets/issues/new?template=street-report.md) to coordinate or include a local report if you cannot post. Use the ID from the [index](evidence/README.md) in the title, for example `[west] Check the gallery setback at Highbar`. Mention the neighboring section if your work crosses a boundary. For the [detail pass](DETAILS.md), start from the latest expanded walk and preserve the original 100 review stations. Keep unrelated formatting, building and traffic changes in separate pull requests.
 
 ```sh
 git switch -c west/gallery-setback
@@ -27,7 +27,8 @@ For the expanded street network, read the [survey and field guide](evidence/nass
 | Units, addresses and building bounds | [compile.mjs](tools/survey/compile.mjs), [inn.mjs](tools/survey/inn.mjs), [nassau.mjs](tools/survey/nassau.mjs) |
 | Storefronts and street details | The section record's `files` array. [build.js](site/downtown/build.js) provides common helpers and assembles the scene. |
 | Street and storefront search | [finder.js](site/downtown/finder.js), [streets.js](site/downtown/streets.js) and [atlas.js](site/downtown/atlas.js). Use a pedestrian viewpoint for a finder jump. Keep the dated station camera separate. |
-| Walking, camera and traffic | [main.js](site/downtown/main.js), [terrain.js](site/downtown/terrain.js), [traffic.js](site/downtown/traffic.js) and [pedestrians.js](site/downtown/pedestrians.js) |
+| Walking, camera and traffic | [main.js](site/downtown/main.js), [walking.js](site/downtown/walking.js), [terrain.js](site/downtown/terrain.js), [traffic.js](site/downtown/traffic.js) and [pedestrians.js](site/downtown/pedestrians.js) |
+| Rider and compass | [pelican.js](site/downtown/pelican.js) builds the moving parts. [rider.js](site/downtown/rider.js) handles the camera and ground contact. [bearings.js](site/downtown/bearings.js) converts map orientation to true north. |
 | UI and source links | [coverage.js](site/downtown/coverage.js), [bearings.js](site/downtown/bearings.js), [index.html](site/downtown/index.html) and [sources.html](site/downtown/sources.html) |
 | Blender props and lighting | [streetscape.py](tools/scene/streetscape.py), [people.py](tools/scene/people.py) and [shading.py](tools/scene/shading.py) |
 

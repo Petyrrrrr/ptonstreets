@@ -1,0 +1,101 @@
+{
+  "id": "ewing-x-14",
+  "name": "Ewing Street toward Laurel Circle",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        788.6292,
+        -2258.2031
+      ],
+      [
+        738.57,
+        -2322.5
+      ]
+    ],
+    [
+      [
+        738.57,
+        -2322.5
+      ],
+      [
+        720.41,
+        -2339.95
+      ]
+    ],
+    [
+      [
+        720.41,
+        -2339.95
+      ],
+      [
+        717.5648,
+        -2342.4876
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    754.231,
+    -2297.778,
+    0.6632251157578452,
+    0.03490658503988659
+  ],
+  "marker": [
+    754.231,
+    -2297.778
+  ],
+  "offset": [
+    -111,
+    -6
+  ],
+  "label": "Laurel approach",
+  "scope": "The change from the signal corners to a woodland edge and the west plank fence.",
+  "remaining": "The fence gaps follow modeled entrances. Timber height, bollard spacing and tree density are estimates. The underlying homes and grade retain their earlier shapes.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "674 Ewing looking back toward the Laurel Circle blades",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Ujx9M_1OiqIfhA4H82R09Q&heading=114&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        754.231,
+        -2297.778,
+        0.6632251157578452,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OHe1hT33KyJhZxJvkswQAA&heading=302&pitch=2&fov=82",
+      "observation": "Gray boards and a line of utility poles and wires run along the left. The double yellow continues toward a left fork with no sidewalk or white edge stripe. Dense trees line the right side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        754.231,
+        -2297.778,
+        3.804817769347638,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OHe1hT33KyJhZxJvkswQAA&heading=122&pitch=2&fov=82",
+      "observation": "The gray fence is on the right with short timber bollards, wires and a crossroad warning on the descent toward the light. The separate 674 view shows the Laurel Cir and Ewing St blades over a NO OUTLET diamond on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Removed the visible through sidewalks and shoulder lines after the signal, retaining grass openings at the modeled paths and drives. Added the fence runs, bollards, crossroad warning and a belt of trees. Moved the Laurel blades to the observed side with the diamond below.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Look along the fence from Laurel Circle to place the first bollard and locate the end of the gray boards relative to the drive."
+}

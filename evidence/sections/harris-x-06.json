@@ -1,0 +1,95 @@
+{
+  "id": "harris-x-06",
+  "name": "Harris Road at Valley Road and the school field",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        281.2753,
+        -1239
+      ],
+      [
+        284.24,
+        -1331.01
+      ]
+    ],
+    [
+      [
+        284.24,
+        -1331.01
+      ],
+      [
+        284.44,
+        -1337.1
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    283.016,
+    -1305.056,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    283.016,
+    -1305.056
+  ],
+  "offset": [
+    88,
+    0
+  ],
+  "label": "Harris field",
+  "scope": "From 141 Harris toward the Valley Road stop and back along the school field.",
+  "remaining": "Bench rows, shoulder widths and the depth of the fence behind grass are visual estimates. The skylights and profiles of the houses across Valley remain generic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Harris mouth viewed from 63 Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QSVVq7sH0DSQRmuir1VffQ&heading=253&pitch=1&fov=88"
+    },
+    {
+      "label": "Field fence and tree spacing from 135 Harris",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Z1VwLOlcS0gK8Hn61JDlRw&heading=268&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        283.016,
+        -1305.056,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eMwlj_gcUWlVwnzcE_OQeA&heading=342&pitch=2&fov=82",
+      "observation": "A green bicycle plate directs traffic right before the stop sign and seven crossing bars. A gravel strip, trees and low fence line the west side. Stones and clipped shrubs mark the east verge. A gray two-storey house faces the junction.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        283.016,
+        -1305.056,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eMwlj_gcUWlVwnzcE_OQeA&heading=162&pitch=2&fov=82",
+      "observation": "The unstriped narrow road follows the playing field on the right. Low seating is visible near the fence. Opposite are a white fence, hedge, gray roof with two skylights, a chimney, drive and transformer pole.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the Valley stop bar and joined its fence return to the field run. Corrected the zebra to seven bars and added the stop, bicycle direction, grass and gravel edges, seating, white fence, stones and transformer.",
+  "files": [
+    "harris-review.js",
+    "road-markings.js",
+    "network.js",
+    "east-parks.js",
+    "valley-review.js"
+  ],
+  "nextReview": "Compare a view along the north fence with the eye-level view from Harris to fix the bench setback and fence turn."
+}

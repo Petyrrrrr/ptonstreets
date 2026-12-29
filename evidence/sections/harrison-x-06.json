@@ -1,0 +1,158 @@
+{
+  "id": "harrison-x-06",
+  "name": "North Harrison at the Avalon and pharmacy driveways",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1148.1833,
+        -919.756
+      ],
+      [
+        1146.77,
+        -929.58
+      ],
+      [
+        1145.8,
+        -936.35
+      ],
+      [
+        1139.3302,
+        -974.52
+      ],
+      [
+        1135.3724,
+        -997.87
+      ],
+      [
+        1134.2723,
+        -1004.36
+      ],
+      [
+        1131.74,
+        -1019.3
+      ],
+      [
+        1127.3033,
+        -1047
+      ]
+    ],
+    [
+      [
+        1132.6497,
+        -919.756
+      ],
+      [
+        1131.1393,
+        -929.58
+      ],
+      [
+        1130.0984,
+        -936.35
+      ],
+      [
+        1124.23,
+        -974.52
+      ],
+      [
+        1120.52,
+        -997.87
+      ],
+      [
+        1119.52,
+        -1004.36
+      ],
+      [
+        1117.0751,
+        -1019.3
+      ],
+      [
+        1112.5422,
+        -1047
+      ]
+    ]
+  ],
+  "radius": 4.85,
+  "pose": [
+    1136.205,
+    -977.357,
+    0.15707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1136.205,
+    -977.357
+  ],
+  "offset": [
+    89,
+    6
+  ],
+  "label": "Avalon drive",
+  "scope": "Both carriageways by the pharmacy and the service entrances at the south end of the shopping center. The paired street views follow the eastern side. Two extra directions look along the western side.",
+  "remaining": "The width of the median turn, the mailbox, residential colors and the exact number of young trees are estimates. The road model does not establish public access to the parking lot.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "On the west side white hatching follows the houses on the left. Posts are visible only across the median.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZSn-MBIlo0x-lpbprvUyKw&heading=331&pitch=4&fov=90"
+    },
+    {
+      "label": "A left turn arrow and ONLY mark the median opening. A bicycle stencil, blue mailbox and a white house with blue shutters appear at right.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZSn-MBIlo0x-lpbprvUyKw&heading=151&pitch=4&fov=90"
+    },
+    {
+      "label": "White entrance panels stand beyond the zebra and the green cycle crossing.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1ehZqJB8sy_gSwP-8diAOA&heading=3&pitch=-4&fov=69"
+    },
+    {
+      "label": "The painted buffer has reflector posts on the northbound side.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-4_4_NBKz0ES51xZLp7FYQ&heading=335&pitch=-3&fov=79"
+    },
+    {
+      "label": "Southbound at the median. The bicycle stencil sits between a dashed drive crossing and a hatched buffer. The left arrow separates two ONLY markings.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZSn-MBIlo0x-lpbprvUyKw&heading=150&pitch=-12&fov=70"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1136.205,
+        -977.357,
+        0.15707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cOk4_nFvg6L-Bi9fS-f4CQ&heading=331&pitch=4&fov=90",
+      "observation": "Young trees line the median. A green bicycle crossing interrupts the painted buffer. The concrete walk follows the parking lot on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1136.205,
+        -977.357,
+        3.2986722862692828,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cOk4_nFvg6L-Bi9fS-f4CQ&heading=151&pitch=4&fov=90",
+      "observation": "At left, a white pharmacy wall with line drawings rises behind evergreens. An ONLY marking appears at the median turn on the opposite carriageway.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Compared the protected lane beside the pharmacy with the separate west pavement. Restored the left turn arrow, two ONLY markings and dashed divider on the existing median pavement. Added the post-free bicycle lane and broken edges at the modeled drives.",
+  "files": [
+    "east-avalon.js",
+    "east-pharmacy.js",
+    "east-harrison-lane.js",
+    "road-markings.js",
+    "harrison-review.js"
+  ],
+  "nextReview": "From the west curb, measure how far the left turn pocket extends south toward the entrance at 275 North Harrison."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "valley-x-05",
+  "name": "Valley Road east of the Jefferson Road crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        457.96,
+        -1321.84
+      ],
+      [
+        467.4,
+        -1321.24
+      ]
+    ],
+    [
+      [
+        467.4,
+        -1321.24
+      ],
+      [
+        590.29,
+        -1313.79
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    524.508,
+    -1317.122,
+    -1.6231562043547263,
+    0.03490658503988659
+  ],
+  "marker": [
+    524.508,
+    -1317.122
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "Jefferson east",
+  "scope": "The eastern Jefferson crossing and the run of residential drives toward Walnut. The paired views at 123 Valley were captured in June 2023.",
+  "remaining": "The truck masks part of the road. The 2023 house fronts, drive surfacing and current visibility of the paint have not been independently measured.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "June 2026 view toward Jefferson from the opposite approach",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=e8dJBWAQGKegcttaEgNPIQ&heading=75&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        524.508,
+        -1317.122,
+        -1.6231562043547263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NvDSAShMfSoXBkg9-S6zQQ&heading=73&pitch=2&fov=82",
+      "observation": "On the left are a gray gambrel end, a central dormer and a brick drive. Planting screens a garage on the right below overhead lines. A truck hides the distant markings, but a white line on each side and paired yellows are visible nearby.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        524.508,
+        -1317.122,
+        1.5184364492350666,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NvDSAShMfSoXBkg9-S6zQQ&heading=253&pitch=2&fov=82",
+      "observation": "A fluorescent walking sign on the right precedes two striped crossings at Jefferson. A pale low ranch faces the right walk. A split-level house stands beneath wires on the left.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Resumed both white bicycle margins east of Jefferson, left a gap through the junction and added the westbound crossing warning. Extended the wire run and roadside canopy.",
+  "files": [
+    "valley-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Inspect the gambrel and brick drive from the south sidewalk in a more recent unobstructed view."
+}

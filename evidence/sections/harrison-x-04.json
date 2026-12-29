@@ -1,0 +1,107 @@
+{
+  "id": "harrison-x-04",
+  "name": "North Harrison from Ewing Street to Franklin Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1202.05,
+        -510.04
+      ],
+      [
+        1197.94,
+        -539.94
+      ],
+      [
+        1173.91,
+        -649.51
+      ],
+      [
+        1172.03,
+        -658.36
+      ],
+      [
+        1170.76,
+        -668.79
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    1190.231,
+    -587.257,
+    0.20943951023931953,
+    0.06981317007977318
+  ],
+  "marker": [
+    1190.231,
+    -587.257
+  ],
+  "offset": [
+    -77,
+    5
+  ],
+  "label": "Franklin",
+  "scope": "The brick apartment court and the detached houses facing it between Ewing and the Franklin signal. The north end joins the existing review of the offices and church.",
+  "remaining": "The model simplifies the taper near Franklin. Tree cover obscures some garages and roof returns. The pole lean, branch clearance and private drive widths are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Raised red entrance and the next two houses toward Ewing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qLNBCikb89WlwRYm6ONeCg&heading=70&pitch=6&fov=90"
+    },
+    {
+      "label": "At 139 North Harrison. Low yellow front, curving stone approach and wood fence beneath mature trees. White siding and navy shutters to the left",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sXn8awfduTe4EeROjbJsxg&heading=65&pitch=5&fov=90"
+    },
+    {
+      "label": "West toward 152 North Harrison. Two low gables under a shingled upper wall. A white extension and an ivy-covered fence to the left",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=irYQFDs2q7LkmMCf5yJvBA&heading=245&pitch=5&fov=90"
+    },
+    {
+      "label": "Door surrounds and brickwork of the northern rows, seen from Franklin",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=X0mdrvAvv8aaZqLOleASaQ&heading=162&pitch=5&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1190.231,
+        -587.257,
+        0.20943951023931953,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qLNBCikb89WlwRYm6ONeCg&heading=328&pitch=4&fov=90",
+      "observation": "The two-storey brick row on the left has small white pediments over paired entries. The double yellow marking tapers toward the signal. The opposite drive cuts through a broad shaded lawn.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1190.231,
+        -587.257,
+        3.3510321638291125,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qLNBCikb89WlwRYm6ONeCg&heading=148&pitch=4&fov=90",
+      "observation": "The double yellow line runs straight between the houses. A brick front gives way to white and yellow walls on the left. Wires hang above a leaning pole and the garages on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added opposed street views from 155 to the existing side view. The paired entrances, lawn setbacks, color sequence south toward 139 and the long brick return line up in the walk. Kept the existing building profiles and street widths.",
+  "files": [
+    "east-harrison-block.js",
+    "east-ewing.js",
+    "east-ewing-corners.js",
+    "east-franklin.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Use a southbound view from Franklin to place the beginning of the double yellow taper relative to the last two drives."
+}

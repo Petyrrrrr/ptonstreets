@@ -43,6 +43,7 @@ function house277(h,e,d,insert){
   if(x<2)rearSash(x,1.345,1.144,1.862,ivory,.038,2,3,glass,shade);
  }
  entry(4.186,.872,{w:1.103,lights:.272,glass:true,leaf:0x4c493f});
+ for(const s of [-1,1])e.light(4.186+s*1.04,2.54,.11);
  box(3.271,-.148,1.496,5.001,.916,3.064,0xc8bcac,'concrete',1.793);
  porch(.757,5.806,.885,3.081,3.037,[.887,3.121,5.258,5.697],[3.121,5.258],ivory,false);
  stoop(4.186,.875,2.135,.265,4,3.032,0xb3aa96);
@@ -99,6 +100,7 @@ function house287(h,e,d,insert){
  }
  sash(1.727,1.134,1.251,1.83,trim,.014,2,3,glass,shade);
  d.entry(-1.715,.627,{leaf:0x3d4943,lights:.272,glass:true});
+ for(const s of [-1,1])e.light(-1.715+s*1.02,2.3,.11);
  d.stoop(-1.715,.631,1.948,.877,3,.026);
  // The ridge turns across the back of the house. Match the deeper
  // return, then let the smaller side gable project toward number 283.

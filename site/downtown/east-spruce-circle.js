@@ -47,12 +47,13 @@ function island(h,e,d){
  const {point:entrance}=anchor(h,1234.28,-270.19,phi);
  const mark=(s,t,u,v)=>d.path(...entrance(s,t),...entrance(u,v),.117,yellow,'base',.033);
  for(const side of [1,-1]){
-  for(let i=0;i<5;i++){
+  // June 2023. The mouth is bare before the west hatch begins.
+  for(let i=2;i<5;i++){
    const x=-i*4.591;
    mark(x,side*3.303,x-4.604,side*3.303);
    mark(x,side*2.449,x-4.604,side*2.449);
   }
-  for(let i=0;i<14;i++){
+  for(let i=6;i<14;i++){
    const x=-i*1.665-.112;
    mark(x,side*3.318,x-.909,side*2.443);
   }

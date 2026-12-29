@@ -1,0 +1,97 @@
+{
+  "id": "jefferson-x-01",
+  "name": "Jefferson Road from the Wiggins approach to the first narrowing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        393.364,
+        -309.127
+      ],
+      [
+        389.23,
+        -345.46
+      ],
+      [
+        387.91,
+        -356.54
+      ],
+      [
+        380.427,
+        -422.39
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    383.782,
+    -364.721,
+    0.12217304763960307,
+    0.03490658503988659
+  ],
+  "marker": [
+    383.782,
+    -364.721
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Wiggins rise",
+  "scope": "The unstriped climb from the southern edge of the existing review, past the paired boards toward Hawthorne. The extra bearings from 20, 21 and 26 show the curb returns.",
+  "remaining": "The 2016 camera projects 3.18 m west of the model centerline. The west buildings are too uniform and the first porch is partly blurred. Current curb shape, stair heights and planting need a newer view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "South through the narrowing at 26",
+      "date": "Jun 2016",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VXZ0er41UioOvdm3CUCknA&heading=153&pitch=0&fov=74"
+    },
+    {
+      "label": "South from 21 below the curb extension",
+      "date": "Jun 2016",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rXK6dClMNUZ-KpipB_u_uQ&heading=153&pitch=0&fov=74"
+    },
+    {
+      "label": "North from 20 with the two striped faces",
+      "date": "Jun 2016",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NN0D2JZBPcKiaUrNMFk_oA&heading=332&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        383.782,
+        -364.721,
+        0.12217304763960307,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nMKA0vwpHIzA7anxprqf-w&heading=333&pitch=2&fov=82",
+      "observation": "The road has no center stripe. Two narrow black and yellow boards face the approach. A conifer and deep lawns fill the left side, with white enclosed porches and dormers on the right.",
+      "date": "Jun 2016"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        383.782,
+        -364.721,
+        -3.01941960595019,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nMKA0vwpHIzA7anxprqf-w&heading=153&pitch=2&fov=82",
+      "observation": "Toward the stop, pale houses and steps with dark railings stand above stonework on the right. Trees and a flag break up the opposite frontage.",
+      "date": "Jun 2016"
+    }
+  ],
+  "changes": "The straight model curb continued through a visible narrowing. Added a tapered pair of raised verges with striped panels on the approaches, preserving both existing paths. The closing angle and setback are visual estimates.",
+  "files": [
+    "jefferson-review.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check how far the western retaining wall continues past the steps using a public sidewalk view south of the narrowing."
+}

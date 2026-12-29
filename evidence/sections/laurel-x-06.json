@@ -1,0 +1,173 @@
+{
+  "id": "laurel-x-06",
+  "name": "Laurel Road at the turning circle",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        548.82,
+        -2095.764
+      ],
+      [
+        559.93,
+        -2110.28
+      ],
+      [
+        566.53,
+        -2116.44
+      ],
+      [
+        574.59,
+        -2120.61
+      ],
+      [
+        576.89,
+        -2117.41
+      ],
+      [
+        580.07,
+        -2115.1
+      ],
+      [
+        583.8,
+        -2113.92
+      ],
+      [
+        587.66,
+        -2114.01
+      ],
+      [
+        591.24,
+        -2115.36
+      ],
+      [
+        594.12,
+        -2117.81
+      ],
+      [
+        596.02,
+        -2121.11
+      ],
+      [
+        596.7,
+        -2124.88
+      ],
+      [
+        596.11,
+        -2128.71
+      ],
+      [
+        594.32,
+        -2132.15
+      ],
+      [
+        591.55,
+        -2134.88
+      ],
+      [
+        588.06,
+        -2136.59
+      ],
+      [
+        584.26,
+        -2137.12
+      ],
+      [
+        580.53,
+        -2136.39
+      ],
+      [
+        577.28,
+        -2134.49
+      ],
+      [
+        574.87,
+        -2131.63
+      ],
+      [
+        573.54,
+        -2128.09
+      ],
+      [
+        573.45,
+        -2124.29
+      ],
+      [
+        574.59,
+        -2120.61
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    570.215,
+    -2123.692,
+    -0.7330382858376184,
+    0.05235987755982988
+  ],
+  "marker": [
+    570.215,
+    -2123.692
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Laurel circle",
+  "scope": "Final approach, grass island and return curve. The second position on the west arc looks across the island and back at the houses.",
+  "remaining": "Island trees are representative. The timber fence and drives are approximations. Gray gables and the flat-roofed house still use background forms.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Wooded outside edge and drive",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ym7Fu82am8S5WepM44bzgQ&heading=252&pitch=2&fov=84"
+    },
+    {
+      "label": "Grey gables behind the narrow curb and front path",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ym7Fu82am8S5WepM44bzgQ&heading=318&pitch=2&fov=84"
+    },
+    {
+      "label": "Small trees and grass inside the turnaround",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ym7Fu82am8S5WepM44bzgQ&heading=111&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        570.215,
+        -2123.692,
+        -0.7330382858376184,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hZCkt1orrTJ7Hh6mUmK2jA&heading=22&pitch=3&fov=86",
+      "observation": "Pale stone curbs around a grass island with several small trees. Brown board fence beyond the outside curve, dense shrubs with a narrow path at left and a manhole ahead.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        570.215,
+        -2123.692,
+        2.4085543677521746,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hZCkt1orrTJ7Hh6mUmK2jA&heading=202&pitch=3&fov=86",
+      "observation": "Low olive flat roof and recessed garage on right beside sloping drive. Left grass and hedge under a wood pole with streetlamp and wires. Open edges with no continuous sidewalks.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced concrete around the inside of the turnaround with grass. Added three small trees, a section of brown boards on the outside and a streetlamp at the approach.",
+  "files": [
+    "laurel-review.js",
+    "road-markings.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the narrow access path beside the gray gables from across the island."
+}

@@ -130,23 +130,32 @@ function plots(g){
  const key=stones(g);
  let seed=10397;
  const random=()=>((seed=seed*16807%2147483647)/2147483647);
- function row(x,z,u,v,gap=2.11,height=1.972){
+ function row(x,z,u,v,gap=2.11,height=1.972,open=false){
    const dx=u-x,dz=v-z,count=Math.max(1,round(hypot(dx,dz)/gap));
    const phase=Math.floor(8*random()),tile=Math.floor(4*random());
    const b=1-(tile+.993)/4,t=1-(tile+.012)/4;
    const p=(i,h)=>[x+dx*i/count,h,z+dz*i/count];
    for(let i=0;i<count;i+=4){
-     const j=Math.min(count,i+4),left=(i+phase)/8,right=(j+phase)/8;
+     const j=Math.min(count,i+4);
      const h=height*(.78+.397*random());
      const tint=[0xebe2cd,0xd4cdbf,0xfff5ea,0xe7ded0,0xf5f3ef][Math.floor(random()*5)];
-     quad(p(i,-.115),p(j,-.115),p(j,h),p(i,h),tint,key,1,1,.781,[left,b,right,b,right,t,left,t])
+     // Clip generic headstone cards around both gated drives and the
+     // raised slab group. Keep later rows on the same seeded sequence.
+     let l=i,r=j;
+     if(open){
+       while(l<r&&p(l,0)[0]<122.19&&p(l+1,0)[0]>105.87)l++;
+       while(r>l&&p(r,0)[0]>105.87&&p(r-1,0)[0]<122.19)r--;
+       if(r<=l)continue
+     }
+     const left=(l+phase)/8,right=(r+phase)/8;
+     quad(p(l,-.115),p(r,-.115),p(r,h),p(l,h),tint,key,1,1,.781,[left,b,right,b,right,t,left,t])
    }
  }
  // Wiggins frontage and the rows on both sides of the long west drive.
  for(let j=0;j<7;j++){
    const x=22.473+2*random(),u=173.37-j*.557;
    row(x,-281.524-j*3.02,78.32,-286.295-j*3.02,1.969);
-   row(83.21,-287.146-j*3.014,u,-297.432-j*3.014,2.184)
+   row(83.21,-287.146-j*3.014,u,-297.432-j*3.014,2.184,1.972,j<4)
  }
  for(let j=0;j<7;j++){
    const x=21.337+j*3.296;
@@ -210,7 +219,7 @@ function plots(g){
 }
 
 function enclosure(g){
- const {at,box,xyz,rails,plant}=g;
+ const {box,rails,plant}=g;
  // The Wiggins verge is wider than the one on Greenview. Preserve that
  // change in width as the boundary turns the two corners.
  const fence={flat:true,pitch:.159,base:.012};
@@ -220,8 +229,8 @@ function enclosure(g){
    box(0,.266,0,w+.013,.082,.27,0xb6afa1)
  },5.201);
  rails([[17.878,-349.258],[17.178,-330.147],[16.513,-316.577],[15.622,-279.491],
-        [17.674,-277.543],[55.552,-280.239],[100.338,-284.995]],1.325,fence);
- rails([[103.718,-285.349],[138.948,-289.065],[180.404,-294.815],
+        [17.674,-277.543],[55.552,-280.239],[84.936,-283.364],[98.416,-283.868]],1.325,fence);
+ rails([[128.867,-287.068],[138.948,-289.065],[180.404,-294.815],
         [182.023,-296.319],[169.082,-370.942],[157.826,-438.865],[155.893,-444.229],
         [151.892,-458.749],[150.203,-469.417]],1.325,fence);
  rails([[18.041,-354.979],[18.735,-382.297],[19.764,-416.218],
@@ -231,28 +240,139 @@ function enclosure(g){
  // the neighbourhood canopy sampling threshold near the street.
  for(const [x,z,h] of [[81.092,-292.471,8.821],[94.715,-285.726,10.37],[111.935,-287.367,5.056]])
    g.tree(x,z,h,.936);
- // Flat-headed gate with diagonal braces facing the north driveway.
- at(102.028,-285.172,.1037);
- for(const s of [-1,1]){
-   box(s*1.642,.016,0,.126,1.504,.139,iron);
-   box(s*.043,.042,0,.073,1.329,.108,iron);
-   for(const y of [.181,1.249])box(s*.819,y,.019,1.611,.087,.081,iron);
-   for(let j=0;j<9;j++)g.wall((.161+.155*j)*s,.206,-.016,.033,1.075,iron);
-   for(const dir of [-1,1]){
-     const u=.832*s;
-     g.stroke(u-dir*.749,.188,u+dir*.749,1.294,.053,.08,iron)
-   }
- }
- g.landmarks.wigginsGate=xyz(0,1.352,0);
- at();
- // Low family enclosure and a small clump of ivy under the street tree.
- along(g,[[106.234,-288.081],[123.369,-289.991],[122.19,-300.842],
-          [105.021,-298.92],[106.234,-288.081]],w=>{
-   box(0,-.08,0,w+.099,.593,.367,0xbeaf98,g.ashlar,2.894);
-   box(0,.49,0,w+.117,.085,.419,0xc7bca7)
- },5.104);
+ wigginsGates(g);
+ wigginsStones(g);
  for(const [x,z] of [[127.231,-289.681],[127.98,-290.19],[126.28,-289.725],[127.463,-290.069]])
    plant(x,z,.871+.371*sin(x),1.033,0x617947,8)
+}
+
+// The two gate openings and the nearer memorial slabs are seen from
+// both Sylvia Beach Way and the road at 21 Wiggins. Leave the gates
+// closed. There is no public path through the modeled cemetery here.
+function wigginsGates(g){
+ const {at,xyz,box,pole,wall,quad,stroke,landmarks}=g;
+ const a=.1047;
+ const line=x=>-284.692-(x-106.257)*Math.tan(a);
+ const gate=(name,x,half)=>{
+   at(x,line(x),a);
+   for(const s of [-1,1]){
+     const post=s*half;
+     // Broad stone foot, iron shoulder and turned ball finial.
+     box(post,-.052,0,.414,.234,.465,0x938f85,'concrete',.973);
+     box(post,.161,0,.238,.229,.238,iron);
+     pole(post,.384,0,.114,1.239,iron,.095,8);
+     for(const [y,r,h,t] of [[.371,.151,.062,.118],[1.39,.113,.073,.112],
+        [1.477,.116,.079,.16],[1.553,.161,.062,.119],[1.617,.121,.081,.066],
+        [1.695,.071,.064,.12],[1.756,.12,.074,.106],[1.827,.106,.061,.025]])
+       pole(post,y,0,r,h,iron,t,8);
+     landmarks[name+(s<0?'L':'R')]=xyz(post,1.78,0);
+     // Short crossed braces below the lock rail. The top pair of
+     // scrolls slopes upward to the spear where the leaves meet.
+     const width=half-.154,u=s*(.051+width/2);
+     for(const y of [.155,.839,1.257])box(u,y,0,width,.052,.083,iron);
+     box(.05*s,.087,0,.059,1.388,.079,iron);
+     for(const dir of [-1,1])
+       stroke(.088*s,dir<0?.171:.841,s*(half-.141),dir<0?.843:.174,.047,.037,iron);
+     box(u,.449,.033,.123,.119,.059,iron);
+     for(let i=1;i<11;i++){
+       const p=s*(.05+width*i/11);
+       wall(p,.141,.009,.031,1.198,iron);
+       quad(xyz(p,.141,-.01),xyz(p,.141,.028),xyz(p,1.34,.028),xyz(p,1.34,-.01),iron)
+     }
+     const tip=(p,y,w,h)=>quad(xyz(p-w,y,.026),xyz(p+w,y,.026),
+       xyz(p,y+h,.026),xyz(p,y+h,.026),iron);
+     for(let i=0;i<3;i++)tip(s*(.05+width*(2+i*3)/11),1.326,.045,.123);
+     let p=s*(half-.19),q=1.31;
+     for(let i=0;i<=12;i++){
+       const angle=.365+i*.507,r=.173-.009*i;
+       const b=s*(.302+r*cos(angle)),c=1.549+r*sin(angle);
+       stroke(p,q,b,c,.025,.032,iron);p=b;q=c
+     }
+     stroke(s*.432,1.652,s*.032,1.395,.033,.032,iron);
+     tip(s*.052,1.447,.061,.217)
+   }
+   if(name==='wigginsWest')landmarks.wigginsGate=xyz(0,1.352,0)
+ };
+ // Pickets have a narrow return so they stay visible in the raking
+ // views from the north walk. The top rail follows the downhill grade.
+ function panel(l,r){
+   const x=(l+r)/2,w=(r-l)/cos(a),panels=round(w/2.59),bay=w/panels;
+   at(x,line(x),a);
+   const n=round(w/.156);
+   for(let i=1;i<n;i++){
+     const u=(i/n-.5)*w;
+     wall(u,.061,0,.028,1.257,iron);
+     quad(xyz(u,.061,-.014),xyz(u,.061,.014),xyz(u,1.32,.014),xyz(u,1.32,-.014),iron)
+   }
+   for(let i=0;i<panels;i++){
+     const u=(i-panels/2)*bay;
+     if(i)box(u,.014,0,.067,1.356,.071,iron);
+     for(const y of [.178,1.236,1.304])box(u+bay/2,y,0,bay+.015,.037,.058,iron)
+   }
+ }
+ gate('wigginsWest',107.835,1.586);
+ gate('wigginsEast',120.054,1.54);
+ panel(98.416,106.257);panel(109.413,118.522);panel(121.586,128.867);
+ at(113.437,line(113.437),a);
+ box(0,.053,.102,.057,2.177,.053,0x82847e);
+ box(0,1.621,.146,.419,.593,.029,0xf4f0e1);
+ for(const [word,y] of [['NO',2.013],['PARKING',1.893],['↔',1.746]])
+   g.text(word,0,y,.171,word==='PARKING'?.375:.17,.109,0x973a31);
+ at()
+}
+
+function wigginsStones(g){
+ const {xyz,box,quad,landmarks}=g;
+ const w=7.314,d=8.475,x=112.921,z=-288.23,a=.1047;
+ g.at(x,z,a);
+ // The street falls toward Tulane. A shallow bank rises behind the
+ // rail before the darker stone enclosure. Keep the bank on its own
+ // ground patch, clear of the sidewalk and the closed gate thresholds.
+ const rise=(u,v)=>.379+.027*u-.011*v;
+ const point=(u,v,h=0)=>xyz(u,rise(u,v)+h,v);
+ const bank=(u,v)=>xyz(u,.006,v);
+ const r=w/2;
+ quad(point(-r,0),point(r,0),point(r,-d),point(-r,-d),0xacb57d,'grass',2.634,3.014);
+ for(const side of [-1,1]){
+   const l=side*r,b=side*(r+1.161);
+   quad(point(l,0),point(l,-d),bank(b,-d-1.476),bank(b,1.698),0xadb985,'grass',3.451,.54);
+   const v=side<0?-d:0,t=side<0?-d-1.476:1.698;
+   quad(point(-r,v),point(r,v),bank(r+1.161,t),bank(-r-1.161,t),0xb9bf8e,'grass',2.892,.593)
+ }
+ // A single metal rail links the capped square stones. No continuous
+ // masonry wall, so the tops and sides of the table stones show through.
+ function post(u,v){
+   const y=rise(u,v);
+   box(u,y-.067,v,.358,.774,.353,0x787468,'concrete',.973);
+   box(u,y+.692,v,.391,.085,.395,0x908c7f);
+   const p=(j,h,t)=>xyz(u+t*cos(j*PI/2+PI/4),h+y,v+t*sin(j*PI/2+PI/4));
+   for(let j=0;j<4;j++)
+     quad(p(j,.775,.277),p(j+1,.775,.277),p(j+1,.868,.133),p(j,.868,.133),0x958f82);
+   g.floor(u,y+.868,v,.189,.189,0x968d81)
+ }
+ for(const s of [-1,1]){
+   const u=r*s,v=s>0?-d:0;
+   for(let j=0;j<=3;j++)post(-r+w*j/3,v);
+   for(let j=1;j<4;j++)post(u,-d*j/4);
+   for(const [p,q] of [[[-r,v],[r,v]],[[u,0],[u,-d]]])
+     quad(point(...p,.478),point(...q,.478),point(...q,.538),point(...p,.538),iron)
+ }
+ landmarks.wigginsStoneL=point(-r,0,.805);
+ landmarks.wigginsStoneR=point(r,0,.805);
+ // Keep the slabs level individually while the plot drops away east.
+ // Only the front pair is clear. Rear spacing and heights are estimates.
+ for(let i=0;i<4;i++)for(let j=0;j<2;j++){
+   const u=-1.549+j*2.704,v=-1.347-i*1.838;
+   const [a,,b]=xyz(u,0,v),y=rise(u,v),h=.601+.041*sin(i*j+2*i);
+   g.level(a,b,()=>{
+     box(u,y-.136,v,2.131,.252,1.033,0x928c80);
+     box(u,y+.101,v,1.995,h-.125,.919,j?0xbeb7a8:0xa7a296,'concrete',2.041);
+     box(u,y+h-.039,v,2.079,.071,.986,0x88867d);
+     box(u,y+h+.02,v,2.235,.131,1.144,j?0xcfc9bb:0xc3beb1,'concrete',1.798)
+   });
+   if(!i)landmarks['wigginsSlab'+j]=xyz(u-1.118,y+h+.152,v+.572)
+ }
+ g.at()
 }
 
 function mausoleum(g){

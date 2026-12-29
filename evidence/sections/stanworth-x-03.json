@@ -1,0 +1,101 @@
+{
+  "id": "stanworth-x-03",
+  "name": "Stanworth Lane at the southeast bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -360.895,
+        -447.333
+      ],
+      [
+        -316.06,
+        -444.52
+      ],
+      [
+        -314.84,
+        -444.97
+      ],
+      [
+        -314.36,
+        -446.46
+      ],
+      [
+        -314.32,
+        -453.87
+      ],
+      [
+        -314.697,
+        -459.085
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -328.438,
+    -445.817,
+    -1.6406094968746698,
+    0.05235987755982988
+  ],
+  "marker": [
+    -328.438,
+    -445.817
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Hydrant bend",
+  "scope": "The timber boundary, planted strip and hydrant before the north turn.",
+  "remaining": "The hydrant, curb drain and ramp positions are estimates. The waste container appears temporary.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Lattice panels and curb drain without a parallel path",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QSGs2zAtmJaWbbQZUkggmQ&heading=105&pitch=2&fov=84"
+    },
+    {
+      "label": "Side-road crossing and dark lamp",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hOHidB71fHTotqu5P37akg&heading=327&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -328.438,
+        -445.817,
+        -1.6406094968746698,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sj0iy-GlxMDwT-s_R28hyw&heading=74&pitch=3&fov=86",
+      "observation": "Red hydrant near left corner, tactile red paving, pale gables and grass beyond. Dark single-arm lamp on right stood against pale lattice fence. Blue waste container seems temporary.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -328.438,
+        -445.817,
+        1.5009831567151233,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sj0iy-GlxMDwT-s_R28hyw&heading=254&pitch=3&fov=86",
+      "observation": "Pale lattice fence on left, small trees, regulation plate and curb drain. Right has young trees between road and walk by a clipped hedge.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Continued the lattice panels to the bend, placed the hydrant on the inside and added short hedges clear of the path.",
+  "files": [
+    "stanworth-review.js",
+    "stanworth-fronts.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Locate the tactile paving relative to the hydrant and ramp corner."
+}

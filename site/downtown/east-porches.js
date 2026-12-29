@@ -166,6 +166,7 @@ function pine40(h,e,d,insert){
    if(i)e.sash(u,1.717,.919,1.697,white,.017,3,4,0x485454,navy);
   }
   d.entry(0,1.031,{leaf:ivory,glass:true,w:1.074,height:2.084});
+  for(const s of [-1,1])e.light(s*.94,2.62,.11);
   h.wall(0,3.125,.214,1.187,.318,white);
   for(const j of [-1.5,-.5,.5,1.5])h.wall(j*.293,3.151,.228,.262,.259,0x444f54,'lite');
   h.box(0,3.446,.133,1.783,.107,.346,white);

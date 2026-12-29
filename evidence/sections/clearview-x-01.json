@@ -1,0 +1,108 @@
+{
+  "id": "clearview-x-01",
+  "name": "Clearview Avenue between the two Harrison carriageways",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1142.05,
+        -863.36
+      ],
+      [
+        1156.05,
+        -865.04
+      ]
+    ],
+    [
+      [
+        1156.05,
+        -865.04
+      ],
+      [
+        1159.732,
+        -869.562
+      ]
+    ]
+  ],
+  "radius": 2.9,
+  "pose": [
+    1159.732,
+    -869.562,
+    1.6929693744344996,
+    0.017453292519943295
+  ],
+  "marker": [
+    1149.04,
+    -864.2
+  ],
+  "offset": [
+    15,
+    -24
+  ],
+  "label": "Twin crossings",
+  "scope": "The 14 m Clearview link through the break in the median and the approach from its northeast corner. The June 2026 camera at 2 Clearview is on the modeled corner by the walk. The road continuing east is background. Views from 228 North Harrison and the opposite side of the median confirm the two crossings and the position of the opening between the church and the former apparatus bays.",
+  "remaining": "The map projection places the camera near the sidewalk. In the model the street sign is farther south and the brick side walls sit at different setbacks. The bar widths, count and buffer taper are visual estimates. The bicycle stencil, drainage grate and flexible posts still differ.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Separate white zebra and green bicycle crossing facing south",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4D8ryhw48T_7f_qSDCsonw&heading=154&pitch=-24&fov=99"
+    },
+    {
+      "label": "White ends and the buffer north of the crossing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4D8ryhw48T_7f_qSDCsonw&heading=337&pitch=-23&fov=97"
+    },
+    {
+      "label": "Median opening and the white ends from above the green bars",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4D8ryhw48T_7f_qSDCsonw&heading=243&pitch=-22&fov=102"
+    },
+    {
+      "label": "The striping, church steps and apparatus doors across the median from 228 North Harrison",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7gOuO3akk096lnb9rzLD9Q&heading=56&pitch=-2&fov=90"
+    },
+    {
+      "label": "Earlier white crossing before the green bars",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Gnt0ZRXelG-E-5Ffvz43fQ&heading=61&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        1159.732,
+        -869.562,
+        1.6929693744344996,
+        0.017453292519943295
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4D8ryhw48T_7f_qSDCsonw&heading=243&pitch=1&fov=90",
+      "observation": "A wide opening interrupts the grass median. Beyond the two low curb ends are white edge lines, a low brick house, a pale two-storey house with an attached garage and overhead wires between timber poles.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        1159.732,
+        -869.562,
+        -1.4486232791552935,
+        0.017453292519943295
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4D8ryhw48T_7f_qSDCsonw&heading=63&pitch=1&fov=90",
+      "observation": "The back of the stop sign stands beside the narrow walk on the left. A long brick wall and a white frame border the lawn. Across the street the church steps meet white double doors. The lane continues between trees.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the generic dashed divider at the east mouth with green bicycle bars with white ends, a short buffer and a separate white pedestrian crossing and stop line. Preserved both median noses, the church steps and the end of the walk. Left out the temporary barricades.",
+  "files": [
+    "harrison-review.js",
+    "road-markings.js",
+    "east-harrison-north.js"
+  ],
+  "nextReview": "Check the north buffer termination and the position of the stop pole against a curb-height view from the church walk."
+}

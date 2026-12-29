@@ -1,0 +1,107 @@
+{
+  "id": "harrison-x-13",
+  "name": "North Harrison between the Ewing Street forks",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        933.8772,
+        -1830
+      ],
+      [
+        910.67,
+        -1850
+      ],
+      [
+        899.84,
+        -1860.68
+      ],
+      [
+        889.65,
+        -1871.84
+      ],
+      [
+        880.55,
+        -1884.66
+      ],
+      [
+        870.96,
+        -1901.29
+      ],
+      [
+        864.61,
+        -1918.79
+      ],
+      [
+        862.63,
+        -1924.36
+      ],
+      [
+        859.88,
+        -1940.34
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    878.496,
+    -1886.574,
+    0.6981317007977318,
+    0.06981317007977318
+  ],
+  "marker": [
+    878.496,
+    -1886.574
+  ],
+  "offset": [
+    -76,
+    -5
+  ],
+  "label": "Ewing fork",
+  "scope": "The North Harrison bend past both Ewing Street approaches to the road-name change. Only the Harrison alignment is included.",
+  "remaining": "The chevrons, house color, drain and path finish are unresolved. The canopy is thinner and the road markings are brighter in the model.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 556 looking south, two black and yellow left chevrons are visible on the right and a drain sits by the dark path on the left.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GzVzXiQ2Yp_PplfSzzUn_A&heading=145&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        878.496,
+        -1886.574,
+        0.6981317007977318,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mA5YiKM89oJj6PmQZ56-FQ&heading=300&pitch=4&fov=90",
+      "observation": "The faint double yellow line bends right past a yellow house and pale walk on the left. A darker path runs under trees to the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        878.496,
+        -1886.574,
+        3.839724354387525,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mA5YiKM89oJj6PmQZ56-FQ&heading=120&pitch=4&fov=90",
+      "observation": "Ewing enters at the right. A small grass splitter and the flared white edge by the zebra sit in front of a larger grass triangle.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Checked the curve, crossing, two triangular islands and continuation onto Ewing. The small splitter has a broad pale surround and a narrow grass center in the walk. Left the mapped branches in place.",
+  "files": [
+    "network.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "From the dark path, locate both chevron posts in relation to the start of the smaller splitter island."
+}

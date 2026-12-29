@@ -1,0 +1,93 @@
+{
+  "id": "stanworth-x-05",
+  "name": "Stanworth Lane south of South Stanworth Drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -337.05,
+        -554.252
+      ],
+      [
+        -337.17,
+        -554.87
+      ],
+      [
+        -350.61,
+        -624.08
+      ],
+      [
+        -350.926,
+        -625.702
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -344.339,
+    -592.643,
+    0.19198621771937624,
+    0.05235987755982988
+  ],
+  "marker": [
+    -344.339,
+    -592.643
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "South Drive",
+  "scope": "The parking change, near crossing, lawn and picnic shelter seen on the return.",
+  "remaining": "The exact picnic pavilion footprint is unconfirmed. Cabinet dimensions and the perpendicular parking group are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Picnic tables and a crossing toward Oak",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=u3gFt9NXM2XdYpZkFLBZFQ&heading=134&pitch=2&fov=84"
+    },
+    {
+      "label": "South Stanworth intersection and curved shelter roof",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y6SJkiKzT-roMA5LGlW08w&heading=345&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -344.339,
+        -592.643,
+        0.19198621771937624,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Bcv-K86A-72Jwb1wZQ0Vow&heading=329&pitch=3&fov=86",
+      "observation": "Perpendicular parking with dashed white lines right, parallel spaces with separators left. Near and far zebras, stop and white bar on right. Pale siding and repeated dark window trim.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -344.339,
+        -592.643,
+        -2.949606435870417,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Bcv-K86A-72Jwb1wZQ0Vow&heading=149&pitch=3&fov=86",
+      "observation": "Open pale gable picnic shelter on left with four corner posts and inner tied columns and dark picnic tables. Short white parking separators toward next crossing and small green power cabinet on right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added white parking separators and marked both crossings near the stop. Placed a low service cabinet off the west path. Matched the pale siding west of the lane.",
+  "files": [
+    "stanworth-review.js",
+    "stanworth-fronts.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Verify the western edge of the perpendicular parking group against the stop post."
+}

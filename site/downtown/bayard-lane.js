@@ -111,7 +111,10 @@ function frontage(h,x,z,ang){
    wall(x,y+.157,f+.162,w*.391,t*.297,0x272c2c);
    wall(x,y+t*.443,f+.164,w*.378,t*.503,0x636962,'lite')
   }
-  box(u+w*.289,y+.988,f+.182,.054,.239,.061,0xb99f6b)
+  wall(u,y+.02,f+.155,w-.08,.12,0xb99f6b);
+  box(u+w*.289,y+.988,f+.182,.054,.239,.061,0xb99f6b);
+  box(u+w*.5+.26,y+t*.75,f+.1,.13,.3,.13,iron);
+  wall(u+w*.5+.26,y+t*.75+.06,f+.175,.08,.18,0xffe4a8)
  }
  function rail(u,f,y,w,t=.847){
   for(const b of [y+.097,y+t]){

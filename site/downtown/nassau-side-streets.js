@@ -2,6 +2,7 @@
 // exceptions are in evidence/central-side-streets.md.
 import {centralLots} from './nassau-lots.js';
 import {civicBuildings,wigginsBlock} from './nassau-civic.js';
+import {wigginsHouse} from './nassau-wiggins.js';
 import {springBlocks} from './nassau-spring.js';
 import {serviceYards} from './nassau-yards.js';
 import {courtPaths} from './nassau-boundaries.js';
@@ -34,7 +35,9 @@ export function sideStreets(g){
  for(const [street,rows] of Object.entries(centralLots)){
    for(const row of rows){
      if(row[0]===491157267)wigginsBlock(kit,row);
-     else if(!specialLot(kit,row))house(kit,street,row)
+     else if(row[0]===491157343)wigginsHouse(kit,row);
+     // The one-storey office behind the retained house was gone by June 2026.
+     else if(row[0]!==491157342&&!specialLot(kit,row))house(kit,street,row)
    }
  }
  civicBuildings(kit);

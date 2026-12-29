@@ -1,0 +1,96 @@
+{
+  "id": "jefferson-x-06",
+  "name": "Jefferson Road through Henry Avenue and the red house",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        386.63,
+        -907.931
+      ],
+      [
+        386.64,
+        -908.2
+      ],
+      [
+        386.83,
+        -913.24
+      ],
+      [
+        387.02,
+        -919.49
+      ],
+      [
+        391.232,
+        -1051.857
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    387.978,
+    -932.564,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    387.978,
+    -932.564
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Henry",
+  "scope": "The four crossings at Henry, the speed panel and the sequence of porches to the north. Oblique and reverse bearings separate the red house and sign from the neighboring frontage.",
+  "remaining": "The generic front in the model does not reproduce the red exterior, small fan pediment or pale sunroom. The pole setback and crossing ramp details are estimates. Temporary work signs are excluded.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Red front and entry pediment from 156",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1xIUKpub_0TVQIg98HZGRA&heading=252&pitch=0&fov=74"
+    },
+    {
+      "label": "Reverse to the sign backs at 163",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Z3QjrWL3DjHoZEnXiGCCJQ&heading=161&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        387.978,
+        -932.564,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B8_RfXJ9owsWbvOBc8xmCQ&heading=342&pitch=2&fov=82",
+      "observation": "A dark red two-storey house with pale shutters and a pediment sits before a gray gabled house on the left. A 25 sign stands just before a leaning timber pole on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        387.978,
+        -932.564,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B8_RfXJ9owsWbvOBc8xmCQ&heading=162&pitch=2&fov=82",
+      "observation": "Zebra markings span all four arms at Henry. A red hydrant and hedge are on the far right, and white gables and ornamental grass stand left. Grates flank the ramped corners.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The model has all four crossings but the northbound sign was missing. Added the 25 panel in the east verge and kept the grass strip and Henry approach open. The next reverse view distinguishes this panel from a second sign farther north.",
+  "files": [
+    "jefferson-review.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Resolve the red house’s side room and street setback from a southward bearing across the adjacent lawn."
+}

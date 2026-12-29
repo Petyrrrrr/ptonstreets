@@ -1,0 +1,114 @@
+{
+  "id": "state-x-02",
+  "name": "State Road at the field slip lane",
+  "label": "Field slip",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -546.615,
+        -1017.475
+      ],
+      [
+        -546.2,
+        -1018.15
+      ]
+    ],
+    [
+      [
+        -546.2,
+        -1018.15
+      ],
+      [
+        -522.71,
+        -1056.36
+      ]
+    ],
+    [
+      [
+        -522.71,
+        -1056.36
+      ],
+      [
+        -506.32,
+        -1080.77
+      ]
+    ],
+    [
+      [
+        -506.32,
+        -1080.77
+      ],
+      [
+        -490.43,
+        -1100.88
+      ]
+    ],
+    [
+      [
+        -490.43,
+        -1100.88
+      ],
+      [
+        -484.823,
+        -1107.03
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    -520.017,
+    -1065.046,
+    -0.593412,
+    0.05236
+  ],
+  "marker": [
+    -517.853,
+    -1063.593
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "The diverging right-hand lane between the bend and the approach to Mountain Avenue.",
+  "remaining": "The island shape comes from the mapped road junction. The short bars, vegetation and timber fence are estimates. The gap in the pickets follows the modeled path. The green sign text and the pole location are uncertain.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -520.017,
+        -1065.046,
+        -0.593412,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nzud81qPMXnuwa5ARWAhkw&heading=14&pitch=3&fov=86",
+      "observation": "Timber pickets and a utility pole line the left side. A white chevron splits the right lane around a grassy island with tall pines and a green sign. The signals appear beyond.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -520.017,
+        -1065.046,
+        2.548181,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nzud81qPMXnuwa5ARWAhkw&heading=194&pitch=3&fov=86",
+      "observation": "The playing field and a narrow dark path under the trees are on the left. Vines cover the pickets on the right. Double yellow and white edge lines follow the curve.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Split the continuous white edge at the slip lane and added a tapered white gore. Shifted the yellow pair through the curve and set the timber fence and undergrowth behind the west walk, leaving the existing house path clear.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the leading edge of the island and read its green sign from inside the right-hand lane."
+}

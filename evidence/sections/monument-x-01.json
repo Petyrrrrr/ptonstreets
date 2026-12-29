@@ -1,0 +1,77 @@
+{
+  "id": "monument-x-01",
+  "name": "Monument Drive facing the memorial",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -542.14,
+        -2.02
+      ],
+      [
+        -483.489,
+        -2.931
+      ]
+    ]
+  ],
+  "radius": 2.32,
+  "pose": [
+    -501.074,
+    -2.658,
+    -1.5533430342749535,
+    0.05235987755982988
+  ],
+  "marker": [
+    -501.074,
+    -2.658
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Monument seat",
+  "scope": "The April 2017 sphere is centered on the visible gravel path. Its geographic position resolves 3.45 m north of the modeled path, so the camera is aligned laterally to the path center at the same distance along it.",
+  "remaining": "The positions within each bay are estimates. Flowering is seasonal and the opposite arcade is simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Back along the tree rows from the entrance",
+      "date": "Apr 2017",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID4p8qUaA&heading=249&pitch=3&fov=86&viewpoint=40.3481885,-74.6648741"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -501.074,
+        -2.658,
+        -1.5533430342749535,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID4p9rMeA&heading=69&pitch=3&fov=86&viewpoint=40.3480312,-74.6654132",
+      "observation": "Closely spaced benches under two lines of flowering trees flanking the gravel walk. Grass to both sides and separate straight sidewalk to the left.",
+      "date": "Apr 2017"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -501.074,
+        -2.658,
+        1.5882496193148399,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID4p9rMeA&heading=249&pitch=3&fov=86&viewpoint=40.3480312,-74.6654132",
+      "observation": "Stone monument centered on the path, dark wooden benches set beside it facing inwards. Pale walk to the right below brick arcade.",
+      "date": "Apr 2017"
+    }
+  ],
+  "changes": "Added return benches facing the first row under the trees, retaining the stone monument and the two long approaches.",
+  "files": [
+    "stockton.js",
+    "battle-monument.js"
+  ],
+  "nextReview": "Check the spacing of the first opposing bench pair against a recent along-path photograph."
+}

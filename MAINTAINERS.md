@@ -4,15 +4,11 @@ Share **https://github.com/Petyrrrrr/ptonstreets**. Keep the repository as the s
 
 ## Assign a task
 
-For the current phase, share [the detail pass on the expanded branch](https://github.com/Petyrrrrr/ptonstreets/blob/nassau/walk-network/DETAILS.md) with this prompt.
-
-> Read DETAILS.md and get to work on the existing walk. Start with Princeton Shopping Center and the Public Library / Hinds Plaza area, then improve a range of other places. Choose the details that matter most at street level. Keep the walking area fixed and verify your changes.
-
-To divide work, assign a specific area or section ID. Use `npm run brief` to see all proposed reviews. Check the shared files listed by each brief. Each agent needs a separate checkout or worktree and local port. The repository does not start agents or assign issues automatically.
+Choose one gap with adequate evidence from the [detail plan](DETAILS.md), or assign an existing section and its next review question. Use `npm run brief` to see all proposed reviews. Check the shared files listed by each brief. Each agent needs a separate checkout or worktree and local port. The repository does not start agents or assign issues automatically.
 
 For local reviewers, send this invitation.
 
-> We’re refining a short walk through downtown Princeton. Pick a section in the review index. If a storefront, staircase or road marking looks wrong, open a street report with the section ID, direction and dated evidence. You can help without writing code.
+> We’re refining a walk through Princeton. Pick a section in the review index. If a storefront, staircase or road marking looks wrong, open a street report with the section ID, direction and dated evidence. You can help without writing code.
 
 ## Review and merge
 

@@ -1,6 +1,14 @@
 // Pavement cut from the road network, including the actual joins between
 // angled streets. The approach from Nassau is built in nassau-corridor.js.
 import {resolution} from './relief.js';
+import {sprucePaths} from './spruce-review.js';
+import {harrisPaths} from './harris-review.js';
+import {statePaths} from './state-review.js';
+import {placesPaths} from './places-review.js';
+import {residentialPaths} from './residential-review.js';
+import {courtsPaths} from './courts-review.js';
+import {greenviewPaths} from './greenview-review.js';
+import {schoolPaths} from './school-review.js';
 
 export function networkGround({town,T,row,col,quad}){
  const {asphalt,paths,curbs,rims}=town.network;
@@ -23,7 +31,9 @@ export function networkGround({town,T,row,col,quad}){
   }
  }
  patches(asphalt,'asphalt',.0065,11,0xbdbbb9);
- patches(paths,'concrete',.145,1.75,0xf3eee3);
+ const {walk,grass}=placesPaths(residentialPaths(courtsPaths(greenviewPaths(schoolPaths(harrisPaths(sprucePaths(statePaths(paths))))))));
+ patches(walk,'concrete',.145,1.75,0xf3eee3);
+ patches(grass,'grass',.145,9.45,0xe0e5bf);
  patches(town.neighborhood.paint.verges,'grass',.154,9.45,0xe0e5bf);
  // The gravel promenade is an extension of the path from Bayard.
  // Use the mapped centre line and extend through the paved crossing.

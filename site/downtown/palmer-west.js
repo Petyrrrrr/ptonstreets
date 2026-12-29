@@ -421,14 +421,27 @@ box(0,3.144,-5.937,pw,2.711,11.91,0xe1b398,'brickwork',2.62);
 for(let j of [-1,1]){
  let x=j*(pw/2-.255);
  box(x,.132,-5.938,.506,3.019,11.892,0xe6b89f,'brickwork',2.71);
+ box(x,.132,.042,.54,.44,.14,stone());
+ box(x,2.14,.048,.56,.14,.16,stone());
  bay(j*.989,3.714,.981,1.428);lantern(j*1.884,3.11)
 }
 for(let i=0;i<28;i++){
  const X=k=>(k/28-.5)*(pw-1),Y=k=>2.21+.727*(1-(X(k)/1.774)**2);
  quad(xyz(X(i),Y(i),.031),xyz(X(i+1),Y(i+1),.031),xyz(X(i+1),3.18,.031),xyz(X(i),3.18,.031),0xe7bb9d,'brickwork',.055,.356);
  quad(xyz(X(i),Y(i),.031),xyz(X(i+1),Y(i+1),.031),xyz(X(i+1),Y(i+1),-10.99),xyz(X(i),Y(i),-10.99),0x806050);
+ // Projecting radial soldier-brick voussoirs and central stone keystone on the Bluemercury arch.
+ const a0=X(i),y0=Y(i),a1=X(i+1),y1=Y(i+1),xm=(a0+a1)*.5,nx=xm/2.4,ny=1,nl=hypot(nx,ny),ex=.22*nx/nl,ey=.22*ny/nl;
+ const isKey=i===13||i===14;
+ quad(xyz(a0,y0,.054),xyz(a1,y1,.054),xyz(a1+ex,y1+ey,.054),xyz(a0+ex,y0+ey,.054),isKey?0xd8cfc0:(i%2?0xb87659:0xc48768));
+ quad(xyz(a0,y0,.058),xyz(a0+.012,y0,.058),xyz(a0+.012+ex,y0+ey,.058),xyz(a0+ex,y0+ey,.058),0xcfc6b5)
+}
+for(const ld of [-2.2,-5.6,-9.0]){
+ box(0,2.92,ld,.34,.05,.34,ebony);
+ box(0,2.89,ld,.24,.04,.24,0xffe6b8)
 }
 at(-124.71,bridge,W);sash(0,2.727,.251,2.866,.026,2,3,'display',wood,true);
+box(0,.24,.065,2.74,.19,.05,gilt,'brass');
+for(const ks of [-.14,.14])box(ks,1.18,.085,.032,.28,.045,gilt,'brass');
 for(let i of [-1,1]){
  at(-132.41,bridge+i*1.73,i<0?0:PI);
  for(let u of [-2.22,0,2.22])sash(u,1.911,.316,1.899,.027,2,3,'display',ivory,true)
@@ -476,31 +489,65 @@ for(const [id,tint]of [['p131',0xe5c9ae],['p132',0xe3bba1],['p133',0xf4e6cb],['p
   for(let i=0;i<count;i++)for(let j=0;j<2;j++){
    let x=(i+.5-count/2)*w/count;
    bay(x,3.712+j*2.624,1.097,1.776);
-   if(!j)for(let v of [-1,1])box(x+.843*v,3.68,.147,.44,1.861,.11,ivory)
+   if(!j)for(let v of [-1,1]){
+    box(x+.843*v,3.68,.147,.44,1.861,.11,ivory);
+    for(let sl=0;sl<5;sl++)wall(x+.843*v,3.84+sl*.34,.208,.34,.025,0xd4cec0)
+   }
   }
   if(id==='northCorner'){
-   // Cornice, small central pediment and two chimney stacks at Hulfish.
+   // Ground-floor dark coursed fieldstone wrapping NIC+ZOE and Hulfish corner (F1700),
+   // stone water-table belt, central pediment, roof balustrade and twin chimney stacks.
+   box(w*.245,0,.014,w*.51,3.46,.032,0x8e8378,field,2.45);
+   box(w*.245,3.43,.068,w*.516,.115,.168,stone());
    gable(0,h-.141,.138,5.31,1.32,0xe9bba1,'brickwork',2.536);
    for(let x of [-5.96,-.308,5.96])pole(x,.145,.089,.048,h-.142,0x453b33);
    for(let j=0;j<37;j++)box(-w/2+.26+j*(w-.52)/36,h,.019,.081,.536,.128,ivory);
    box(0,h+.51,.013,w,.079,.183,ivory);
    chimney(4.3,-4.35,11.05,1.17,2);chimney(-4.3,-4.35,11.05,1.17,2);
    at((l+r)/2,n,PI);hotelWindows(d,3.742,2,5);cornice(d,h-.327);
-   for(let j=-1;j<=1;j++){
-    sash(j*4.259,3.648,.585,2.324,.029,3,3,interior(1,j+1),ivory)
+   // Fieldstone base, water-table belt and 2nd-floor white louvered shutters on Hulfish return (F1700).
+   box(0,0,.014,d+.04,3.46,.032,0x8e8378,field,2.45);
+   box(0,3.43,.068,d+.08,.115,.168,stone());
+   for(let i=0;i<5;i++){
+    const wx=(i+.5-2.5)*d/5;
+    for(const v of [-1,1]){
+     box(wx+v*.79,3.71,.115,.41,1.84,.085,ivory);
+     for(let sl=0;sl<5;sl++)wall(wx+v*.79,3.87+sl*.34,.164,.31,.024,0xd4cec0)
+    }
    }
+   for(let j=-1;j<=1;j++){
+    const gx=j*4.259;
+    box(gx,.15,.046,3.74,.45,.13,ivory);
+    box(gx,.56,.065,3.79,.06,.16,stone());
+    sash(gx,3.648,.585,2.324,.029,3,3,interior(1,j+1),ivory);
+    box(gx,2.89,.095,3.86,.34,.22,ivory);
+    box(gx,3.22,.125,3.96,.08,.28,ivory)
+   }
+   // NE corner white planter and black-and-white ONE WAY sign (F1700).
+   pot(-d/2-.36,.36,.15);
+   at(r+.42,n-.52,E);
+   pole(0,.15,0,.022,2.42,ebony);
+   box(0,2.08,.02,.74,.27,.035,ebony);
+   badge('← ONE WAY',0,2.105,.042,.70,.22,'#1e2120','#f7f5ef','700 72px Helvetica')
   }
  }else if(id==='p132'){
   box(0,2.781,.827,w,.247,1.873,ivory);
   box(0,5.553,.829,w,.27,1.899,ivory);
+  box(0,5.46,.86,w+.06,.09,1.96,0xede7da);
   floor(0,5.549,.873,w,-1.814,0xc7e3db);
   for(let i=-3;i<=3;i++){
    let x=i*(w-.192)/6;
    box(x,2.966,1.616,.139,2.762,.164,ivory);
+   box(x,3.01,1.616,.21,.16,.22,ivory);
+   box(x,5.41,1.616,.22,.14,.23,ivory);
    if(i<3)bay(x+1.132,3.221,1.087,1.968)
   }
-  for(let y of [3.219,3.579,3.939])box(0,y,1.59,w,.159,.087,ivory);
-  for(let i of [-1,1])for(let y of [3.219,3.579,3.939])box(i*(w/2-.1),y,.783,.107,.159,1.611,ivory);
+  for(let y of [3.219,3.579,3.939])box(0,y,1.59,w,.142,.087,ivory);
+  box(0,4.075,1.59,w+.05,.046,.135,0xede7da);
+  for(let i of [-1,1]){
+   for(let y of [3.219,3.579,3.939])box(i*(w/2-.1),y,.783,.107,.142,1.611,ivory);
+   box(i*(w/2-.1),4.075,.783,.14,.046,1.66,0xede7da)
+  }
   quad(xyz(-w/2,5.806,1.809),xyz(w/2,5.806,1.809),xyz(w/2,h+2.918,-5.337),xyz(-w/2,h+2.918,-5.337),0x998575,shakes,w/3.517,2.081)
  }else{
   const count=id==='p133'?4:3;
@@ -516,19 +563,26 @@ for(const id of ['lace','olsson','optic','g','row','bar','john','nic']){
  const x=dir*recess*.5,b=w-recess-.532,a=Math.min(1.326,b*.36);
  const m=dir*(b-a)*.5+x;
  box(x,.145,.039,b,.582,.185,ivory);
+ box(x,.685,.068,b+.04,.052,.21,stone());
  sash(x-dir*a/2,b-a-.11,.71,1.751,.089,b-a>3.51?4:3,3,[interior(u.use,0),id==='olsson'?counter('THOMAS SWEET',1,'display'):'glazing',interior(u.use,2)],ivory);
  sash(m,a-.101,.261,2.185,.015,1,4,'display',ivory,true);
+ box(m,.145,.055,a+.04,.12,.14,stone());
+ box(m,.27,.055,a-.14,.18,.045,gilt,'brass');
+ box(m+dir*.34,1.08,.075,.032,.24,.045,gilt,'brass');
  box(x,2.496,.149,b+.231,.321,.296,isPorch?0x332925:ivory);
  if(!isPorch)box(x,2.814,.198,b+.348,.097,.415,ivory);
- const len=Math.min(b-.061,Math.max(2.794,u.name.length*.21));
- const face={row:'bold 99px Georgia',bar:'bold 103px Georgia',john:'600 92px Helvetica',g:'500 96px Georgia',nic:'500 93px Helvetica'}[id]||'italic bold 96px Georgia';
- badge(u.name,x,2.526,.321,len,.262,isPorch?'#332925':'#f6f2e9',isPorch?'#fff2d9':'#1a1e20',face);
+ const len=Math.min(b-.061,Math.max(3.2,u.name.length*.245));
+ const face={row:'bold 104px Georgia',bar:'bold 108px Georgia',john:'700 98px Helvetica',g:'600 100px Georgia',nic:'700 98px Helvetica'}[id]||'italic bold 102px Georgia';
+ badge(u.name,x,2.52,.321,len,.276,isPorch?'#2d2420':'#f6f2e9',isPorch?'#fff5de':'#14181a',face);
  if(recess>1.6){
   const v=-dir*(w/2-recess*.5);
+  box(v,.145,.16,1.52,.11,.32,stone());
   box(v,.169,.07,1.455,2.209,.155,ivory);
   box(v,.16,.169,1.228,2.174,.087,0x203732);
-  for(let j of [-1,1])for(let y of [.306,1.175])box(v+j*.289,y,.225,.484,.741,.055,0x2b3e38);
+  box(v,.21,.22,1.16,.16,.04,gilt,'brass');
+  for(let j of [-1,1])for(let y of [.42,1.22])box(v+j*.289,y,.225,.484,.70,.055,0x2b3e38);
   arch(v,2.32,.616,.106,.152,.259,ivory,0x202527);
+  box(v,2.88,.21,.20,.26,.14,stone());
   for(let t of [.754,2.388])beam(v,2.321,v+cos(t)*.616,2.321+sin(t)*.616,.213,.037,.06,ivory);
   box(v+.451,.981,.299,.048,.205,.054,gilt,'brass')
  }

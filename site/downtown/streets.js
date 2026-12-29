@@ -34,6 +34,9 @@ export function streetAtlas(town,allowed){
    [-37.16,-112.481],[-25.882,-112.471],[-8,-112.193],[-4.28,-112.16]],'path');
  link('Chambers Walk',2.8,[[-242,-115.4],[-197.41,-115.01],[-178.7,-113.55],
    [-175.52,-113.55],[-171.02,-116.55],[-144,-116.55]],'path');
+ link('Princeton Shopping Center',6,[[1110,-1168],[1164,-1158]],'path');
+ link('Avalon Walk',2.4,[[1146.5,-922.8],[1226,-925.8],[1258,-937.8],
+   [1296,-954.2],[1326,-966.0]],'path');
  for(const r of roads){
   const [x,z]=r.path[0];
   if(z<0&&z> -13.5&&r.name!=='Monument Drive')r.path=[[x,0],...r.path]

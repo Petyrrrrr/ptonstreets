@@ -1,0 +1,88 @@
+{
+  "id": "valley-x-04",
+  "name": "Valley Road on the west approach to Jefferson Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        341,
+        -1332.0836
+      ],
+      [
+        449.62,
+        -1322.45
+      ]
+    ],
+    [
+      [
+        449.62,
+        -1322.45
+      ],
+      [
+        457.96,
+        -1321.84
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    409.953,
+    -1328.164,
+    -1.6580627893946132,
+    0.03490658503988659
+  ],
+  "marker": [
+    409.953,
+    -1328.164
+  ],
+  "offset": [
+    0,
+    51
+  ],
+  "label": "Jefferson west",
+  "scope": "The residential bike lanes and west crossing at Jefferson, seen near 88 Valley.",
+  "remaining": "Utility heights and sign depths are estimates. The curved lamp, garage opening and shutters have no individual calibration.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "View back to the Jefferson crossings from 123 Valley",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NvDSAShMfSoXBkg9-S6zQQ&heading=253&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        409.953,
+        -1328.164,
+        -1.6580627893946132,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=e8dJBWAQGKegcttaEgNPIQ&heading=75&pitch=2&fov=82",
+      "observation": "A walking figure on a fluorescent diamond and a downward arrow stand before the Jefferson stripes on the right. Utility wires pass a gray gable with a small window. A white house with dark shutters sits behind hedge on the left, beside a bicycle arrow.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        409.953,
+        -1328.164,
+        1.4835298641951802,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=e8dJBWAQGKegcttaEgNPIQ&heading=255&pitch=2&fov=82",
+      "observation": "A blue-gray two-storey house has white trim and a broad, dark garage on the right. A curved lamp and trees line the opposite side. White margins flank the paired yellow lines between two sidewalks.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Carried the bike stripes to the west crossing, added the westbound cycle symbol and pedestrian warning for eastbound traffic, and extended overhead lines along the south verge.",
+  "files": [
+    "valley-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the garage width and its driveway edge against the nearest bicycle stencil from a north-facing view."
+}

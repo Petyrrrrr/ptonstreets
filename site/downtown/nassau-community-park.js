@@ -90,10 +90,13 @@ function school(g){
  turn(0,-7.964,-PI/2);
  box(0,.011,.941,7.766,3.183,1.975,ochre,g.paleBrick,2.236);
  box(0,3.068,1.833,8.192,.336,4.161,green);
+ for(const u of [-2.1,0,2.1])box(u,3.03,2.68,.24,.04,.22,0xffe6ad);
  wall(0,.259,1.953,5.845,2.638,dark);
  g.entry(0,2.746,2.736,white,{doors:2,z:2.014,glass:'office'});
  for(const j of [-1,1]){
    wall(j*2.144,.446,1.972,1.231,2.217,0x677a7b,'lite');
+   box(j*1.52,2.12,2.02,.11,.3,.11,dark);
+   wall(j*1.52,2.18,2.085,.07,.18,0xffe4a8);
    box(j*3.583,0,3.558,.265,3.117,.261,green)
  }
  turn(11.478,-.058,0);
@@ -136,6 +139,7 @@ function learningGarden(g){
  at(7.082,-1089.533,PI/2);
  g.landmarks.schoolGardenSign=xyz(0,2.293,.102);
  box(0,1.583,0,1.432,.817,.057,white);
+ box(0,2.41,0,1.52,.07,.11,green);
  wall(0,2.206,.043,1.407,.161,0x648355);
  for(const j of [-1,1])wall(j*.581,.06,-.051,.077,1.554,dark);
  for(let i=0;i<3;i++)wall(-.104,1.726+.136*i,.041,.819+.141*(i%2),.034,0x567a55);

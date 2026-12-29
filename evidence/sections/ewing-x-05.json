@@ -1,0 +1,101 @@
+{
+  "id": "ewing-x-05",
+  "name": "Ewing Street from Oakland to Valley Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        985.4374,
+        -1165.4491
+      ],
+      [
+        983.31,
+        -1178.71
+      ]
+    ],
+    [
+      [
+        983.31,
+        -1178.71
+      ],
+      [
+        967.28,
+        -1284.64
+      ]
+    ],
+    [
+      [
+        967.28,
+        -1284.64
+      ],
+      [
+        966.2,
+        -1290.65
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    977.578,
+    -1228.191,
+    0.15707963267948966,
+    0.03490658503988659
+  ],
+  "marker": [
+    977.578,
+    -1228.191
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "Oakland–Valley",
+  "scope": "Oakland's west junction and the southern approach to Valley Road. The camera is near 373 Ewing.",
+  "remaining": "The length of the approach paint and precise post offsets are visual estimates. Garage details, the hoop and hedge species remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "384 Ewing, close view of the single faded stripe and the two stop signs at Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3ZcJhNcLN1apNQZt1nE1qA&heading=331&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        977.578,
+        -1228.191,
+        0.15707963267948966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qWxnbO-flUgJV4w7ZsLqNw&heading=331&pitch=2&fov=82",
+      "observation": "A single walk runs along the left past pale houses. Arborvitae and a conifer line the right. Short yellow paint leads toward two stop signs before the striped crossing. The closer view from 384 shows one faded stripe.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        977.578,
+        -1228.191,
+        3.2986722862692828,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qWxnbO-flUgJV4w7ZsLqNw&heading=151&pitch=2&fov=82",
+      "observation": "A white two-storey house with shutters stands above a double garage and a basketball hoop on the right by a timber pole. A brick ranch is on the left. The sidewalk is on the right and the road has no center stripe here.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the west walk to Valley and left turf between the east path and drive openings. Added the short yellow approach and the stop signs ahead of the existing Valley crossing.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Locate the two garage openings and the hoop against the Oakland corner from a second southbound view."
+}

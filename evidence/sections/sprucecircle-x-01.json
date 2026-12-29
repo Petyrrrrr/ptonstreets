@@ -1,0 +1,94 @@
+{
+  "id": "sprucecircle-x-01",
+  "name": "Spruce Circle at the Lloyd Terrace entrance",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1240.49,
+        -271.29
+      ],
+      [
+        1234.28,
+        -270.19
+      ]
+    ],
+    [
+      [
+        1234.28,
+        -270.19
+      ],
+      [
+        1202.27,
+        -265.91
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1224.394,
+    -269.1578,
+    1.710422666954443,
+    0.03490658503988659
+  ],
+  "marker": [
+    1224.394,
+    -269.1578
+  ],
+  "offset": [
+    0,
+    53
+  ],
+  "label": "Spruce approach",
+  "scope": "The short drive from North Harrison to the parking court seen from 211 Spruce Circle.",
+  "remaining": "The extent of the striped band is a visual estimate. Trees hide the upper fence and the shoulder markings at the far edge. The parked cars were temporary.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Earlier Harrison review of the same entry from the street",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pGfDGXopQ19h74x8danCVA&heading=249&pitch=5&fov=88"
+    },
+    {
+      "label": "Parking area and pole from inside the loop",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ektg25WHpRdpex-OTSjLjg&heading=338&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        1224.394,
+        -269.1578,
+        1.710422666954443,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4wyosrDW6V1PK1Auxh3mIw&heading=242&pitch=2&fov=82",
+      "observation": "Yellow diagonal stripes line both sides of the unstriped drive between low brick ends. Concrete paths branch into the lawn before the parked row. Trees frame an open parking area with a pole in the center.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        1224.394,
+        -269.1578,
+        -1.43116998663535,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4wyosrDW6V1PK1Auxh3mIw&heading=62&pitch=2&fov=82",
+      "observation": "The drive is plain asphalt toward Harrison. Low shrubs stand at both sides, with a tall trunk on the left. A pale band crosses the entrance below the utility lines. A plank fence and trees enclose the opposite side.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Shortened the hatched shoulders to the portion leading into the parking area. Added the low planting on both sides of the opening. Retained the existing sign and brick end walls.",
+  "files": [
+    "spruce-circle.js",
+    "east-spruce-circle.js",
+    "east-lloyd.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the outer hatch ends against the first brick gable and compare the concrete apron depth at the Harrison sidewalk."
+}

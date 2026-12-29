@@ -1,0 +1,92 @@
+{
+  "id": "chestnut-x-03",
+  "name": "Chestnut Street approaching Hamilton",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        708.529,
+        -274.654
+      ],
+      [
+        708.75,
+        -277.14
+      ],
+      [
+        712.82,
+        -323.06
+      ],
+      [
+        714.718,
+        -362.943
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    711.472,
+    -319.232,
+    -0.06981317007977318,
+    0.05235987755982988
+  ],
+  "marker": [
+    711.472,
+    -319.232
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Park fence",
+  "scope": "The short parking group north of Spruce and the two different fences near Hamilton.",
+  "remaining": "The low playground wire and new vinyl gate are simplified. The west fence lean and hedge height are visual estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Crossings on four sides and corner pickets",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y6QIOfMiDg6h8Uwi7Cmj2A&heading=155&pitch=2&fov=84"
+    },
+    {
+      "label": "End pair, stop bar and low playground wire",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Yh9RV-tMyFoZmdL2-VYcwA&heading=358&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        711.472,
+        -319.232,
+        -0.06981317007977318,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CH6dTbr9bq49k_ZQNtRtcg&heading=344&pitch=3&fov=86",
+      "observation": "Short double yellow to zebra and red STOP. Left slatted wood fence leans under a tall hedge, right side black chain-link around open yard beyond the pole with a pale box. Narrow paths.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        711.472,
+        -319.232,
+        3.07177948351002,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CH6dTbr9bq49k_ZQNtRtcg&heading=164&pitch=3&fov=86",
+      "observation": "White vinyl panels with a small lattice-topped gate on left by blue gable, then brown pole and overheads. White parking bars at left. White twin garage doors and dark hedge on right. Zebra ahead.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a short east parking run, timber poles and weathered west boards behind the walk with a tall hedge. Kept the Hamilton stop and striped crossing. Added the short center pair and stop bar from the closer approach.",
+  "files": [
+    "chestnut-review.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "roadside.js"
+  ],
+  "nextReview": "Check the white boundary gate width and end panel behind the east pole."
+}

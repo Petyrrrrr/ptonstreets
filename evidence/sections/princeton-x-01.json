@@ -1,0 +1,105 @@
+{
+  "id": "princeton-x-01",
+  "name": "Princeton Shopping Center from North Harrison into the lot",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1110,
+        -1168
+      ],
+      [
+        1144.5131983749545,
+        -1161.608666967601
+      ]
+    ],
+    [
+      [
+        1134.3511,
+        -1172.3259
+      ],
+      [
+        1143.5515,
+        -1172.8991
+      ]
+    ]
+  ],
+  "radius": 3,
+  "pose": [
+    1134.3511,
+    -1172.3259,
+    -1.7453292519943295,
+    0.03490658503988659
+  ],
+  "marker": [
+    1134.3511,
+    -1172.3259
+  ],
+  "offset": [
+    0,
+    -53
+  ],
+  "label": "Center drive",
+  "scope": "The first 35.1 m of the six-meter-wide finder link, from the divided entry beside Nomad to the middle parking aisle. The pair stays at the June 2023 camera 8.69 m north of the link. A second short segment follows that aisle to the next camera. The views from the driveway and the floral entrance also show the diagonal route.",
+  "remaining": "The model leaves a wider opening by Nomad. The seven-bar crossing, side-lane stop markings and island planting are unresolved, and parked cars screen part of the diagonal in the earlier photo. The finder line is an itinerary through the lot, not a painted path.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Entry aisle looking across the west part of the link",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=X4dijfM_R2YyXN2clg6ckw&heading=80&pitch=2&fov=82"
+    },
+    {
+      "label": "Stop bar at the end of the 2023 aisle",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IxuhL-CyUfVk_SuQa2CYVw&heading=80&pitch=2&fov=75"
+    },
+    {
+      "label": "Current view across the verge from the Harrison side",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5gem39JOjstaI6mldzAnGw&heading=80&pitch=2&fov=82"
+    },
+    {
+      "label": "Current view looking back across the lot from the shops",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KlCFfd4-goUD4HfQZ6lH-w&heading=260&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1134.3511,
+        -1172.3259,
+        -1.7453292519943295,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0fienQH4PKskF_YGTbHGQw&heading=80&pitch=2&fov=82",
+      "observation": "Seven white bars cross the aisle ahead. Blue access lines and wheelchair symbols end at the left ramp. A tree bed and utility equipment stand on the right. The red canopy and Orvis name belong to 2023. The later view shows the white frontage now modeled.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1134.3511,
+        -1172.3259,
+        1.3962634015954636,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0fienQH4PKskF_YGTbHGQw&heading=260&pitch=2&fov=82",
+      "observation": "Across the short yellow pair is a wedge with two pink pads, a right turn arrow and a red stop sign. The side drive by the white restaurant has a planted nose, a transverse stop line, STOP lettering and arrows. Cables pass in front of the houses opposite.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Checked the existing Nomad corner, short yellow pair, tapered refuge and directional arrows from the parking side. Kept the later storefronts and registered both directions on the original measured camera. No geometry or walking limits changed.",
+  "files": [
+    "streets.js",
+    "east-shopping-center.js",
+    "east-harrison-lane.js",
+    "east-harrison-shops.js",
+    "east-arcade.js"
+  ],
+  "nextReview": "Check a recent view from beside the accessible stalls to establish which bars, islands and side-lane markings survived the resurfacing."
+}

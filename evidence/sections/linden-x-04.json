@@ -1,0 +1,110 @@
+{
+  "id": "linden-x-04",
+  "name": "Linden Lane at Hamilton Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        982.883,
+        -318.98
+      ],
+      [
+        982.99,
+        -320.32
+      ],
+      [
+        987.12,
+        -357.6
+      ],
+      [
+        989.44,
+        -378.57
+      ],
+      [
+        990.18,
+        -385.3
+      ],
+      [
+        990.83,
+        -391.27
+      ],
+      [
+        994.739,
+        -427.332
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    987.032,
+    -372.171,
+    -0.10471975511965977,
+    0.06981317007977318
+  ],
+  "marker": [
+    987.032,
+    -372.171
+  ],
+  "offset": [
+    80,
+    -12
+  ],
+  "label": "Hamilton",
+  "scope": "The Hamilton crossing and the northbound warning sequence, viewed from 76 and 91 with a reverse from 80.",
+  "remaining": "The warning, five bars and marked bays are based on June 2023. Their spacing and the end of the parking strip are estimates. The September 2019 crossing edges differ.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "76 Linden. The painted STOP comes before AHEAD. The first yellow lines start beside the second word. The sign stands on the right.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i1kVt2JNgbHYM1CJWhzXAA&heading=346&pitch=1&fov=90"
+    },
+    {
+      "label": "91 Linden. Tilted view back to five short bars in the approaching lane and the parking marks opposite.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Yg9gIXioi55GR_LRzMXXZw&heading=164&pitch=-10&fov=87"
+    },
+    {
+      "label": "80 Linden. A stop and a hydrant stand on the right beside the southbound stop line. The older crossings have white edges.",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xde3l83V6Qw_UK4ETBLU8Q&heading=166&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        987.032,
+        -372.171,
+        -0.10471975511965977,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Yg9gIXioi55GR_LRzMXXZw&heading=346&pitch=4&fov=90",
+      "observation": "Four striped crossings enclose an open intersection. Across Hamilton, a short yellow pair ends at the southbound stop line beside a hydrant and a pale porch.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        987.032,
+        -372.171,
+        3.036872898470133,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Yg9gIXioi55GR_LRzMXXZw&heading=166&pitch=4&fov=90",
+      "observation": "The northbound STOP AHEAD legend reads upside down. Yellow lines end beside AHEAD. White bay ends line the west curb on the right.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added both Linden stops, short yellow pairs, the two words, five white warning bars and the west parking marks. Replaced the crossing bars on Linden and removed the yellow line through the middle of the junction.",
+  "files": [
+    "linden-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js"
+  ],
+  "nextReview": "Check a newer downhill view from 76 to establish whether the white warning bars and parking bay ends remain in place."
+}

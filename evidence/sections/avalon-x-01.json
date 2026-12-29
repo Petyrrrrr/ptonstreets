@@ -1,0 +1,97 @@
+{
+  "id": "avalon-x-01",
+  "name": "Avalon Walk on the Walgreens side",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1155.563,
+        -923.142
+      ],
+      [
+        1226,
+        -925.8
+      ],
+      [
+        1241.77,
+        -931.714
+      ]
+    ],
+    [
+      [
+        1185.893,
+        -938.264
+      ],
+      [
+        1196,
+        -938.5
+      ],
+      [
+        1197.889,
+        -938.541
+      ]
+    ]
+  ],
+  "radius": 1.81,
+  "pose": [
+    1191.891,
+    -938.404,
+    -1.53588974175501,
+    0.05235987755982988
+  ],
+  "marker": [
+    1191.891,
+    -938.404
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "South walk",
+  "scope": "This July 2018 pair looks along the adjoining drive at the pedestrian path, wire line and planted buffer before construction. The model camera is aligned 2.83 m onto the current drive axis at the same station. The approach and garden path in view are reviewed together.",
+  "remaining": "The old view does not establish the current path material or drive pattern. The street trees, fence and offsets remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The western path and drive in June 2026",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-ij02gaKDv-61rkR4zOZ8Q&heading=227&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1191.891,
+        -938.404,
+        -1.53588974175501,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zXW5XFW1p6VSZdStmiMt9Q&heading=68&pitch=3&fov=86",
+      "observation": "Narrow dark path on the right beside worn lawn with poles and a timber fence. Carriageway curves beside a parking lot with planting islands and yellow hatch.",
+      "date": "Jul 2018"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1191.891,
+        -938.404,
+        1.605702911834783,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zXW5XFW1p6VSZdStmiMt9Q&heading=248&pitch=3&fov=86",
+      "observation": "Two red do not enter signs on the former exit. Hedges, small conifers, utility pole and path on the left.",
+      "date": "Jul 2018"
+    }
+  ],
+  "changes": "Modeled the pole line alongside the walk. Kept the later apartment and parking arrangement documented in shopping-center-avalon.md. The historic exit and its controls have changed.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "east-shopping-center.js",
+    "east-avalon.js"
+  ],
+  "nextReview": "Compare the same approach in a photograph taken after the apartment construction."
+}

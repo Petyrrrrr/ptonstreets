@@ -1,0 +1,85 @@
+{
+  "id": "ewing-x-08",
+  "name": "Ewing Street north of Terhune Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        930.9413,
+        -1513.2274
+      ],
+      [
+        915.91,
+        -1600.55
+      ]
+    ],
+    [
+      [
+        915.91,
+        -1600.55
+      ],
+      [
+        912.1802,
+        -1624.3352
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    920.114,
+    -1569.554,
+    0.17453292519943295,
+    0.03490658503988659
+  ],
+  "marker": [
+    920.114,
+    -1569.554
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "Terhune north",
+  "scope": "The residential stretch before Cuyler Road. The camera is near 456 Ewing.",
+  "remaining": "The trailer hides part of the eastern edge. Porch dimensions, hedge lengths and the individual door colors are estimates. The temporary trailer is omitted.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        920.114,
+        -1569.554,
+        0.17453292519943295,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0wAT8T5FkSDkSnQfkuTwdA&heading=330&pitch=2&fov=82",
+      "observation": "A dense clipped hedge follows the walk on the left. Conifers and a pale stoop stand across the lawn on the right. A trailer temporarily blocks part of the curb.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        920.114,
+        -1569.554,
+        3.3161255787892263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0wAT8T5FkSDkSnQfkuTwdA&heading=150&pitch=2&fov=82",
+      "observation": "Small ornamental trees and flowers frame a white ranch house with a green entrance on the left. The walk and overhead wires run along the right.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Replaced the second sidewalk with grass between garden entries and driveway mouths. Continued the pole line along the west sidewalk.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the east drive opening hidden by the trailer against an unobstructed view before refining the porch approach."
+}

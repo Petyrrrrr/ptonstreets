@@ -3,6 +3,7 @@
 // Individual roof profiles and the location of each face come from east-lots.
 // The window and door arrangements are visual estimates. See NASSAU-EAST.md.
 import {eastLots} from './east-lots.js';
+import {maplePair} from './maple-pair.js';
 import {eastContextLots} from './east-context-lots.js';
 import {stone,shutterSlats,tiles} from './east-finishes.js';
 const {PI,cos,sin,min,max,round,floor}=Math;
@@ -206,6 +207,7 @@ export function eastResidences(h,e){
  const {mass,face}=e;
  for(const lot of [...eastLots,...eastContextLots]){
   const [id,X,Z,angle,w,d,y,rise,form,gap,walk,mode,wing]=lot;
+  if(id===488899399){maplePair(h,e,lot);continue}
   const note=facades.get(id)||{};
   const wide=mode===2,publicBuilding=mode===3;
   const k=(Math.imul(id,2654435761)+round(w*100+d*8))>>>0;

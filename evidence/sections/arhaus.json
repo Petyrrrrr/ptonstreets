@@ -29,8 +29,8 @@
     0
   ],
   "label": "Arhaus",
-  "scope": "Checked the arch approach, Arhaus display bays, paired upper windows, brick return and the curve into Palmer East.",
-  "remaining": "The far end of the service lane is inferred. The 2021 works beside the post office are omitted using the July 2024 view.",
+  "scope": "Checked both approaches to Palmer Square South, the Arhaus door and gable, the curve into Palmer East and the public sidewalk across the service drive.",
+  "remaining": "The existing 5.1 m gap between shells supplies the drive width. Rear depths, the steps, furnishings and flue height are visual estimates. The container is illustrative. Temporary works beside the post office, a portable toilet and plastic barricades are omitted.",
   "photos": [
     {
       "label": "F1496",
@@ -67,6 +67,24 @@
       "src": "../streets/img/R1503.jpg",
       "source": "https://kartaview.org/details/9194665/1503",
       "date": "2024-07"
+    },
+    {
+      "label": "F1484",
+      "src": "../streets/img/F1484.jpg",
+      "source": "https://kartaview.org/details/9194681/1484",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1488",
+      "src": "../streets/img/F1488.jpg",
+      "source": "https://kartaview.org/details/9194681/1488",
+      "date": "2024-07"
+    },
+    {
+      "label": "F1490",
+      "src": "../streets/img/F1490.jpg",
+      "source": "https://kartaview.org/details/9194681/1490",
+      "date": "2024-07"
     }
   ],
   "pair": [
@@ -79,7 +97,7 @@
         0.12
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=7&fov=88&pano=G3LGtP_LQIfptaxWRx1Z7Q",
-      "observation": "Two brick stacks flank a half-round window above Arhaus. The adjacent green roof has dormers, and a narrow service lane opens to the right.",
+      "observation": "Two corbelled brick stacks, pale rakes and a radial fanlight rise above three pairs of shuttered windows. A dark awning covers the inset shop door. Yellow posts edge the open drive, with bins, a sloping shed and a chimney behind.",
       "date": "Dec 2021"
     },
     {
@@ -91,14 +109,15 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=-2&fov=88&pano=G3LGtP_LQIfptaxWRx1Z7Q",
-      "observation": "Wide piers separate the restaurant windows. A grating sits between curbside tree pits, and the post office has tall sashes above low basement windows.",
+      "observation": "Restaurant piers and curbside tree pits face tall post office sashes and low basement windows. A pale-edged brick crossing, curb ramp and black lantern lead toward the Green. Orange barriers, scaffolding and temporary fencing appear at the brick building on the right.",
       "date": "Dec 2021"
     }
   ],
-  "changes": "Built the stepped gable and dormers, paved the service entrance and added recessed restaurant bays, a menu, window boxes and inset grates.",
+  "changes": "Kept the dormers, restaurant bays, menu, inset grates and window boxes. F1484 to F1490 resolve the open driveway, plain return, utility wall and rear loading equipment. F1496 and R1508 locate the separate pedimented display, splayed shop entry, square planters and green side awning. Rebuilt the fanlight and caps, sloped the sidewalk crossing and centered the finder beneath the gable. B1506 and B1508 show the later approach without the 2021 construction.",
   "files": [
     "green-south.js",
-    "build.js"
+    "build.js",
+    "arhaus.js"
   ],
-  "nextReview": "Compare the service lane opening and gable against the July 2024 frames. Distinguish permanent edges from the 2021 construction."
+  "nextReview": "Find a dated oblique view from the public sidewalk beside the green awning to check the loading stair depth, the end of the tan return and the chimney height against the Witherspoon roof."
 }

@@ -1,0 +1,86 @@
+{
+  "id": "oakland-x-01",
+  "name": "Oakland Street from Walnut Lane",
+  "label": "14 Oakland",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        750.4708,
+        -1193.2064
+      ],
+      [
+        753.97,
+        -1193.01
+      ],
+      [
+        864.2519,
+        -1186.1465
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    799.348,
+    -1189.776,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    799.3735,
+    -1190.1843
+  ],
+  "offset": [
+    -13,
+    -39
+  ],
+  "scope": "West half of Oakland between the crossing and the open residential block. The two directions show the north walk, south lawn and the short painted approach to Walnut.",
+  "remaining": "The closer Walnut view is from 2023. The two-color house front, retaining wall and the exact run of the northern fence still need a closer comparison. Tree heights and post spacing are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "2 Oakland, stop line and worn yellow pair at Walnut",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BiOLDwDYEkb8T0zZVPMjhw&heading=254&pitch=-3&fov=86"
+    },
+    {
+      "label": "35 Oakland, blacktop drives through the grass",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8geruAdKKYWvmvhQ6KWOWg&heading=124&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        799.348,
+        -1189.776,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mtnJuxg_lpd8840nGBlDmA&heading=74&pitch=3&fov=86",
+      "observation": "A concrete walk passes a pole and low masonry wall behind a black drive on the left. On the right, lawn and an apron meet the curb below a pale shuttered house. Wires cross an unmarked road.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        799.348,
+        -1189.776,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mtnJuxg_lpd8840nGBlDmA&heading=254&pitch=3&fov=86",
+      "observation": "A gray gable, hedge and two young lawn trees are on the left. A weathered fence and clipped shrubs line the right-hand walk. Short yellow lines, a white crossing and a stop sign mark Walnut.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the short yellow pair, nine crossing bars at the mapped landing, the corner parking sign and a run of poles and cables. Carried the south lawn to the curb with openings for each modeled walk and drive.",
+  "files": [
+    "oakland-hamilton.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the length of the low wall east of the north driveway and whether its top steps with the slope."
+}

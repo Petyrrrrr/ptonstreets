@@ -1,0 +1,79 @@
+{
+  "id": "mansgrove-x-01",
+  "name": "Mansgrove Road east of Laurel",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        538.28,
+        -2011.84
+      ],
+      [
+        506.8774921375661,
+        -2032.2437488342084
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    524.932,
+    -2021.576,
+    1.0122909661567112,
+    0.06981317007977318
+  ],
+  "marker": [
+    524.932,
+    -2021.576
+  ],
+  "offset": [
+    62,
+    -8
+  ],
+  "label": "Laurel east",
+  "scope": "From the eastern curb end to the existing Laurel Road review.",
+  "remaining": "The east walk curves beyond the mapped curb. Its continuation, material and the obscured front garden remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Pickets toward Laurel Road",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k7LzXQD2BpCCnSXW9N7GxA&heading=101&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        524.932,
+        -2021.576,
+        1.0122909661567112,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZogDN7RhwJBqJoGjm1EdmA&heading=282&pitch=4&fov=90",
+      "observation": "A low two-rail fence follows the narrow walk on the left. A paved drive cuts the lawn on the right. White pickets face the junction and continue along the opposite block.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        524.932,
+        -2021.576,
+        4.153883619746504,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZogDN7RhwJBqJoGjm1EdmA&heading=102&pitch=4&fov=90",
+      "observation": "A curb closes the unstriped lane ahead. A narrow walk bends right from the grass, past a drive. Overhead wires follow the tree line at left.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Replaced the continuous north sidewalk with lawn and retained the mapped door path and drive opening. Added the south timber rail by the walk.",
+  "files": [
+    "road-markings.js",
+    "approaches.js",
+    "network.js",
+    "mansgrove-review.js"
+  ],
+  "nextReview": "Compare the east curb and the concrete path bend from the last driveway."
+}

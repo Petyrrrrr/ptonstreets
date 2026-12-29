@@ -1,0 +1,77 @@
+{
+  "id": "lincoln-x-01",
+  "name": "Lincoln Court between Tulane and the east crossing",
+  "label": "Lincoln Ct",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        122.4568,
+        -101.2351
+      ],
+      [
+        175.61,
+        -102.34
+      ]
+    ]
+  ],
+  "radius": 3.525,
+  "pose": [
+    143.779,
+    -100.569,
+    -1.553343,
+    0.05236
+  ],
+  "marker": [
+    143.7522,
+    -101.6778
+  ],
+  "offset": [
+    37,
+    18
+  ],
+  "scope": "The narrow lane east of Tulane, with rear parking on both sides, short flights against the south wall and a raised corner building to the north.",
+  "remaining": "The steps, bin screen and undercroft are simplified. Vehicles obscure much of the south curb.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Two flights at Lincoln Court",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=69&pano=s-p8cJNXjOLRdKAa-g_51w",
+      "date": "Jun 2026"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        143.779,
+        -100.569,
+        -1.553343,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cYqoMSgJE83N9pOkyZeevg&heading=69&pitch=3&fov=86",
+      "observation": "A mesh screen on the left ends at a paved parking entrance. Slim columns support a brick corner with a dark fascia. On the right, a low metal roof shelters garages below the steps. A gray house faces the far end.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        143.779,
+        -100.569,
+        1.58825,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cYqoMSgJE83N9pOkyZeevg&heading=249&pitch=3&fov=86",
+      "observation": "A yellow edge and white parking lines sit beside the brick stoops on the left. A wooden bin enclosure and a no-parking sign stand on the right. A one-way arrow points right at Tulane, with a brick garage opening opposite.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Checked the parking edge and brick steps from inside the lane and from Tulane. Added the yellow edge, parking restriction and timber-sided bin enclosure. The north building remains a solid background volume.",
+  "files": [
+    "short-turns.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the column spacing and open parking under the brick corner from the east crossing."
+}

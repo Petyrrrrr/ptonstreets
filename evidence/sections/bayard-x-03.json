@@ -1,0 +1,86 @@
+{
+  "id": "bayard-x-03",
+  "name": "Bayard Lane by Birch Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -554.658,
+        -843.63
+      ],
+      [
+        -556.14,
+        -852.07
+      ],
+      [
+        -563.97,
+        -896.69
+      ],
+      [
+        -566.543,
+        -913.599
+      ]
+    ]
+  ],
+  "radius": 8.76,
+  "pose": [
+    -559.84,
+    -885.199,
+    0.17453292519943295,
+    0.05235987755982988
+  ],
+  "marker": [
+    -559.84,
+    -885.199
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Birch bend",
+  "scope": "The bank and fuel station corner, as seen in December 2021.",
+  "remaining": "The fuel canopy, bank and turn lettering are still simplified. A later tenant change cannot be ruled out.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach from the zebra by the low corner building",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=E0vv68-Yhmw5tRDDvDPD-A&heading=329&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -559.84,
+        -885.199,
+        0.17453292519943295,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XRHTEEnaJg3coZtFtzWfHA&heading=330&pitch=3&fov=86",
+      "observation": "Overhead wires, white ladder across side road to right and two-floor bank backed by pines. Paired yellow lines beside ONLY with turn arrows. Traffic signal warning at outside of bend.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -559.84,
+        -885.199,
+        -2.9670597283903604,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XRHTEEnaJg3coZtFtzWfHA&heading=150&pitch=3&fov=86",
+      "observation": "Yellow-red filling station canopy and low white rail on left, bare trees and wood poles to right. White bent arrow in middle turn lane between yellow lines.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Compared the west tree line, overhead wires and mapped white side-road crossing. Retained them and detailed the turn lane and crossing to the south.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "north-review.js"
+  ],
+  "nextReview": "Check the canopy setback from the sidewalk and the start of the turn arrow before the bend."
+}

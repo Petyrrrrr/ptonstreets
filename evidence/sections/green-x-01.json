@@ -1,0 +1,85 @@
+{
+  "id": "green-x-01",
+  "name": "Green Street looking toward Witherspoon",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        2.042,
+        -338.824
+      ],
+      [
+        -0.44,
+        -338.91
+      ],
+      [
+        -29.66,
+        -341.21
+      ],
+      [
+        -61.307,
+        -343.425
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -31.053,
+    -341.758,
+    1.5009831567151233,
+    0.05235987755982988
+  ],
+  "marker": [
+    -31.053,
+    -341.758
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Green entrance",
+  "scope": "The dark corner, fence and crossing at the eastern approach.",
+  "remaining": "The modern corner elevation, gable siding and location of individual services remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking east from the parking sign",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DbWj6IEfOgDwoGQ_4ZIS5w&heading=74&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -31.053,
+        -341.758,
+        1.5009831567151233,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kbNc0t-brNmK9vM3DGGgPQ&heading=254&pitch=3&fov=86",
+      "observation": "Dark horizontal cladding on left, dense tree cover over parked cars on that side. Trees and broad walk on right at a black and white flat frontage.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -31.053,
+        -341.758,
+        -1.6406094968746698,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kbNc0t-brNmK9vM3DGGgPQ&heading=74&pitch=3&fov=86",
+      "observation": "Pale wood fence and a low retaining wall by a gable on left, red brick steps and rails on right. Poles and wires to the east intersection with white bars.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the pale board fence and the wire run above the south side. Preserved the existing brick corner and crossing.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Measure the fence end and its return behind the pale house."
+}

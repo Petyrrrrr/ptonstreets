@@ -1,0 +1,103 @@
+{
+  "id": "passage-x-01",
+  "name": "Palmer Square passage from Witherspoon Street",
+  "label": "Pub passage",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        4.744,
+        -111.28
+      ],
+      [
+        1.45,
+        -112
+      ],
+      [
+        -4.28,
+        -112.16
+      ],
+      [
+        -8,
+        -112.193
+      ],
+      [
+        -25.882,
+        -112.471
+      ],
+      [
+        -37.16,
+        -112.481
+      ],
+      [
+        -40.954,
+        -114.399
+      ]
+    ]
+  ],
+  "radius": 1.335,
+  "pose": [
+    4.744,
+    -111.28,
+    1.570796,
+    0.10472
+  ],
+  "marker": [
+    -21.473,
+    -112.402
+  ],
+  "offset": [
+    41,
+    22
+  ],
+  "scope": "The open-air section runs from Witherspoon between Mandalay and the pub to the first brick arch. The camera is on the roadway, looking through the mouth beside the shopfronts.",
+  "remaining": "The bend conceals the inside of the covered walk. The 2017 photograph linked in the Witherspoon field note suggests a change in level near the arch. Its size is uncertain. Displays, seating and merchandise change.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The east arch and pub lamps",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xgp0TiO8McRUmcM7CdKUxg&heading=260&pitch=6&fov=61"
+    },
+    {
+      "label": "The pub doors from the southern approach",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YTTpHpdg-ClkDy8QeGq3Ag&heading=291&pitch=5&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        4.744,
+        -111.28,
+        1.570796,
+        0.10472
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xgp0TiO8McRUmcM7CdKUxg&heading=250&pitch=6&fov=90",
+      "observation": "The shop’s pale green display base and a clothing rack frame the left side of the passage. The red doors, orange flag, black tables and potted evergreens stand on the right. A high pale wall frames the brick arch beyond the warmer paving.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        4.744,
+        -111.28,
+        -1.570796,
+        0.10472
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xgp0TiO8McRUmcM7CdKUxg&heading=70&pitch=6&fov=90",
+      "observation": "A peach awning spans two display windows in white brick. The recessed shop doorway is between them. A leafy street tree screens the upper level. Red brick and a dark storefront continue to the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Checked the modeled doorway order, turn and red doors from Witherspoon and along the path. The grade remains level and the arch is less conspicuous from the modeled street. The existing rack stands outside Mandalay. No temporary truck or bins were added.",
+  "files": [
+    "witherspoon-west.js",
+    "witherspoon-pub.js",
+    "inn-ground.js"
+  ],
+  "nextReview": "Check the height of the paving at the arch against a low side view looking back from the covered walk."
+}

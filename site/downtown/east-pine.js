@@ -1,6 +1,7 @@
 // The shop row thins out at the Ivy Inn forecourt, then turns around Pine.
 // See evidence/NASSAU-EAST.md for addresses, sources and limits.
 import {stone} from './east-details.js';
+import {plaster,shutterSlats} from './east-finishes.js';
 const {PI}=Math;
 const cream=0xebe8dc,iron=0x303334,green=0x285041;
 
@@ -135,6 +136,12 @@ function ivy(h,e){
  at();
  box(761.745,2.308,-10.808,2.634,.631,.127,green);
  legend('I V Y   I N N',761.745,2.339,-10.739,2.557,.571,'#efe9d9','#285241');
+ // Gooseneck lamps illuminating the Ivy Inn forecourt sign.
+ for(const s of [-1,1]){
+  box(761.745+s*.85,2.98,-10.62,.04,.04,.38,iron);
+  pole(761.745+s*.85,2.86,-10.45,.11,.09,iron,.03,8);
+  pole(761.745+s*.85,2.83,-10.45,.07,.025,0xffe4ad,.07,6);
+ }
  visit('Ivy Inn','248',757.725,-20.558,17.36,[758.711,.826,-.144,.046]);
 }
 
@@ -193,6 +200,11 @@ function noodles(h,e){
    awning(x,2.67,w,null,0x242628,null,1.188);
   }
   legend('TIGER   NOODLES',.096,2.689,1.231,3.023,.217,'#242628','#ecd6a4','600','Arial');
+  for(const x of [-4.6,-1.6,1.6,4.6]){
+   box(x,3.52,.44,.045,.045,.52,iron);
+   h.pole(x,3.38,.66,.12,.1,iron,.035,8);
+   h.pole(x,3.35,.66,.075,.028,0xffe4ad,.075,6);
+  }
   // Further along the vehicle passage the upper wall and service entrances remain
   // visible, even when the two umbrellas mask the restaurant from the street.
   at(770.57,-23.626,-PI/2);
@@ -220,29 +232,149 @@ function noodles(h,e){
  visit('Tiger Noodles','252',776.932,-12.01,11.651,[778.961,.68,.158,.139]);
 }
 
-// The dining enclosure is independent of the market building. Below the
-// transoms the bays are open, with tables and service displays visible through
-// them. The sloped upper panels wrap the corner and run down Pine Street.
-function diningRoof(h,e,w,n,depth){
+// A steel deck spans the Nassau shops and turns over the first Pine window.
+// The deck edge, stair stringers and handrails share the same line in profile.
+const deck=3.561,edge=1.522,steel=0x9da6ad,cap=0x674733;
+function beam(e,a,b,y,t,z,width,height,color){
+ const f=z+width/2,r=z-width/2;
+ const A=[a,y,f],B=[b,t,f],C=[b,t,r],D=[a,y,r];
+ const up=([x,h,d])=>[x,h+height,d];
+ e.face(A,B,up(B),up(A),color);
+ e.face(C,D,up(D),up(C),color);
+ e.face(up(A),up(B),up(C),up(D),color);
+ e.face(D,C,B,A,color);
+ e.face(D,A,up(A),up(D),color);
+ e.face(B,C,up(C),up(B),color);
+}
+
+function railing(h,e,a,b,y,t,z){
+ const bars=Math.ceil((b-a)/.139);
+ for(let j=0;j<=bars;j++){
+  const f=j/bars,w=j%9===0||j===bars?.046:.021;
+  h.box(a+(b-a)*f,y+(t-y)*f,z,w,.948,w,steel);
+ }
+ beam(e,a,b,y+.068,t+.068,z,.047,.031,steel);
+ beam(e,a,b,y+.937,t+.937,z,.076,.052,cap);
+}
+
+function diningTerrace(h,e,w,d,slant){
  const {box,wall}=h;
- const {face}=e;
- const steel=0x535454,q=w/n;
+ const frame=0x687178,n=9,q=w/n;
+ // The back corner follows the Pine wall. Keep the soffit level underneath.
+ for(const y of [deck-.172,deck]){
+  e.face([0,y,0],[w,y,0],[w+slant*d,y,-d],[0,y,-d],y===deck?0x9d9083:0x63686b);
+ }
  for(let i=0;i<=n;i++){
   const x=i*q;
-  box(x,.123,0,.083,3.024,.092,steel);
-  box(x,.123,.003,.136,.169,.15,0x756f67);
-  box(x,2.541,.004,.143,.067,.121,0x6d6a65);
-  const r=(v,t)=>[x+v,3.085+.562*t,-depth*t];
-  face(r(-.04,0),r(.04,0),r(.04,1),r(-.04,1),0x77766e);
+  if(i!==6){ // Wider opening in front of the grill.
+   box(x,0,0,.124,deck-.121,.129,frame);
+   box(x,2.654,.004,.166,.071,.167,steel);
+  }
   if(i===n)continue;
-  face(r(.036,0),r(q-.036,0),r(q-.036,1),r(.036,1),0x899a9c,'lite');
-  wall(x+q*.5,2.696,-.031,q-.079,.373,0x7c8988,'lite');
-  wall(x+q*.5,2.669,.005,.036,.418,steel);
-  wall(x+q*.5,2.561,-.043,q-.071,.121,0xc7c0ac);
-  if(i%2)box(x+q*.5,2.324,-.37,.134,.217,.132,0xf1dfac);
+  wall(x+q*.5,2.759,-.031,q,.357,0x788789,'lite');
+  box(x+q*.5,2.746,.005,.036,.376,.062,frame);
+  if(i%2){
+   box(x+q*.5,2.636,-.37,.025,.773,.025,frame);
+   h.pole(x+q*.5,2.526,-.37,.14,.11,frame,.05,8);
+   box(x+q*.5,2.4,-.37,.134,.14,.132,0xffe8b3);
+  }
  }
- for(const y of [2.654,3.071])box(w/2,y,.019,w+.078,.074,.157,steel);
- box(w/2,3.132,.021,w+.099,.057,.197,0x8d8b87);
+ box(w/2,2.684,.014,w+.078,.079,.157,frame);
+ box(w/2,3.096,.008,w+.104,deck-3.108,.151,steel);
+ box(w/2,deck-.049,.037,w+.119,.058,.173,frame);
+ // The end panel has a horizontal grid. Keep the dining room visible through it.
+ for(let j=1;j<4;j++)box(w-q,.115+.623*j,-.066,q*2,.084,.069,cream);
+ for(let j=1;j<6;j++)box(w-j*q/3,0,-.073,.027,2.715,.041,cream);
+ railing(h,e,0,w,deck,deck,0);
+}
+
+function marketStair(h,e,slant,turn,reach){
+ const {box,wall}=h;
+ const gray=0x859699,top=2.628,foot=8.141,base=.358,screen=3.599;
+ const rise=u=>deck-(u-top)*(deck-base)/(foot-top);
+ // A single blue-gray wall runs from the corner pier to the service drive.
+ wall(reach/2,-.113,.013,reach+.016,5.057,gray,plaster,reach/2.56,2);
+ box(reach/2,4.919,0,reach,.094,.195,0xb8a891);
+ for(const y of [deck-.172,deck]){
+  e.face([slant*edge,y,edge],[top,y,edge],[top,y,0],[0,y,0],y===deck?0x9d9083:0x63686b);
+ }
+ beam(e,turn,top,deck-.431,deck-.431,edge,.144,.421,steel);
+ railing(h,e,turn,top,deck,deck,edge);
+ // Short glazed corner, brick pier, then a recessed restaurant window.
+ box(-1.121,2.977,.104,2.095,.421,.183,0x61696d);
+ wall(-1.121,2.509,.139,2.093,.469,0x91a2a1,'lite');
+ for(const u of [-2.138,-.747,-.087])box(u,0,.159,.077,2.997,.132,cream);
+ box(-1.124,2.428,.192,2.105,.108,.122,cream);
+ box(.192,.068,.112,.422,3.385,.294,0xb77761,'brickwork',2.136);
+ box(.188,1.932,.326,.187,.241,.164,iron);
+ box(.188,1.955,.407,.134,.134,.053,0xffdfa4);
+ e.display(2,.134,.131,3.231,2.597,iron,6,3,.391);
+ box(2,2.722,.118,3.263,.692,.235,0x494847);
+ // Close the triangle below the flight, leaving the seating recess clear.
+ const f=edge-.189;
+ e.face([screen,.107,f],[foot,.107,f],[foot,.251,f],[screen,rise(screen)-.188,f],gray,plaster,1.86,1.02);
+ e.face([screen,.107,0],[screen,.107,f],[screen,rise(screen)-.188,f],[screen,rise(screen)-.188,0],gray,plaster,.54,1.02);
+ const step=(foot-top)/19;
+ for(let j=0;j<19;j++){
+  const u=top+j*step;
+  box(u+step/2,rise(u+step)-.071,.794,step+.008,.071,1.381,0x747b7c);
+ }
+ for(const z of [.111,edge]){
+  beam(e,top,foot,deck-.378,base-.378,z,.104,.394,steel);
+  railing(h,e,top,foot,deck,base,z);
+ }
+ // The tall grille below the sloping handrail wraps the foot of the flight.
+ const gate=rise(5.821)+.958;
+ for(let j=1;j<=16;j++){
+  const x=5.821+(foot-5.821)*j/16,y=rise(x)+.958;
+  box(x,y,edge-.045,.023,gate-y+.027,.024,steel);
+ }
+ for(let j=0;j<=10;j++)box(foot+.028,base,.103+j*.141,.027,gate-base,.028,steel);
+ box((foot+5.821)/2,gate,edge-.036,foot-5.821,.048,.069,cap);
+ box(foot+.031,gate,.803,.073,.046,1.488,cap);
+ marketEntrance(h,e,foot,base,gray);
+}
+
+function marketEntrance(h,e,foot,base,gray){
+ const {box,wall,pole}=h;
+ const concrete=0xd3c7b4,sill=9.843,toe=12.614;
+ box((foot+sill)/2-.241,.063,.792,sill-foot+.486,base-.063,1.579,concrete,'concrete',1.8);
+ // Concrete apron slopes back to the existing sidewalk along Pine.
+ e.face([sill,base,1.581],[toe,.11,1.581],[toe,.11,0],[sill,base,0],concrete,'concrete',1.63,.866);
+ e.face([sill,.074,1.581],[toe,.074,1.581],[toe,.11,1.581],[sill,base,1.581],0xb2a48f);
+ for(const [x,y] of [[sill,base],[toe,.134]])pole(x,y,1.496,.023,.793,steel,.023,6);
+ beam(e,sill,toe,base+.781,.915,1.496,.046,.044,steel);
+ // Glazed sliding panel and solid return under a shallow white hood.
+ box(9.485,.314,.052,2.504,2.365,.16,0xc7c4b7);
+ wall(8.884,.486,.141,1.125,1.981,0x555d60,'lite');
+ wall(10.082,.398,.141,1.134,2.075,gray);
+ box(8.884,1.427,.162,1.156,.071,.077,0xcdc9bc);
+ box(9.494,2.526,.275,2.562,.195,.561,0xcccac3);
+ e.face([8.213,2.721,.556],[10.775,2.721,.556],[10.775,2.863,.025],[8.213,2.863,.025],cream);
+ box(8.764,3.046,.112,.199,.321,.191,iron);
+ wall(8.764,3.088,.213,.164,.154,0xffe9be);
+ // Two rain heads, the offset around the hood, and paired pipes at the meters.
+ for(const [x,y,tint] of [[9.689,3.128,cream],[18.444,.124,0xc3ad89]]){
+  box(x,4.285,.156,.402,.396,.281,0x514c46);
+  box(x,y,.116,.138,4.332-y,.165,tint);
+ }
+ beam(e,9.633,11.728,3.081,2.581,.117,.165,.132,cream);
+ box(11.657,.08,.116,.142,2.607,.165,cream);
+ for(const x of [12.193,15.761,15.923]){
+  box(x,.081,.093,.083,4.951,.11,cream);
+  for(const y of [1.049,3.747])box(x,y,.101,.126,.04,.166,steel);
+ }
+ for(const x of [13.879,15.299]){
+  box(x,.127,.343,.054,1.179,.057,iron);
+  box(x,.123,.859,.103,1.174,.109,0xe6b549);
+  box(x,1.297,.859,.039,.19,.042,iron);
+ }
+ box(14.589,1.212,.343,1.461,.056,.061,iron);
+ for(const x of [14.175,14.607,15.039]){
+  for(const u of [x-.117,x+.117])box(u,.111,.31,.048,1.119,.046,steel);
+  box(x,.421,.321,.335,.29,.271,0x686f70);
+  wall(x,.524,.469,.199,.094,0xc0c2b7);
+ }
 }
 
 function market(h,e){
@@ -251,20 +383,20 @@ function market(h,e){
  const pale=0xede9df,pink=0xe0aa94,sea=0x19717a;
  const front=-12.016,L=783.379,R=799.768,depth=22.528;
  const slant=.083,north=front-depth,end=R+depth*slant;
- apron(L,801.536,front-.184);
+ apron(L,801.886,front-.184);
  // This side wall follows the bearing of Pine. It has its own return because
  // the two streets are not perpendicular past the crossing.
  at();
- face([R-.105,.132,front],[801.536,.132,front],[803.402,.132,north],[end-.105,.132,north],0xd9d2c5,'concrete',1.19,9.71);
+ // Overlap the back of the sidewalk slightly. It diverges from the wall by
+ // a quarter metre over the length of the building.
+ e.paving([R-.105,.132,front],[801.819,.132,front],[803.958,.132,north],[end-.105,.132,north],0xd9d2c5,'concrete',1.19,9.71);
  box((L+R)*.5,3.088,front-depth*.5,R-L,1.785,depth,pink,'stucco',2.37);
  box((L+R)*.5,4.858,front-depth*.5,R-L+.037,.136,depth+.037,0x89837c);
  box((L+R)*.5,4.537,front-.053,R-L,.431,.266,0xddab94,'stucco',2.11);
  box((L+R)*.5,4.973,front-.052,R-L,.078,.313,0xbbafa0);
  wall((L+R)*.5,.087,north+.016,R-L,3.131,pink,'stucco',6.128,1.36);
  solids.push([L,north,R,front],[R-.04,north,end,front-depth*.6]);
- face([R,3.081,front],[end,3.081,north],[end,4.955,north],[R,4.955,front],pink,'stucco',9.18,.77);
  face([R,4.954,front],[end,4.954,north],[R-.047,4.954,north],[R-.047,4.954,front],0x938d83);
- face([R,0,north],[end,0,north],[end,4.961,north],[R,4.961,north],0xe3bbab,'stucco',.91,2.29);
  for(const x of [L+.057,787.451,792.159,R-.057])box(x,.061,front-.054,.137,3.043,.292,pink);
  // Small World, the seafood counter and the dining room, in street order.
  display(784.893,.13,front,2.587,2.692,iron,9,2,.364);
@@ -286,22 +418,18 @@ function market(h,e){
   for(let j=0;j<5;j++)wall(x,5.136+.118*j,z+1.198,w*.772,.054,0x86847c);
   box(x,4.959+y,z,w+.096,.09,2.488,0xc2c0b9);
  }
- // Opening frames turn from Nassau into Pine. Slightly narrower tables
- // along the return leave the public corner unobstructed.
- at(783.487,-9.727);
- diningRoof(h,e,17.766,10,2.373);
- at(801.257,-9.829,PI/2-Math.atan(slant));
- diningRoof(h,e,20.498,11,1.755);
- for(let i=0;i<8;i++){
-  const x=3.248+2.352*i;
-  box(x,.096,-1.794,2.357,3.01,.227,iron);
-  display(x,.139,-1.573,2.259,2.738,pale,i%3?7:6,2,.417);
- }
- box(21.636,.047,-1.864,5.943,3.061,.311,pink,'stucco',2.5);
- door(22.695,.168,-1.646,1.252,2.345,iron,'lite',.258);
- at();
+ // Both deck edges meet at the same post and elevation. Let the columns
+ // extend down to the pavement as it falls past the storefronts.
+ const side=PI/2-Math.atan(slant),scale=Math.hypot(1,slant);
+ const left=783.487,d=-9.727-front,width=R-left+edge*scale-d*slant;
+ h.level(R,front,()=>{
+  at(left,front+d);
+  diningTerrace(h,e,width,d,slant);
+  at(R,front,side);
+  marketStair(h,e,slant,slant*edge-d*scale,depth*scale);
+ });
+ patio(800.803,-13.937,.134,side);
  for(const x of [785.236,795.847,798.493])patio(x,-10.977,.139);
- for(const z of [-13.397,-16.827,-20.253,-23.184,-26.373,-29.119])patio(800.657-(z+12.08)*slant,z,.134,PI/2-Math.atan(slant));
  // Produce bins and a portable board outside the market.
  for(const x of [788.363,789.381]){
   box(x,.146,-10.549,.915,.579,.652,0x72553d);
@@ -312,7 +440,7 @@ function market(h,e){
    pole(X,.901,-10.51,.075,.122,k%2?0xc1774a:0x8c964b,.048,5);
   }
  }
- for(const x of [784.147,791.522,797.256,799.808])trough(h,x,-10.001,.944,.41);
+ for(const x of [784.147,791.522,797.256])trough(h,x,-10.001,.944,.41);
  at(794.127,-10.081,-.13);
  box(0,.145,0,.669,1.044,.094,0x837967);
  wall(0,.249,.059,.586,.854,0x282e31);
@@ -322,6 +450,87 @@ function market(h,e){
  visit('Small World Coffee – Nassau Café','254',785.414,-11.996,3.991,[782.88,-2.43,-.259,.095]);
  visit('Nassau Street Seafood & Produce Co.','256',789.714,-11.941,4.514,[791.3,-2.06,.159,.083]);
  visit('Blue Point Grill','258',795.982,-11.973,7.354,[791.57,-2.38,-.407,.091]);
+}
+
+// Seen broadside from 5 and 7 Pine. The single dark storefront ends at
+// the downpipe. The paired upper lights continue over the service wall.
+function thaiReturn(h,e,sand,black){
+ const {box,wall}=h;
+ const {sash,buff}=e;
+ e.paving([-9.642,.132,.889],[9.456,.132,.889],[9.456,.132,-.149],[-9.642,.132,-.149],0xe5dbca,'concrete',10.56,.568);
+ box(0,6.538,-.119,18.791,.274,.284,sand,buff,2.346);
+ box(0,6.79,-.119,18.823,.084,.357,0x6a675e);
+ for(const x of [-6.791,-2.743,1.871,6.174]){
+  box(x,6.757,-.132,1.893,.431,.261,sand,buff,2.346);
+  box(x,7.153,-.133,1.958,.083,.335,0x6a675e);
+ }
+ for(const x of [-8.053,-5.657,-2.626,.238,3.961,7.205]){
+  const single=x< -7;
+  sash(x,4.097,single?.731:1.624,1.395,cream,.013,single?1:2,2);
+  if(!single)box(x,4.095,.104,.127,1.397,.074,cream);
+ }
+ e.display(7.131,.145,.171,3.333,2.392,black,10,3,.412);
+ box(7.434,2.497,.107,3.948,.491,.293,black);
+ box(7.438,2.976,.091,3.999,.103,.372,cream);
+ box(9.249,.104,.175,.119,2.937,.131,black);
+ for(const x of [-4.232,5.308]){
+  box(x,.109,.104,.089,5.859,.138,cream);
+  h.pole(x,5.944,.101,.059,.211,cream,.149,6);
+  for(const y of [1.394,3.648])box(x,y,.098,.136,.034,.171,steel);
+ }
+ // A glazed white entry, a pair of sashes, the paneled door and the
+ // dark service entry with a light infill above it lead to the meters.
+ for(const [x,w,tint] of [[-8.569,1.084,cream],[-4.946,.936,cream],[-3.053,1.128,0x364951]]){
+  box(x,.144,.043,w,2.169,.109,tint);
+  box(x,.067,.124,w+.083,.137,.289,0xbfb4a3);
+  box(x+w*.354,1.156,.131,.067,.102,.072,0xa59575);
+ }
+ wall(-8.569,2.303,.062,1.064,.626,cream);
+ wall(-8.569,2.396,.081,.91,.493,0x818783,'lite');
+ for(let i=0;i<3;i++)for(let j=0;j<2;j++)wall(-8.874+.305*i,1.389+.39*j,.11,.253,.339,0x657676,'lite');
+ sash(-6.747,.914,1.624,1.382,cream,.012,2,2);
+ box(-6.747,.914,.093,.119,1.384,.081,cream);
+ for(const x of [-5.158,-4.734])for(const [y,v] of [[.368,.429],[.931,1.047]])box(x,y,.102,.337,v,.041,0xd9d8cb);
+ wall(-3.053,2.314,.071,1.128,.644,cream);
+ for(const x of [-2.211,4.578])e.light(x,2.149,.093);
+ for(const [x,y] of [[-7.132,.91],[-3.017,4.094],[.629,4.094]]){
+  box(x,y,.19,.491,.297,.374,0xc0beb3);
+  wall(x,y+.035,.383,.413,.22,0x575c5b,shutterSlats);
+ }
+ kitchenExhaust(h,e);
+}
+
+function kitchenExhaust(h,e){
+ const {box,pole}=h;
+ const duct=0xcbb38d,metal=0xa1a9ab;
+ // Two separate details are visible here. A box duct jogs across the wall
+ // below the sills, beside a shallow round fan on a rectangular backplate.
+ box(-1.122,2.897,.26,.526,4.655,.518,duct);
+ box(-.179,2.897,.258,1.431,.541,.512,duct);
+ box(.264,2.602,.252,.543,.312,.507,duct);
+ for(const y of [3.43,5.288,7.018])box(-1.122,y,.261,.547,.027,.537,0xa08c71);
+ box(-1.122,7.412,.267,.792,.274,.742,metal);
+ pole(-1.122,7.682,.267,.259,.298,0x888e8c,.452,12);
+ pole(-1.122,7.978,.267,.456,.197,metal,.413,12);
+ pole(-1.122,8.174,.267,.413,.058,0x686d6f,.012,12);
+ box(.986,1.932,.064,1.771,1.038,.108,0xc4b698);
+ box(1.371,2.237,.149,.731,.713,.154,iron);
+ const ring=(i,r,d)=>[1.371+r*Math.cos(i*PI/8),2.591+r*Math.sin(i*PI/8),d];
+ for(let j=0;j<16;j++){
+  for(const [r,d,s,f,tint] of [[.384,.202,.444,.347,steel],[.444,.347,.328,.512,metal],[.328,.512,.216,.523,0xd3d6d8],[.216,.523,.018,.62,steel]]){
+   e.face(ring(j,r,d),ring(j+1,r,d),ring(j+1,s,f),ring(j,s,f),tint);
+  }
+ }
+ for(const x of [-1.867,-.395])box(x,.098,.204,.038,1.407,.058,iron);
+ for(const y of [.388,1.049]){
+  box(-1.131,y+.411,.201,1.528,.041,.054,iron);
+  for(let i=0;i<4;i++){
+   const x=-1.671+i*.359;
+   box(x,y-.252,.192,.044,.67,.05,steel);
+   box(x,y,.281,.232,.257,.196,0x757b7c);
+   h.wall(x,y+.121,.383,.154,.076,0xd5cfc0);
+  }
+ }
 }
 
 function thai(h,e){
@@ -350,15 +559,15 @@ function thai(h,e){
  box(0,2.742,-.131,8.006,.361,.23,black);
  awning(0,2.601,8.319,null,black,null,1.269);
  legend('A M A Z I N G   T H A I',0,2.617,1.311,3.813,.229,'#202226','#f6dea4','600','Georgia');
+ for(const x of [-2.8,0,2.8]){
+  box(x,3.34,.36,.045,.045,.48,black);
+  h.pole(x,3.2,.56,.12,.1,black,.035,8);
+  h.pole(x,3.17,.56,.075,.028,0xffe4ad,.075,6);
+ }
  // The Pine-side wall does not stop at the face of the awning.
  const west=h.xyz(-4.186,0,-9.395);
  at(west[0],west[2],angle-PI/2);
- for(const x of [-6.535,-1.623,3.186,7.169]){
-  sash(x,4.124,1.561,1.371,cream,0,2,1);
-  if(x>0)display(x,.167,.14,2.656,2.423,black,x<4?6:10,2,.531);
- }
- door(-3.383,.149,.063,1.024,2.547,0x3f423f,'lite',.311);
- box(0,6.56,-.013,18.838,.163,.239,0xcbbea7);
+ thaiReturn(h,e,sand,black);
  for(const x of [814.537,817.374]){
   patio(x,-11.013,.136,0);
   umbrella(x,-11.013,.136,0xe1d3ac,1.112);
@@ -426,9 +635,18 @@ function wine(h,e){
  }
  legend('NASSAU LIQUORS',-4.651,2.217,.151,2.971,.441,'#fbf9e8','#184a77','600','Arial');
  legend('GRAPE & GRAIN',-.264,2.22,.151,2.931,.439,'#285780','#fcf5df','600');
+ for(const x of [-5.5,-3.8,-1.1,.6]){
+  box(x,3.72,.28,.04,.04,.4,iron);
+  pole(x,3.59,.45,.11,.09,iron,.03,8);
+  pole(x,3.56,.45,.068,.025,0xffe4ad,.068,6);
+ }
  box(4.173,.161,1.027,3.961,3.777,2.171,cream,'stucco',1.773);
  gable(4.171,2.148,4.09,2.564,3.937,2.282,cream,'stucco',slate,cream,.183);
  door(4.171,.943,2.187,1.42,2.427,0xf2eee4,'glazing',.773);
+ for(const s of [-1,1]){
+  box(4.171+s*.92,2.52,2.26,.11,.24,.13,iron);
+  wall(4.171+s*.92,2.56,2.33,.065,.14,0xffe4ad);
+ }
  for(const u of [2.897,5.445])sash(u,1.219,.663,2.211,cream,2.148,1,4);
  for(const u of [2.24,6.132])box(u,.862,2.207,.215,3.26,.256,cream);
  box(4.169,.871,2.398,4.075,.108,.643,0xc4bbaa);

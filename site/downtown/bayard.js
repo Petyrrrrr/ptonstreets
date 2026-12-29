@@ -93,11 +93,12 @@ function lettering({canvas,xyz,quad}){
  const fascia={
   callaway:'#142949',realty:'#142949',museum:'#625e56',twelve:'#6d6253',
   ten:'#565d59',twenty:'#efe9db',cakeCard:'#e9c2c8',barbers:'#2a2829',
-  greek:'#2a2829',sakrid:'#2a2829',dorothea:'#5a4231',gund:'#272d2c',
-  invest:'#272d2c',church:'#293934',scientist:'#293934',maman:'#faf6ee',
+  greek:'#2a2829',sakrid:'#2a2829',dorothea:'#5a4231',gund:'#f2dfbb',
+  invest:'#f2dfbb',church:'#293934',scientist:'#293934',maman:'#faf6ee',
   coffee:'#f9f5ec',kitchen:'#f9f5ec',pastry:'#f9f5ec',solid:'#faf6ee'
  };
  const ink={
+  gund:'#502e29',invest:'#502e29',
   polo:'#f2dbac',twenty:'#534f47',cakeCard:'#6d3e46',dorothea:'#f7e4b7',
   kipos:'#193c38',fall:'#35524b',maman:'#1d2625',solid:'#242424',
   coffee:'#242424',pastry:'#242424',kitchen:'#242424'

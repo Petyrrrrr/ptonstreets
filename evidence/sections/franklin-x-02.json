@@ -1,0 +1,91 @@
+{
+  "id": "franklin-x-02",
+  "name": "Franklin Avenue by Pauline Drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        255.983,
+        -726.118
+      ],
+      [
+        197.2,
+        -729.33
+      ],
+      [
+        192.5,
+        -729.4
+      ],
+      [
+        190.13,
+        -729.65
+      ],
+      [
+        144.014,
+        -730.731
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    201.881,
+    -730.859,
+    -1.6231562043547263,
+    0.05235987755982988
+  ],
+  "marker": [
+    201.881,
+    -730.859
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Pauline",
+  "scope": "The hedge line, parking edge and raised house entries around the side street. Both references document the 2019 condition.",
+  "remaining": "The pale apartment buildings in the model differ from the earlier open lot view. Parking, tenants and access may have changed.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Kiosk, white parking ticks and high shrubs from east of the entrance",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rCAB3APVUBGHM2bEomdg7Q&heading=258&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        201.881,
+        -730.859,
+        -1.6231562043547263,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KO09dhNMMt-7iFSTWBdhbQ&heading=73&pitch=3&fov=86",
+      "observation": "Upright hedge behind left concrete walk. Brick hip roof with dormers and an open paved lot with concrete blocks past a blue parking blade and kiosk on the right. South-side wires.",
+      "date": "Oct 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        201.881,
+        -730.859,
+        1.5184364492350666,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KO09dhNMMt-7iFSTWBdhbQ&heading=253&pitch=3&fov=86",
+      "observation": "Gray gable with small white-edged window and a railed porch on the right. Bright walking symbol over a left-down arrow, stripes across the side entrance, faded transverse paint and yellow hydrant across the road. Lot may predate redevelopment.",
+      "date": "Oct 2019"
+    }
+  ],
+  "changes": "Added the upright hedge behind the north walk on the east side of Pauline Drive. Kept the existing buildings and left the 2019 parking arrangement out of the current scene.",
+  "files": [
+    "franklin-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate a more recent west-facing view with the full edge of the paved lot visible."
+}

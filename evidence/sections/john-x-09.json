@@ -1,0 +1,102 @@
+{
+  "id": "john-x-09",
+  "name": "John Street by Community Park Elementary",
+  "label": "School lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -75.8599,
+        -999.1373
+      ],
+      [
+        -74.02,
+        -999.17
+      ],
+      [
+        -66.22,
+        -1002.62
+      ],
+      [
+        -7.08,
+        -1041.62
+      ],
+      [
+        -2.72,
+        -1042.37
+      ],
+      [
+        21.06,
+        -1039.56
+      ],
+      [
+        25.4054,
+        -1039.2111
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -39.517,
+    -1019.59,
+    -0.994838,
+    0.05236
+  ],
+  "marker": [
+    -39.8109,
+    -1020.0356
+  ],
+  "offset": [
+    -23,
+    39
+  ],
+  "scope": "The school frontage and the turn toward Witherspoon. A closer view of the far end places the stacked pavement warning.",
+  "remaining": "Parking spacing, fire lane width and the end of the hatching are visual estimates. The paving follows the existing sidewalk lip. The entrance canopy and windows remain generic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Stacked warning at the end of the bays",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C0jsNL1roPlWKRybR2NtWQ&heading=40&pitch=-3&fov=84"
+    },
+    {
+      "label": "School approach from the courts",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jUzziSQhckkhXTytMvNFiA&heading=67&pitch=0&fov=80"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        -39.517,
+        -1019.59,
+        -0.994838,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aRtpfY4XMhcVHwToLeSHog&heading=37&pitch=3&fov=86",
+      "observation": "The school on the left has two levels of long dark windows with light trim. Yellow fire lane paint follows the pale walk, opposite marked parking. White arrows point toward the camera.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        -39.517,
+        -1019.59,
+        2.146755,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aRtpfY4XMhcVHwToLeSHog&heading=217&pitch=3&fov=86",
+      "observation": "Yellow hatching and a blue striped access route cross the view. A white arrow points along the drive. The entrance is behind trees on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the fire lane boundaries, yellow hatching, FIRE LANE and NO PARKING lettering, white directional arrows, blue access strip, parking stripes and entry restriction. Retained the existing school footprint.",
+  "files": [
+    "john-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check where the blue access route meets the ramp at the school sidewalk and measure the curb height there."
+}

@@ -1,0 +1,98 @@
+{
+  "id": "henry-x-03",
+  "name": "Henry Avenue from Harris to Jefferson",
+  "label": "72 Henry",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        264.5434,
+        -924.0893
+      ],
+      [
+        268.99,
+        -923.88
+      ],
+      [
+        361.3,
+        -916.02
+      ],
+      [
+        376.01,
+        -914.4
+      ],
+      [
+        379.83,
+        -913.98
+      ],
+      [
+        381.5445,
+        -913.7987
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    314.686,
+    -919.341,
+    -1.658063,
+    0.05236
+  ],
+  "marker": [
+    314.5929,
+    -919.997
+  ],
+  "offset": [
+    16,
+    39
+  ],
+  "scope": "The lawns, fence returns and poles either side of the Harris corner. The Jefferson views place the crossing at the east end.",
+  "remaining": "Fence lengths and the ends of the lawn are approximate. House pediments, dormers and the growth over the boards remain generic. Temporary cones are excluded.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "North lawns from 45",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=joVsuIKTQvZ7RQLZWMc2uw&heading=73&pitch=3&fov=86",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Crossing and hedge from Jefferson",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B8_RfXJ9owsWbvOBc8xmCQ&heading=162&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        314.686,
+        -919.341,
+        -1.658063,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q5wqfqay3YGOZRSc5Eb1mg&heading=75&pitch=3&fov=86",
+      "observation": "Ivy hangs over weathered boards beside a narrow concrete walk and wires on the right. Beyond a dark hedge are white crossing bars and a stop sign. Boards and grass edge the left side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        314.686,
+        -919.341,
+        1.48353,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q5wqfqay3YGOZRSc5Eb1mg&heading=255&pitch=3&fov=86",
+      "observation": "A shallow white pediment caps the entrance above steps on the left beside a pole and wires. Dormers rise behind an unbroken lawn edge on the right. Traffic cones stand along the street.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Carried the overhead line along the south side. Added timber screens, hedge sections, trees and a grass edge on the north side. Retained the mapped stop and crossing at Jefferson.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Verify where the uninterrupted north lawn ends relative to the driveway opposite the ivy."
+}

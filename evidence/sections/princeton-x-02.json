@@ -1,0 +1,100 @@
+{
+  "id": "princeton-x-02",
+  "name": "Princeton Shopping Center across the fire lane to the floral entrance",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1144.5131983749545,
+        -1161.608666967601
+      ],
+      [
+        1164,
+        -1158
+      ]
+    ],
+    [
+      [
+        1154.7931,
+        -1153.9441
+      ],
+      [
+        1153.8199625521324,
+        -1159.8851921199755
+      ]
+    ]
+  ],
+  "radius": 3,
+  "pose": [
+    1154.7931,
+    -1153.9441,
+    -1.7453292519943295,
+    0.03490658503988659
+  ],
+  "marker": [
+    1154.7931,
+    -1153.9441
+  ],
+  "offset": [
+    0,
+    53
+  ],
+  "label": "Floral entrance",
+  "scope": "The store end of the finder link from 35.1 m to its original endpoint. The June 2026 camera looks both ways from the adjacent paved aisle, 5.66 m south of the diagonal. The short connecting segment follows the open aisle. The arrival from the northern crossing gives the overlapping view east.",
+  "remaining": "The parking banks, accessible bays and lamp spacing remain approximate. The blue aisle hatching and double fire-lane stripes are not resolved in the model. Some trees and vehicles obscure the exact curb returns.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Earlier sightline east across the crossing toward the upper lattice",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0fienQH4PKskF_YGTbHGQw&heading=80&pitch=2&fov=82"
+    },
+    {
+      "label": "Earlier view past the end of the parking row",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IxuhL-CyUfVk_SuQa2CYVw&heading=80&pitch=2&fov=75"
+    },
+    {
+      "label": "June view across the central approach from North Harrison",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5gem39JOjstaI6mldzAnGw&heading=80&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1154.7931,
+        -1153.9441,
+        -1.7453292519943295,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KlCFfd4-goUD4HfQZ6lH-w&heading=80&pitch=2&fov=82",
+      "observation": "A white lattice gable with pink-flowering vines marks the passage. The clock rises behind Hudson Table, with Pastiamo just left of the arch. The black awning spans the glazing. Double yellow paint follows the fire lane, with a single narrow yellow edge against the sidewalk.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1154.7931,
+        -1153.9441,
+        1.3962634015954636,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KlCFfd4-goUD4HfQZ6lH-w&heading=260&pitch=2&fov=82",
+      "observation": "White parking stripes on the left face blue wheelchair symbols, hatched aisles and small reserved parking signs on the right. Across the mulched divider are Nomad’s glazed bays and a row of red chairs. A black lot light, wires and houses mark the Harrison end.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Checked the modeled flowering frame, dark awning, shop order and view back to Nomad against the later photographs. Recorded the two directions at the actual camera and retained the six-meter finder corridor and the existing shop jump.",
+  "files": [
+    "streets.js",
+    "east-shopping-center.js",
+    "east-harrison-lane.js",
+    "east-harrison-shops.js",
+    "east-arcade.js"
+  ],
+  "nextReview": "Compare the arc of the south curb and the paired yellow lines from the entrance threshold, then locate the ends of the two blue access aisles."
+}

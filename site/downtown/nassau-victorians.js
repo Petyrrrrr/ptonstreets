@@ -106,6 +106,7 @@ function door(g,x,deck,height,trim,tint,number=''){
  g.picture(x,deck+.739,.146,.878,height-.942,0xe9ddc6,'glazing',3,.621);
  wall(x,deck+.169,.156,.844,.401,trim);
  wall(x,deck+.214,.171,.771,.308,tint);
+ wall(x,deck+.07,.138,.96,.12,0xc9a469);
  box(x+.393,deck+.929,.187,.056,.293,.066,0xc9a469);
  if(number){
    wall(x,deck+height+.013,.074,1.141,.302,trim);
@@ -136,6 +137,11 @@ function creamPair(g,tiles){
  const top=3.557,depth=1.401;
  box(0,.036,depth/2,4.908,deck-.048,depth+.029,taupe,'masonry',2.264);
  box(0,top,depth/2,5.11,.219,depth+.293,wine);
+ for(const u of [-1.077,1.077])box(u,top-.02,depth*.55,.22,.04,.2,0xffe6ad);
+ for(const u of [-1.88,0,1.88]){
+   box(u,deck+1.82,.11,.12,.3,.12,iron);
+   wall(u,deck+1.88,.18,.075,.18,0xffe4a8)
+ }
  for(const t of [-2.386,0,2.386]){
    box(t,deck-.032,depth-.154,.152,top-deck+.141,.159,coral);
    box(t,deck-.012,depth-.154,.249,.286,.248,wine);
@@ -209,6 +215,11 @@ function shopPair(g,tiles){
  stairs(g,t,deck,depth,2.353,4,1.055,{landing:0,rail:0xb5b6b1});
  box(t,3.017,depth+.211,2.781,.492,.143,0x4f4541);
  text('NASSAU SUSHI',t,3.064,depth+.302,2.481,.397,pearl,'600 96px Georgia');
+ for(const dx of [-.98,0,.98]){
+   box(t+dx,3.62,depth+.26,.05,.05,.36,iron);
+   box(t+dx,3.55,depth+.44,.18,.08,.14,iron);
+   wall(t+dx,3.53,depth+.46,.12,.04,0xffe4a8)
+ }
  g.addShop('Nassau Sushi',179,.081,9.749,1.174);
  // The east shop has larger panes across the lower floor and a bowed
  // corner stair. The display cases are an impression of the interior.
@@ -223,6 +234,11 @@ function shopPair(g,tiles){
    box(e,.045,.233,.124,3.082,.794,0x834840);
  wall(-4.067,2.586,.701,4.621,.519,0xe6d7b6);
  text('ICE CREAM CAKES',-4.067,2.643,.713,4.141,.422,0x674335,'700 96px Georgia');
+ for(const x of [-5.62,-4.067,-2.52]){
+   box(x,3.26,.78,.05,.05,.36,iron);
+   box(x,3.19,.96,.18,.08,.14,iron);
+   wall(x,3.17,.98,.12,.04,0xffe4a8)
+ }
  g.addShop('Thomas Sweet Ice Cream',183,-9.873,-.296,.627);
  g.landmarks.sweetWindow=xyz(-4.067,2.866,.721);
  curvedEntry(g,a);
@@ -280,7 +296,12 @@ function curvedEntry(g,a){
  box(0,-.056,-.416,2.385,.769,1.266,taupe,'concrete',2.143);
  box(0,.704,-.478,2.319,2.535,.998,0x65514a);
  box(0,3.092,-.408,2.492,.176,1.331,coral);
- for(const s of [-1,1])door(g,s*.573,.714,2.395,0x91382a,0xd8552d)
+ box(0,3.06,.06,.24,.04,.2,0xffe6ad);
+ for(const s of [-1,1]){
+   door(g,s*.573,.714,2.395,0x91382a,0xd8552d);
+   box(s*1.23,2.44,.08,.12,.28,.12,iron);
+   g.wall(s*1.23,2.5,.15,.075,.16,0xffe4a8)
+ }
 }
 
 function passage(g){

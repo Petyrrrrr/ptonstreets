@@ -367,11 +367,15 @@ for(let side of [-1,1])for(let [idx,x]of D.lamps[side<0?0:1].entries()){
  curvedLamp(x,side*9.07,idx)
 }
 mats.set('LED',new T.MeshBasicMaterial({vertexColors:true,side:T.DoubleSide}));
-function head(x,y,z,go){
- box(x,y,z,.557,1.388,.366,0x333532);box(x,y,z+.17,.582,1.384,.063,0xc58b36);
- box(x,y+.026,z+.201,.512,1.33,.044,0x252825);
- for(let i=0;i<3;i++){
-  const Y=y+.264+i*.426,active=go?i===0:i===2;
+function head(x,y,z,go,housing=0x333532,lamps=3){
+ // The four-section repeaters have a lower turn lens, dark in this phase.
+ const extra=(lamps-3)*.426;
+ box(x,y,z,.557,1.388+extra,.366,housing);
+ box(x,y,z+.17,.582,1.384+extra,.063,0xc58b36);
+ box(x,y+.026,z+.201,.512,1.33+extra,.044,0x252825);
+ for(let i=0;i<lamps;i++){
+  const Y=y+.264+i*.426,active=i===lamps-(go?3:1);
+  if(i&&housing!==0x333532)box(x,Y-.228,z,.57,.031,.382,0xb07126);
   const pt=(j,r,d)=>xyz(x+r*cos(TAU*j/14),Y+r*sin(TAU*j/14),z+d);
   for(let j=0;j<14;j++){
    quad(xyz(x,Y,z+.249),pt(j,.186,.249),pt(j+1,.186,.249),xyz(x,Y,z+.249),active?go?0x57ffb2:0xff412c:0x322f2a,active?'LED':'base');

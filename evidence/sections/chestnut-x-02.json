@@ -1,0 +1,101 @@
+{
+  "id": "chestnut-x-02",
+  "name": "Chestnut Street approaching Spruce",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        699.916,
+        -179.466
+      ],
+      [
+        705.1,
+        -236.74
+      ],
+      [
+        707.7,
+        -265.4
+      ],
+      [
+        708.26,
+        -271.63
+      ],
+      [
+        708.529,
+        -274.654
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    702.696,
+    -230.335,
+    -0.08726646259971647,
+    0.05235987755982988
+  ],
+  "marker": [
+    702.696,
+    -230.335
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Spruce zebra",
+  "scope": "The end of curb parking and approach to the striped crossing. An offset view separates the bicycle stencil from the zebra.",
+  "remaining": "The porch color and steps are approximate. The white stencil is worn and its dimensions are uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "White bay corners, power lines and the 20 mph plate",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3mm0sztq1Y6lgeSdf6NLXA&heading=168&pitch=2&fov=84"
+    },
+    {
+      "label": "Bicycle, chevrons and BLVD opposite the red porch",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d_EBziyT_qC4LITRnVpGhA&heading=344&pitch=2&fov=84"
+    },
+    {
+      "label": "Crossings on four sides and corner pickets",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y6QIOfMiDg6h8Uwi7Cmj2A&heading=155&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        702.696,
+        -230.335,
+        -0.08726646259971647,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=V6-mVR5cKpwURBUnKUL1DA&heading=345&pitch=3&fov=86",
+      "observation": "Upside-down bicycle with BLVD letters in west lane before striped crossing. West side tall trees and hedge. Right white house has a red porch roof above clipped hedge, a wood pole and bundled wire.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        702.696,
+        -230.335,
+        3.0543261909900763,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=V6-mVR5cKpwURBUnKUL1DA&heading=165&pitch=3&fov=86",
+      "observation": "White bay marks on left by a garden wall. Arching porch on right over broad gray steps, older trees in the narrow verge. Wires stay left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Carried the east pole line to Spruce, kept the junction clear and ended the white parking run before the approach. Added the bicycle and BLVD stencil facing south.",
+  "files": [
+    "chestnut-review.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "roadside.js"
+  ],
+  "nextReview": "Compare the red porch canopy and corner hedge with a leaf-off view from Spruce."
+}

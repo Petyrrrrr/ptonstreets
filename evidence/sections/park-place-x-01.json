@@ -1,0 +1,82 @@
+{
+  "id": "park-place-x-01",
+  "name": "Park Place at Vandeventer Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        238.27925629073815,
+        -116.4740209054994
+      ],
+      [
+        241.30145357555554,
+        -116.4126462228575
+      ]
+    ]
+  ],
+  "radius": 5.2,
+  "pose": [
+    243.329,
+    -118.402,
+    4.747295565424577,
+    0.06981317007977318
+  ],
+  "marker": [
+    243.329,
+    -118.402
+  ],
+  "offset": [
+    -8,
+    -53
+  ],
+  "label": "Park entrance",
+  "scope": "The short join between the Vandeventer approach and the first Park Place station.",
+  "remaining": "The exact pole lean and number of marked spaces are estimates. Planting partly hides the corner return.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 18 Vandeventer the white half-width bar stands inside the crossing, opposite a clipped hedge with a young tree and tactile corner panel.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PZXcQ6soRikC-lg7TIryMQ&heading=69&pitch=1&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        243.329,
+        -118.402,
+        4.747295565424577,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2Jtza42AY0tSa2W0rDffcw&heading=68&pitch=4&fov=90",
+      "observation": "A narrow sidewalk passes a pale fence under the pole at left. Paired meter heads, parking stripes and a clipped hedge are on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        243.329,
+        -118.402,
+        1.605702911834783,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2Jtza42AY0tSa2W0rDffcw&heading=248&pitch=4&fov=90",
+      "observation": "The stop stands on the right before the zebra. Another crossing runs across Vandeventer toward the paired blue and yellow gables.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the stop, half-width bar and tactile panels at the crossing. Continued the short parking run, wires and clipped hedge toward the next view.",
+  "files": [
+    "wiggins-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau-furniture.js",
+    "nassau-residential.js"
+  ],
+  "nextReview": "Check the return of the pale fence from the north side of the intersection."
+}

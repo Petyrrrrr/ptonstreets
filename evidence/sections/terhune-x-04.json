@@ -1,0 +1,123 @@
+{
+  "id": "terhune-x-04",
+  "name": "Terhune Road approaching Jefferson from 98",
+  "label": "Jefferson",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        382.4515,
+        -1521.7819
+      ],
+      [
+        392.04,
+        -1523.5
+      ],
+      [
+        408.48,
+        -1526.19
+      ],
+      [
+        419.84,
+        -1527.03
+      ],
+      [
+        429.58,
+        -1527.15
+      ],
+      [
+        439.25,
+        -1526.75
+      ],
+      [
+        455.11,
+        -1525.33
+      ],
+      [
+        457.99,
+        -1525.08
+      ],
+      [
+        465.09,
+        -1524.85
+      ],
+      [
+        475.53,
+        -1524.61
+      ],
+      [
+        476.98,
+        -1524.5
+      ],
+      [
+        491.9212,
+        -1523.4902
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    432.484,
+    -1528.392,
+    -1.623156,
+    0.05236
+  ],
+  "marker": [
+    432.4276,
+    -1527.0322
+  ],
+  "offset": [
+    -18,
+    -44
+  ],
+  "scope": "The approach from 89 and 98 up to the east crossing. The two positions show both faces of the approach warnings. The side view from Jefferson checks the stop layout.",
+  "remaining": "The local utility pole, sign spacings, height of the plates and lettering size are estimates. The existing stop bars follow the modeled lane widths.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The two approach signs and lane legend from 89",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jcWynwead0RtfSB4CosITQ&heading=72&pitch=0&fov=62"
+    },
+    {
+      "label": "The side approach from 323 Jefferson",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vylip-ExFy5wPRqdgu19aw&heading=162&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        432.484,
+        -1528.392,
+        -1.623156,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ctMmwBcNIIVBuoR_bbBjjg&heading=73&pitch=3&fov=86",
+      "observation": "Two red stop signs flank the near zebra. The left one bears an ALL WAY plate and stands near a pole and a hydrant. The double yellow ends at a white bar and resumes across Jefferson.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        432.484,
+        -1528.392,
+        1.518436,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ctMmwBcNIIVBuoR_bbBjjg&heading=253&pitch=3&fov=86",
+      "observation": "The oncoming lane reads STOP AHEAD between signs seen from behind. A bus marker stands by the wooded right bank. The left walk continues past clipped shrubs.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added paired diamond warnings and STOP AHEAD lettering on the eastbound approach, a second stop on each side of Jefferson and ALL WAY tabs. Removed the center stripes from the junction. The four crossings, Jefferson signs and hydrant were already present. Added opaque metal backs so the side-facing stop signs no longer read in reverse.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js",
+    "jefferson-north.js"
+  ],
+  "nextReview": "Count the narrow transverse bars between the eastbound warning and the stop from a closer angle."
+}

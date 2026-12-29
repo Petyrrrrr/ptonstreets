@@ -1,0 +1,101 @@
+{
+  "id": "linden-x-06",
+  "name": "Linden Lane approaching Franklin Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1001.118,
+        -554.13
+      ],
+      [
+        1003.89,
+        -663.7
+      ],
+      [
+        1004.06,
+        -670.43
+      ],
+      [
+        1003.12,
+        -678.54
+      ],
+      [
+        1002.85,
+        -680.79
+      ],
+      [
+        1002.593,
+        -683.007
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1004.075,
+    -619.183,
+    -0.017453292519943295,
+    0.06981317007977318
+  ],
+  "marker": [
+    1004.075,
+    -619.183
+  ],
+  "offset": [
+    80,
+    -12
+  ],
+  "label": "Franklin",
+  "scope": "The approach past the east pickets at 117 and both sides of the four-way crossing at Franklin.",
+  "remaining": "The layout follows the June 2026 views from 130 and 139. Stripe lengths, sign setbacks and the pole spacing are estimates. Corner drains and the brick wall still need alignment.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "130 Linden. A stop sign and a pole stand on the right. Four zebras enclose the intersection beyond the stop bar and paired curb drains.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Zz8AhHsjC9DxfYHGUhmVEA&heading=338&pitch=1&fov=90"
+    },
+    {
+      "label": "139 Linden. South toward nine bars across the near side, with a stop on the right. Both side crossings and the far zebra remain visible.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jkxjTnwjmiCjRjikh3enkg&heading=155&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1004.075,
+        -619.183,
+        -0.017453292519943295,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mHuVQmUVX2CIRJRvkmZcCg&heading=341&pitch=4&fov=90",
+      "observation": "A white picket fence meets the right walk under a transformer. A short double yellow runs toward the zebra at Franklin, where a clipped hedge turns the corner.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1004.075,
+        -619.183,
+        3.12413936106985,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mHuVQmUVX2CIRJRvkmZcCg&heading=161&pitch=4&fov=90",
+      "observation": "The lane is unstriped through the bend. Hedges edge a blue house on the left. Gray gables stand above broad lawns and pale steps with white rails on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Completed the four crossings, with eight bars on the south approach and nine on the north. Added the northbound stop and both short yellow pairs. Kept the southbound sign and stop line.",
+  "files": [
+    "linden-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js"
+  ],
+  "nextReview": "Check the ramp positions from a side view on Franklin and measure the setback of the brick wall from the west curb."
+}

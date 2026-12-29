@@ -43,6 +43,8 @@ function exchange(h,e,d){
   box(0,-.159,.622,3.85,.539,1.398,0xcfc6b6,'concrete',1.783);
   box(0,-.158,1.421,4.164,.406,.389,0xcfc6b6,'concrete',1.757);
   box(3.914,1.862,.093,1.467,.536,.161,0xe1d9ca);
+  box(3.914,2.42,.12,1.56,.05,.2,iron);
+  box(3.914,1.82,.12,1.56,.05,.2,iron);
   legend('verizon',3.914,1.941,.181,1.109,.364,null,'#332f32','bold','Arial');
   for(const s of [-1,1]){
    for(const u of [4.489,8.474]){
@@ -89,6 +91,10 @@ function officeCourt(h,e,d){
    rearSash(x,4.386,1.15,1.829,ivory,.031,3,4,0x617077,shutter);
   }
   d.entry(0,.661,{leaf:iron,lights:.299,fan:.292,glass:true});
+  for(const s of [-1,1]){
+   box(s*1.12,2.45,.1,.11,.24,.12,iron);
+   h.wall(s*1.12,2.49,.17,.06,.14,0xffe4ad);
+  }
   box(-2.889,6.763,1.296,13.812,.414,2.813,cream);
   d.cornice(-2.889,7.127,2.631,13.789,ivory);
   box(-2.889,-.132,1.293,13.703,.775,2.626,0xb4aa9d,'concrete',1.736);
@@ -149,6 +155,11 @@ function restaurants(h,e,d){
    }
    box(x,3.281,.106,5.428,.664,.273,trim);
    legend(sign,x,3.378,.251,4.916,.436,null,detail,'700','Arial');
+   for(const s of [-1,1]){
+    box(x+s*1.55,4.02,.32,.04,.04,.44,iron);
+    h.pole(x+s*1.55,3.89,.51,.11,.09,iron,.03,8);
+    h.pole(x+s*1.55,3.86,.51,.068,.025,0xffe4ad,.068,6);
+   }
   }
   wall(0,4.55,.036,11.897,1.097,iron,'Garden railings',5.94,1);
   box(0,5.562,.044,12.019,.069,.112,iron);

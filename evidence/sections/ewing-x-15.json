@@ -1,0 +1,111 @@
+{
+  "id": "ewing-x-15",
+  "name": "Ewing Street at State Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        717.5648,
+        -2342.4876
+      ],
+      [
+        707.46,
+        -2351.5
+      ]
+    ],
+    [
+      [
+        707.46,
+        -2351.5
+      ],
+      [
+        688.57,
+        -2365.7
+      ]
+    ],
+    [
+      [
+        688.57,
+        -2365.7
+      ],
+      [
+        659.99,
+        -2386.86
+      ]
+    ],
+    [
+      [
+        659.99,
+        -2386.86
+      ],
+      [
+        628.42,
+        -2407.56
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    671.317,
+    -2376.513,
+    0.9250245035569946,
+    0.03490658503988659
+  ],
+  "marker": [
+    671.317,
+    -2376.513
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "State Road T",
+  "scope": "The last bend and the split turn lanes leading to the State Road junction.",
+  "remaining": "The arrow sizes, shoulder start, line wear, mailbox and sign setbacks are estimates. The red house and the short partial curb near the junction are unresolved. This record follows Ewing to the mapped node without extending along State Road.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "694 Ewing approaching the turn arrows and State Road stop",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ruz25zAXX41oTe2j1sSQtw&heading=283&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        671.317,
+        -2376.513,
+        0.9250245035569946,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PETOuzXn7uvtE8mv2_svKw&heading=287&pitch=2&fov=82",
+      "observation": "White edge stripes resume on both sides. Wires follow the left verge and a two-arrow ONLY board stands on the right. The double yellow approaches a single stop on the right. The closer view at 694 shows white left and right arrows divided by one stripe, the stop bar and green blades.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        671.317,
+        -2376.513,
+        4.066617157146788,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PETOuzXn7uvtE8mv2_svKw&heading=107&pitch=2&fov=82",
+      "observation": "A side junction diamond and a white mailbox stand on the right by a red timber-sided house. Woods rise on the left. No through path is visible on either side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Restarted both shoulder lines near the final bend and clipped the approach paint at the T. Added the dividing stripe, two turn arrows, white stop bar, ONLY board and a single stop octagon on the existing street post. Added a junction warning and mailbox on the return.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Inspect the junction from across State Road to check the two lane widths, the partial curb return and the stop post position."
+}

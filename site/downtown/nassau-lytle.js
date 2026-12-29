@@ -37,6 +37,16 @@ function byLytle(g){
  }
  g.arch(0,4.326,.191,.991,white,{width:.126,rays:5,depth:.077});
  box(0,4.209,.114,2.254,.126,.234,white);
+ // Entry sconces and foundation planting beds flanking the Lytle corner walkup.
+ for(const s of [-1,1]){
+   box(s*1.22,2.18,.12,.11,.24,.13,dark);
+   wall(s*1.22,2.22,.19,.06,.14,0xffe4ad);
+   g.floor(s*2.82,.04,.62,2.8,.86,0x675542,'masonry');
+   for(const j of [-1,0,1]){
+     const [px,,pz]=xyz(s*2.82+j*.82,0,.62);
+     g.plant(px,pz,.44,.42,0x5f7b44,5)
+   }
+ }
  walkup(g,0,.767,.087,2.51,4,1.173,{rail:dark,landing:4.24});
  const [p,,q]=xyz(0,0,-d+.075);
  at(p,q,west);
@@ -55,9 +65,17 @@ function byLytle(g){
      wall(f,deck+1.029,.198,.366,1.145,0x9b251f)
    }
    box(s*.167,deck+.931,.227,.059,.196,.069,0xa7874a);
-   for(const y of [1.997,5.264])light(2.691*s,y,1.186,1.924,3);
-   light(u,5.299,1.064,1.879,3)
+   for(const y of [1.997,5.264]){
+     light(2.691*s,y,1.186,1.924,3);
+     box(2.691*s,y-.08,.07,1.32,.1,.18,white);
+     box(2.691*s,y+1.94,.06,1.32,.11,.15,cream)
+   }
+   light(u,5.299,1.064,1.879,3);
+   box(u,5.22,.07,1.18,.1,.18,white);
+   box(s*1.45,deck+1.65,.12,.11,.24,.13,dark);
+   wall(s*1.45,deck+1.69,.19,.06,.14,0xffe4ad)
  }
+ box(0,7.92,.09,8.92,.18,.28,white);
  box(0,3.881,.299,2.813,.157,.867,white);
  box(0,.087,.378,2.782,deck-.088,.862,brick,'redbrick',1.957);
  walkup(g,0,deck,.807,2.793,8,2.337,{rail:white,red:true,tone:brick,tread:0xc78365,landing:1.717});
@@ -98,23 +116,37 @@ function hiltons(g){
  at(x,z,a);
  body(w,d,h,0xdc9d83,'redbrick',{near:true,scale:2.036});
  box(0,h-.127,-d/2,w+.173,.148,d+.15,0xae9e91);
+ box(0,h-.26,.09,w+.24,.14,.24,trim);
  box(0,.039,.029,w+.039,.359,.121,stone);
+ // Brick corner pilasters framing the long frontage.
+ for(const s of [-1,1])box(s*(w/2-.22),.38,.05,.44,h-.64,.14,0xc88469,'redbrick',2.04);
  // Ten separate openings upstairs. The large ground floor windows
  // have five panes across and three rows above a continuous low sill.
  for(let j=0;j<10;j++){
    const u=(j-4.5)*3.084;
    light(u,3.79,1.077,1.894,0,.079,shutter);
-   g.wall(u,3.694,.109,1.486,.099,trim)
+   g.wall(u,3.694,.109,1.486,.099,trim);
+   // Projecting limestone sill and keyed flat-arch lintel.
+   box(u,3.66,.12,1.44,.11,.22,cream);
+   box(u,5.7,.08,1.38,.15,.16,cream);
+   box(u,5.68,.13,.2,.22,.16,trim)
  }
  for(const u of [-10.811,-7.109,-3.406,3.711,8.292,12.873]){
    const width=u<0?3.079:3.785;
    g.sash(u,.829,width,2.067,{rows:3,cols:5,frame:trim,sill:trim,
      glass:0x4b5756,blind:.139,z:.056});
+   box(u,2.92,.09,width+.22,.14,.18,cream);
    g.floor(u,.047,.816,width+.539,1.355,0x675542,'masonry');
    for(const j of [-1,0,1]){
      const [f,,t]=xyz(u+width*.346*j,0,.93+.093*j);
-     plant(f,t,.474,.529+.06*j,0x728350,6)
+     plant(f,t,.474,.529+.06*j,0x728350,6);
+     if(j===0)box(u,.58,.86,.16,.12,.16,u<0?0xe88f9e:0xf5e8b8)
    }
+ }
+ // Twin brass carriage sconces flanking the main double doors.
+ for(const s of [-1,1]){
+   box(s*1.52,2.14,.12,.12,.26,.14,dark);
+   wall(s*1.52,2.18,.20,.07,.16,0xffe4ad)
  }
  for(const s of [-1,1]){
    box(s*.497,.405,.122,.991,2.402,.158,white);
@@ -195,6 +227,16 @@ function hillier(g){
  box(-1.115,.048,.029,3.448,4.314,.314,dark);
  g.entry(-1.115,2.829,3.213,dark,{doors:2,flare:.126,z:.367});
  wall(-1.115,3.24,.223,2.873,.811,0x485451,'lite');
+ // Modern steel entry canopy, plaque, sconces and planters at Studio Hillier.
+ box(-1.115,4.16,.76,3.68,.12,1.24,dark);
+ g.text('STUDIO HILLIER',-1.115,4.17,1.40,2.1,.16,white,'600 84px Arial');
+ for(const s of [-1,1]){
+   box(-1.115+s*1.92,2.42,.12,.12,.34,.14,dark);
+   wall(-1.115+s*1.92,2.46,.20,.07,.24,0xffe4ad);
+   box(-1.115+s*2.02,.04,.46,.52,.56,.52,0x3c4040);
+   const [px,,pz]=xyz(-1.115+s*2.02,0,.46);
+   g.plant(px,pz,.74,.32,0x5a7942,5)
+ }
  // Register the driveway where the studio is reached from the street.
  g.addShop('Studio Hillier','190 Witherspoon St',-6.663,2.816,.497);
  g.directory.at(-1).view=[14.912,-611.193,1.455,.058];

@@ -324,8 +324,28 @@ export function greenShops(g){
  for(let x of [-6.497,-3.07,1.097,5.24,9.871])box(x,.168,.037,.035,3.106,.082,0x9b816f);
  at(-72.35,-58.9,PI);
  box(0,.153,.041,36.289,.305,.087,0x6d625a);
- for(let [x,w,door,label] of [[-15.378,2.045,true,''],[-10.85,2.615,true,''],[-6.4,2.274,false,''],[-1.8,2.484,false,'WINBERIE’S RESTAURANT & BAR'],[5.47,2.53,false,'WINBERIE’S RESTAURANT & BAR'],[10.01,2.375,false,'CRAFT AMERICAN FARE'],[14.72,2.313,true,'WINBERIE’S']]){
-  window(x,w,door,x===-10.85?0x305548:ink,label)
+ for(let [x,w,door,label] of [[-6.4,2.274,false,''],[-1.8,2.484,false,'WINBERIE’S RESTAURANT & BAR'],[5.47,2.53,false,'WINBERIE’S RESTAURANT & BAR'],[10.01,2.375,false,'CRAFT AMERICAN FARE'],[14.72,2.313,true,'WINBERIE’S']]){
+  window(x,w,door,ink,label)
+ }
+ // From R1508 the green awning shelters a pair of gray glazed
+ // entrance doors. F1488 shows a separate unshaded utility door.
+ const entry=-10.85;
+ box(entry,.15,.09,2.682,2.626,.173,0xa49d90);
+ for(let s of [-1,1]){
+  const u=entry+s*.628;
+  wall(u,.27,.185,1.111,2.366,0x666761,'lite');
+  box(entry+s*.156,1.038,.232,.044,.469,.103,0xc9c5b4)
+ }
+ box(entry,.152,.215,2.714,.059,.413,stone);
+ canopy(entry,3.242,0x305548,2.635);
+ const door=-15.55;
+ box(door,.149,.085,1.414,2.356,.167,0x47433f);
+ wall(door,.184,.18,1.237,2.226,0x302d2b);
+ box(door-.437,1.052,.22,.174,.045,.089,0xbaac91);
+ for(let s of [-1,1]){
+  const x=door+s*1.024;
+  box(x,1.963,.048,.412,.534,.096,0x4a433b);
+  for(let j=0;j<6;j++)wall(x,2.008+j*.079,.102,.384,.044,0xac997f)
  }
  for(let x of [-4.03,1.07,2.86,7.67,12.32])lantern(x,2.799);
  plaque(1.95,1.575,2.687);
@@ -340,8 +360,8 @@ export function greenShops(g){
 // Dec 2021 eastbound view from Palmer Square South, checked against
 // F1482. The two chimney stacks and the half-round attic window dominate
 // the silhouette. The hotel wing falls away in two green roof slopes.
-export function arhausRoof({at,xyz,box,wall,quad,pole,canvas,shadow,windowBay,models,solids,tree,plant,floor}){
- const {PI,sin,cos,hypot}=Math,ivory=0xe9e0cc,metal=0x48473d,brick=0xf2dfc4;
+export function arhausRoof({at,xyz,box,wall,quad}){
+ const {PI,sin,cos}=Math,ivory=0xe9e0cc,metal=0x48473d,brick=0xf2dfc4;
  at(-56.7,-75.1,-PI/2);
  const cx=6.518,face=.556;
  function masonry(l,r,y,L,R,Y,depth=face){
@@ -351,31 +371,39 @@ export function arhausRoof({at,xyz,box,wall,quad,pole,canvas,shadow,windowBay,mo
  masonry(cx-4.576,cx+4.576,14.673,cx-2.644,cx+2.644,17.421);
  box(cx,14.491,-3.648,5.285,2.916,8.067,brick,'brickwork',2.16);
  box(cx,17.404,.424,5.331,.126,.412,metal);
+ // The corbelled stack caps, white rakes and radial fanlight are
+ // clearer in the Dec 2021 east view than in the cropped drive frames.
  for(let side of [-1,1]){
-  let x=cx+side*1.923;
+  const x=cx+side*1.923;
   box(x,16.978,-.384,1.465,1.976,1.977,brick,'brickwork',2.16);
-  box(x,18.918,-.384,1.577,.145,2.063,0xbfa589);
-  for(let [y,dist,h] of [[14.409,4.327,.315],[14.598,4.285,.132]]){
-   box(cx+side*dist,y,.516,.763,h,.245,y>14.5?metal:ivory)
+  for(let [y,w,h] of [[18.617,1.579,.117],[18.749,1.697,.087],[18.846,1.759,.165]]){
+   box(x,y,-.384,w,h,w+.513,0xe4c8a8,'brickwork',2.16)
+  }
+  box(x,19.013,-.384,1.684,.058,2.194,0x746357);
+  box(x,19.067,-.384,1.121,.037,1.457,0x463f37);
+  for(let [y,dist,h] of [[14.349,4.327,.327],[14.663,4.285,.11]]){
+   box(cx+side*dist,y,.541,.837,h,.342,y>14.5?metal:ivory)
   }
   const a=cx+4.576*side,b=cx+2.644*side;
-  for(let offset of [0,.143]){
-   const p=(x,y,d)=>xyz(x+side*offset,y,d);
-   quad(p(a,14.673,.633),p(b,17.421,.633),p(b,17.421,-7.711),p(a,14.673,-7.711),offset?0x696b67:0x767369)
-  }
-  quad(xyz(a,14.673,.641),xyz(a+side*.143,14.673,.641),xyz(b+side*.143,17.421,.641),xyz(b,17.421,.641),ivory)
+  const p=(x,y,r,z)=>xyz(x+side*r,y,z);
+  quad(p(a,14.673,.146,.671),p(b,17.421,.146,.671),p(b,17.421,.146,-7.711),p(a,14.673,.146,-7.711),0x767369);
+  quad(p(a,14.673,-.057,.672),p(a,14.673,.146,.672),p(b,17.421,.146,.672),p(b,17.421,-.057,.672),ivory);
+  quad(p(a,14.673,.146,.671),p(a,14.673,.175,.671),p(b,17.421,.175,.671),p(b,17.421,.146,.671),metal)
  }
  const center=15.164;
- for(let j=0;j<32;j++){
-  const p=(i,r,z)=>xyz(cx+r*cos(i*PI/32),center+r*sin(i*PI/32),z);
-  quad(p(j,0,.574),p(j,1.436,.574),p(j+1,1.436,.574),p(j+1,0,.574),0x778287,'lite');
-  quad(p(j,1.433,.579),p(j,1.489,.579),p(j+1,1.489,.579),p(j+1,1.433,.579),ivory);
-  quad(p(j,1.483,.589),p(j,1.604,.589),p(j+1,1.604,.589),p(j+1,1.483,.589),0x53463b)
+ const pt=(a,r,z)=>xyz(cx+r*cos(a),center+r*sin(a),z);
+ for(let j=0;j<36;j++){
+  const a=j*PI/36,b=(j+1)*PI/36;
+  const arc=(r,s,z,col,key)=>quad(pt(a,r,z),pt(a,s,z),pt(b,s,z),pt(b,r,z),col,key);
+  arc(0,1.436,.574,0x50585b,'lite');
+  arc(.543,.587,.593,ivory);arc(.715,.748,.596,ivory);
+  arc(1.414,1.467,.596,ivory);arc(1.467,1.626,.608,0x403d39);
+  arc(1.626,1.827,.589,[0x856453,0x94705a,0x9e745e][j%3]);
+  if(j%4===0&&j)quad(pt(a-.025,.58,.616),pt(a-.011,1.422,.616),pt(a+.011,1.422,.616),pt(a+.025,.58,.616),ivory)
  }
- box(cx,15.031,.584,3.247,.132,.258,0xc8bca0);
- box(cx,15.793,.595,2.553,.047,.044,0xc9c1ae);
- for(let j=-3;j<=3;j++)box(cx+j*.354,15.176,.59,.033,.617,.049,0xd2ceba);
- box(cx,14.452,.602,.986,.426,.109,metal);
+ box(cx,15.045,.584,3.366,.117,.258,0xc8bca0);
+ box(cx,15.165,.615,2.931,.036,.069,ivory);
+ box(cx,14.448,.602,1.102,.436,.109,metal);
  // Beige wing and narrow, paired vertical windows either side of the joint.
  for(let [left,right,top,rise,cols] of [[-6.15,1.937,13.769,3.863,2],[-19.92,-6.15,12.486,3.669,4]]){
   const c=(left+right)/2,w=right-left;
@@ -413,31 +441,6 @@ export function arhausRoof({at,xyz,box,wall,quad,pole,canvas,shadow,windowBay,mo
   for(let d of [left+.017,right-.017])quad(xyz(d,top,.483),xyz(d,top+rise,-2.344),xyz(d,top+rise,-12.84),xyz(d,top,-12.84),0x6a7d69);
   box(c,14.412,-7.716,w,Math.max(.02,top+rise-14.4),9.821,0x7b8476)
  }
- // Service alley beside the storefront. Only the mouth is clearly visible.
- // Recess the delivery bay behind a concrete apron at sidewalk grade.
- at();
- floor(-40.397,.019,-61.433,29.846,5.149,0xb3b2ac,'asphalt',3.88,.821);
- floor(-56.083,.152,-61.514,2.281,4.939,0xd7cfc1,'concrete',1,3);
- quad([-54.956,.152,-59.017],[-53.377,.022,-59.017],[-53.377,.022,-63.986],[-54.956,.152,-63.986],0xd3ccb9,'concrete',1,3);
- box(-46.209,.006,-56.421,16.03,5.139,4.949,0xeee0c5,'brickwork',2.29);
- box(-37.406,.006,-67.218,7.031,7.789,6.437,0xccc6ac,'stucco',2.7);
- box(-31.377,.006,-61.101,5.508,6.757,12.23,0xbab5ab,'stucco',2.3);
- box(-38.53,4.683,-62.441,.724,4.004,.65,0xbda28e,'brickwork',2.5);
- for(let [x,z,a] of [[-48.324,-64,0],[-47.628,-58.896,PI],[-34.133,-61.097,-PI/2]]){
-  at(x,z,a);
-  box(.76,.108,.084,2.753,3.207,.178,0x47493e);
-  for(let i=0;i<18;i++)box(.76,.176+i*.161,.177,2.538,.146,.051,0x666967);
-  box(-1.56,.143,.081,1.236,2.381,.173,0x595f56);
-  box(-1.136,1.195,.195,.196,.079,.068,0xc9b891);
-  for(let j of [-3.085,2.997])pole(j,0,.133,.069,4.72,0x675d50);
-  box(.687,3.36,.38,3.173,.126,.866,0x413f3b)
- }
- at();
- for(let x of [-56.05,-54.47,-42.087,-40.836])pole(x,.046,-63.16,.079,1.148,0xe5b24c);
- box(-55.249,.066,-63.371,1.193,1.873,.732,0x657850);
- box(-55.249,1.912,-63.371,1.253,.162,.796,0x7b8e68);
- models.push(['sedan',-39.77,.032,-61.206,-PI/2,0xdbdde0]);
- shadow(-39.77,.046,-61.206,6.727,3.345);
  at()
 }
 

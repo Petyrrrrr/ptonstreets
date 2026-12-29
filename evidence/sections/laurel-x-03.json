@@ -1,0 +1,92 @@
+{
+  "id": "laurel-x-03",
+  "name": "Laurel Road approaching Jefferson from the south",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        377.372,
+        -1855.561
+      ],
+      [
+        404.94,
+        -1903.21
+      ],
+      [
+        423.18,
+        -1934.77
+      ],
+      [
+        426.687,
+        -1939.534
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    405.808,
+    -1902.685,
+    -0.5235987755982988,
+    0.05235987755982988
+  ],
+  "marker": [
+    405.808,
+    -1902.685
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Jefferson south",
+  "scope": "Overhead cables, lamp and yellow approach to the two striped crossings. The eastbound Jefferson approach is reviewed separately.",
+  "remaining": "The post spacing and lamp height are visual estimates. Vehicles hide portions of the west verge.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Blue gable and paired sidewalks southward",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jpWZTjFELWxam49Bq0Wzfw&heading=192&pitch=2&fov=84"
+    },
+    {
+      "label": "Near stop line and two striped crossings from the south",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qrDWjQA4AV1kilgwGZRCEQ&heading=15&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        405.808,
+        -1902.685,
+        -0.5235987755982988,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=n6fG6HBsWamFtu075XELKQ&heading=10&pitch=3&fov=86",
+      "observation": "Jefferson junction ahead with a short double yellow, white crossing bars and red stop on right. Poles, cables and trees along the right verge, left side opens beyond parked vehicles.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        405.808,
+        -1902.685,
+        2.6179938779914944,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=n6fG6HBsWamFtu075XELKQ&heading=190&pitch=3&fov=86",
+      "observation": "Garage gable with a dormer and broad apron on the left, pale walk crossing it. No centerline here. Pole line with lamp on the left and broad tree canopy behind the right walk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the east lamp and cable run without moving the existing Jefferson stop and crossings.",
+  "files": [
+    "laurel-review.js",
+    "road-markings.js",
+    "jefferson-north.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check whether a second wire bundle crosses behind the stop post."
+}

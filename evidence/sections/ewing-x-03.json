@@ -1,0 +1,81 @@
+{
+  "id": "ewing-x-03",
+  "name": "Ewing Street between Henry and Guyot",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1025.8589,
+        -915.3492
+      ],
+      [
+        1005.5746,
+        -1040.3873
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1016.864,
+    -979.145,
+    0.15707963267948966,
+    0.03490658503988659
+  ],
+  "marker": [
+    1016.864,
+    -979.145
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "Henry to Guyot",
+  "scope": "The residential stretch midway between the two west junctions. The camera is near 309 Ewing.",
+  "remaining": "Bearings from 304 and 309 put the sign about 4.65 m from the mapped centerline, in the modeled walk. The post sits about 3.86 m out on the 309 sightline instead. House colors and fence runs remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "304 Ewing, second sightline to the northbound speed sign",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qgNJpmYZl9XaZyu3NNMBwg&heading=331&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1016.864,
+        -979.145,
+        0.15707963267948966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fgv_X4c4xJ1foQTJHmhCZA&heading=331&pitch=2&fov=82",
+      "observation": "A 25 mph sign is on the right in the grass beside the walk. On the left, a wood fence screens a gray ranch house near a timber utility pole.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1016.864,
+        -979.145,
+        3.2986722862692828,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fgv_X4c4xJ1foQTJHmhCZA&heading=151&pitch=2&fov=82",
+      "observation": "A blue ranch with a white porch is on the left. A tall evergreen partly covers a cream two-storey house with a red door on the right. Cables run overhead.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the extra west sidewalk with turf around the model's paths and driveways. Added the pole line and fitted the northbound speed sign to the narrow grass strip beside the east walk.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Verify the curb-to-walk width beside the northbound sign from a side view before refining its offset."
+}

@@ -1,0 +1,114 @@
+{
+  "id": "spruce-x-06",
+  "name": "Spruce Street at the Linden Lane crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        903.43,
+        -267.52
+      ],
+      [
+        972.35,
+        -266.68
+      ]
+    ],
+    [
+      [
+        972.35,
+        -266.68
+      ],
+      [
+        978.72,
+        -266.6
+      ]
+    ],
+    [
+      [
+        978.72,
+        -266.6
+      ],
+      [
+        984.25,
+        -266.51
+      ]
+    ],
+    [
+      [
+        984.25,
+        -266.51
+      ],
+      [
+        1000,
+        -266.2625
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    945.217,
+    -268.112,
+    -1.5882496193148399,
+    0.03490658503988659
+  ],
+  "marker": [
+    945.217,
+    -268.112
+  ],
+  "offset": [
+    0,
+    51
+  ],
+  "label": "Linden stop",
+  "scope": "Maple to the eastern side of Linden Lane. The June 2023 camera is near 124 Spruce.",
+  "remaining": "The signs, posts and bay spacing are visual estimates. The yellow diamond is too small to read reliably from 124 Spruce. The bank, steps and brick facade need further comparison.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "View toward Maple from 102 Spruce",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gWNy95SyR_2DxAHp_jV2KQ&heading=71&pitch=2&fov=82"
+    },
+    {
+      "label": "View back to the east stop from 155 Spruce",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=otEiGFq1kJb5sFRRT4y_Tg&heading=250&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        945.217,
+        -268.112,
+        -1.5882496193148399,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-CRWqO-GXaRgGOKqdnH8ew&heading=71&pitch=2&fov=82",
+      "observation": "A bicycle and BLVD stencil sit near the left verge. On the right a low brick house with dark shutters stands behind rounded shrubs. A single stop on the right and a white bar precede the ladder crossing at Linden. A yellow diamond stands beyond.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        945.217,
+        -268.112,
+        1.5533430342749535,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-CRWqO-GXaRgGOKqdnH8ew&heading=251&pitch=2&fov=82",
+      "observation": "White bars at Maple interrupt an otherwise unstriped road. On the left, marked parking and overhead lines run past dark railings and a pale triangular porch roof above a grassy bank. Dark foliage shades the opposite sidewalk.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the Linden stop lines and opposing signs. Set seven bars on the west approach. Continued the paired curb walks, south-side bay markings and overhead lines. Left the Maple approaches without stop lines across Spruce.",
+  "files": [
+    "spruce-review.js",
+    "road-markings.js",
+    "east-maple.js",
+    "nassau-furniture.js"
+  ],
+  "nextReview": "Check the sign beyond the Linden zebra and the east stop position from the Spruce Lane corner."
+}

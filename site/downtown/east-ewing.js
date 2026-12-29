@@ -125,6 +125,8 @@ function portal(h,e,d,x,n,y,gap,soil,bank){
  for(let j=0;j<n;j++){
   const u=x+(j-(n-1)/2)*w/n;
   wall(u,y+.027,.188,w/n-.064,2.203,leaf);
+  // Brass kickplate at door base for close-up entry legibility.
+  wall(u,y+.045,.206,w/n-.12,.14,0xc2a86b);
   for(const p of [-1,1])for(const [dy,t] of [[.112,.685],[.916,.438]]){
    wall(u+p*.219,y+dy,.214,.334,t,0x19362c);
    wall(u+p*.219,y+dy+.038,.224,.293,t-.086,leaf);
@@ -134,6 +136,8 @@ function portal(h,e,d,x,n,y,gap,soil,bank){
   wall(u,y+1.715,.251,.784,.04,leaf);
   box(u+(j?-.399:.399),y+.953,.244,.075,.126,.086,0xab9468);
  }
+ // Coach lantern flanking each brick apartment entrance surround.
+ e.light(x+(n===2?w/2+.36:w/2+.32),y+1.96,.12,iron);
  box(x,y+2.252,.123,w+.469,.176,.323,trim);
  if(n===2){
   d.pediment(x,y+2.462,.259,w+.628,.627,trim,0xd4cec1);

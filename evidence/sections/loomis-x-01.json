@@ -1,0 +1,85 @@
+{
+  "id": "loomis-x-01",
+  "name": "Loomis Court at Walnut Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        750.97,
+        -1403.95
+      ],
+      [
+        681.1033169065086,
+        -1408.2681701580211
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    720.2243,
+    -1407.3455,
+    1.5009831567151233,
+    0.03490658503988659
+  ],
+  "marker": [
+    720.2243,
+    -1407.3455
+  ],
+  "offset": [
+    0,
+    -53
+  ],
+  "label": "Loomis entry",
+  "scope": "From 171 Loomis and the existing Walnut approach to the same junction. The stem is unstriped.",
+  "remaining": "The model retains the original curb height and six-bar Walnut layout. The photo shows more bars. Utility spacing and paired supports remain approximate. The red split-level elevation still uses the background model.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Walnut survey looking across the crossing and hydrant",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j5S79GQj9l_FMXNd5FtPfQ&heading=342&pitch=3&fov=86"
+    },
+    {
+      "label": "South transformer and goal from 176 Loomis",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Wjwe7z2P14NCN9gzgVTD5w&heading=254&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        720.2243,
+        -1407.3455,
+        1.5009831567151233,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7F0EDwqTJ9aev4CQ1p8MXQ&heading=254&pitch=2&fov=82",
+      "observation": "A pair of timber poles and wires stand on the left. Grass and dark driveways meet the asphalt on both sides. A red split level with matching garage and a portable goal farther along are on the right.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        720.2243,
+        -1407.3455,
+        -1.6406094968746698,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7F0EDwqTJ9aev4CQ1p8MXQ&heading=74&pitch=2&fov=82",
+      "observation": "White bars cross the street before Walnut. The stop and white line are on the right, with a red hydrant and the back of a warning diamond at left. The road beyond starts with a short yellow pair.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Kept the crossing, bar and intersection geometry from the Walnut pass. Put the missing stop face at the existing approach line, replaced the two long concrete strips with lawn and added south-side poles, drive cuts and the near hydrant.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js",
+    "walnut-review.js"
+  ],
+  "nextReview": "Count the bars from the corner return and check the first pair of timber supports against the first driveway."
+}

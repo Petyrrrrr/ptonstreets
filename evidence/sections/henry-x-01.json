@@ -1,0 +1,98 @@
+{
+  "id": "henry-x-01",
+  "name": "Henry Avenue at the parking garage",
+  "label": "18 Henry",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        37.7461,
+        -933.5242
+      ],
+      [
+        39.78,
+        -933.47
+      ],
+      [
+        102.78,
+        -931.59
+      ],
+      [
+        141.37,
+        -929.85
+      ],
+      [
+        153.02,
+        -929.34
+      ],
+      [
+        153.6663,
+        -929.3096
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    86.779,
+    -933.522,
+    -1.605703,
+    0.05236
+  ],
+  "marker": [
+    86.6632,
+    -932.0709
+  ],
+  "offset": [
+    16,
+    39
+  ],
+  "scope": "The walk from Witherspoon to the first clipped hedge and the forward sightline to Carnahan Place. The view at 32 distinguishes two separate crossings.",
+  "remaining": "The painted curb length and the shape of the splitter are estimates. The oblique view at 32 cuts off part of the nearer crossing. The garage opening remains schematic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Henry and Carnahan crossings from 32",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yHmMAiXTsMAYPVAa2Td0TQ&heading=72&pitch=-4&fov=85"
+    },
+    {
+      "label": "Garage from beyond the side road",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=joVsuIKTQvZ7RQLZWMc2uw&heading=253&pitch=3&fov=86",
+      "date": "Jun 2026"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        86.779,
+        -933.522,
+        -1.605703,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_AoLZMnYhWIQsDfiJwcCEg&heading=72&pitch=3&fov=86",
+      "observation": "A clipped hedge fills the left verge. The right side has a brick and concrete garage with a dark opening, yellow curb paint and a pair of transformers on the near pole. Short white bars cross the road ahead.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        86.779,
+        -933.522,
+        1.53589,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_AoLZMnYhWIQsDfiJwcCEg&heading=252&pitch=3&fov=86",
+      "observation": "The stop and striped crossing are visible toward Witherspoon. Wires follow the left sidewalk under a stepped brick retaining wall. A dark drive crosses the grass and shrubs on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the short yellow curb marking, hedge and verge trees. Added the white transverse bars before Carnahan and the hydrant opposite it. Retained the existing twin transformer and brick parking structure.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the west end of the transverse bars from the small lawn by the garage entrance."
+}

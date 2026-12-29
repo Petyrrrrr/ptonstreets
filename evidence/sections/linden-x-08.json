@@ -1,0 +1,84 @@
+{
+  "id": "linden-x-08",
+  "name": "Linden Lane at Henry Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        988.432,
+        -805.189
+      ],
+      [
+        980.74,
+        -871.55
+      ],
+      [
+        972.983,
+        -938.296
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    982.977,
+    -854.563,
+    0.12217304763960307,
+    0.06981317007977318
+  ],
+  "marker": [
+    982.977,
+    -854.563
+  ],
+  "offset": [
+    80,
+    -12
+  ],
+  "label": "Henry",
+  "scope": "The Henry Avenue opening and the east walk from the pair at 183 to the reverse at 190.",
+  "remaining": "The model still carries two continuous sidewalks and simplified corner houses. The hydrant, fence return and relative pole heights are unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "190 Linden. The pole and street blades stand near the timber fence. The side stop line lies beyond the bars as seen from Linden.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ruBqknojO6WvNq0O5HmVyw&heading=127&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        982.977,
+        -854.563,
+        0.12217304763960307,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j__oXrLifZYxaz2UG18XgA&heading=333&pitch=4&fov=90",
+      "observation": "White bars and a stop line cross only the right opening. A hydrant, timber fence and a pole stand across it. The driveway opposite has no stripes.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        982.977,
+        -854.563,
+        3.2637657012293966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j__oXrLifZYxaz2UG18XgA&heading=153&pitch=4&fov=90",
+      "observation": "A timber screen and two utility poles border the narrow left walk. A white gabled house with dark trim and a black porch roof faces it across a broad lawn.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the east crossing and utility poles beside the walk. Kept the stop line and gave the sign a plain metal back, as seen from 190.",
+  "files": [
+    "linden-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js"
+  ],
+  "nextReview": "Use a broadside from Henry to check the gap between the hydrant and timber fence before adding the return."
+}

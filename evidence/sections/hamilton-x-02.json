@@ -1,0 +1,87 @@
+{
+  "id": "hamilton-x-02",
+  "name": "Hamilton Avenue at the Harrison approach",
+  "label": "183 Hamilton",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1109.1797,
+        -377.5942
+      ],
+      [
+        1213.87,
+        -370.84
+      ],
+      [
+        1217.8133,
+        -370.6151
+      ]
+    ]
+  ],
+  "radius": 6.93,
+  "pose": [
+    1165.487,
+    -372.024,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    1165.6112,
+    -373.9535
+  ],
+  "offset": [
+    16,
+    39
+  ],
+  "scope": "Second half of the block up to the Harrison signal, including the striped left lane and the staggered fence along the north side. The 2026 view from 175 confirms the split sign while traffic masks the lane lettering.",
+  "remaining": "The curb line stays on the survey. Marking distances, fence positions and tree heights are estimates. The 2019 view shows a brick double garage, which the model still approximates. The 2026 view does not resolve the lower sign text.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "175 Hamilton, gate in the boards and lane sign near Harrison",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_l6Y97tYRVQRXMT8Hw7ZYg&heading=74&pitch=-4&fov=86"
+    },
+    {
+      "label": "188 Hamilton, split lane, westbound cycle stencil and stop line",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XARmRl9dgm86Z-ZyEulljA&heading=74&pitch=-6&fov=81"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1165.487,
+        -372.024,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Go5kmWjucSDmOk9k57dORQ&heading=74&pitch=3&fov=86",
+      "observation": "Tall evergreens and ivy stand against a long pale board fence on the left. Poles, a purple-leaf tree and a brick garage pair are to the right. A white divider, left arrows and ONLY lead to the lights.",
+      "date": "Oct 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1165.487,
+        -372.024,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Go5kmWjucSDmOk9k57dORQ&heading=254&pitch=3&fov=86",
+      "observation": "A white cycle marking and a small mulched tree are on the left. On the right a weathered board fence breaks at a drive and resumes in paler panels below evergreens. Sidewalks run both ways.",
+      "date": "Oct 2019"
+    }
+  ],
+  "changes": "Moved the double yellow north at the turn pocket. Added the white divider, paired arrows, ONLY, stop line and lane sign. Moved the two bicycle stencils clear and removed parked cars from the two travel lanes. Added fence sections, evergreen trees and a gap at the north drive.",
+  "files": [
+    "oakland-hamilton.js",
+    "road-markings.js",
+    "roadside.js"
+  ],
+  "nextReview": "Measure the taper start and the gap between the white divider and the near-side zebra from the north curb."
+}

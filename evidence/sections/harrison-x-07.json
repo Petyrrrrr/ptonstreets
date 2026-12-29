@@ -1,0 +1,127 @@
+{
+  "id": "harrison-x-07",
+  "name": "North Harrison along the shopping center parking lot",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1127.3033,
+        -1047
+      ],
+      [
+        1110.37,
+        -1152.72
+      ],
+      [
+        1107.78,
+        -1168.66
+      ],
+      [
+        1106.24,
+        -1178.1
+      ]
+    ],
+    [
+      [
+        1112.5422,
+        -1047
+      ],
+      [
+        1095.2416,
+        -1152.72
+      ],
+      [
+        1092.6331,
+        -1168.66
+      ],
+      [
+        1091.0883,
+        -1178.1
+      ]
+    ]
+  ],
+  "radius": 4.85,
+  "pose": [
+    1114.546,
+    -1109.968,
+    0.15707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1114.546,
+    -1109.968
+  ],
+  "offset": [
+    94,
+    -5
+  ],
+  "label": "Shop frontage",
+  "scope": "Both sides of the divided road between the pharmacy exit and the central drive. The eastern views follow the parking frontage. The west pair checks the residential edge and private drives.",
+  "remaining": "Driveway positions follow the modeled approaches. The fence, high windows and porch shapes across the median are approximate. The number of vehicles, individual trunks and the light standard are contextual. No driveway was added through the lawn at the street arrival.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "A fence follows the white house with high windows at left. White posts and a green break mark the entrance beyond the median.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GI0g31V0rD9OVGgpiaeyBw&heading=331&pitch=4&fov=90"
+    },
+    {
+      "label": "Pavement dashes mark the drives beside a pale low house and a taller porch. Cables continue along the residential side.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GI0g31V0rD9OVGgpiaeyBw&heading=151&pitch=4&fov=90"
+    },
+    {
+      "label": "Trees, lawn and cars frame the approach to the shop fronts from the street arrival.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=m2ryfvPfLE2h3MtV2eCWnQ&heading=62&pitch=-5&fov=89"
+    },
+    {
+      "label": "At the pharmacy exit, two turn arrows and a red entry restriction face the street.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r8nqeSY2Q8CUEJeP_1o7wg&heading=68&pitch=-5&fov=90"
+    },
+    {
+      "label": "The western bicycle strip has dashed edges at the drive, then diagonal hatching without posts.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GI0g31V0rD9OVGgpiaeyBw&heading=149&pitch=-14&fov=75"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1114.546,
+        -1109.968,
+        0.15707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NSYrJoV1oyts8wcSXvDp3A&heading=331&pitch=4&fov=90",
+      "observation": "A pale high window band and fence stand across the median. To the right, posts line the striped buffer by parked cars and the low white shop row.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1114.546,
+        -1109.968,
+        3.2986722862692828,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NSYrJoV1oyts8wcSXvDp3A&heading=151&pitch=4&fov=90",
+      "observation": "Mottled tree trunks and a tall brown light stand beside the walk at the parking lot. Across the median a cream house has a porch and two storeys.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Compared the line of posts and the green drive openings with the lawn across the median. Added the painted cycle buffer, the bicycle and arrow stencil and driveway dashes along the houses. Checked the street finder arrival and the sightline to the low shop row.",
+  "files": [
+    "east-harrison-lane.js",
+    "east-shopping-center.js",
+    "east-pharmacy.js",
+    "neighborhood.js",
+    "road-markings.js",
+    "harrison-review.js"
+  ],
+  "nextReview": "Check the roofline and ends of the light clerestory wall from two positions on the western sidewalk."
+}

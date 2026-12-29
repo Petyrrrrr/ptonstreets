@@ -1,0 +1,98 @@
+{
+  "id": "wiggins-x-01",
+  "name": "Wiggins Street from Greenview to Humbert",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        197.15389759001326,
+        -288.3691674227607
+      ],
+      [
+        227.06,
+        -291.22
+      ],
+      [
+        232.3,
+        -291.63
+      ],
+      [
+        275.08,
+        -294.73
+      ],
+      [
+        319.10663514555756,
+        -296.5242419551823
+      ]
+    ]
+  ],
+  "radius": 6.8,
+  "pose": [
+    250.822,
+    -295.148,
+    4.834562028024293,
+    0.06981317007977318
+  ],
+  "marker": [
+    250.822,
+    -295.148
+  ],
+  "offset": [
+    -8,
+    -53
+  ],
+  "label": "Wiggins turn",
+  "scope": "The link past Vandeventer and Humbert to the existing eastern Wiggins review.",
+  "remaining": "The end of the yellow pair, curb drainage and wire spans are estimates. The corner house and garden are simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 38 Wiggins the yellow pair breaks across Humbert beside the short zebra and hedge. Wires cross above the blue corner house.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Fv4TVnm_uVBmghEFlnc1ng&heading=244&pitch=0&fov=86"
+    },
+    {
+      "label": "Looking north from 99 Vandeventer shows the end of the yellow pair, bars across Wiggins and the low red panel opposite.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mEll4teOdAZFNW3Xz7Ox7A&heading=339&pitch=1&fov=81"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        250.822,
+        -295.148,
+        4.834562028024293,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bcgHykn4VZZviLsc1_sddA&heading=63&pitch=4&fov=90",
+      "observation": "The yellow pair breaks where Humbert opens on the left. Its short zebra meets a drain and one way arrows. Wires run over the row of cars on the right.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        250.822,
+        -295.148,
+        1.6929693744344996,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bcgHykn4VZZviLsc1_sddA&heading=243&pitch=4&fov=90",
+      "observation": "The crossing lies just before Vandeventer. A red hydrant with a pale cap stands on the left. Trimmed shrubs border a broad stone porch on the right.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Interrupted the double yellow opposite the Humbert opening and added a drain, the hydrant by Vandeventer and the southern wires. Preserved the mapped crossings.",
+  "files": [
+    "wiggins-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau-wiggins.js"
+  ],
+  "nextReview": "Check the exact gap between the first stripe east of Humbert and the far edge of the crossing."
+}

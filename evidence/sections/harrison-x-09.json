@@ -1,0 +1,172 @@
+{
+  "id": "harrison-x-09",
+  "name": "North Harrison past the bank toward Terhune Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1084.7984,
+        -1310
+      ],
+      [
+        1076.2206,
+        -1362.59
+      ],
+      [
+        1070.6375,
+        -1396.82
+      ],
+      [
+        1067.7,
+        -1414.83
+      ],
+      [
+        1064.17,
+        -1437.87
+      ],
+      [
+        1062.96,
+        -1445.79
+      ],
+      [
+        1060.7605,
+        -1460
+      ]
+    ],
+    [
+      [
+        1070.8608,
+        -1310
+      ],
+      [
+        1062.38,
+        -1362.59
+      ],
+      [
+        1057.16,
+        -1396.82
+      ],
+      [
+        1054.2033,
+        -1414.83
+      ],
+      [
+        1050.4208,
+        -1437.87
+      ],
+      [
+        1049.1205,
+        -1445.79
+      ],
+      [
+        1046.7877,
+        -1460
+      ]
+    ]
+  ],
+  "radius": 4.85,
+  "pose": [
+    1070.833,
+    -1385.199,
+    0.15707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1070.833,
+    -1385.199
+  ],
+  "offset": [
+    90,
+    5
+  ],
+  "label": "Bank frontage",
+  "scope": "Both carriageways from the north side of Valley Road past the bank and the entrance to the apartments. The principal pair looks along the east side. The views across the median check the west curb and the driveways.",
+  "remaining": "At 377 and 398 the projected end heights suggest about 15–17 m. The 15.8 m roof and 17 m stair cap are visual estimates. At 398 the modeled stair cap is about 20 pixels lower in a 1280 × 720 view. At 377 the modeled corners sit about 40 pixels farther right. The balcony depths, distant bay spacing, driveway breaks and trees are approximate. The model lacks the separate left turn pocket.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking north along the west side. Hatching and a bicycle symbol follow the houses. White flexible posts stand beyond the median.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iaEZZ1V8ZzplUXcfSHBtjA&heading=331&pitch=4&fov=90"
+    },
+    {
+      "label": "Looking south along the west side. Two broken lines replace the buffer across a drive by a brick mailbox. The lane sign stands on the median.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iaEZZ1V8ZzplUXcfSHBtjA&heading=151&pitch=4&fov=90"
+    },
+    {
+      "label": "North from 371. The first seven hatched bays have no posts. A few posts precede the green crossing.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OEQTo9tBkorUrGznut0KBg&heading=331&pitch=-13&fov=78"
+    },
+    {
+      "label": "Looking across the green crossing at 371. Green bars have white ends. A solid green panel follows the crossing and posts line the painted buffer beside it.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i0P4kOcr2euQQ7V_zbWAWw&heading=332&pitch=-7&fov=78"
+    },
+    {
+      "label": "From 377. Three levels of open balconies stand above a dark base at both ends. Ochre bands, pale siding and a projecting white cap frame the dark stair tower.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FxwtvfAdhWuolA-ybBdqOw&heading=36&pitch=8&fov=90"
+    },
+    {
+      "label": "From 398 across the median. The tower cap and the longer return overlap the corner facing Terhune Road.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=341df1iTnNphK8v1pvmBaA&heading=104&pitch=9&fov=85"
+    },
+    {
+      "label": "South of the corner, black pickets enclose only the raised patios under the balconies. Mulch, short shrubs, golden grasses and four slender trees lie between the patios and walk.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FxwtvfAdhWuolA-ybBdqOw&heading=36&pitch=0&fov=79"
+    },
+    {
+      "label": "The light metal roof slopes above three window pairs and a band of high glass at the bank.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b9CTCDKSP2CoA0LrZrgG_A&heading=60&pitch=1&fov=76"
+    },
+    {
+      "label": "The bank drive has three stepped silver roofs, brick piers and a low timber fence.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=syyyjWU25us52yHRioKVbw&heading=63&pitch=-1&fov=48"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1070.833,
+        -1385.199,
+        0.15707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OEQTo9tBkorUrGznut0KBg&heading=331&pitch=4&fov=90",
+      "observation": "Young trees divide the low houses on the left from four floors of white and dark gray walls with ochre balcony bays. On the right, white hatching leads to a group of posts near the green bicycle crossing.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1070.833,
+        -1385.199,
+        3.2986722862692828,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OEQTo9tBkorUrGznut0KBg&heading=151&pitch=4&fov=90",
+      "observation": "The bank on the left has red brick under a light overhanging roof. A bicycle symbol and arrow sit by hatching without posts. A median sign assigns the left lane to turns.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Checked the bank corner, roof and drive from the street and shop arrival. The old road model showed a dashed motor lane on each side of the median. Extended the bicycle strips beside the houses and bank and kept the near hatching free of posts. The crossing spans about 17 m, estimated from the visible bars before the solid green panel at 371. Replaced the generic three-storey brick face of OSM 1442056595 with a dark base, three upper levels, two stacks of balconies and a capped stair tower. The length and returns follow the mapped footprint. Added two short patio rails close to the building, planting and four ornamental trees behind the walk.",
+  "files": [
+    "east-harrison-shops.js",
+    "harrison-terhune.js",
+    "gardens.js",
+    "east-harrison-lane.js",
+    "harrison-review.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate the start of the northbound turn pocket in relation to the bank canopy and measure the actual median width there."
+}

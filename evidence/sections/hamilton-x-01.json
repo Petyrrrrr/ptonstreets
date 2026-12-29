@@ -1,0 +1,82 @@
+{
+  "id": "hamilton-x-01",
+  "name": "Hamilton Avenue east of Linden Lane",
+  "label": "151 Hamilton",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        999.4079,
+        -384.6763
+      ],
+      [
+        1109.1797,
+        -377.5942
+      ]
+    ]
+  ],
+  "radius": 6.93,
+  "pose": [
+    1052.74,
+    -381.252,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    1052.7387,
+    -381.2356
+  ],
+  "offset": [
+    -13,
+    -39
+  ],
+  "scope": "First half of the block from Linden toward Harrison, including the pedestrian warning sign and the edge of the trees behind the north walk. The Linden review covers the crossing itself.",
+  "remaining": "The two main views are from 2019. The parking bay ends, small sign on the north verge and exact porch colors have no recent close check. Planting and fence lengths are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "144 Hamilton, pedestrian sign with a B plate",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3JH7SDHrTP22Y7_-xAtdVw&heading=254&pitch=-2&fov=86"
+    },
+    {
+      "label": "Across Hamilton at Linden, four crossings",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Yg9gIXioi55GR_LRzMXXZw&heading=346&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1052.74,
+        -381.252,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8XejEM6iObxP64Ln-1Uq7g&heading=74&pitch=3&fov=86",
+      "observation": "Ivy climbs the trunks above a low wood fence on the left. A lamp on a timber pole and several high wires stand in front of pale blue siding and a white house to the right. Double yellow lines pass a white bicycle marking.",
+      "date": "Oct 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1052.74,
+        -381.252,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8XejEM6iObxP64Ln-1Uq7g&heading=254&pitch=3&fov=86",
+      "observation": "The walk on the left passes a pole, hedge and outlined parking space. Weathered slats and shrubs frame the right walk. A fluorescent pedestrian sign and crossing are visible at Linden.",
+      "date": "Oct 2019"
+    }
+  ],
+  "changes": "Set a pedestrian warning diamond over the small B plate, a short hedge and the broken fence behind the north path. Preserved the south utility poles, both walks and the yellow pair.",
+  "files": [
+    "oakland-hamilton.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the south curb from a closer position to see which parking spaces still have white corner marks."
+}

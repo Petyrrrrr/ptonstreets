@@ -1,0 +1,125 @@
+{
+  "id": "guyot-x-03",
+  "name": "Guyot Avenue beside the stadium gate at Walnut Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        623,
+        -1095.5499
+      ],
+      [
+        667.41,
+        -1092.87
+      ]
+    ],
+    [
+      [
+        667.41,
+        -1092.87
+      ],
+      [
+        730.04,
+        -1089.16
+      ]
+    ],
+    [
+      [
+        730.04,
+        -1089.16
+      ],
+      [
+        733.17,
+        -1088.98
+      ]
+    ],
+    [
+      [
+        733.17,
+        -1088.98
+      ],
+      [
+        739.81,
+        -1088.62
+      ]
+    ],
+    [
+      [
+        739.81,
+        -1088.62
+      ],
+      [
+        745.92,
+        -1088.26
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    675.6359,
+    -1091.2574,
+    -1.6231562043547263,
+    0.03490658503988659
+  ],
+  "marker": [
+    675.6359,
+    -1091.2574
+  ],
+  "offset": [
+    0,
+    -54
+  ],
+  "label": "Track entrance",
+  "scope": "The field boundary, emergency gate and west approach to Walnut, seen near 168 Guyot.",
+  "remaining": "The imagery is from 2023. The existing fence follows its earlier mapped alignment. The emergency gate is suggested on that line and remains closed in the model. Plaque text, gate position, wall heights and foliage are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Field gate, low block wall and school plaques facing south",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EvgxTknRxA8OsS2D-Juthg&heading=165&pitch=0&fov=85"
+    },
+    {
+      "label": "Field fence from farther west at 153 Guyot",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=J5_Eq48c3-3fWjpUG_V5IA&heading=74&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        675.6359,
+        -1091.2574,
+        -1.6231562043547263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EvgxTknRxA8OsS2D-Juthg&heading=73&pitch=2&fov=82",
+      "observation": "Young trees and a blue accessibility panel stand beside the south sidewalk. A dark mesh fence stands above a short block wall. Across the street, driveways reach directly into grass. Ahead are yellow lines, a bicycle marking and a stop at Walnut.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        675.6359,
+        -1091.2574,
+        1.5184364492350666,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EvgxTknRxA8OsS2D-Juthg&heading=253&pitch=2&fov=82",
+      "observation": "The open field gate on the left bears an emergency vehicle notice. A short yellow curb runs along the walk and a timber transformer pole stands beyond it. A yellow goalpost and bleachers are visible across the track. Drives and lawn line the right edge.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the low masonry base and small signs along the existing field fence, a paved gate approach, yellow curb, accessibility sign, poles and street trees. Kept the south walk to Walnut and replaced the opposite concrete with turf. Added the short center pair and bicycle marking.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "network.js",
+    "school-fields.js",
+    "approaches.js"
+  ],
+  "nextReview": "Use a newer view perpendicular to the emergency gate to verify the opening width, wall height and position relative to the sidewalk."
+}

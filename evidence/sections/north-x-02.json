@@ -1,0 +1,87 @@
+{
+  "id": "north-x-02",
+  "name": "North Stanworth Drive by the recreation fence",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -305.953,
+        -769.492
+      ],
+      [
+        -343.47,
+        -769.91
+      ],
+      [
+        -377.664,
+        -771.111
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -341.158,
+    -771.218,
+    1.5533430342749535,
+    0.05235987755982988
+  ],
+  "marker": [
+    -341.158,
+    -771.218
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Play edge",
+  "scope": "The approach to the zebra, low dark fence and planted screen, looking back toward the garage end.",
+  "remaining": "The exact crossing station and cabinet size are estimated. The low yellow object across the road is unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking back across the parking bays",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bPIL7OBzbIVC1c8Gocj19A&heading=249&pitch=3&fov=86"
+    },
+    {
+      "label": "Red hydrant and porch rails at the north end",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kX4tVRtwDzbftqfc5SGxVg&heading=150&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -341.158,
+        -771.218,
+        1.5533430342749535,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RuEbuvcZUD8owbPvnagCAg&heading=251&pitch=3&fov=86",
+      "observation": "Black-railed steps connect to pale walk left beyond grass and trees, parallel spaces left and head-in bays at right overhung by trees with a low yellow hydrant or post.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -341.158,
+        -771.218,
+        -1.5882496193148399,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RuEbuvcZUD8owbPvnagCAg&heading=71&pitch=3&fov=86",
+      "observation": "Black fence on left in front of upright evergreens and beds. Yellow pedestrian warning right at white crossing. Pale gabled fronts and small green cabinets to right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the midblock zebra, a dark fence and a green service cabinet. Preserved the existing railings and western court.",
+  "files": [
+    "north-review.js",
+    "road-markings.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Check the screen break and measure the zebra from the nearest building corner."
+}

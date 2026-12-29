@@ -1,0 +1,122 @@
+{
+  "id": "terhune-x-02",
+  "name": "Terhune Road at Turner Court",
+  "label": "Turner Court",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        175.7382,
+        -1443.0245
+      ],
+      [
+        181.13,
+        -1446.24
+      ],
+      [
+        192.29,
+        -1453.99
+      ],
+      [
+        210.55,
+        -1468.05
+      ],
+      [
+        222.88,
+        -1477.96
+      ],
+      [
+        229.59,
+        -1482.69
+      ],
+      [
+        237.45,
+        -1487.89
+      ],
+      [
+        246.1,
+        -1492.56
+      ],
+      [
+        255.22,
+        -1496.66
+      ],
+      [
+        263.78,
+        -1499.45
+      ],
+      [
+        270.81,
+        -1501.58
+      ],
+      [
+        273.2157,
+        -1502.0861
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    222.583,
+    -1476.213,
+    -0.907571,
+    0.05236
+  ],
+  "marker": [
+    221.8469,
+    -1477.1296
+  ],
+  "offset": [
+    -18,
+    -44
+  ],
+  "scope": "The downhill warning pair, hydrant, and the side-street mouth at 38. The view from 28 checks the same bend beyond the warnings.",
+  "remaining": "Positions along the slope are estimates. The corner house remains a generic gable without its three dormers or screened porch.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Warning plates and hydrant at 38",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YXcW6S5TnJLaKCpxMna6Hw&heading=212&pitch=0&fov=38"
+    },
+    {
+      "label": "Bend below the warnings from 28",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VVl9MJ1_bstPyAnyOWM1LA&heading=209&pitch=-1&fov=71"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        222.583,
+        -1476.213,
+        -0.907571,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YXcW6S5TnJLaKCpxMna6Hw&heading=32&pitch=3&fov=86",
+      "observation": "White bars cross the entrance to Turner Court at right, near a NO OUTLET diamond and a porch below three dormers. A low white fence and overhead wires border the left walk.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        222.583,
+        -1476.213,
+        2.234021,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YXcW6S5TnJLaKCpxMna6Hw&heading=212&pitch=3&fov=86",
+      "observation": "Two yellow stop warnings flank the descent toward Mount Lucas. A red hydrant stands against a dark board fence on the left and a timber pole rises beside the opposite warning.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added two STOP AHEAD diamonds with separate plates, the red hydrant, timber fence and a NO OUTLET sign across the side road. Interrupted the yellow pair at the entrance. Kept the existing Turner zebra and stop bar.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the dormer spacing and porch depth from inside Turner Court."
+}

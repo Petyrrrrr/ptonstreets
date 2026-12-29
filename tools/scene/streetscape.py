@@ -103,19 +103,30 @@ def vehicle(name,suv=False,van=False):
   for pos in [-1.101,-.015]:
    box(j*.949,pos,deck-.174,.037,.195,.035,chrome)
   box(j*.924,0,.33,.064,2.035,.09,iron)
+  box(j*.922,front-.45,deck-.22,.022,.16,.042,'d48f40G')
   for y in [-1.419,1.425]:
    r=.366 if suv else .336
+   tube((j*.68,y,r+.02),(j*.89,y,r+.02),r+.068,tire,n=18)
    tube((j*.723,y,r),(j*.983,y,r),r,tire,n=24)
    tube((j*.978,y,r),(j*.99,y,r),r*.705,chrome,n=20)
    tube((j*.991,y,r),(j*.996,y,r),r*.634,steel,n=20)
    for k in range(7):
     t=tau*k/7;tube((j*.998,y,r),(j*.999,y+r*.631*cos(t),r+r*.631*sin(t)),.028,chrome,.015,5)
    tube((j*.998,y,r),(j*1.013,y,r),.064,chrome,n=9)
+  box(j*.63,front-.01,.395,.22,.06,.085,iron,.012)
+  box(j*.63,front+.018,.395,.14,.02,.052,'dfebe5G')
  box(0,front-.02,deck-.28,.704,.094,.248,iron,.018)
  for j in range(4):box(0,front+.029,deck-.358+j*.055,.694,.013,.009,chrome)
  for y in [rear-.014,front+.026]:box(0,y,.52,.369,.022,.159,'edddae')
  box(0,rear-.011,deck-.211,.704,.038,.021,chrome)
  box(0,front+.008,.36,.962,.047,.088,tire)
+ box(0,rear+.02,.31,1.38,.12,.14,tire,.02)
+ tube((-.52,rear+.12,.27),(-.52,rear-.035,.27),.036,chrome,n=10)
+ for wx in [-.32,.18]:
+  tube((wx,1.36,deck+.035),(wx+.42,1.24,deck+.095),.011,tire,n=5)
+ if suv:
+  tube((0,back+.04,deck+.07),(.28,back+.03,deck+.16),.011,tire,n=5)
+ box(0,topback+.32,H+.028,.042,.15,.064,paint,.012)
  finish(name)
 def coach():
  start()
@@ -166,18 +177,25 @@ def coach():
 
 def bench():
  start()
- for x in [-.752,.752]:
+ for x in [-.752,0,.752]:
   for a in [-1,1]:
-   tube((x,a*.285,.012),(x,a*.157,.464),.042,iron,.032)
-   box(x,a*.285,.028,.113,.155,.046,iron)
-  tube((x,-.279,.433),(x,.28,.433),.048,iron)
-  tube((x,.224,.417),(x,.378,1.014),.039,iron)
-  tube((x,.28,.713),(x,-.257,.713),.032,iron)
-  tube((x,-.226,.461),(x,-.249,.713),.031,iron)
+   tube((x,a*.285,.012),(x,a*.157,.464),.042 if x else .028,iron,.032 if x else .024)
+   if x:
+    box(x,a*.285,.028,.125,.165,.046,iron,.01)
+  tube((x,-.279,.433),(x,.28,.433),.048 if x else .028,iron)
+  tube((x,.224,.417),(x,.378,1.014),.039 if x else .026,iron)
+  if x:
+   tube((x,.28,.713),(x,-.257,.713),.032,iron)
+   tube((x,-.226,.461),(x,-.249,.713),.031,iron)
+   # Cast-iron armrest scroll front & side rail brace
+   tube((x,-.257,.713),(x,-.308,.655),.024,iron,n=8)
+   tube((x,-.21,.22),(x,.21,.22),.022,iron,n=8)
+ # Lower horizontal cross-stretcher linking legs
+ tube((-.752,0,.22),(.752,0,.22),.022,iron,n=8)
  for i in range(6):
-  box(0,-.219+i*.089,.485-.026*sin(i*.63),1.844,.079,.051,'93593a',.009)
+  box(0,-.219+i*.089,.485-.026*sin(i*.63),1.844,.079,.051,'93593a' if i%2 else '895335',.011)
  for i in range(5):
-  box(0,.212+i*.026,.589+i*.09,1.844,.043,.078,'996340',.01)
+  box(0,.212+i*.026,.589+i*.09,1.844,.043,.078,'996340' if i%2 else '8e5a39',.011)
  finish('bench')
 def cycle():
  start()
@@ -196,33 +214,52 @@ def cycle():
  finish('bike')
 def binmodel():
  start()
+ # Base pedestal flange & recessed dark inner liner
+ tube((0,0,.0),(0,0,.048),.292,iron,.276,20)
  tube((0,0,.044),(0,0,.873),.262,iron,.315,16)
  for i in range(16):
   a=i*pi/8
-  tube((.273*cos(a),.273*sin(a),.081),(.333*cos(a),.333*sin(a),.87),.018,steel,n=5)
- for z,r in [(.12,.294),(.835,.346),(.874,.355),(.928,.254)]:
-  tube((0,0,z),(0,0,z+.044),r,iron,n=22)
- tube((0,0,.916),(0,0,.976),.193,'141717',n=16)
+  tube((.273*cos(a),.273*sin(a),.081),(.333*cos(a),.333*sin(a),.87),.019,steel,n=5)
+ for z,r in [(.12,.296),(.48,.318),(.835,.348),(.874,.358),(.928,.256)]:
+  tube((0,0,z),(0,0,z+.044),r,iron,n=24)
+ tube((0,0,.916),(0,0,.976),.193,'141717',n=18)
  finish('litter')
 def cafe():
  start()
- tube((0,0,.008),(0,0,.05),.31,iron,.23,16);tube((0,0,.045),(0,0,.776),.057,iron,.034)
- tube((0,0,.756),(0,0,.814),.433,'baa17b',n=24)
+ # Weighted 4-foot cast-iron bistro base, fluted column & beveled wood top
+ tube((0,0,.008),(0,0,.052),.31,iron,.23,18);tube((0,0,.045),(0,0,.756),.057,iron,.038,12)
+ for k in range(4):
+  a=k*pi/2+pi/4
+  tube((0,0,.075),(.33*cos(a),.33*sin(a),.022),.028,iron,.022,6)
+  tube((0,0,.74),(.26*cos(a),.26*sin(a),.755),.016,iron,n=5)
+ tube((0,0,.752),(0,0,.778),.438,iron,n=28)
+ tube((0,0,.764),(0,0,.816),.433,'baa17b',n=28)
  for i in [-1,1]:
   for a in [-1,1]:
    for b in [-1,1]:
-    tube((i*.771+a*.209,b*.19,.01),(i*.771+a*.186,b*.17,.455),.014,iron,n=6)
-   tube((i*.94,a*.182,.421),(i*.986,a*.193,.913),.017,iron,n=6)
-  for k in range(5):box(i*.771,-.172+k*.087,.448,.416,.078,.036,'926343',.007)
-  for k in range(3):box(i*(.975+.009*k),0,.738+.073*k,.038,.404,.064,'926343',.007)
+    tube((i*.771+a*.209,b*.19,.01),(i*.771+a*.186,b*.17,.455),.015,iron,n=6)
+   tube((i*.771+a*.198,-.175,.18),(i*.771+a*.198,.175,.18),.011,iron,n=5)
+   tube((i*.94,a*.182,.421),(i*.986,a*.193,.913),.018,iron,n=6)
+  tube((i*.986,-.193,.913),(i*.986,.193,.913),.016,iron,n=6)
+  for k in range(5):box(i*.771,-.172+k*.087,.448,.416,.078,.036,'926343',.008)
+  for k in range(3):box(i*(.975+.009*k),0,.738+.073*k,.038,.404,.064,'926343',.008)
  finish('cafe')
 def hydrant():
  start();red='af3627M'
- for z,r,h,c in [(0,.205,.097,iron),(.09,.151,.495,red),(.557,.186,.064,red),(.602,.122,.12,red)]:
-  tube((0,0,z),(0,0,z+h),r,c,n=14)
+ for z,r,h,c in [(0,.212,.097,iron),(.09,.151,.495,red),(.557,.192,.064,red),(.602,.124,.12,red)]:
+  tube((0,0,z),(0,0,z+h),r,c,n=16)
  ball(0,0,.733,.15,.15,.131,red)
- tube((-.241,0,.462),(.241,0,.462),.09,red,n=11)
- tube((0,0,.843),(0,0,.901),.04,bronze,n=6)
+ # Side hose nozzles + bronze caps & front steamer/pumper nozzle
+ tube((-.245,0,.462),(.245,0,.462),.088,red,n=12)
+ for s in [-1,1]:
+  tube((s*.242,0,.462),(s*.272,0,.462),.068,bronze,n=6)
+ tube((0,.11,.43),(0,.228,.43),.108,red,n=14)
+ tube((0,.224,.43),(0,.256,.43),.082,bronze,n=6)
+ # Bonnet flange bolts
+ for k in range(8):
+  a=k*tau/8
+  tube((.174*cos(a),.174*sin(a),.545),(.174*cos(a),.174*sin(a),.63),.014,iron,n=5)
+ tube((0,0,.843),(0,0,.905),.042,bronze,n=6)
  finish('hydrant')
 if __name__=='__main__':
  vehicle('sedan');vehicle('estate',True);vehicle('delivery',True,True)

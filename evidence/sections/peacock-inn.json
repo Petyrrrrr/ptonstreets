@@ -38,13 +38,18 @@
     0.10472,
     0.069813
   ],
-  "scope": "The inn has a raised white veranda opposite the Palmer House wall. Its upper central bay faces the two flights of steps. A drive separates the inn from the next white house.",
-  "remaining": "The upper porch profile and dormers combine the 2015 survey with partial views through foliage. The canopy, steps, placement of the banner and garden walls are approximate.",
+  "scope": "The inn’s dark porch and white-trimmed upper bay face the Palmer House wall. The public sidewalk runs between the planted terrace and the grass verge. The service drive separates the inn from the next white house.",
+  "remaining": "The 2015 survey helps set the roof heights. The garden walls, banner, side steps, planting and terrace furnishings are visual estimates. Deep shadow obscures the ground-floor doorway. Trees hide the ends of the porch and much of the drive.",
   "photos": [],
   "panoramas": [
     {
       "label": "Veranda and terraces · Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=244&pitch=7&fov=90&pano=xVzQZ3H-hRsmiEIlDTr3wg"
+    },
+    {
+      "label": "Porch return and garden steps from the driveway",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=210&pitch=6&fov=85&pano=WV3jgBf0hNcYP0gQMRBnOA",
+      "date": "Jun 2026"
     }
   ],
   "pair": [
@@ -57,7 +62,7 @@
         0.069813
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=334&pitch=4&fov=90&pano=xVzQZ3H-hRsmiEIlDTr3wg",
-      "observation": "A white house beyond the drive has two end chimneys, dark shutters and a shallow roof. The hedge runs beside the walk. Across the road, ivy crosses the brickwork between projecting piers.",
+      "observation": "A pale sidewalk crosses the drive behind a grass verge. Two weathered rails meet the hedge. The white house beyond has two end chimneys, dark shutters and a shallow roof. Across the road, ivy crosses brickwork between projecting piers.",
       "date": "Jun 2026",
       "horizontalFov": 90
     },
@@ -70,12 +75,12 @@
         0.069813
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=154&pitch=4&fov=90&pano=xVzQZ3H-hRsmiEIlDTr3wg",
-      "observation": "The estate wall and overhead wires follow the road on the left. A blue parking sign and red patio umbrellas stand on the right under the trees.",
+      "observation": "The estate wall and overhead wires follow the road on the left. A blue garage sign stands in the grass verge on the right. Red patio umbrellas are just visible through the trees.",
       "date": "Jun 2026",
       "horizontalFov": 90
     }
   ],
-  "changes": "Modeled the gambrel, projecting bay, porch, low walls, umbrellas and planted terrace. Added the separate gabled house beyond the drive and a finder view from the road.",
+  "changes": "Modeled the gambrel, gabled house beyond the drive and finder view from the road. Moved the planted walls and two six-riser flights clear of the sidewalk. Set the banner in the grass verge and restored the parking sign, short rail and hedge. Leveled the veranda and added the canted upper bay, dark posts, metal rail and sloping side return.",
   "files": [
     "bayard-lane.js",
     "bayard-inn.js",
@@ -83,5 +88,5 @@
     "bayard.js",
     "west-returns.js"
   ],
-  "nextReview": "Look back from the north driveway to verify the porch return and the position of the second stair relative to the square bay."
+  "nextReview": "From a clear view across the driveway, check where the sloping side rail meets the pavement and how far the upper porch projects over it."
 }

@@ -1,0 +1,91 @@
+{
+  "id": "ewing-x-02",
+  "name": "Henry Avenue at Ewing Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1047.5755,
+        -790.5568
+      ],
+      [
+        1033.3,
+        -869.48
+      ]
+    ],
+    [
+      [
+        1033.3,
+        -869.48
+      ],
+      [
+        1025.8589,
+        -915.3492
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1036.657,
+    -851.105,
+    0.17453292519943295,
+    0.03490658503988659
+  ],
+  "marker": [
+    1036.657,
+    -851.105
+  ],
+  "offset": [
+    -111,
+    -6
+  ],
+  "label": "Henry Avenue",
+  "scope": "The side street on the west and the facing houses. The camera is near 273 Ewing.",
+  "remaining": "The two bearings place the post at the outer edge of the modeled verge. Fence lengths, garage doors, roof profiles and the obscured post height remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "284 Ewing, looking back to the southbound speed sign past the fence",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oM33qYjYl_uMLBthbp2F7w&heading=150&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1036.657,
+        -851.105,
+        0.17453292519943295,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9_d12Frc90h0waR8BGn17A&heading=330&pitch=2&fov=82",
+      "observation": "Henry enters on the left behind fencing. A white stop bar crosses its mouth. A tan double garage with a gable and a white dormer stand on the right beyond the sidewalk.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1036.657,
+        -851.105,
+        3.3161255787892263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9_d12Frc90h0waR8BGn17A&heading=150&pitch=2&fov=82",
+      "observation": "A 25 mph sign stands on the right beside gray fence boards. The only continuous sidewalk is on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the mapped Henry corner and its stop line. Returned the west pavement to grass on both approaches, continued the board fence and set the southbound speed sign using bearings from 273 and 284 Ewing.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Measure the double garage width against the eastern drive mouth from north of Henry."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "turner-x-02",
+  "name": "Turner Court between the bend and the island",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        282.8964856878917,
+        -1440.508661785253
+      ],
+      [
+        291.07,
+        -1439.1
+      ]
+    ],
+    [
+      [
+        291.07,
+        -1439.1
+      ],
+      [
+        343.39,
+        -1434.94
+      ]
+    ],
+    [
+      [
+        343.39,
+        -1434.94
+      ],
+      [
+        349.26,
+        -1435.1
+      ]
+    ],
+    [
+      [
+        349.26,
+        -1435.1
+      ],
+      [
+        355.75,
+        -1436.78
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    311.4946,
+    -1437.4262,
+    -1.6580627893946132,
+    0.03490658503988659
+  ],
+  "marker": [
+    311.4946,
+    -1437.4262
+  ],
+  "offset": [
+    0,
+    53
+  ],
+  "label": "Turner straight",
+  "scope": "The straight approach from 24 Turner. A second view beside the circle identifies the large portico beyond the trees.",
+  "remaining": "Pole spacings, the scale of the portable goal and private driveway depths are estimates. The temporary yard sign and parked vehicles are omitted.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach around the outer bend from 3 Turner",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_UJarozPpmBruOXLUgogmA&heading=123&pitch=2&fov=82"
+    },
+    {
+      "label": "Tall portico and the clipped corners of the two garage doors",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zs7EOWtjpuSxXEqlRihDTw&heading=68&pitch=3&fov=78"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        311.4946,
+        -1437.4262,
+        -1.6580627893946132,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0x85-O7yCVaVWj6ILazA7g&heading=75&pitch=2&fov=82",
+      "observation": "A driveway meets the grass verge at left. At right the concrete walk passes a low gray house over a brick skirt and a timber pole. A basketball goal marks the fork. Beyond it is a cream house with a tall portico, dark garage doors and shutters.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        311.4946,
+        -1437.4262,
+        1.4835298641951802,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0x85-O7yCVaVWj6ILazA7g&heading=255&pitch=2&fov=82",
+      "observation": "The walk follows the left curb past drive aprons and a transformer pole. A pale house with a side gable stands behind it. Rounded shrubs climb the lawn toward a pale upper floor over brick on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Retained the right walk and changed the opposite strip to grass. Added the timber supports, drive cuts and goal. Fitted the twin garage and columned porch on the existing stepped plan at the far end.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js",
+    "court-houses.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the grade of the uphill driveway just before the fork and locate the house corner relative to the hoop."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "greenview-x-02",
+  "name": "Greenview Avenue at the cemetery entrance",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        173.892,
+        -378.484
+      ],
+      [
+        163.52,
+        -440.05
+      ],
+      [
+        164.45,
+        -443.62
+      ],
+      [
+        167.02,
+        -446.5
+      ],
+      [
+        169.31,
+        -447.58
+      ],
+      [
+        172.31,
+        -448.42
+      ],
+      [
+        192.64,
+        -453.468
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    163.94,
+    -423.391,
+    0.12217304763960307,
+    0.05235987755982988
+  ],
+  "marker": [
+    163.94,
+    -423.391
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Gate bend",
+  "scope": "Road turning around the open gate and the line of pointed boards. The second angle looks back along the fence.",
+  "remaining": "The fence return is partly screened by shrubs. Panel height and the inside hedge length remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Lamp over the road and trimmed hedge on the east",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=seKLEUe0te5vCXpm4ZM-lw&heading=8&pitch=2&fov=84"
+    },
+    {
+      "label": "Stop post against the weathered pointed boards",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aJF7A6huVzbXW2Q0k-645A&heading=282&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        163.94,
+        -423.391,
+        0.12217304763960307,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LF-ncnqBcjhZEguJly34xw&heading=333&pitch=3&fov=86",
+      "observation": "The road turns sharply right. Cemetery drive straight ahead between open black gates. Red hydrant beside last brown lamp pole on left, grey timber panels directly beyond the bend to right. Low hedge at inside of curve.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        163.94,
+        -423.391,
+        -3.01941960595019,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LF-ncnqBcjhZEguJly34xw&heading=153&pitch=3&fov=86",
+      "observation": "Black metal cemetery fence just behind poles on right with no sidewalk. Concrete path beside clipped hedge on left. Unmarked road.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a hydrant by the last pole, low hedge around the inner curve and weathered timber panels near the drive. Preserved the gate opening. Placed the westbound stop by the timber fence.",
+  "files": [
+    "greenview-review.js",
+    "network.js",
+    "nassau-cemetery.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate the join between weathered boards and the next iron fence."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "harrison-x-02",
+  "name": "North Harrison from Spruce Circle to Hamilton Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1242.5738,
+        -261
+      ],
+      [
+        1240.49,
+        -271.29
+      ],
+      [
+        1232.03,
+        -318.83
+      ],
+      [
+        1225.53,
+        -361.86
+      ],
+      [
+        1224.39,
+        -370.24
+      ],
+      [
+        1222.92,
+        -379.04
+      ],
+      [
+        1220.6141,
+        -394
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    1227.359,
+    -331.242,
+    0.15707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1227.359,
+    -331.242
+  ],
+  "offset": [
+    -79,
+    0
+  ],
+  "label": "Hamilton",
+  "scope": "The brick ends at Spruce Circle, the two edges of the approach to the Hamilton traffic lights and the first houses across the junction.",
+  "remaining": "The photographed fence reads as continuous. A short opening preserves the estimated approach to the house on mapped footprint 488903253. Heights, ends and the width of the grass triangle are estimates. Lane width and the start of the taper are approximate. The cabinet and curb panel are unresolved. Later work at this junction may differ from September 2019.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The timber fence returns west behind a triangle of lawn beneath a pine. A red curb panel, signal pole and gray cabinet stand at the corner.",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7qVxiuHrENTc_EXjk1bTwA&heading=250&pitch=4&fov=90"
+    },
+    {
+      "label": "From near Hamilton, the guardrail follows the raised walk on the left. The boards on the right end by a drive. A bicycle symbol and a left turn arrow are visible.",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7qVxiuHrENTc_EXjk1bTwA&heading=151&pitch=4&fov=90"
+    },
+    {
+      "label": "Offset roof on the long low north row and the path behind the buildings",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=G1O80wvKraH9thoAtCkuSA&heading=249&pitch=5&fov=88"
+    },
+    {
+      "label": "Entrance to Spruce Circle with brick gables, pale siding and a hanging sign",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pGfDGXopQ19h74x8danCVA&heading=249&pitch=5&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1227.359,
+        -331.242,
+        0.15707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rXIjb_gmOYO7VQSZ5s-dxQ&heading=331&pitch=4&fov=90",
+      "observation": "A tall board fence runs close to the left walk. A low metal guardrail follows the other side. A left arrow and ONLY precede the striped crossing and signals. A white house stands beyond the corner.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1227.359,
+        -331.242,
+        3.2986722862692828,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rXIjb_gmOYO7VQSZ5s-dxQ&heading=151&pitch=4&fov=90",
+      "observation": "A parking restriction sign and a 25 mph sign stand along the street. Low brick gable ends sit back on the lawn at right. A taller pale building rises behind a fence on the left.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Set a timber fence and its corner return behind the west walk and a low steel rail opposite. The September views from 86 and 88 show both edges of the approach. Shifted the center stripes west for the left turn lane and added its arrow and ONLY marking without moving the curbs.",
+  "files": [
+    "harrison-review.js",
+    "east-harrison-block.js",
+    "east-palisade.js",
+    "east-lloyd.js",
+    "east-residences.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Compare the 2019 driveway and turn pocket with a current view from the southwest corner of Hamilton."
+}

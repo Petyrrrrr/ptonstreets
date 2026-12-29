@@ -1,0 +1,99 @@
+{
+  "id": "sylvia-x-02",
+  "name": "Sylvia Beach Way at the garage entrance",
+  "label": "Garage lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        58.614,
+        -220.9726
+      ],
+      [
+        58.97,
+        -220.71
+      ],
+      [
+        62.34,
+        -220
+      ],
+      [
+        98.28,
+        -220.45
+      ],
+      [
+        101.15,
+        -221.41
+      ],
+      [
+        102.1822,
+        -223.2898
+      ]
+    ]
+  ],
+  "radius": 2.26,
+  "pose": [
+    79.608,
+    -218.899,
+    -1.570796,
+    0.05236
+  ],
+  "marker": [
+    79.5923,
+    -220.216
+  ],
+  "offset": [
+    34,
+    23
+  ],
+  "scope": "The bend from the library loading bay, along the parking deck and around to the east.",
+  "remaining": "Bay widths and the height of the clearance bar are approximate. The garage is closed scenery. The utility equipment only represents the silhouette visible from the street.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Garage deck and stair seen from the library",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kcfYWj63t5pBHIqRJYOLcw&heading=159&pitch=3&fov=86"
+    },
+    {
+      "label": "Eastern end of the service wall",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UUhSVIfqaQ9ntHEh7EnxdQ&heading=159&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        79.608,
+        -218.899,
+        -1.570796,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nTxzEq1deM6_hQfWKEfbBA&heading=70&pitch=3&fov=86",
+      "observation": "A curved black fence with planted gaps follows the left edge. A slim concrete walk passes the brick parking structure on the right. Dark louvers repeat under pale lintels and a parking restriction stands near the curb. The road turns left ahead.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        79.608,
+        -218.899,
+        1.570796,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nTxzEq1deM6_hQfWKEfbBA&heading=250&pitch=3&fov=86",
+      "observation": "The parking entrance on the left has white letters on black, a yellow hanging bar and an entry arm. A metal cabinet projects above it. Yellow equipment stands behind the high iron fence on the right. A truck obscures part of the bend.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the green parking board and blank wall with a brick and louvered base, black entrance fascia, yellow height bar and entry arm. Added the parking restrictions, fence planting and equipment visible over the top.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js",
+    "nassau-civic.js"
+  ],
+  "nextReview": "Count the louvers and measure the two opening widths against the deck piers from a view perpendicular to the wall."
+}

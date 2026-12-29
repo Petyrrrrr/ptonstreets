@@ -1,0 +1,101 @@
+{
+  "id": "ewing-x-11",
+  "name": "Ewing Street north of the Harrison fork",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        859.88,
+        -1940.34
+      ],
+      [
+        851.44,
+        -1997.93
+      ]
+    ],
+    [
+      [
+        851.44,
+        -1997.93
+      ],
+      [
+        850.83,
+        -2002.04
+      ]
+    ],
+    [
+      [
+        850.83,
+        -2002.04
+      ],
+      [
+        845.0164,
+        -2049.8112
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    849.457,
+    -1995.213,
+    0.13962634015954636,
+    0.03490658503988659
+  ],
+  "marker": [
+    849.457,
+    -1995.213
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "570 Ewing",
+  "scope": "The first stretch beyond North Harrison, looking along both curbs from 570 Ewing.",
+  "remaining": "The two headings and the position at 575 support the side of the path. Its width, verge depth, fence length, post spacing and signs are estimates. The forked drive and garage remain generic. The walk boundary is unchanged.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "575 Ewing looking south past the school speed plate",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D2TdQTid_z-X2rCOG5TFEA&heading=152&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        849.457,
+        -1995.213,
+        0.13962634015954636,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tVNMXzzu2czoQp6f5OPHNA&heading=332&pitch=2&fov=82",
+      "observation": "The right curb carries a dark asphalt path against the trees. A SLOW diamond stands on the right. The yellow pair is faded. The left white edge passes overhead wires, a mailbox and a forked drive leading to two garage doors under a taupe upper floor.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        849.457,
+        -1995.213,
+        3.2812189937493397,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tVNMXzzu2czoQp6f5OPHNA&heading=152&pitch=2&fov=82",
+      "observation": "The asphalt path is now on the left beside a fenced field. On the right a white stripe and a row of poles border the grass without a sidewalk. The view from 575 also shows a yellow SCHOOL header over a conditional 25 limit.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the two visible concrete ribbons with a dark path on the east and grass on the west, leaving the drive openings. Added the school and SLOW plates, west wire run, field fence and a mailbox.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Look back from the east path opposite the twin garage and check the school sign setback against the end of the field fence."
+}

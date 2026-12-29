@@ -1,0 +1,84 @@
+{
+  "id": "linden-x-01",
+  "name": "Linden Lane above Nassau Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        952.713,
+        -13.991
+      ],
+      [
+        959.51,
+        -90.31
+      ],
+      [
+        963.397,
+        -125.977
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    959.042,
+    -69.6,
+    -0.08726646259971647,
+    0.06981317007977318
+  ],
+  "marker": [
+    959.042,
+    -69.6
+  ],
+  "offset": [
+    -80,
+    -12
+  ],
+  "label": "Nassau rise",
+  "scope": "The climb from Nassau to the closely spaced porches around 16 and 20 Linden.",
+  "remaining": "The grade and footprints follow the town model. The two very different porch fronts, the stone edge and the parking strip remain simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "20 Linden. Looking back past the blue porch and east pole to the low stone edging opposite.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qpLKRSXWcsBBElFW9zJ-cw&heading=165&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        959.042,
+        -69.6,
+        -0.08726646259971647,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9d6mMPBt5OesCHp7qvvnvg&heading=345&pitch=4&fov=90",
+      "observation": "On the left, two stairs rise to a long porch below shingled dormers. Across the road a leaning utility pole stands against a pale blue house with white fretwork.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        959.042,
+        -69.6,
+        3.0543261909900763,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9d6mMPBt5OesCHp7qvvnvg&heading=165&pitch=4&fov=90",
+      "observation": "The road descends under trees toward the open bays across Nassau. A white fence lines the left walk. Parked cars sit against the right curb.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the run of utility poles on the east curb. The pole spacing and cable heights are estimates from the two views.",
+  "files": [
+    "linden-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js"
+  ],
+  "nextReview": "Use a broadside view from 20 to separate the shingled double porch from the adjacent beige gable."
+}

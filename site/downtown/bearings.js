@@ -1,4 +1,19 @@
 // Station coordinates use the street grid. The external links use true bearings.
+const compassNames={
+ N:'north',NE:'northeast',E:'east',SE:'southeast',
+ S:'south',SW:'southwest',W:'west',NW:'northwest'
+};
+const compassPoints=Object.keys(compassNames);
+export function compassHeading(yaw){
+ // Grid north is 340° in the survey. Yaw increases when turning left.
+ const degrees=(Math.round(340-yaw*180/Math.PI)%360+360)%360;
+ return {degrees,point:compassPoints[Math.round(degrees/45)%8]}
+}
+
+export function compassLabel(point,degrees){
+ return 'Facing '+compassNames[point]+', '+degrees+(degrees===1?' degree':' degrees')
+}
+
 // Keep the photo in Google Maps. No external requests until a user opens a link.
 // On the desktop web panorama the query's FOV sets the vertical angle.
 // The inherited horizontalFov field is the number in the source URL.

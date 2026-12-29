@@ -1,0 +1,83 @@
+{
+  "id": "greenview-x-01",
+  "name": "Greenview Avenue at the Wiggins approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        187.871,
+        -295.502
+      ],
+      [
+        175.04,
+        -371.67
+      ],
+      [
+        173.892,
+        -378.484
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    179.04,
+    -332.768,
+    0.17453292519943295,
+    0.05235987755982988
+  ],
+  "marker": [
+    179.04,
+    -332.768
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Cemetery edge",
+  "scope": "Grass beside the iron cemetery fence, sidewalk by the east hedge and the yellow pair near Wiggins.",
+  "remaining": "The house fronts and garden openings are illustrative. Pole offsets and wire sag are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Lamp over the road and trimmed hedge on the east",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=seKLEUe0te5vCXpm4ZM-lw&heading=8&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        179.04,
+        -332.768,
+        0.17453292519943295,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OX7WowsDPJWl5It-_ECQ4A&heading=330&pitch=3&fov=86",
+      "observation": "Slender black metal pickets and grass along the left, headstones behind them. Tall timber poles with wires on that side, a lamp arm and sagging wires over to the opposite pole. Right has narrow concrete path and level clipped hedge.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        179.04,
+        -332.768,
+        -2.9670597283903604,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OX7WowsDPJWl5It-_ECQ4A&heading=150&pitch=3&fov=86",
+      "observation": "Short double yellow before stop and zebra crossing. Poles, grass and wrought black fence on right, path with planting strips and two parked cars on left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the iron fence and gate. Replaced concrete on the cemetery side with grass and added the west utility run, clipped hedge and short center pair. Added the white stop bar and sign.",
+  "files": [
+    "greenview-review.js",
+    "network.js",
+    "nassau-cemetery.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the wires crossing from the west verge to the first east-side pole."
+}

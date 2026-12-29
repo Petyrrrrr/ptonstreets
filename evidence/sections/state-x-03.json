@@ -1,0 +1,143 @@
+{
+  "id": "state-x-03",
+  "name": "State Road at Mountain Avenue",
+  "label": "Mountain Ave",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -484.823,
+        -1107.03
+      ],
+      [
+        -473.28,
+        -1119.69
+      ]
+    ],
+    [
+      [
+        -473.28,
+        -1119.69
+      ],
+      [
+        -452.88,
+        -1138.99
+      ]
+    ],
+    [
+      [
+        -452.88,
+        -1138.99
+      ],
+      [
+        -445.38,
+        -1144.93
+      ]
+    ],
+    [
+      [
+        -445.38,
+        -1144.93
+      ],
+      [
+        -439.41,
+        -1149.69
+      ]
+    ],
+    [
+      [
+        -439.41,
+        -1149.69
+      ],
+      [
+        -421.52,
+        -1160.4
+      ]
+    ],
+    [
+      [
+        -421.52,
+        -1160.4
+      ],
+      [
+        -402.57,
+        -1168.2
+      ]
+    ],
+    [
+      [
+        -402.57,
+        -1168.2
+      ],
+      [
+        -392.23,
+        -1172.605
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    -446.55,
+    -1148.469,
+    -0.907571,
+    0.05236
+  ],
+  "marker": [
+    -444.37,
+    -1145.735
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "The crossing at the northern edge of the signals and both approaches to the guardrail bend.",
+  "remaining": "The offset between the projected camera and road affects the apparent lane widths. Mapped signal arms and blades differ from the photo. The exact extent of the guardrails and turn markings is uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach to the right turn · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZNjUks7QMmBNJSMq3_6xEw&heading=200&pitch=7&fov=84"
+    },
+    {
+      "label": "Route shield by the field · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ccNPBB8ZXe-WIHdJJStc6g&heading=70&pitch=5&fov=67"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        -446.55,
+        -1148.469,
+        -0.907571,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ccNPBB8ZXe-WIHdJJStc6g&heading=32&pitch=3&fov=86",
+      "observation": "A silver barrier follows the woods on the left. A NORTH 206 shield stands beside the fenced field on the right.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        -446.55,
+        -1148.469,
+        2.234021,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ccNPBB8ZXe-WIHdJJStc6g&heading=212&pitch=3&fov=86",
+      "observation": "Broad white bars cross the road before the traffic lights. A Bayard La and 206 sign hangs above the turn. Pines and a Do Not Enter sign mark the grass island on the left. The guardrail curves around the wooded right turn.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Added the skewed crossing and ended the center stripes clear of the bars. Added a short side-road stop line, guardrails, the route shield, island restriction and the two-post Mountain Avenue turn sign. The view farther north fixes the turn sign relative to the barrier.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Measure the Bayard Lane blade and signal arm over the western approach from a second side view."
+}

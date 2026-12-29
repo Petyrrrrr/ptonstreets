@@ -1,0 +1,85 @@
+{
+  "id": "dempsey-x-01",
+  "name": "South end of Dempsey Avenue at Terhune Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        621.564,
+        -1522.745
+      ],
+      [
+        621.67,
+        -1525.62
+      ],
+      [
+        625.561,
+        -1631.671
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    621.931,
+    -1560.519,
+    -0.03490658503988659,
+    0.06981317007977318
+  ],
+  "marker": [
+    621.931,
+    -1560.519
+  ],
+  "offset": [
+    63,
+    -8
+  ],
+  "label": "Dempsey south",
+  "scope": "The approach to Terhune Road and the fenced gardens on each side of 18 Dempsey.",
+  "remaining": "Fence lengths, post spacing and gate positions are estimates. The garden beds, large forked trunk and individual hinges remain simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 2 Dempsey the upper portions of the pale west panels are hidden by trees, opposite a long gray board fence with a row of clipped shrubs.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-ZT0jnTvKcJM3agiLT_xKg&heading=342&pitch=1&fov=85"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        621.931,
+        -1560.519,
+        -0.03490658503988659,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Wp9500dLoN60HV1xvPOCFg&heading=342&pitch=4&fov=90",
+      "observation": "A pale board fence with rounded bays stands under a large branching trunk to the left. A weathered picket gate and conifers line the right. A wooden pole stands by the pale drive and the wire run continues along this side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        621.931,
+        -1560.519,
+        3.106686068549907,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Wp9500dLoN60HV1xvPOCFg&heading=162&pitch=4&fov=90",
+      "observation": "Both lawns continue to the street. Clipped shrubs border the gate on the left. A red stop sign stands on the right at Terhune across from a pale panel back on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the continuous sidewalk surfaces with grass between separate entrance paths and drives. Estimated the facing board fences and clipped shrubs, continued the east wires and gave the Terhune stop a plain back.",
+  "files": [
+    "cuyler-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "terhune-review.js"
+  ],
+  "nextReview": "Check the far end of the dark gate and the spacing of the clipped shrubs from the paved drive to the north."
+}

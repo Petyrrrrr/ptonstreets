@@ -1,0 +1,87 @@
+{
+  "id": "franklin-x-01",
+  "name": "Franklin Avenue at the Albert Way entrance",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        144.014,
+        -730.731
+      ],
+      [
+        133.8,
+        -730.97
+      ],
+      [
+        95.4,
+        -732.24
+      ],
+      [
+        30.59,
+        -733.098
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    86.269,
+    -734.947,
+    -1.5882496193148399,
+    0.05235987755982988
+  ],
+  "marker": [
+    86.269,
+    -734.947
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Albert Way",
+  "scope": "The west approach, the marked mouth of Albert Way and the low brick frontage opposite it.",
+  "remaining": "The gray gables and raised entries are simplified. The width of the opening and the pole setback are visual estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "One-way arrow, no-entry post and worn Albert Way stripes",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dRCj5rfQcKiz4I2NxXFTxA&heading=264&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        86.269,
+        -734.947,
+        -1.5882496193148399,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0FaworJW-dX2eXRnbKJBsA&heading=71&pitch=3&fov=86",
+      "observation": "Gray gables with white trim, dormers and brick homes with raised stoops on the left. Black rails. Worn white stripes at the side entry with a red no-entry disc below an arrow. Low brick building, grass, pole and wires on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        86.269,
+        -734.947,
+        1.5533430342749535,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0FaworJW-dX2eXRnbKJBsA&heading=251&pitch=3&fov=86",
+      "observation": "Looking toward Witherspoon, a gray kiosk with a blue panel and a taller blue parking blade stand on the left. Right path narrow with a black picket fence behind trees. Short twin yellow lines and cross paint near the end. Wires left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the one-way plate and red no-entry disc together on the far side of the Albert Way crossing. Painted a short double yellow on the return to Witherspoon. The existing corner, brick blocks and access stay in place.",
+  "files": [
+    "franklin-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the vertical relationship between the black railings, the first brick stoop and the corner path."
+}

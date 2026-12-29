@@ -20,6 +20,84 @@ const groups=[
   'moore-north westminster walnut-lane high-school performing-arts walnut-fields middle-school ewing harrison-north']
 ];
 
+// Appended stations arrive a street at a time, sometimes in several passes.
+// Keep map order within a street, even for a single row or a partial sheet.
+const corridors=[
+ ['harrison-x-','North Harrison Street'],
+ ['state-x-','State Road'],
+ ['ewing-x-','Ewing Street'],
+ ['jefferson-x-','Jefferson Road'],
+ ['lucas-x-','Mount Lucas Road'],
+ ['linden-x-','Linden Lane'],
+ ['terhune-x-','Terhune Road'],
+ ['valley-x-','Valley Road'],
+ ['franklin-x-','Franklin Avenue'],
+ ['walnut-x-','Walnut Lane'],
+ ['moore-x-','Moore Street'],
+ ['spruce-x-','Spruce Street'],
+ ['john-x-','John Street'],
+ ['harris-x-','Harris Road'],
+ ['leigh-x-','Leigh Avenue'],
+ ['laurel-x-','Laurel Road'],
+ ['birch-x-','Birch Avenue'],
+ ['hawthorne-x-','Hawthorne Avenue'],
+ ['henry-x-','Henry Avenue'],
+ ['stanworth-x-','Stanworth Lane'],
+ ['greenview-x-','Greenview Avenue'],
+ ['chestnut-x-','Chestnut Street'],
+ ['guyot-x-','Guyot Avenue'],
+ ['maple-x-','Maple Street'],
+ ['dempsey-x-','Dempsey Avenue'],
+ ['cuyler-x-','Cuyler Road'],
+ ['oakland-x-','Oakland Street'],
+ ['hamilton-x-','Hamilton Avenue'],
+ ['laurel-circle-x-','Laurel Circle'],
+ ['hillside-x-','Hillside Road'],
+ ['pauline-x-','Pauline Drive'],
+ ['carnahan-x-','Carnahan Place'],
+ ['albert-x-','Albert Way'],
+ ['turner-x-','Turner Court'],
+ ['loomis-x-','Loomis Court'],
+ ['hickory-x-','Hickory Court'],
+ ['south-x-','South Stanworth Drive'],
+ ['north-x-','North Stanworth Drive'],
+ ['east-x-','East Stanworth Drive'],
+ ['bayard-x-','Bayard Lane'],
+ ['pine-x-','Pine Street'],
+ ['lytle-x-','Lytle Street'],
+ ['clay-x-','Clay Street'],
+ ['moran-x-','Moran Avenue'],
+ ['quarry-x-','Quarry Street'],
+ ['humbert-x-','Humbert Street'],
+ ['maclean-x-','Maclean Street'],
+ ['wiggins-x-','Wiggins Street'],
+ ['vandeventer-x-','Vandeventer Avenue'],
+ ['park-place-x-','Park Place'],
+ ['willow-x-','Willow Street'],
+ ['sylvia-x-','Sylvia Beach Way'],
+ ['witherspoon-x-','Witherspoon Lane'],
+ ['paul-x-','Paul Robeson Place'],
+ ['bank-x-','Bank Street'],
+ ['evelyn-x-','Evelyn Place'],
+ ['richard-x-','Richard Court'],
+ ['mansgrove-x-','Mansgrove Road'],
+ ['cherry-hill-x-','Cherry Hill Road'],
+ ['chambers-x-','Chambers Street'],
+ ['lincoln-x-','Lincoln Court'],
+ ['spring-x-','Spring Street'],
+ ['red-hill-x-','Red Hill Road'],
+ ['sprucecircle-x-','Spruce Circle'],
+ ['green-x-','Green Street'],
+ ['race-x-','Race Street'],
+ ['avalon-x-','Avalon Walk'],
+ ['monument-x-','Monument Drive'],
+ ['princeton-x-','Princeton Shopping Center'],
+ ['passage-x-','Palmer Square passage'],
+ ['humbert-lane-x-','Humbert Lane'],
+ ['clearview-x-','Clearview Avenue'],
+ ['shirley-x-','Shirley Court']
+];
+const perSheet=8;
 export function reviewSheets(areas){
  const lookup=new Map(areas.map(area=>[area.id,area]));
  const sheets=groups.map(([name,ids])=>{
@@ -27,7 +105,16 @@ export function reviewSheets(areas){
   for(const item of rows)lookup.delete(item.id);
   return {name,rows}
  }).filter(sheet=>sheet.rows.length);
- if(lookup.size)sheets.push({name:'Other streets',rows:[...lookup.values()]});
+ for(const [prefix,street] of [...corridors,['','Other streets']]){
+  const rows=[];
+  for(const [id,area] of lookup)if(id.startsWith(prefix)){
+   rows.push(area);lookup.delete(id)
+  }
+  for(let i=0;i<rows.length;i+=perSheet){
+   const name=rows.length<=perSheet?street:street+' · '+(1+i/perSheet);
+   sheets.push({name,rows:rows.slice(i,i+perSheet)})
+  }
+ }
  return sheets
 }
 

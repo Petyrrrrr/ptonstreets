@@ -59,6 +59,8 @@ function queensCourt(h,e,d){
   }
   d.entry(-3.133,.866,{w:1.362,lights:.259,fan:.801,leaf:0x232828,height:2.587});
   d.stoop(-3.133,.854,2.568,.748,4,0,0xd6cec1,.304);
+  // Flanking brass-accent coach lanterns at Queens Court main arched entry.
+  for(const s of [-1,1])e.light(-3.133+s*1.24,2.65,.12,iron);
   box(-3.133,4.176,.246,.266,.308,.14,ivory);
   for(const x of [-2.343,2.344])dormer(x,-1.016,9.164,1.767,1.518,.693,ivory);
   d.chimney(4.898,-6.478,8.403,13.102,.844,1.147,ivory);
@@ -199,6 +201,7 @@ function cornerOffice(h,e,d){
    }
    const p=h.xyz(.058,0,.17);
    h.level(p[0],p[2],()=>e.door(.058,.198,.098,1.445,2.326,red,'lite',.816));
+   for(const s of [-1,1])e.light(.058+s*1.04,2.08,.12,iron);
    box(0,2.627,.382,w+1.517,.16,.962,red);
    h.awning(0,2.499,w+1.544,'',red,'',.916);
    box(0,3.461,.049,w+.082,.731,.126,color);

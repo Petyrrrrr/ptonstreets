@@ -1,0 +1,83 @@
+{
+  "id": "franklin-x-09",
+  "name": "Franklin Avenue approaching North Harrison Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1165.507,
+        -658.814
+      ],
+      [
+        1160.67,
+        -659.15
+      ],
+      [
+        1077.788,
+        -665.419
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1128.107,
+    -663.382,
+    -1.6406094968746698,
+    0.05235987755982988
+  ],
+  "marker": [
+    1128.107,
+    -663.382
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Harrison",
+  "scope": "The last residential block before the signal, where the north path is darker than the south walk.",
+  "remaining": "The canopy profile, brick apartments, parking and type of paving are not surveyed. The signal geometry belongs to the earlier Harrison review.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Bike blade and speed limit beside the dark path",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oaQz743pH5dq5aDq7r4FrQ&heading=262&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1128.107,
+        -663.382,
+        -1.6406094968746698,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t0TcXyPQYSXXhI5_yMfEAA&heading=74&pitch=3&fov=86",
+      "observation": "Red brick with white entrance canopy beside grass on the right. Green cycle sign, white bike marking and zebra at black mast traffic lights. Dark path and parking on the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1128.107,
+        -663.382,
+        1.5009831567151233,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t0TcXyPQYSXXhI5_yMfEAA&heading=254&pitch=3&fov=86",
+      "observation": "SPEED LIMIT 25 plate next to a dark path on the right with tall pale fencing behind it. Two-storey brick end, gable cap, wires and pale path on the left. More white stripes ahead.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the west-facing 25 plate and a bicycle stencil in the eastbound lane. Left the North Harrison signal corner and the brick building footprint intact.",
+  "files": [
+    "franklin-review.js",
+    "harrison-review.js",
+    "road-markings.js",
+    "roadside.js"
+  ],
+  "nextReview": "Check the westbound bicycle sign and the 25 plate against a curb-height sightline from the signal."
+}

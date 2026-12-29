@@ -60,6 +60,7 @@ function greene(g){
  for(let s of [-1,1]){
    const u=mid+s*1.732;
    display(u-1.021,u+1.021,3.165,white,{bottom:.375,panes:1,rail:2.532,glass:'dress'});
+   box(u,.35,.12,2.06,.055,.15,pale);
    // A pair of simplified dress forms behind the glass.
    const c=s>0?0xa0755e:0x4c6363;
    const p=(t,h)=>xyz(u+t,h,.108);
@@ -68,12 +69,23 @@ function greene(g){
    wall(u,1.674,.106,.141,.199,0xb99975)
  }
  entry(mid,1.363,3.121,white,{z:-.573,flare:.087});
+ box(mid,.14,-.52,1.32,.07,.24,pale);
+ box(mid,.24,-.52,1.18,.18,.04,0xd6a579,'brass');
  awning(mid,5.906,2.626,black,{reach:1.061,rise:.749,valance:.386});
  text('Greene Street',mid,2.657,1.095,2.587,.32,white,'italic 600 92px Georgia');
  for(const u of [277.577,283.429,284.616])box(u,.115,.045,.196,3.394,.287,white);
+ // Detailed side residential/office entry door at 162 with casing, recessed panel, divided lite and kickplate.
+ box(284.027,.12,.14,1.12,.09,.28,pale);
+ box(284.027,2.98,.08,1.12,.12,.22,white);
  box(284.027,.131,.055,.956,2.926,.171,0x8a2827);
+ box(284.027,.22,.145,.88,.18,.03,0xd6a579,'brass');
+ box(284.027,.52,.148,.68,.84,.028,0x6e1f1e);
+ wall(284.027,.57,.166,.58,.74,0x8a2827);
  wall(284.027,1.563,.153,.748,1.203,0x4c4b47,'lite');
+ box(284.027,2.16,.162,.76,.03,.025,white);
+ box(284.027,1.563,.162,.03,1.21,.025,white);
  box(284.334,1.022,.193,.053,.126,.097,0xd6a579,'brass');
+ text('162',284.027,2.80,.172,.44,.16,white,'600 84px Georgia');
  addShop('Greene Street Consignment',162,a,283.472);
  at();
  g.level(280.593,-35.986,()=>box(280.593,0,-35.986,7.229,7.481,18.642,0xe8c9bc,'brickwork',2.024));
@@ -106,11 +118,22 @@ function mint(g){
  for(const s of [-1,1]){
    const u=x+s*2.28;
    display(u-1.327,u+1.327,3.164,brown,{bottom:.668,panes:2,rail:2.54,glass:'restaurant'});
+   box(u,.64,.12,2.66,.055,.16,pale);
    pot(u,1.607,.296,{tub:0x7d664f,flowers:true})
  }
  entry(x,1.942,3.134,brown,{glass:'restaurant',z:-.344,doors:2,flare:.121});
+ box(x,.14,-.30,1.90,.07,.22,pale);
+ box(x,.23,-.30,1.76,.17,.04,0xd6a579,'brass');
+ for(const s of [-1,1]){
+   const lx=x+s*1.08;
+   box(lx,2.14,.15,.12,.32,.16,black);
+   box(lx,2.19,.18,.08,.20,.10,0xffe4ad)
+ }
  box(x,3.044,.077,b-a,.621,.242,0x365647);
+ box(x,3.05,.202,b-a-.16,.035,.03,0xd6a579);
+ box(x,3.62,.202,b-a-.16,.035,.03,0xd6a579);
  text('The Mint',x,3.109,.214,2.485,.457,white,'italic 600 92px Georgia');
+ text('164',x,2.64,-.26,.42,.20,white,'600 84px Georgia');
  addShop('The Mint',164,a,b);
  // Narrow fire escape on the exposed east wall. The bend beyond the
  // service opening is intentionally closed to the walking path.
@@ -194,9 +217,18 @@ function salon(g){
  });
  for(const u of [a+.139,x,b-.139])box(u,.117,.047,.277,3.608,.273,white);
  display(a+.252,308.731,3.127,white,{glass:'salon',bottom:.539,panes:3});
+ box((a+.252+308.731)/2,.50,.11,308.731-(a+.252)+.04,.06,.16,pale);
  entry(309.51,1.459,3.119,white,{glass:'salon',z:-.541,flare:.113});
- display(310.682,314.966,3.274,black,{glass:'vacant',bottom:.509,panes:3,tint:0xacb0ad});
- entry(315.734,1.457,3.243,black,{z:-.397,flare:.129});
+ box(309.51,.14,-.48,1.40,.07,.22,pale);
+ box(309.51,.23,-.48,1.26,.17,.04,0xd6a579,'brass');
+ text('170',309.51,2.60,-.45,.42,.20,white,'600 84px Georgia');
+ // Brighten the adjacent black-framed 170B storefront with stone bulkhead sill, interior backing and transoms.
+ display(310.682,314.966,3.274,black,{glass:'gallery',bottom:.509,panes:3,rail:2.54,tint:0xdad5c8,plinth:0x393c40});
+ box((310.682+314.966)/2,.48,.12,314.966-310.682+.04,.06,.16,0x7e8184);
+ entry(315.734,1.457,3.243,black,{glass:'office',z:-.397,flare:.129});
+ box(315.734,.14,-.34,1.40,.07,.22,pale);
+ box(315.734,.23,-.34,1.26,.17,.04,0xb4b8ba);
+ box(316.12,1.06,-.32,.04,.28,.06,0xd0d4d6);
  awning(307.357,5.943,2.546,0x1f334d,{reach:1.333,rise:.942,valance:.451});
  text('C O S M O   B L E U',307.357,2.607,1.369,3.647,.314,white);
  addShop('Cosmo Bleu Salon',170,a,x);
@@ -551,9 +583,16 @@ function offices(g){
    box(373.451,0,-.236,.804,2.881,.523,0x3d4c4a);
    box(373.451,.791,.047,.661,.894,.131,0x898f85);
    wall(373.451,1.193,.119,.481,.327,0x1a2b31);
+   wall(373.451,1.22,.124,.40,.24,0x76b4c2);
+   box(373.451,.96,.122,.22,.14,.025,0xc6cac7);
+   box(373.62,1.02,.124,.09,.04,.025,0x274038);
    wall(373.451,1.989,.059,.726,.433,green);
    text('ATM',373.451,2.088,.072,.454,.224,white);
    entry(374.758,1.788,2.846,ink,{doors:2,z:-.655,flare:.097});
+   for(const vl of [374.35,377.08]){
+     box(vl,2.78,-1.25,.42,.05,.42,ink);
+     box(vl,2.75,-1.25,.30,.04,.30,0xffe8ba)
+   }
 
    wall(377.085,.116,-2.521,2.66,2.724,0x7a766c);
    box(376.313,.626,-2.463,.769,1.545,.159,0x3c3731);

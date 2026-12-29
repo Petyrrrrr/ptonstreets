@@ -1,0 +1,85 @@
+{
+  "id": "harris-x-04",
+  "name": "South end of the Harris Road path",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        272.6588,
+        -1013
+      ],
+      [
+        276.64,
+        -1109.54
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    274.3398,
+    -1075.072,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    274.3398,
+    -1075.072
+  ],
+  "offset": [
+    88,
+    0
+  ],
+  "label": "Harris path S",
+  "scope": "The end of the southern arm near 88 Harris and the view into the tree strip.",
+  "remaining": "The projected panorama is 1.86 m west of the model camera. The turnaround flares, parking and warning marker size are estimates. Foliage hides the path center.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking back through the trees from 115 Harris",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mOxvaSOb5KdKMs9iaOOM7g&heading=162&pitch=2&fov=82"
+    },
+    {
+      "label": "Grass verges above Henry",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B2Xg4dOyvNlJrQT4iVxSuQ&heading=342&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        274.3398,
+        -1075.072,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Cl11KASfoIX2k63YbNyErA&heading=342&pitch=2&fov=82",
+      "observation": "A southbound bicycle marking and BLVD lettering sit on the west half of the road. Drives open on both sides before the asphalt narrows into a path between trees. A small yellow diamond stands to the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        274.3398,
+        -1075.072,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Cl11KASfoIX2k63YbNyErA&heading=162&pitch=2&fov=82",
+      "observation": "Looking south shows two drives under the wires on the left, a low brick house behind a hedge and deep shrubs on the right. The curb runs along grass without a concrete sidewalk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Changed both continuous concrete strips to grass. Added the southbound stencil, drives, marker, foliage, wires and representative east-side parking. Kept the existing dark path and its off-route extent.",
+  "files": [
+    "harris-review.js",
+    "road-markings.js",
+    "network.js",
+    "approaches.js",
+    "nassau-furniture.js"
+  ],
+  "nextReview": "Check the two drive widths and the last pole against an unobstructed side view of the south path entrance."
+}

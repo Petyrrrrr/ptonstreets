@@ -1,0 +1,84 @@
+{
+  "id": "hickory-x-02",
+  "name": "Hickory Court on the approach to the wooded end",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        673.4778321380429,
+        -1197.6587424722313
+      ],
+      [
+        609.83,
+        -1201.39
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    648.5679,
+    -1200.0959,
+    1.5184364492350666,
+    0.03490658503988659
+  ],
+  "marker": [
+    648.5679,
+    -1200.0959
+  ],
+  "offset": [
+    0,
+    53
+  ],
+  "label": "Hickory trees",
+  "scope": "The western half of the stem from 160 Hickory. A later photo from across the island checks the utility pole and branching road.",
+  "remaining": "Truck positions and tree work are temporary. The curb and drive lengths behind them cannot be measured. Some frontage is blurred.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Earlier north verge and planting from 182 Hickory",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B8Mg9LtJNO4tSoEpRSNRMQ&heading=253&pitch=2&fov=82"
+    },
+    {
+      "label": "Later view back across the island toward the work area",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9KhGiEc3IOwQD3BPxYjr1Q&heading=73&pitch=-4&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        648.5679,
+        -1200.0959,
+        1.5184364492350666,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HinGj-FU-Namph-YAm9LVw&heading=253&pitch=2&fov=82",
+      "observation": "Trucks and temporary tree work partially hide the grassy circle. Wires on the right lead to a timber lamp support on the island. Large trunks and rounded shrubs frame both sides.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        648.5679,
+        -1200.0959,
+        -1.6231562043547263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HinGj-FU-Namph-YAm9LVw&heading=73&pitch=2&fov=82",
+      "observation": "A timber pole stands among orange flowers at left, followed by dark drive openings and a red hydrant. A thick hedge reaches the right edge of the road. No parallel sidewalk is visible.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Continued the two lawn edges, added north-side utility poles, drive returns, flowers and a hydrant, and filled the south edge with taller low planting. No work vehicles or tools are fixed into the scene.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Recheck the sightline under the wires after the tree work, especially the drive immediately before the island."
+}

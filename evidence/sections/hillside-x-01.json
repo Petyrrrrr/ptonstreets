@@ -1,0 +1,90 @@
+{
+  "id": "hillside-x-01",
+  "name": "Hillside Road at Ewing Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        951.28,
+        -1392.17
+      ],
+      [
+        945.15,
+        -1392.59
+      ],
+      [
+        847.461,
+        -1398.305
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    896.442,
+    -1395.767,
+    1.53588974175501,
+    0.06981317007977318
+  ],
+  "marker": [
+    896.442,
+    -1395.767
+  ],
+  "offset": [
+    -8,
+    -53
+  ],
+  "label": "Hillside east",
+  "scope": "The eastern half of Hillside from the zebra at Ewing to the unmarked middle of the block.",
+  "remaining": "The mid-block pair dates to 2011. The 2026 views from 47 confirm the yellow lines, crossing and grass. The house colors and extent of overhead shade are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking east from 47 confirms the zebra and a red tactile panel at the near right corner. A white cottage and small brown shingled house face the junction.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W7GmPX_m2ZbeNPzKNlD_0g&heading=72&pitch=1&fov=82"
+    },
+    {
+      "label": "The reverse from 47 shows the end of the short yellow pair. Grass reaches the curbs, a gray house with a red door stands on the left and wires run down that side.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W7GmPX_m2ZbeNPzKNlD_0g&heading=252&pitch=-3&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        896.442,
+        -1395.767,
+        1.53588974175501,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pRWl6vy9-DRVgBDo13rbhA&heading=252&pitch=4&fov=90",
+      "observation": "The shaded street has lawns on both sides. A narrow path runs past a wooden pole toward a low brick house on the left. The white house across the road has a basketball hoop beside the drive.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        896.442,
+        -1395.767,
+        4.677482395344803,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pRWl6vy9-DRVgBDo13rbhA&heading=72&pitch=4&fov=90",
+      "observation": "A short double yellow approach leads to a stop on the right and white bars across the side street. The wires follow the right curb above a low ranch. A taller gabled house stands on the left.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Kept the mapped zebra and added the right tactile panel, white stop line, stop and short yellow pair. Continued the overhead run and carried the lawns to the curb with separate entrance paths and drives.",
+  "files": [
+    "side-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "ewing-street.js"
+  ],
+  "nextReview": "Check the spacing of the poles and replacement houses from a newer mid-block view near 38."
+}

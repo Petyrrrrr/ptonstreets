@@ -72,23 +72,33 @@ export function hulfish(g,{arch,sash}){
  sash(-1.554,.436,.241,2.71,-1.434,1,4,'glazing',cream);
  sash(.474,.441,.24,2.707,-1.434,1,4,'glazing',cream);
  box(0,3.288,.196,4.109,.043,.433,iron);
- box(0,4.768,.048,1.398,.956,.059,cream);
- for(let i=0;i<11;i++)box(0,4.817+i*.077,.088,1.272,.053,.04,slate);
+ // Central attic louver grille with crisp white surround and pale slats (F1686).
+ box(0,4.73,.058,1.52,1.03,.082,0xf6f3eb);
+ box(0,4.775,.074,1.32,.93,.06,0x494b4a);
+ for(let i=0;i<11;i++)box(0,4.812+i*.078,.098,1.26,.042,.042,0xdad7cd);
  for(let end of [-1,1]){
   box(2.737*end,.182,.038,.091,6.237,.143,cream);
   box(2.737*end,6.243,-1.845,.219,.137,4.023,cream)
  }
+ // East-corner white rainwater downspout and shoe into mulch bed (B1711).
+ box(-2.87,.22,-.04,.095,6.08,.095,0xf4f1e8);
+ box(-2.87,.16,.14,.105,.12,.38,0xf4f1e8);
+ // Recessed porch threshold step and A-frame chalkboard inside porch (F1686).
+ box(0,.148,-1.39,3.72,.062,.24,stone);
  box(1.095,.189,-1.432,1.149,2.778,.119,0xdbd6c9);
  box(1.095,.253,-1.35,.962,2.621,.077,cream);
+ box(1.095,.24,-1.305,.86,.18,.025,0xb99b62,'brass');
  box(.715,1.253,-1.272,.081,.113,.078,iron);
+ for(let d of [-1,1])quad(xyz(1.24,.18,-.62+d*.14),xyz(1.68,.18,-.62+d*.14),xyz(1.68,.92,-.62),xyz(1.24,.92,-.62),0x252627);
+ quad(xyz(1.29,.29,-.49),xyz(1.63,.29,-.49),xyz(1.63,.86,-.605),xyz(1.29,.86,-.605),0x303335);
  for(let s of [-1,1]){
-  // The white wing has small diamond-lattice attic lights and
-  // a central grille rather than another full sash row.
+  // The white wing has flush diamond-lattice attic lights and
+  // a central grille rather than another full sash row (F1686).
   const mid=1.74*s;
   sash(mid,1.572,4.819,.809,.049,3,1,'lite',cream);
   for(let j=-1;j<=1;j++)for(let d of [-1,1]){
    const x=mid+j*.524;
-   quad(xyz(x-.229*d,4.81,.204),xyz(x-.199*d,4.81,.204),xyz(x+.233*d,5.639,.204),xyz(x+.203*d,5.639,.204),cream)
+   quad(xyz(x-.229*d,4.82,.064),xyz(x-.202*d,4.82,.064),xyz(x+.23*d,5.622,.064),xyz(x+.203*d,5.622,.064),cream)
   }
   quad(xyz(0,6.365,.028),xyz(R*s,6.365,.028),xyz(0,8.665,.028),xyz(0,8.665,.028),cream);
   quad(xyz(0,8.79,.206),xyz((R+.162)*s,6.32,.206),xyz((R+.162)*s,6.32,-5.766),xyz(0,8.79,-5.766),slate);
@@ -96,7 +106,7 @@ export function hulfish(g,{arch,sash}){
  }
  for(let i=0;i<16;i++)box(0,6.385+i*.139,.042,5.566-.357*i,.021,.022,0xd2cfc6);
  arch(0,7.051,.396,.082,.074,.157,cream,0x393635);
- for(let i=0;i<5;i++)box(0,7.071+i*.071,.173,.758-.057*i,.018,.036,0xa5a49b);
+ for(let i=0;i<5;i++)box(0,7.071+i*.071,.173,.758-.057*i,.018,.036,0xdad7cd);
  box(0,3.23,.063,3.978,.123,.187,cream);
  box(0,3.32,.077,4.111,.069,.224,0xd1cec6);
  // A broad planted setback flanks the gable. Narrower paving leads
@@ -111,6 +121,22 @@ export function hulfish(g,{arch,sash}){
   }
  }
  planting(-126.113,-170.458,4.424,2.134);
+ // Decorative gray garden boulder and NO PARKING sign at curb (B1711).
+ pole(-128.02,.15,-171.22,.34,.42,0x8b8780,.26,7);
+ const noPark=canvas('Hulfish no parking',160,220,c=>{
+  c.fillStyle='#f3efe6';c.fillRect(0,0,160,220);
+  c.strokeStyle='#a82b27';c.lineWidth=7;c.strokeRect(8,8,144,204);
+  c.textAlign='center';c.fillStyle='#a82b27';
+  c.font='bold 42px Helvetica';c.fillText('NO',80,62);
+  c.font='bold 27px Helvetica';c.fillText('PARKING',80,118);
+  c.font='bold 24px Helvetica';c.fillText('ANYTIME',80,170)
+ });
+ at(-126.75,-174.55,PI);
+ pole(0,.14,0,.026,2.52,iron);
+ box(0,1.98,.03,.36,.50,.03,slate);
+ wall(0,1.98,.05,.34,.48,0xffffff,noPark);
+ trunks.push([-126.75,-174.55,.055]);
+ at();
  for(let x of [-123.89,-125.65,-127.746]){
   pole(x,.145,-170.123,.213,1.234,0x44573e,.571,9);
   plant(x,-170.11,1.21,.648,0x667948,12)
@@ -128,8 +154,8 @@ export function hulfish(g,{arch,sash}){
   for(let j=0;j<12;j++)box(x+s*(.329+j*.239),.429,-169.166,.044,.392,.049,cream)
  }
  streetAsset('litter',-112.16,-174.4,0,.292);at();
- // B1698-B1701. Gates have alternating slats and hinges. The former
- // single beige panel appeared as a blank wall from Hulfish.
+ // B1691, B1698-B1701. Gates have alternating slats, hinges and yellow
+ // guard bollards by the latch posts.
  for(let x of [-93.74,-116.61]){
   for(let j=-16;j<=16;j++){
    box(x+j*.249,.183,-169.159,.223,1.972,.058,j%3?cream:0xf8f3e5)
@@ -138,16 +164,36 @@ export function hulfish(g,{arch,sash}){
    box(x+s*4.227,.136,-169.166,.146,2.195,.145,cream);
    box(x+s*4.227,2.341,-169.166,.212,.049,.214,0xf9f6f1)
   }
-  for(let d of [-1,1])for(let y of [.545,1.953])box(x+3.934*d,y,-169.222,.463,.065,.043,0x646159)
+  for(let d of [-1,1])for(let y of [.545,1.953])box(x+3.934*d,y,-169.222,.463,.065,.043,0x646159);
+  pole(x,.14,-169.36,.075,1.12,0xd8b434,.075,8);
+  pole(x,1.25,-169.36,.076,.05,0xe5c445,.03,8);
+  box(x,.14,-169.16,8.52,.045,.11,0x736c61)
  }
- // F1637, R1687, R1700. Tree grates, brick edging, meters,
- // striped bays and north-side parking which stops at the garage.
+ // B1688. Dark inverted-U bike hoop on the south walk beside the Soup & Sandwich porch.
+ at(-78.95,-174.12);
+ for(const s of [-1,1])pole(s*.28,.14,0,.025,.66,iron,.025,6);
+ for(let j=0;j<8;j++){
+  const a=j*PI/8,b=(j+1)*PI/8;
+  quad(xyz(.28*cos(a),.8+.28*sin(a),-.022),xyz(.28*cos(b),.8+.28*sin(b),-.022),
+   xyz(.28*cos(b),.8+.28*sin(b),.022),xyz(.28*cos(a),.8+.28*sin(a),.022),iron);
+  quad(xyz(.25*cos(a),.8+.25*sin(a),.022),xyz(.28*cos(a),.8+.28*sin(a),.022),
+   xyz(.28*cos(b),.8+.28*sin(b),.022),xyz(.25*cos(b),.8+.25*sin(b),.022),iron)
+ }
+ trunks.push([-78.95,-174.12,.32]);
+ at();
+ // F1637, R1687, R1700. Tree grates with circular trunk collars, brick edging,
+ // meters, striped bays and north-side parking which stops at the garage.
  for(let x of [-120.79,-111.59,-97.3,-74.33,-54.62,-47.86]){
   at(x,-185.181);
   for(let j=-14;j<15;j++)if(Math.abs(j)>5){
    box(.052*j,.155,0,.025,.013,1.148,0x4e4944)
   }else for(let s of [-1,1])box(.052*j,.155,.446*s,.025,.013,.285,0x4e4944);
-  for(let s of [-1,1])box(0,.154,.581*s,1.544,.019,.033,iron)
+  for(let s of [-1,1])box(0,.154,.581*s,1.544,.019,.033,iron);
+  for(let k=0;k<12;k++){
+   const a=k*PI/6,b=(k+1)*PI/6;
+   quad(xyz(.31*cos(a),.162,.31*sin(a)),xyz(.36*cos(a),.162,.36*sin(a)),
+    xyz(.36*cos(b),.162,.36*sin(b)),xyz(.31*cos(b),.162,.31*sin(b)),iron)
+  }
  }
  at();
  for(let x=-154.7;x<-68.1;x+=1.486){
@@ -245,13 +291,34 @@ function streetEnds(g){
  place(span/2);
  box(0,.014,-.74,span,7.744,1.48,0xd6b79b,'brickwork',2.488);
  // Leave a 10.74 m opening for the gabled exit near x = −203.
+ // Model recessed deck bays with concrete spandrel coping, horizontal steel
+ // safety rails, interior columns and subtle ceiling light strips (Jun 2026).
  for(const [a,b,n] of [[shop,20.877,3],[31.617,span,2]])for(let i=0;i<n;i++){
-  const pitch=(b-a)/n;
+  const pitch=(b-a)/n,openW=pitch-.58;
   place(a+pitch*(i+.5));
-  box(0,1.262,.059,pitch-.162,2.476,.083,0x3d3a34);
-  box(0,4.751,.063,pitch-.162,1.417,.098,0x48453d);
-  box(pitch/2-.172,.145,.203,.505,7.737,.573,0xc3a083);
+  // Lower and upper recessed garage openings with safety bars and deck slabs.
+  for(const [y0,h,bars] of [[1.26,2.46,3],[4.74,1.44,2]]){
+   wall(0,y0,.018,openW,h,0x272624);
+   // Subtle recessed ceiling light bar and structural concrete soffit inside bay.
+   wall(0,y0+h-.24,.025,openW*.52,.075,0xcbc4ae);
+   box(0,y0+h-.08,.11,openW+.12,.14,.28,0xb8a894);
+   // Beveled concrete sill coping along each parking level spandrel.
+   box(0,y0-.12,.16,openW+.24,.15,.36,cast);
+   box(0,y0-.25,.10,openW+.14,.14,.22,0xac9982);
+   // Horizontal galvanized steel safety rails and vertical stanchions.
+   for(let r=1;r<=bars;r++){
+    box(0,y0+h*r/(bars+1),.12,openW,.035,.04,0x676b69)
+   }
+   for(const s of [-1,0,1])box(s*openW*.33,y0,.11,.045,h,.045,0x525553)
+  }
+  // Brick pier with cast-stone plinth base, intermediate band and upper capital.
+  box(pitch/2-.172,.145,.203,.54,7.737,.573,0xc3a083,'brickwork',2.48);
+  box(pitch/2-.172,.14,.225,.62,.52,.64,cast);
+  box(pitch/2-.172,3.62,.23,.62,.16,.64,cast);
+  box(pitch/2-.172,6.12,.24,.64,.22,.66,cast);
+  // Continuous concrete spandrel frieze and parapet cap.
   box(0,6.163,.096,pitch-.148,.94,.179,0xbca68b);
+  box(0,7.52,.13,pitch,.24,.44,cast);
   if(i===0)lantern(pitch/2-.172,3.389)
  }
  place(shop/2);

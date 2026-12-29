@@ -1,0 +1,87 @@
+{
+  "id": "moore-x-04",
+  "name": "Moore Street north of the Franklin crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        494.547,
+        -735.653
+      ],
+      [
+        497.166,
+        -859.205
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    496.746,
+    -796.608,
+    -0.017453292519943295,
+    0.06981317007977318
+  ],
+  "marker": [
+    496.746,
+    -796.608
+  ],
+  "offset": [
+    80,
+    -12
+  ],
+  "label": "School warning",
+  "scope": "The residential stretch beyond the high school grounds, viewed toward Franklin and toward Henry.",
+  "remaining": "The sign text is legible in the closer view. Its offset, the position of the nearest pole, the depth of the lawns and the individual roof shapes remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 177 Moore, the open grounds on the left face a white house and a wire run across the street. Two rows of bars mark the Franklin junction.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W07kqUrgV6qRJ3Pq0BcGSw&heading=161&pitch=1&fov=90"
+    },
+    {
+      "label": "At 189 Moore, a closer look at the southbound sign shows two figures above a separate 150 FT plaque.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y4YvKgIOyiR9I5QSK57OEQ&heading=175&pitch=1&fov=16"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        496.746,
+        -796.608,
+        -0.017453292519943295,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y4YvKgIOyiR9I5QSK57OEQ&heading=341&pitch=4&fov=90",
+      "observation": "Trees shade both grass strips. Utility cables and a curved lamp follow the left walk, with a small parking sign under the trees opposite. The center of the road is bare.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        496.746,
+        -796.608,
+        3.12413936106985,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y4YvKgIOyiR9I5QSK57OEQ&heading=161&pitch=4&fov=90",
+      "observation": "A bright school warning and its narrow lower plaque stand on the right against a pale gabled house. Cables cross above the walk, and the Franklin crossing appears in the distance.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a southbound school pentagon and 150 FT plaque beside the west-side cables, keeping the existing school entrance and Franklin crossing in place.",
+  "files": [
+    "moore-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "public-schools.js",
+    "jefferson-north.js"
+  ],
+  "nextReview": "Compare the two Franklin zebras from the west verge to locate the second school warning and the approaching ramp."
+}

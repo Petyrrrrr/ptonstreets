@@ -1,0 +1,105 @@
+{
+  "id": "spruce-x-02",
+  "name": "Spruce Street at the Moran Avenue exit",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        558,
+        -238.6825
+      ],
+      [
+        615.37,
+        -257.21
+      ]
+    ],
+    [
+      [
+        615.37,
+        -257.21
+      ],
+      [
+        634.95,
+        -264.01
+      ]
+    ],
+    [
+      [
+        634.95,
+        -264.01
+      ],
+      [
+        640,
+        -265.6996
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    597.304,
+    -251.942,
+    -1.2566370614359172,
+    0.03490658503988659
+  ],
+  "marker": [
+    597.304,
+    -251.942
+  ],
+  "offset": [
+    0,
+    51
+  ],
+  "label": "Moran exit",
+  "scope": "The eastern cemetery boundary and the one-way Moran mouth, seen near 32 Spruce.",
+  "remaining": "The crossing width and sign positions are approximate. The raised red panel and individual chimney profiles still need measurements.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking along the cemetery fence from 10 Spruce",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=29z5Lw7o0fKCCi4iCo-4TA&heading=52&pitch=2&fov=82"
+    },
+    {
+      "label": "Back toward the north lawn and south walk from the bend",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AMXR5zdhl3gAUugOUEe9HQ&heading=251&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        597.304,
+        -251.942,
+        -1.2566370614359172,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OA6Pq1gmxIeuHAXi9EaKfA&heading=52&pitch=2&fov=82",
+      "observation": "The white walk on the right curves into a crossing at Moran. A one-way arrow and DO NOT ENTER sign stand at the corner. A brick house with a pale porch faces the opening. A low ranch and pickets line a grass verge on the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        597.304,
+        -251.942,
+        1.8849555921538759,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OA6Pq1gmxIeuHAXi9EaKfA&heading=232&pitch=2&fov=82",
+      "observation": "An ivy-covered chain-link fence and a row of marked curb spaces run along the left. On the right a 25 mph sign stands in front of a timber pole. Low pale houses with brick chimneys and steps look over lawns without a sidewalk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the south walk at the corner, carried the north lawn past Moran and marked the exit with a wider striped crossing, sign and directional arrow. Added the speed sign, wires and parking bays with a break for the cemetery.",
+  "files": [
+    "spruce-review.js",
+    "road-markings.js",
+    "east-parish.js",
+    "network.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the placement of the one-way blade and tactile panel from a northbound view on Moran."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "linden-x-02",
+  "name": "Linden Lane at the rise below Spruce Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        963.397,
+        -125.977
+      ],
+      [
+        974.447,
+        -227.377
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    970.418,
+    -176.547,
+    -0.10471975511965977,
+    0.06981317007977318
+  ],
+  "marker": [
+    970.418,
+    -176.547
+  ],
+  "offset": [
+    80,
+    -12
+  ],
+  "label": "Linden crest",
+  "scope": "The residential crest around 40 and 44, with sidewalks on each side and cables above the east walk.",
+  "remaining": "The September 2019 views obscure part of the west frontage. Porch spacing, individual colors and the height of the retaining edge still need a closer match.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "44 Linden. The red house and pole are now on the left. Parked cars obscure part of the pickets on the right.",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Yw4H1LtgbgJE9Ss3xJ9Vvg&heading=166&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        970.418,
+        -176.547,
+        -0.10471975511965977,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WVSZfm_1etXbxzxDcGumqw&heading=346&pitch=4&fov=90",
+      "observation": "A white picket fence and low stone edging flank the left walk. A red house stands beyond a gray one on the right. The street falls away under overhead wires.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        970.418,
+        -176.547,
+        3.036872898470133,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WVSZfm_1etXbxzxDcGumqw&heading=166&pitch=4&fov=90",
+      "observation": "Looking back, the poles are on the left beside a pale house with a tall brick chimney. A red upper floor and dormers face the parked cars opposite.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Continued the east utility run over the crest. Left the through pavement unstriped as seen in both directions.",
+  "files": [
+    "linden-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js"
+  ],
+  "nextReview": "Check a recent west-facing view to locate the ends of the white fence against the stone steps."
+}

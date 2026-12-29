@@ -1,0 +1,116 @@
+{
+  "id": "ewing-x-06",
+  "name": "Ewing Street from Valley to Hillside Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        966.2,
+        -1290.65
+      ],
+      [
+        964.8,
+        -1299.39
+      ]
+    ],
+    [
+      [
+        964.8,
+        -1299.39
+      ],
+      [
+        951.28,
+        -1392.17
+      ]
+    ],
+    [
+      [
+        951.28,
+        -1392.17
+      ],
+      [
+        949.6184,
+        -1402.1034
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    958.846,
+    -1343.361,
+    0.13962634015954636,
+    0.03490658503988659
+  ],
+  "marker": [
+    958.846,
+    -1343.361
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "Hillside Road",
+  "scope": "The west sidewalk and the two trees projecting into the eastern curb north of Valley. The camera is by 409 Ewing.",
+  "remaining": "The boards are located from bearings at 401, 406 and 409. The tree sizes, curb curvature, entrance widths, pole spacing and stop setback are visual estimates. The temporary frame is excluded.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "401 Ewing, stop and double yellow line on the Valley approach",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZQ7oss7NxMU8gMpfOnhHjw&heading=152&pitch=2&fov=82"
+    },
+    {
+      "label": "401 Ewing, first board beyond the east drive",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uEGUNYbYvnfbPfRYrIF8aQ&heading=332&pitch=1&fov=82"
+    },
+    {
+      "label": "409 Ewing, second marker under the large tree",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YBWfy1evXxNCJlANDpRhEw&heading=332&pitch=2&fov=82"
+    },
+    {
+      "label": "406 Ewing, second curb flare and west sidewalk",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Gqdxwi52KHLapVbILNYETQ&heading=332&pitch=0&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        958.846,
+        -1343.361,
+        0.13962634015954636,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xIcTWx-7CFi21JBiPIcHLQ&heading=332&pitch=2&fov=82",
+      "observation": "The walk on the left runs against the curb past a timber pole and a tan porch house with dormers. Two black and yellow boards on the right mark separate bends around large trees. The road between them has no centerline.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        958.846,
+        -1343.361,
+        3.2812189937493397,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xIcTWx-7CFi21JBiPIcHLQ&heading=152&pitch=2&fov=82",
+      "observation": "The walk runs past brick gateposts on the right. A short worn double yellow line leads to the stop at Valley. A timber frame under construction on the left is temporary.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The two curb bends, striped boards and tree trunks replace a straight edge with a second sidewalk. The west walk now meets the curb. Added the southbound stop, white bar and short pair of yellow lines before the Valley crossing.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Measure the clear carriageway beside each tree from a plan or a direct side view and compare it with the modeled curb."
+}

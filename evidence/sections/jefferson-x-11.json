@@ -1,0 +1,91 @@
+{
+  "id": "jefferson-x-11",
+  "name": "Jefferson Road at the Terhune Road all-way stop",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        463.893,
+        -1490.918
+      ],
+      [
+        464.84,
+        -1518.04
+      ],
+      [
+        465.09,
+        -1524.85
+      ],
+      [
+        465.37,
+        -1532.78
+      ],
+      [
+        467.728,
+        -1596.849
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    466.114,
+    -1513.876,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    466.114,
+    -1513.876
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Terhune",
+  "scope": "The near and far crossing arms at the street blades. A return from 323 shows the ALL WAY tab below the north stop and the line behind the crossing.",
+  "remaining": "The house on the rising corner lot is still a generic model. Fence length, tree bases, pole thicknesses and the exact red landing depths need closer survey.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "323 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vylip-ExFy5wPRqdgu19aw&heading=162&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        466.114,
+        -1513.876,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LyB2f8Jy5tSOj5mruR7mkw&heading=342&pitch=2&fov=82",
+      "observation": "The street blades stand to the right of four zebra legs. A split-level garage sits behind the right lawn. A red hydrant stands to the left by a hedge and a stop back.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        466.114,
+        -1513.876,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LyB2f8Jy5tSOj5mruR7mkw&heading=162&pitch=2&fov=82",
+      "observation": "A pale plank fence follows the left walk under mature branches. The right walk passes planted driveways. White lettering faces the incoming lane.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Retained the visible crosswalks. Added paired Jefferson stops with smaller red all-way tabs and stop bars, a west hydrant and the pale fence south of the intersection.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Compare the two garage openings and the stepped retaining wall on the high corner lot from a Terhune approach."
+}

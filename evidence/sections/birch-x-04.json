@@ -1,0 +1,84 @@
+{
+  "id": "birch-x-04",
+  "name": "Birch Avenue at the school approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -266.504,
+        -894.989
+      ],
+      [
+        -170.63,
+        -894.573
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -221.829,
+    -892.26,
+    -1.5707963267948966,
+    0.05235987755982988
+  ],
+  "marker": [
+    -221.829,
+    -892.26
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "School warning",
+  "scope": "The overhead line and warning signs on the approach to the crossing. The angled view separates the hydrant from the crossing post.",
+  "remaining": "The hydrant shape, paint wear and the porch railings are simplified. No inference is made from the blurred property.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Porches, planted strips and overheads",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lMn3p2vbNXFS2oTEEiV5KA&heading=243&pitch=2&fov=84"
+    },
+    {
+      "label": "Yellow school plaque and arrow, looking east",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IB47SJQDEZT2NafMPWwVWw&heading=71&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -221.829,
+        -892.26,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=69Ou1Eje8uwX81q_cj8CLA&heading=70&pitch=3&fov=86",
+      "observation": "Raised yellow porch with white rail on right, slim regulation post, overhead lines, yellow hydrant then school pentagon near white transverse paint.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -221.829,
+        -892.26,
+        1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=69Ou1Eje8uwX81q_cj8CLA&heading=250&pitch=3&fov=86",
+      "observation": "Back of pentagonal sign on left beside pole and brick house. Unmarked middle with cars on north side. Right foreground blurred.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added the warning signs, yellow hydrant and fluorescent post with a diagonal arrow from the angled approach view. Kept the crossing clear.",
+  "files": [
+    "birch-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the spacing of hydrant, post and near crosswalk at the south curb."
+}

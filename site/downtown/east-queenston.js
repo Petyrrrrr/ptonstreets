@@ -176,6 +176,7 @@ function captainsHouse(h,e,d){
   if(x)sash(x,7.534,1.187,1.446,ivory,.012,2,4,0x6a7276,green);
  }
  entry(3.273,.947,{leaf:0x35433a,lights:.271,glass:true,w:1.142});
+ for(const s of [-1,1])e.light(3.273+s*1.04,2.56,.12,0x2a312e);
  entry(0,7.012,{leaf:0x365045,lights:.272,glass:true,height:2.161});
  box(0,.059,1.711,11.343,.858,3.494,0xd3b09a,'redbrick',2.24);
  stoop(3.273,.919,2.517,.159,5,3.474);
@@ -286,6 +287,7 @@ function twinGables(h,e,d){
  box(0,5.833,-5.425,2.644,.052,11.062,roof);
  sash(.269,3.714,.905,1.329,ivory,.054,2,3);
  entry(.31,.489,{w:.968,leaf:0x414843,glass:true});
+ e.light(-.38,2.14,.11,0x2a2f30);
  stoop(.31,.49,1.447,.844,2);
  move(6.258,-6.563,PI/2);
  for(const u of [-3.087,.511,3.561])for(const y of [1.092,3.857])e.rearSash(u,y,.974,1.346,ivory,.022,2,3);

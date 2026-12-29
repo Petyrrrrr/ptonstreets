@@ -1,0 +1,126 @@
+{
+  "id": "lucas-x-06",
+  "name": "Mount Lucas Road from Jefferson Road to Red Hill Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        461.3115,
+        -1832.3071
+      ],
+      [
+        477.35,
+        -1850.19
+      ],
+      [
+        487.16,
+        -1862.3
+      ],
+      [
+        516.46,
+        -1898.27
+      ],
+      [
+        567.173,
+        -1953.526
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    511.07,
+    -1889.678,
+    5.6199601914217405,
+    0.06981317007977318
+  ],
+  "marker": [
+    511.07,
+    -1889.678
+  ],
+  "offset": [
+    -77,
+    -28
+  ],
+  "label": "Red Hill",
+  "scope": "Both Mount Lucas approaches at Jefferson, the Red Hill mouth and the road markings beyond. The paired Red Hill images are from December 2021. The 2026 views supplement the southwest approach and the Jefferson crossing.",
+  "remaining": "The STOP AHEAD lettering, five bars and southbound stop reflect December 2021. Their present condition is unverified. Sign setbacks, the angle of the stop line and the roughly three-metre crossing skew are visual estimates. The west fence return is estimated against the lawn and shed at 197. The model retains the mapped paths and simplifies the wires, ramps and gardens.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Closer southbound view from Mount Lucas. A hydrant and ramp mark the left end of the crossing. The dark walk meets a pale curb return.",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yn7wOjBA3orQjPr2NPxvGQ&heading=198&pitch=-5&fov=84"
+    },
+    {
+      "label": "197 Mount Lucas looking back. White shoulders continue between a west plank fence and the dark east walk. The warning is faint in the distance.",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=S4F13o7lTqDYuXGwkMduew&heading=203&pitch=2&fov=82"
+    },
+    {
+      "label": "197 facing west. A pale vertical board fence stands behind the walk and turns away across the lawn toward a small white outbuilding.",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=S4F13o7lTqDYuXGwkMduew&heading=267&pitch=2&fov=90"
+    },
+    {
+      "label": "197 toward the return. The boards give way to lawn and a dark driveway.",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=S4F13o7lTqDYuXGwkMduew&heading=319&pitch=3&fov=90"
+    },
+    {
+      "label": "207 Mount Lucas. The white shoulder lines continue toward Red Hill. Glare masks finer details.",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EIz-fdYjgqN73BHJaGh-BA&heading=203&pitch=2&fov=82"
+    },
+    {
+      "label": "From 171, the northbound stop stands on a red post on the right. The white bar angles back toward a drain. A bicycle arrow is visible in the opposite shoulder.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R50UWEY4N5iABpZMBZ5keg&heading=21&pitch=-5&fov=84"
+    },
+    {
+      "label": "476 Jefferson looking north. Nine white bars angle toward the far east curb. A stop sign on the left faces traffic approaching on Mount Lucas.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fFMPDquZnM3TFIg9fV65wQ&heading=340&pitch=0&fov=74"
+    },
+    {
+      "label": "476 Jefferson toward the southwest arm of Mount Lucas. The stop bar bends toward the curb.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fFMPDquZnM3TFIg9fV65wQ&heading=324&pitch=-6&fov=64"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        511.07,
+        -1889.678,
+        5.6199601914217405,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QMX3JMkY92NUzBQOlHmIjw&heading=18&pitch=4&fov=90",
+      "observation": "White bars mark the mouth of Red Hill on the left. The STOP AHEAD lettering reads upside down in the opposite lane. A white gable rises behind street blades. A low house sits beyond the lawn on the right.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        511.07,
+        -1889.678,
+        2.478367537831948,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QMX3JMkY92NUzBQOlHmIjw&heading=198&pitch=4&fov=90",
+      "observation": "Five white bars cross the southbound traffic lane before the stop at Jefferson. The stop sign stands to the right of the stop line. A narrow path borders the broad lawn, with a dark curbside walk and wires opposite.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Replaced six squarely aligned bars across Jefferson with nine staggered ones. Interrupted the Mount Lucas double yellow at the junction. Added the two Mount Lucas stops, the angled approach bar, a hydrant and shoulder markings. The five warning bars and STOP AHEAD face southbound traffic only. Kept the existing Red Hill crossing and added the pale fence and its return behind the walk at 197.",
+  "files": [
+    "lucas-middle.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js"
+  ],
+  "nextReview": "Check a newer southbound image from 197 through Red Hill to confirm whether the five transverse bars and both warning words remain."
+}

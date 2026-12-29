@@ -39,7 +39,7 @@
     0.087266
   ],
   "scope": "The corner joins the church and Dorothea’s House to the first houses on Green. The long house across from the west lot stands back between John Street and the side wall of number 33. The opposite lawn ends at the driveway below a yellow gable.",
-  "remaining": "The curb edge, entrance projection and hedge setback are visual estimates. A closer view confirms pale blue siding and dark rails but the tree conceals both lower arches. The balcony, rear wing and width of the drive are approximate. The number and positions of parked cars are illustrative.",
+  "remaining": "The main outline and earlier roof heights provide context. Porch width, arch spans, north stair dimensions, door position, planting and paths are visual estimates. A tree hides part of the entrance behind the south arch. Rear wings, balcony and drive widths remain approximate. Parked vehicles are illustrative.",
   "photos": [],
   "panoramas": [
     {
@@ -61,6 +61,22 @@
     {
       "label": "Balcony from the far side of the drive · Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=161&pitch=4&fov=90&pano=QINWkF5UuzarrWEZl7qsGw"
+    },
+    {
+      "label": "Porch openings and south return at 123 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=18&pitch=1&fov=38&pano=-N2FTCuD-oi0O7-bvq9lbA"
+    },
+    {
+      "label": "North stair and railing behind the tree · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=98&pitch=0&fov=48&pano=CLbOOtjZ50rb3yp2HeEI2w"
+    },
+    {
+      "label": "Three openings on the same porch at 123 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=3&fov=82&pano=fjNHzEKSaOP2FXTL42M1Dg"
+    },
+    {
+      "label": "Diamond rails, light steps and the green deck edge · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=34&pitch=1&fov=73&pano=fjNHzEKSaOP2FXTL42M1Dg"
     }
   ],
   "pair": [
@@ -73,7 +89,7 @@
         0.087266
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=3&pitch=5&fov=90&pano=-N2FTCuD-oi0O7-bvq9lbA",
-      "observation": "The long white house on the right has two arches on a low projecting wing and a clipped hedge. Pale siding and a fence stand opposite. Narrow grass verges separate the walks from the road. Cars and wires follow the east side.",
+      "observation": "The long pale house on the right has a low arched porch beside a clipped hedge. A tree crosses the street face. The closer crop from this position separates three arched openings from the rectangular end facing Green. A fence lines the opposite verge. Cars and wires follow the east side.",
       "date": "Jun 2026",
       "horizontalFov": 90
     },
@@ -86,12 +102,12 @@
         0.087266
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=183&pitch=5&fov=90&pano=-N2FTCuD-oi0O7-bvq9lbA",
-      "observation": "Brick bands with white outlines cross John on both sides of the Green junction. The pale rear wall of First Baptist has a row of small basement windows on the left. Dorothea’s House stands to the right.",
+      "observation": "Brick bands with white edges cross John at Green. First Baptist has a pale rear wall and basement windows on the left. Dorothea’s House stands on the right behind temporary barriers. The porch at 123 lies behind this camera.",
       "date": "Jun 2026",
       "horizontalFov": 90
     }
   ],
-  "changes": "Added the house on the east side of John with its low arched bays, light walls, front hedge and lower wing. Aligned the church return to the bend south of Green. Added the black fence and hedge, the yellow return and green balcony, and the stepped connection at Dorothea’s House.",
+  "changes": "Retained the church return, fence and hedge, yellow gable and green balcony, and outside stair at Dorothea’s House. At 123, replaced the two arches and street-facing stair with three arches with fixed diamond-pattern ironwork above a green deck edge. The June view from Green shows pale steps at the south end, a dark door in shadow and paving turning to the sidewalk. Two closer views confirm the openings share one wall of the pale blue house and show the north stair and railing. The deck now meets both flights and its base reaches below the lawn.",
   "files": [
     "green-street.js",
     "first-baptist.js",
@@ -99,5 +115,5 @@
     "west-returns.js",
     "john-north.js"
   ],
-  "nextReview": "Check the small wing at 123 from a position just north of the foreground tree. Confirm how the lower arches line up with the railings and doorway."
+  "nextReview": "From the north end of the porch at 123, check the wall behind the middle arch and the depth of the paved landing beside the tree."
 }

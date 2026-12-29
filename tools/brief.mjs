@@ -55,7 +55,12 @@ function main() {
   console.log('Previous work  ' + a.changes);
   console.log('Uncertain  ' + a.remaining);
   console.log('\n' + a.record + '\n' + a.scene.join('\n'));
-  if (a.overlaps.length) console.log('Shares scene files with  ' + a.overlaps.join(', '));
+  if (a.overlaps.length) {
+    const first = a.overlaps.slice(0, 8);
+    const more = a.overlaps.length - first.length;
+    console.log('Shares scene files with  ' + first.join(', ') +
+      (more ? ' and ' + more + ' more. Use --json for all section IDs.' : ''));
+  }
   console.log('\nStart the viewer with npm start' + (port === 8788 ? '' : ' -- ' + port));
   for (const v of a.views) {
     console.log('\n' + v.direction + ' · ' + v.date + ' · ' + v.observation);

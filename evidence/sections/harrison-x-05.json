@@ -1,0 +1,117 @@
+{
+  "id": "harrison-x-05",
+  "name": "North Harrison at Clearview Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1153.44,
+        -816.34
+      ],
+      [
+        1147.8487,
+        -828.25
+      ],
+      [
+        1147.06,
+        -829.93
+      ],
+      [
+        1142.53,
+        -860.62
+      ],
+      [
+        1142.05,
+        -863.36
+      ],
+      [
+        1141.7549,
+        -865.04
+      ],
+      [
+        1136.19,
+        -896.72
+      ],
+      [
+        1135.93,
+        -898.42
+      ],
+      [
+        1134.6447,
+        -906.78
+      ],
+      [
+        1132.6497,
+        -919.756
+      ]
+    ]
+  ],
+  "radius": 4.85,
+  "pose": [
+    1144.711,
+    -859.403,
+    0.12217304763960307,
+    0.06981317007977318
+  ],
+  "marker": [
+    1144.711,
+    -859.403
+  ],
+  "offset": [
+    -75,
+    -8
+  ],
+  "label": "Clearview",
+  "scope": "The west carriageway from the median nose past the Clearview junction. The station across the median already covers the walk beside the church and food pantry.",
+  "remaining": "The green marking and flexible posts are less extensive in the model toward Clearview. The warning sign, wires and a few screened entrances remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Four apparatus bays and the red office door at 237",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dP7Wc4oT-LcuSCUplKstpg&heading=67&pitch=6&fov=90"
+    },
+    {
+      "label": "223 entrance flights, fanlight, tall windows and white steeple",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UWkHXZ16_tZXVUAlDCXYkw&heading=65&pitch=6&fov=87"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1144.711,
+        -859.403,
+        0.12217304763960307,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7gOuO3akk096lnb9rzLD9Q&heading=333&pitch=4&fov=90",
+      "observation": "A break in the median opens beside a low white house on the left under overhead wires. Across the road, a brick building with three light garage doors visible stands beyond green markings and white posts.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1144.711,
+        -859.403,
+        3.2637657012293966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7gOuO3akk096lnb9rzLD9Q&heading=153&pitch=4&fov=90",
+      "observation": "The church on the left has a brick gable, tall white steeple and steps outside the entrance. A yellow warning sign marks the narrowing near a low brick and cream house on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the west approach to the junction opposite the church. The north view shows three doors at an angle. A closer view at 237 shows all four apparatus bays on the former rescue squad building. Kept the four modeled openings, church steps, low roof and median break.",
+  "files": [
+    "east-harrison-north.js",
+    "east-professional.js",
+    "east-harrison-lane.js",
+    "road-markings.js",
+    "harrison-review.js"
+  ],
+  "nextReview": "From the east curb, check where the green cycle marking and the first white post meet the former rescue squad apron."
+}

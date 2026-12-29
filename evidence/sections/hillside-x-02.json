@@ -1,0 +1,86 @@
+{
+  "id": "hillside-x-02",
+  "name": "Hillside Road at Walnut Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        847.461,
+        -1398.305
+      ],
+      [
+        750.97,
+        -1403.95
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    803.244,
+    -1400.892,
+    1.53588974175501,
+    0.06981317007977318
+  ],
+  "marker": [
+    803.244,
+    -1400.892
+  ],
+  "offset": [
+    -8,
+    53
+  ],
+  "label": "Hillside west",
+  "scope": "The west end of Hillside and the approach opposite Loomis, up to Walnut Lane.",
+  "remaining": "The main pair dates to 2011. The 2026 views verify the fence, hydrant and stop, but their exact setbacks and the far fence return remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 2 the short yellow pair and white bar approach the stop at Walnut. The crossing is on the far side of Walnut.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lblKxVhXgPZrHMtDT0ORBQ&heading=252&pitch=0&fov=82"
+    },
+    {
+      "label": "Looking east from 2 confirms the low open picket fence on the right and a red hydrant with a white cap on the grass opposite. Wires run along the fence side.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lblKxVhXgPZrHMtDT0ORBQ&heading=72&pitch=1&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        803.244,
+        -1400.892,
+        1.53588974175501,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cGCNZmjT_Meyfi1g7tmczA&heading=252&pitch=4&fov=90",
+      "observation": "The short double yellow pair appears before Walnut. Low weathered pickets line the left frontage and a blue house shows above the tree line on the right. The post at the far corner is blurred.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        803.244,
+        -1400.892,
+        4.677482395344803,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cGCNZmjT_Meyfi1g7tmczA&heading=72&pitch=4&fov=90",
+      "observation": "A long trimmed hedge passes a brick ranch on the left. A small red entrance with steps is set near a fence on the right. A projecting lamp arm and wires follow the same edge.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Retained the Walnut stop bar and far crossing. Added the westbound stop face, short yellow pair, red hydrant and open timber pickets seen near 2. Replaced the continuous pale sidewalks with lawn, paths and drive aprons.",
+  "files": [
+    "side-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "walnut-review.js"
+  ],
+  "nextReview": "Measure the south picket run beside the west drive and check its return into the garden at 15."
+}

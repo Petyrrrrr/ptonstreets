@@ -1,0 +1,82 @@
+{
+  "id": "hawthorne-x-02",
+  "name": "Hawthorne Avenue east of Moore",
+  "label": "15 Hawthorne",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        493.9107,
+        -483.2733
+      ],
+      [
+        601.5741,
+        -474.7532
+      ]
+    ]
+  ],
+  "radius": 7.18,
+  "pose": [
+    546.792,
+    -475.974,
+    -1.658063,
+    0.05236
+  ],
+  "marker": [
+    547.0365,
+    -479.0691
+  ],
+  "offset": [
+    16,
+    39
+  ],
+  "scope": "The Moore crossing, five-bay brick house and first open stretch of verge. The separate Moore review records the house and garage.",
+  "remaining": "The narrow garage behind the brick house is still an estimate. Sign wording, the westbound stop position and the spacing of curb trees remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Brick entry from the Moore review",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CE2NJaPoHim2P6cfTeLqOw&heading=340&pitch=5&fov=90"
+    },
+    {
+      "label": "Wire run looking back from 40",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KNqpZvajkKKPgh8vawa4zg&heading=255&pitch=3&fov=86",
+      "date": "Jun 2026"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        546.792,
+        -475.974,
+        -1.658063,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t6u9RuA8Nv8X3QZJbnbJOw&heading=75&pitch=3&fov=86",
+      "observation": "A pale porch on the left looks across grass strips and concrete walks. A timber pole, green parking plate and blue house stand to the right. The middle of the drive is unstriped.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        546.792,
+        -475.974,
+        1.48353,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t6u9RuA8Nv8X3QZJbnbJOw&heading=255&pitch=3&fov=86",
+      "observation": "The brick house on the right has a tall chimney and a low white side wing. Wires run down the left above a concrete walk and a block paved driveway. Short yellow lines and two striped crossings mark Moore.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the existing brick corner and crossing. Added the short yellow pair, overhead spans, parking plates and trees along both walks.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check whether the westbound stop at Moore is on the near or far side of the white crossing."
+}

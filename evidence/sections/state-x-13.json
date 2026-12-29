@@ -1,0 +1,107 @@
+{
+  "id": "state-x-13",
+  "name": "State Road at Jefferson Road",
+  "label": "Jefferson",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        359.431,
+        -1972.254
+      ],
+      [
+        368.5,
+        -1987.81
+      ]
+    ],
+    [
+      [
+        368.5,
+        -1987.81
+      ],
+      [
+        382.23,
+        -2010.28
+      ]
+    ],
+    [
+      [
+        382.23,
+        -2010.28
+      ],
+      [
+        405.379,
+        -2049.638
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    381.217,
+    -2014.586,
+    -0.541052,
+    0.05236
+  ],
+  "marker": [
+    383.851,
+    -2013.036
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "The Red Hill and Jefferson junctions, continuing to the lawn north of Jefferson Road.",
+  "remaining": "The milepost beyond the speed sign is omitted. Retained the mapped curb and road widths. The pole spacing and speed sign setback are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Jefferson blades and speed board · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6gVERyWKqXr7Y09LjrUOcA&heading=44&pitch=2&fov=30"
+    },
+    {
+      "label": "North approach and side road · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mDNHMiqz7qhnk1R-P5e5ig&heading=191&pitch=3&fov=86"
+    },
+    {
+      "label": "Traffic refuge from the north · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mDNHMiqz7qhnk1R-P5e5ig&heading=170&pitch=0&fov=22"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        381.217,
+        -2014.586,
+        -0.541052,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6gVERyWKqXr7Y09LjrUOcA&heading=11&pitch=3&fov=86",
+      "observation": "A pale rounded curb curves away on the right under green State Road and Jefferson Road blades. A 35 sign stands on the lawn beyond. The wooded left verge has no sidewalk.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        381.217,
+        -2014.586,
+        2.600541,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6gVERyWKqXr7Y09LjrUOcA&heading=191&pitch=3&fov=86",
+      "observation": "A driveway opens beside the white edge line on the right, with vines and utility poles beyond. Mature trees dot the lawn on the left.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Kept the street name blades and added the northbound 35 board beyond the mouth of Jefferson. The west grass verge leaves the mapped side roads open.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate the North 206 milepost relative to the first tree north of the speed board."
+}

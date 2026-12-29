@@ -1,0 +1,196 @@
+{
+  "id": "ewing-x-10",
+  "name": "The Ewing Street split at North Harrison",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        894.1828,
+        -1735.5682
+      ],
+      [
+        876.22,
+        -1846.81
+      ]
+    ],
+    [
+      [
+        876.22,
+        -1846.81
+      ],
+      [
+        876.43,
+        -1849.36
+      ]
+    ],
+    [
+      [
+        876.43,
+        -1849.36
+      ],
+      [
+        877.22,
+        -1859.27
+      ]
+    ],
+    [
+      [
+        877.22,
+        -1859.27
+      ],
+      [
+        879.2,
+        -1863.33
+      ]
+    ],
+    [
+      [
+        879.2,
+        -1863.33
+      ],
+      [
+        882.68,
+        -1866.71
+      ]
+    ],
+    [
+      [
+        882.68,
+        -1866.71
+      ],
+      [
+        889.65,
+        -1871.84
+      ]
+    ],
+    [
+      [
+        880.55,
+        -1884.66
+      ],
+      [
+        874.03,
+        -1867.38
+      ]
+    ],
+    [
+      [
+        874.03,
+        -1867.38
+      ],
+      [
+        872.84,
+        -1863.18
+      ]
+    ],
+    [
+      [
+        872.84,
+        -1863.18
+      ],
+      [
+        873.03,
+        -1858.38
+      ]
+    ],
+    [
+      [
+        873.03,
+        -1858.38
+      ],
+      [
+        875.56,
+        -1849.22
+      ]
+    ],
+    [
+      [
+        875.56,
+        -1849.22
+      ],
+      [
+        876.22,
+        -1846.81
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    884.606,
+    -1791.246,
+    0.15707963267948966,
+    0.03490658503988659
+  ],
+  "marker": [
+    884.606,
+    -1791.246
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "Harrison fork",
+  "scope": "The approach to the triangular island and both short branches meeting North Harrison. The camera is near 520 Ewing.",
+  "remaining": "The main pair dates to June 2023. The opposite views through the fork date to June 2026. Fence length, pole spacing, the taper and drainage details remain approximate. The two chevrons are recorded in the later reference.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "583 Ewing, yellow house and walk beside the curve",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mA5YiKM89oJj6PmQZ56-FQ&heading=300&pitch=4&fov=90"
+    },
+    {
+      "label": "583 Ewing, two triangular islands and the east branch of the fork",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mA5YiKM89oJj6PmQZ56-FQ&heading=120&pitch=4&fov=90"
+    },
+    {
+      "label": "556 Ewing, two chevrons and the dark path approaching the turn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GzVzXiQ2Yp_PplfSzzUn_A&heading=145&pitch=4&fov=90"
+    },
+    {
+      "label": "559 Ewing, hydrant and horizontal fence before the marked crossing at the split",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BQPGaKsut6vxl_YDQ1vSZA&heading=331&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        884.606,
+        -1791.246,
+        0.15707963267948966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hM7ld-Lol4mNrL5AUiGKng&heading=331&pitch=2&fov=82",
+      "observation": "Utility poles and a horizontal brown fence follow the pale walk on the left. A low dark metal garden edge and roof panels are on the right. A grass triangle and striped crossing appear ahead.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        884.606,
+        -1791.246,
+        3.2986722862692828,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hM7ld-Lol4mNrL5AUiGKng&heading=151&pitch=2&fov=82",
+      "observation": "Wires lead past flowers, a slight curb taper and a grate on the sidewalk side to the right. A low pale ranch house is on the left.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Continued the single west walk and pole row. Added horizontal boards and a red hydrant by the walk, keeping the marked crossing clear. The review follows each branch to its own Harrison junction.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the split from inside the triangular island to separate the two chevron positions from the tree line behind them."
+}

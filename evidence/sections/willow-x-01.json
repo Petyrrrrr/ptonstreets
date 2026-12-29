@@ -1,0 +1,85 @@
+{
+  "id": "willow-x-01",
+  "name": "Willow Street entrance seen from Moore",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        480.757,
+        -178.676
+      ],
+      [
+        474.375,
+        -178.656
+      ],
+      [
+        462.07,
+        -179.035
+      ]
+    ]
+  ],
+  "radius": 3.1,
+  "pose": [
+    480.757,
+    -178.676,
+    1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    480.757,
+    -178.676
+  ],
+  "offset": [
+    -8,
+    53
+  ],
+  "label": "Willow mouth",
+  "scope": "Only the westbound entrance lane and first 20 m seen from Moore. The rest is posted private and remains outside this review.",
+  "remaining": "No public reverse view inside the private block. The closest mid-block imagery is in another lot. The small print and drive widths beyond the entrance remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The southward view from 25 Moore shows the two yellow outlet signs and pale cap on the hydrant near the entrance.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4THwBCEFDgLSg7XuxsCVcA&heading=157&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        480.757,
+        -178.676,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RE2YjHFVAuCbM9hNVgMg6A&heading=250&pitch=4&fov=90",
+      "observation": "Six white bars lead between two NO OUTLET diamonds over private street signs. A pale fence follows the left sidewalk and the right curb has a drain beside a low hedge.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        480.757,
+        -178.676,
+        4.71238898038469,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RE2YjHFVAuCbM9hNVgMg6A&heading=70&pitch=4&fov=90",
+      "observation": "Looking back across Moore, vines screen the chain link fence. Headstones show through a gap behind the sidewalk near a small no dumping sign.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the green private street notices on the existing supports, tactile landings, a drain and the first pale fence panels. Kept the exact Moore camera and traced its visible westbound lane with a reduced 3.1 m radius.",
+  "files": [
+    "wiggins-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "moore-review.js"
+  ],
+  "nextReview": "Confirm the end of the pale fence from a public side angle farther north along Moore."
+}

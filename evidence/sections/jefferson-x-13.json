@@ -1,0 +1,79 @@
+{
+  "id": "jefferson-x-13",
+  "name": "Jefferson Road from Cuyler to the Mount Lucas approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        472.502,
+        -1726.761
+      ],
+      [
+        476.576,
+        -1830.681
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    472.209,
+    -1785.507,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    472.209,
+    -1785.507
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Lucas approach",
+  "scope": "The verge beside the long lawn and the diagonal view toward Mount Lucas. The return at 476 separates the skewed bars and the stop on the crossing road.",
+  "remaining": "The panel tilt, pole offsets, width of the grass separator and species of the young street tree remain estimates. The plaque lettering is too small to read.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "476 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fFMPDquZnM3TFIg9fV65wQ&heading=340&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        472.209,
+        -1785.507,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7lbn138SlejdpbW-2ZzhBg&heading=342&pitch=2&fov=82",
+      "observation": "A timber pole carries a wide dark solar panel above a narrow roadside sign. Beyond the tall lawn, a diagonal row of crosswalk bars meets the curb under wires.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        472.209,
+        -1785.507,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7lbn138SlejdpbW-2ZzhBg&heading=162&pitch=2&fov=82",
+      "observation": "A young tree with a small mulch ring sits between the walk and the curb. A red brick house has a white return on the right. The left driveway breaks a long lawn.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the panel on the timber support and the small parking plate before the crossing. The model already contained the diagonal junction but had no panel along this approach.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Find the surveyed curb return at the southwest corner and compare its angle with the end of the white bars."
+}

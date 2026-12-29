@@ -1,0 +1,136 @@
+{
+  "id": "maple-x-04",
+  "name": "Maple Street north of Spruce and the paired entrances at 71 and 73",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        897.47,
+        -267.54
+      ],
+      [
+        897.91,
+        -271.38
+      ]
+    ],
+    [
+      [
+        897.91,
+        -271.38
+      ],
+      [
+        904.73,
+        -340.7
+      ]
+    ],
+    [
+      [
+        904.73,
+        -340.7
+      ],
+      [
+        907.19,
+        -344.81
+      ]
+    ],
+    [
+      [
+        907.19,
+        -344.81
+      ],
+      [
+        911.75,
+        -347.25
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    900.0124,
+    -300.8385,
+    -0.10471975511965977,
+    0.03490658503988659
+  ],
+  "marker": [
+    900.0124,
+    -300.8385
+  ],
+  "offset": [
+    86,
+    7
+  ],
+  "label": "Maple north",
+  "scope": "Both approaches from 71 Maple and a second look directly at the two recessed entries. The mapped building is 488899399.",
+  "remaining": "The camera moves 1.19 m east of the projected panorama. The earlier footprint and collision envelope are retained. Heights, private stairs, roof depth and the hidden rear elevation are estimates. The 2015 height sample predates this frontage. The terrain rises toward the south drive, so the step counts differ from the photographs.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Straight view of the paired entries and narrow side glazing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9-ARMXSxXl-joQUQklQYw&heading=74&pitch=10&fov=90"
+    },
+    {
+      "label": "Recessed stairs and east drive from 71 Maple",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_aUMA8G4svRhBDBODCy6Pg&heading=48&pitch=7&fov=90"
+    },
+    {
+      "label": "Upper panel joints and roof rail from the south",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_aUMA8G4svRhBDBODCy6Pg&heading=28&pitch=16&fov=63"
+    },
+    {
+      "label": "South view of the crossing at 51 Maple",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CW6whKty1dA0gaQdLzeOnw&heading=346&pitch=2&fov=82"
+    },
+    {
+      "label": "Both lateral walks and the rail at each side",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M9-ARMXSxXl-joQUQklQYw&heading=74&pitch=-8&fov=80"
+    },
+    {
+      "label": "Two drive openings separated by a shrub south of 71",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_aUMA8G4svRhBDBODCy6Pg&heading=45&pitch=-6&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        900.0124,
+        -300.8385,
+        -0.10471975511965977,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_aUMA8G4svRhBDBODCy6Pg&heading=346&pitch=2&fov=82",
+      "observation": "The concrete walks have ended. Grass, a low house with a chimney, a clipped hedge and a timber pole flank the bend on the left. On the right, steps rise to two deep entries below gray panels, tall dark windows and roof rails.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        900.0124,
+        -300.8385,
+        3.036872898470133,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_aUMA8G4svRhBDBODCy6Pg&heading=166&pitch=2&fov=82",
+      "observation": "The yellow lines restart near the southbound stop. A white bar precedes the near ladder crossing. Grass runs to the curb on both sides, with a pale side wall, shrubs and timber poles on the right. The walks resume across Spruce.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the shuttered single-door elevation with the paired entrances, side bays, panel joints, broad steps and roof rails on the existing footprint. Changed the two northern walk surfaces to lawn and added drive returns, wires and the stop treatment. The two private walks turn toward their own drives. Set the floor above the higher return to keep the south landing clear of the sloping ground.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "network.js",
+    "maple-pair.js",
+    "east-residences.js",
+    "east-lots.js"
+  ],
+  "nextReview": "Check the visible side drive and north terrace from the turn to constrain the depth of the newer front bays."
+}

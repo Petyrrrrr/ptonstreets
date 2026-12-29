@@ -32,7 +32,10 @@ export function doors({box,wall},u,f,base,tint){
  wall(u,base+.041,f+.158,1.069,2.218,tint);
  wall(u,base+1.113,f+.174,.867,1.051,0x847f72,'lite',1,1,.478);
  for(const side of [-1,1])wall(u+side*.228,base+.187,f+.172,.355,.752,tint,undefined,1,1,.811);
- box(u+.417,base+.976,f+.17,.076,.187,.076,0xaf926e)
+ wall(u,base+.05,f+.172,1.02,.12,0xaf926e);
+ box(u+.417,base+.976,f+.17,.076,.187,.076,0xaf926e);
+ box(u+.83,base+1.78,f+.1,.12,.3,.12,dark);
+ wall(u+.83,base+1.84,f+.17,.075,.18,0xffe4a8)
 }
 
 // Two front gables flank the paired stoops. The low roof has a

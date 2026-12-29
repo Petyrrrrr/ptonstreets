@@ -1,0 +1,86 @@
+{
+  "id": "dempsey-x-03",
+  "name": "Dempsey Avenue near the right bend warning",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        629.89,
+        -1749.592
+      ],
+      [
+        634.028,
+        -1860.515
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    632.392,
+    -1799.345,
+    -0.03490658503988659,
+    0.06981317007977318
+  ],
+  "marker": [
+    632.392,
+    -1799.345
+  ],
+  "offset": [
+    63,
+    -8
+  ],
+  "label": "Bend ahead",
+  "scope": "The straight north of Cuyler up to the warning for the Walnut Lane curve.",
+  "remaining": "The warning position is a visual estimate. The basketball hoop, roof panels and distinctive clipped trees remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 79 the plain diamond back stands almost in line with a utility pole at the hedge above the east curb.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-3AobBQkmg1kRCfyFBXYIQ&heading=162&pitch=0&fov=84"
+    },
+    {
+      "label": "From 66 both white stop lines meet short yellow pairs. Wires cross the road above a willow and bench at the left corner.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AyPpG2Q3gvM1q7Ia8jTLrg&heading=162&pitch=1&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        632.392,
+        -1799.345,
+        -0.03490658503988659,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JHnQT46gbyOd0yqvaPaiVw&heading=342&pitch=4&fov=90",
+      "observation": "A yellow right bend sign stands just in front of a utility pole on the right. Power lines cross above a low house on the left. A hedge, high trunk and concrete drive frame a basketball hoop on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        632.392,
+        -1799.345,
+        3.106686068549907,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JHnQT46gbyOd0yqvaPaiVw&heading=162&pitch=4&fov=90",
+      "observation": "A pale low house with dark roof panels and clipped conifers stands on the right. The wire line and dense evergreens run down the left side toward the stop at Cuyler.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a single right bend warning with a plain reverse by the utility pole, continued the wire line and kept the paths and drives separate in the grass verges.",
+  "files": [
+    "cuyler-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau.js"
+  ],
+  "nextReview": "Compare the sweep of the low roof and dark panels from the driveway opposite the conifer group."
+}

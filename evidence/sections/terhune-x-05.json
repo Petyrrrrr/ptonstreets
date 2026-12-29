@@ -1,0 +1,86 @@
+{
+  "id": "terhune-x-05",
+  "name": "Terhune Road east of Jefferson at 146",
+  "label": "East of stop",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        491.9212,
+        -1523.4902
+      ],
+      [
+        561.61,
+        -1518.78
+      ],
+      [
+        601.6709,
+        -1516.0739
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    545.098,
+    -1521.578,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    544.9844,
+    -1519.9037
+  ],
+  "offset": [
+    23,
+    44
+  ],
+  "scope": "The reverse approach to the all-way stop and the planted walks toward Dempsey. The view from 163 checks the walk beyond the sign back.",
+  "remaining": "The worn paint is shown as continuous. The farther sign by a planting bed may refer to a traffic change. Its date of installation and full wording are uncertain, so it is omitted.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The walk toward 146 from Dempsey",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mHmCo8cJ1ZDOnR9SD-wS7A&heading=254&pitch=0&fov=63"
+    },
+    {
+      "label": "Closer look at the separate warning beside the bed",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mHmCo8cJ1ZDOnR9SD-wS7A&heading=257&pitch=-1&fov=18"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        545.098,
+        -1521.578,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SyqjHNHDQxNJmqsdVQmhOw&heading=74&pitch=3&fov=86",
+      "observation": "A wooden pole and a dark-backed diamond stand along the left sidewalk above a low planting bed. A large forked tree borders the right walk. The patched road has a worn yellow pair.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        545.098,
+        -1521.578,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SyqjHNHDQxNJmqsdVQmhOw&heading=254&pitch=3&fov=86",
+      "observation": "STOP AHEAD repeats in yellow signs on both sides and in white lettering in the lane. A pale plank fence follows the left walk toward two red stop signs at Jefferson.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Marked STOP AHEAD on the westbound lane and added the two yellow warning signs with lower plates. Extended the north utility line past the driveways and added a low hedge. Kept the mapped concrete walks on both sides.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Confirm the status of the warning beside the garden bed and whether the pavement legend is still in use."
+}

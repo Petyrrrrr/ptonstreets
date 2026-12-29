@@ -17,9 +17,12 @@ function walk(g,l,a,r,b,shade=0xf2f2ed){
 function fence(g,x,z,u,v){
  const w=hypot(u-x,v-z),bays=round(w/1.74),step=w/bays;
  g.at(x,z,atan2(z-v,u-x));
+ // Low stone/concrete curb strip grounding the iron fence posts.
+ g.box(w/2,.032,0,w+.08,.11,.13,ash);
  for(let j=0;j<=bays;j++){
   g.box(j*step,.049,0,.071,1.317,.072,ink);
   g.box(j*step,1.352,0,.094,.065,.094,ink);
+  g.pole(j*step,1.417,0,.034,.065,ink,.014,6);
   if(j===bays)continue;
   for(let i=1;i<11;i++)g.box((j+i/11)*step,.195,0,.022,1.133,.022,ink)
  }
@@ -79,8 +82,15 @@ function lot(g){
  at(-6.89,-187.113);
  box(0,.059,0,.432,1.378,.452,0x9c9c99);
  box(0,1.323,0,.476,.548,.494,slate);
+ box(0,1.87,0,.44,.045,.46,0x27364a);
  wall(0,1.452,.252,.292,.292,0x294f86);
  text('P',0,1.466,.263,.181,.232,white);
+ // Pay-station backlit screen, keypad, and card/receipt slots.
+ wall(0,1.02,.232,.26,.19,0x263442);
+ wall(0,1.04,.238,.22,.14,0x82b3cc);
+ wall(0,.80,.232,.24,.16,0x3c4043);
+ for(let r=0;r<3;r++)for(let c=0;c<3;c++)wall((c-1)*.055,.83+r*.04,.238,.032,.025,0xcfd2d4);
+ box(.09,.62,.235,.08,.04,.02,0x222426);
  trunks.push([-6.89,-187.113,.312]);
  for(const s of [205.93,209.307]){
   g.streetAsset('bench',-3.669,-s,PI/2,.651)
@@ -95,22 +105,27 @@ function lot(g){
 // Neutral local stone, from varied courses rather than a borrowed image.
 function stonework(g){
  return g.canvas('Witherspoon fieldstone',512,512,(c,w,h)=>{
-  c.fillStyle='#77695d';c.fillRect(0,0,w,h);
-  const colors=['#b49b85','#877f76','#b7b0a0','#c6b5a8','#a88475','#918278','#7c716d'];
+  c.fillStyle='#82796f';c.fillRect(0,0,w,h);
+  // Tall blocks broken up by courses of thin, lighter stone. Each eight
+  // courses fill half the tile. Close every row across the wrap seam.
+  const colors=['#b49b85','#918e88','#c9bfa9','#d6c7b1','#b48f7a','#a79c8a','#766e69'];
+  let y=0;
   for(let j=0;j<16;j++){
-   let x=-32*(j%2);
-   for(let i=0;x<w;i++){
-    const n=j*31+i*7,d=46+17*(1+sin(n*2.64));
-    const y=j*32;
-    for(const u of [x,x+w,x-w]){
+   const height=[31,29,42,18,34,27,31,44][j%8],count=9+j%4;
+   const joint=i=>(i+.22+.37*(j%2)+.18*sin(6*PI*i/count+j))*w/count;
+   for(let i=0;i<count;i++){
+    const n=j*31+i*7,x=joint(i),d=joint(i+1)-x,t=y+height;
+    for(const u of [x,x-w]){
+     if(u+d<0)continue;
      c.fillStyle=colors[(i*2+j*5+round(3+3*cos(n)))%colors.length];
-     c.beginPath();c.moveTo(u+3,y+5);c.lineTo(u+d-7,y+1.2);
-     c.lineTo(u+d-1,y+6);c.lineTo(u+d-3.5,y+29);
-     c.lineTo(u+5,y+31);c.lineTo(u+1,y+25);c.closePath();c.fill();
-     c.fillStyle='#ffffff2d';c.fillRect(u+5,y+3,d-12,1.6)
+     c.beginPath();c.moveTo(u+2,y+4+2*cos(n));c.lineTo(u+d-6,y+1);
+     c.lineTo(u+d-1,y+5);c.lineTo(u+d-3,t-3+2*sin(n));
+     c.lineTo(u+5,t-1);c.lineTo(u+1,t-6);c.closePath();c.fill();
+     c.fillStyle='#ffffff24';c.beginPath();c.moveTo(u+3,y+5);
+     c.lineTo(u+d-6,y+2);c.lineTo(u+d*.28,y+height*.46);c.fill()
     }
-    x+=d
    }
+   y+=height
   }
  })
 }
@@ -130,12 +145,17 @@ function sixtySix(g,key){
  for(let i=0;i<6;i++){
   const u=-29.584+i*4.154;
   sash(u,4.986,1.143,1.43,{frame:ivory,rows:2,cols:2,shutters:0x596460,sill:0xd1c6b7});
+  box(u,6.43,.04,1.36,.12,.14,0xd1c6b7);
   display(u-1.794,u+1.792,3.417,cedar,{glass:'restaurant',panes:4,rail:2.662,bottom:.558});
   for(let j=0;j<5;j++){
    const v=u+(j-2)*.871;
    box(v,.167,.186,.081,3.232,.147,0xa06741)
   }
-  box(u+1.998,.156,.044,.378,3.316,.682,ivory)
+  box(u+1.998,.156,.044,.378,3.316,.682,ivory);
+  // Gooseneck sign/dining-bay lamp above each Mistral glazed bay.
+  box(u,3.96,.52,.05,.05,.52,ink);
+  g.pole(u,3.78,.74,.14,.12,ink,.04,8);
+  g.pole(u,3.74,.74,.09,.04,0xffe4aa,.09,6)
  }
  for(let j=0;j<18;j++)wall(x,3.847+j*.215,.007,w,.011,0xdcd6c8);
  box(x,3.513,.376,w+.424,.21,1.024,0x9d978c);
@@ -143,6 +163,14 @@ function sixtySix(g,key){
  box(-16.95,.165,.113,2.039,3.293,.529,ivory);
  entry(-16.95,1.761,3.296,cedar,{z:.378,glass:'restaurant',flare:.164});
  text('MISTRAL',-16.95,2.81,.448,1.342,.22,ivory);
+ // Flanking wall sconces and dark planters framing Mistral's main entry.
+ for(const d of pair){
+  box(-16.95+d*.94,2.24,.42,.12,.26,.14,ink);
+  wall(-16.95+d*.94,2.27,.50,.07,.16,0xffe6b3);
+  box(-16.95+d*1.12,.16,.56,.44,.54,.44,0x3a3c3c);
+  const [px,,pz]=g.xyz(-16.95+d*1.12,0,.56);
+  g.plant(px,pz,.84,.28,0x5a7a42,5)
+ }
  g.addShop('Mistral', '66 Witherspoon St',-18.668,-15.14,.476);
  // Left wing behind the parked row, with exposed timber in the gable.
  const end=-35.567;
@@ -167,29 +195,59 @@ function sixtySix(g,key){
  at(-4.126,0,PI/2);
  box(223.858,0,-2.121,3.358,9.954,4.43,0xfff4ec,key,3.04);
  box(222.214,.153,.284,.294,9.922,.416,0x706059);
- const side=222.109;
- box(side,1.895,.507,.421,4.288,.184,0x3e4148);
- for(const [i,l] of [...'elements'].entries())text(l,side,5.788-.533*i,.613,.252,.404,white,'600 92px Arial');
+ // The vertical sign stays on the narrow timber edge of the pier, ahead of
+ // both the stone and the door. The fastenings are hidden in the street views.
+ const side=222.166;
+ box(side,1.895,.523,.368,4.064,.116,0x494e53);
+ for(const [i,l] of [...'elements'].entries()){
+  const width=l==='l'?.048:l==='m'?.251:.202;
+  text(l,side,5.561-.501*i,.59,width,.366,white,'500 92px Arial')
+ }
  const edge=216.225,right=221.98,mid=(edge+right)/2;
  box(mid,.123,-1.622,5.849,4.515,1.487,0x804934);
  for(let j=0;j<31;j++)wall(edge+.096+.184*j,.362,-.872,.027,3.626,0x583422);
- for(const u of [edge,221.914])box(u,.032,-.474,.201,4.327,1.31,0x754634);
- for(let i=0;i<2;i++)box(220.706,.145,-.183-i*.323,1.695,.092*(1+i),.34,ash);
+ for(const u of [edge,221.914]){
+  box(u,.032,-.474,.201,4.327,1.31,0x754634);
+  box(u,.143,.24,.212,3.835,.126,0x867665);
+  box(u,.149,.247,.225,.234,.145,gray)
+ }
+ // Two shallow risers into the right-hand leaf. Return the dark rail
+ // parallel to the timber reveal, keeping the through walk clear.
+ for(let i=0;i<2;i++)box(220.706,.15,-.183-i*.323,1.77,.118*(1+i),.34,ash);
+ for(const u of [219.852,221.56]){
+  for(let i=0;i<2;i++)g.pole(u,.227+i*.136,-.038-i*.474,.019,.816,iron,.019,6);
+  const atPoint=(y,z)=>g.xyz(u,y,z);
+  g.quad(atPoint(1.001,.057),atPoint(1.192,-.618),atPoint(1.238,-.618),atPoint(1.047,.057),iron);
+ }
  display(217.785,219.805,3.582,0x603826,{z:-.793,bottom:.423,panes:2,rail:2.937,glass:'restaurant'});
  box(220.774,.268,-.793,1.32,3.394,.273,0x968d78);
  g.picture(220.774,.424,-.642,.976,2.962,0xb2b2a9,'glazing',9,.65,.035,.81);
  box(220.388,1.246,-.603,.045,.553,.11,steel);
+ box(220.01,.37,-.768,.233,3.292,.238,0x968d78);
+ box(220.003,1.39,-.638,.142,.446,.058,iron);
+ for(const y of [1.421,1.632])wall(220.003,y,-.604,.098,.161,ivory);
  box(mid-1.03,3.914,-.532,7.395,.296,2.369,0xbdb7aa);
  box(mid-1.03,4.193,-.508,7.449,.112,2.42,slate);
  box(214.849,4.05,-4.718,2.976,.174,10.647,ash);
  box(214.849,4.202,-4.713,3.033,.108,10.692,slate);
+ // Dark soffit just inside the continuous metal fascia. The light
+ // positions and reveal widths are visual estimates from the west view.
+ box(mid,3.795,.228,5.821,.17,.17,0x817260);
+ box(mid,3.85,-.317,5.506,.082,1.154,0x593f33);
+ for(const u of [218.04,219.225,220.69]){
+  box(u,3.824,-.33,.285,.043,.198,iron);
+  for(const d of pair)box(u+d*.067,3.816,-.33,.079,.014,.092,0xffe6bc)
+ }
  // The glazed box has a low band of alternating blue and green panels.
  const bronze=0xbcb7a4;
  const grid=[216.41,217.22,217.771,219.037,220.106,221.414,221.922];
  box(mid,4.218,-1.813,5.746,4.535,3.416,0x7f8788);
  for(let i=1;i<grid.length;i++){
   const a=grid[i-1],b=grid[i],u=(a+b)*.5;
-  wall(u,4.304,.11,b-a,4.577,0xb2c5ca,'base',1,1,.86);
+  // Pale sky beyond a low reflected roofline, above the colored panels.
+  const pane=(x,y)=>g.xyz(x,y,.11);
+  g.quad(pane(a,4.304),pane(b,4.304),pane(b,8.881),pane(a,8.881),
+   i===4?0xb3c7d6:0xc3d1d6,'base',1,1,.63,null,1.16);
   wall(u,4.41,.126,b-a,.686,[0,0x31547c,0x84959a,0x7b8c94,0x30527b,0x68795e,0x31587a][i]);
   if(i<4)wall(u,5.118,.129,b-a,.346,0x586970);
   for(const y of [4.318,5.071,i>3?6.969:7.415,i>4?7.92:7.833,8.844])box(u,y,.16,b-a,.066,.104,bronze);
@@ -198,7 +256,8 @@ function sixtySix(g,key){
  }
  box(216.348,4.275,.157,.228,4.596,.226,bronze);
  box(mid,8.831,-1.746,5.872,.122,3.947,steel);
- solids.push([-6.64,-225.627,-4.006,-222.044],[-6.625,-222.212,-4.842,-215.92]);
+ solids.push([-6.64,-225.627,-4.006,-222.044],[-6.625,-222.212,-4.842,-215.92],
+  [-4.842,-221.745,-4.137,-219.787]);
  for(const u of [edge,221.914])solids.push([-5.182,-u-.101,-3.948,-u+.101]);
  g.addShop('Elements','66 Witherspoon St',219.762,221.849,-.305);
  at()
@@ -250,32 +309,47 @@ function terrace(g){
 function shops(g){
  const {at,box,wall,display,sash,entry,pole,text,solids,xyz,quad}=g;
  const ochre=0xd5a75f,red=0x81332f,brown=0x634234,sage=0x586656;
- // A full-width dark screen wraps the deep entrance below the ochre band.
+ // The ochre shop stops short of the stone pier. Retain the rear and
+ // upper walls, exposing the return and the narrow door between 66 and 70.
  at(-4.414,0,PI/2);
- box(228.983,.012,-7.449,6.835,3.572,13.168,ochre);
- box(228.983,3.057,-.384,6.835,.521,1.051,ochre);
- box(228.983,3.534,-.123,6.977,.151,.81,brown);
- box(228.983,3.397,.141,6.944,.153,.245,0x603c31);
+ box(228.983,.012,-7.984,6.835,3.572,12.098,0xc4b49a);
  box(228.636,3.544,-8.734,6.047,3.356,10.631,ivory);
  sash(227.712,4.411,.942,1.369,{frame:white,z:-3.414});
  box(230.539,6.793,-5.125,.679,1.178,.72,0xf7e0d6,'redbrick',2.16);
- for(const [u,w] of [[225.719,.229],[227.135,.117],[230.827,.157],[232.289,.22]]){
-  box(u,.151,-.352,w,3.16,.841,ochre)
+ at(-5,0,PI/2);
+ // The return depth is a visual estimate. The tall side door and the red
+ // wall plate are visible from the opposite pavement beyond the lamp.
+ for(let j=0;j<17;j++)wall(226.36,.239+j*.194,-1.338,1.62,.016,0x93836a);
+ box(226.033,.155,-1.314,.878,2.287,.108,brown);
+ g.reflection(226.033,.278,-1.249,.768,2.068,0x394246,.58);
+ box(226.338,1.101,-1.22,.045,.335,.106,steel);
+ box(226.782,1.227,-1.28,.356,.235,.164,red);
+ text('FDC',226.782,1.26,-1.19,.297,.156,ivory);
+ box(226.782,2.191,-1.243,.137,.241,.242,iron);
+ wall(226.782,2.224,-1.117,.092,.153,0xffda91);
+ const first=227.1,last=232.4,center=(first+last)/2,width=last-first;
+ box(center,3.057,-.604,width,.521,1.491,ochre);
+ box(center,3.534,-.51,width+.142,.151,1.719,brown);
+ box(center,3.397,.141,width+.109,.153,.245,0x603c31);
+ for(const u of [first+.092,last-.092])box(u,.151,-.614,.184,3.249,1.469,ochre);
+ // A single glass door behind two splayed display returns. Keep the
+ // narrow red leaf to its right separate from the finder destination.
+ const door=229.245;
+ entry(door,1.414,3.12,brown,{z:-.788,flare:.248,glass:'glazing',tint:0x878d83});
+ for(const [a,b] of [[first+.173,door-.707],[door+.707,231.246]]){
+  display(a,b,3.129,brown,{glass:'vacant',panes:1,bottom:.825,plinth:0xe7c17f,tint:0x919ea5,rail:0})
  }
- entry(228.847,1.918,3.12,brown,{z:-.784,flare:.318,glass:'wine'});
- display(225.824,227.895,3.139,brown,{glass:'wine',panes:2,bottom:.685});
- display(229.81,230.946,3.14,brown,{glass:'wine',panes:1,bottom:.683});
- box(231.58,.151,-.499,1.286,2.938,.152,red);
- wall(231.58,.954,-.418,.99,1.236,0x373632,'lite');
- box(231.985,1.08,-.369,.067,.11,.093,steel);
- for(const u of [231.038,232.148])box(u,.151,-.226,.071,2.932,.518,brown);
- box(228.834,1.607,-.691,.527,.248,.057,0x2f2624);
- text('OPEN',228.834,1.629,-.651,.431,.176,0xff6649);
- box(228.981,2.621,.241,6.831,.664,.063,0x504337);
- for(let j=0;j<58;j++)wall(225.663+j*.116,2.658,.279,.038,.589,0x6a6254);
- text('70',228.845,2.737,.293,.321,.262,ivory);
- g.addShop('A Little Taste of Cuba','70 Witherspoon St',227.918,229.846);
- solids.push([-18.42,-232.46,-4.416,-225.612]);
+ box(231.725,.151,-.499,1.013,2.938,.152,red);
+ wall(231.725,.954,-.418,.733,1.236,0x493435,'lite');
+ box(232.051,1.08,-.369,.067,.11,.093,steel);
+ for(const u of [231.24,232.198])box(u,.151,-.226,.071,2.932,.518,brown);
+ box(door,1.607,-.725,.427,.201,.125,0x2f2624);
+ text('OPEN',door,1.629,-.651,.341,.141,0xff8857);
+ box(center,2.621,.241,width,.664,.063,0x504337);
+ for(let j=0;j<45;j++)wall(first+.07+j*.117,2.658,.279,.038,.589,0x6a6254);
+ text('70',door,2.737,.293,.321,.262,ivory);
+ g.addShop('A Little Taste of Cuba','70 Witherspoon St',door-.707,door+.707);
+ solids.push([-18.42,-232.46,-4.885,-first],[-18.42,-first,-6.205,-225.537]);
  // Projecting eaves with paired brackets over the five shuttered windows.
  at(-3.672,0,PI/2);
  box(238.866,.013,-7.861,12.81,3.557,13.484,0xeee4d1);
@@ -285,7 +359,8 @@ function shops(g){
  g.pitched(232.46,245.271,7.17,8.526,14.497,0x5b5852,{over:.477,ridge:-4.883,end:ivory,key:'masonry'});
  for(let i=0;i<5;i++){
   const u=233.498+2.609*i;
-  sash(u,4.213,1.001,1.814,{frame:red,shutters:0x5e695e,blind:[.3,.2,.72,0,.41][i],rows:2,cols:1,sill:ivory})
+  sash(u,4.213,1.001,1.814,{frame:red,shutters:0x5e695e,blind:[.3,.2,.72,0,.41][i],rows:2,cols:1,sill:ivory});
+  box(u,6.04,.04,1.16,.11,.14,ivory)
  }
  for(let j=0;j<6;j++)for(const d of pair){
   const u=232.674+j*2.468+d*.118;

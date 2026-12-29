@@ -1,0 +1,98 @@
+{
+  "id": "terhune-x-09",
+  "name": "Terhune Road at the Ewing Street crossing",
+  "label": "Ewing Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        907.0393,
+        -1496.4253
+      ],
+      [
+        928.54,
+        -1495.04
+      ],
+      [
+        934.14,
+        -1494.49
+      ],
+      [
+        943.41,
+        -1493.47
+      ],
+      [
+        957.07,
+        -1492.89
+      ],
+      [
+        971.69,
+        -1492.85
+      ],
+      [
+        991.8435,
+        -1494.3526
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    952.053,
+    -1494.63,
+    -1.623156,
+    0.05236
+  ],
+  "marker": [
+    951.9883,
+    -1493.1058
+  ],
+  "offset": [
+    23,
+    44
+  ],
+  "scope": "The western zebra at Ewing and the older fence runs toward Harrison. The oblique view from 299 checks the crossing and the alignment of Ewing.",
+  "remaining": "The 2019 views at Ewing and the 2026 view at 252 cover different ground. The transition from grass to paving between them is approximate. There is no recent confirmation of individual fence runs.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "West crossing from 299 Terhune",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lXkzSMCil0q6Pdq5R2oCjA&heading=151&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        952.053,
+        -1494.63,
+        -1.623156,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RgqnYFleiBfUaq9yEOR-LQ&heading=73&pitch=3&fov=86",
+      "observation": "There are pale pickets under a weeping tree at right. On the left, a dark timber fence and a mailbox stand before the bend. Utility wires pass overhead.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        952.053,
+        -1494.63,
+        1.518436,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RgqnYFleiBfUaq9yEOR-LQ&heading=253&pitch=3&fov=86",
+      "observation": "Two yellow lines end at the junction. White bars span the far side of Terhune. A side-street stop line appears at left and a pole rises on the grassy right corner.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Ended the yellow pair at the open junction, with the existing crossing and Ewing stop lines left in place. Added low pale pickets to the south, timber to the north, overhead wires and grass verge openings along the approaches.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js",
+    "ewing-street.js"
+  ],
+  "nextReview": "Recheck the pale pickets and find the present western end of the north walk between Ewing and 252."
+}

@@ -75,7 +75,7 @@
       "horizontalFov": 90
     }
   ],
-  "changes": "Replaced a blank block with projecting wings, a recessed gabled entrance and four storefronts. Added splayed windows, meters, baskets, benches, shields and the bakery arcade. Aligned the garage apron, lamps, parked vehicles and double yellow line. The hanging basket now clears the bakery sign from the shop approach.",
+  "changes": "Replaced a blank block with projecting wings, a recessed gabled entrance and four storefronts. Added splayed windows, meters, baskets, benches, shields and the bakery arcade. Aligned the garage apron, lamps, parked vehicles and double yellow line. The hanging basket now clears the bakery sign from the shop approach. Detailed the recessed parking-deck bays with concrete spandrel sills, galvanized safety rails, stone pier capitals and interior light strips; split the EXIT gable cornice around the three-pane window with stone sill/lintel, framed EXIT light hood, guard bollards and exit lane arrow; added iron tree grates along West Hulfish and brass sconce/kickplate trim at 45–53 Hulfish.",
   "files": [
     "hulfish.js",
     "hulfish-west.js",

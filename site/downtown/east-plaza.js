@@ -69,7 +69,11 @@ function apartmentHouse(h,e,d){
   face(q(i,0),q(i,.378),q(i+1,.378),q(i+1,0),0xa68063);
  }
  for(const u of [-2.887,-.973,.973,2.887]){
-  for(const y of [4.617,7.824])sash(u,y,1.152,1.986,ivory,.033,2,2,0x5c6c72);
+  for(const y of [4.617,7.824]){
+   sash(u,y,1.152,1.986,ivory,.033,2,2,0x5c6c72);
+   box(u,y-.08,.09,1.32,.1,.18,frame);
+   box(u,y+2.01,.07,1.32,.12,.14,ivory);
+  }
   sash(u,1.062,1.266,1.688,ivory,.035,2,2,0x526169);
   arc(u,2.736,.069,.691,.183,frame,0x617575,12,.71);
   wall(u,3.063,.121,.162,.244,ivory);
@@ -142,6 +146,10 @@ function apartmentEntrance(h,e,d){
  at(786.243,18.611,PI);
  box(0,-.176,-1.013,2.031,4.989,2.039,paint,e.buff,2.029);
  d.entry(0,.205,{leaf:0x423a35,w:1.182,glass:true,height:2.637});
+ for(const s of [-1,1]){
+  box(s*.82,2.14,.09,.1,.22,.12,iron);
+  h.wall(s*.82,2.18,.16,.06,.13,0xffe4ad);
+ }
  box(0,-.189,.121,1.737,.394,.348,0xc5beb3,'concrete',1.783);
  box(0,2.963,.27,2.29,.137,.684,0x8b7053);
  for(let i=0;i<7;i++)box(i*.343-1.029,3.109,.288,.093,.125,.879,0x816041);
@@ -243,7 +251,11 @@ function carnevale(h,e,d){
   gable(c,1.669,7.237,6.846,11.052,2.869,tan,e.buff,slate,trim,.228);
   d.cornice(c,10.758,1.688,7.271,trim);
   for(const u of [c-2.138,c,c+2.138]){
-   for(const y of [4.713,7.901])sash(u,y,1.337,2.027,trim,1.698,2,3);
+   for(const y of [4.713,7.901]){
+    sash(u,y,1.337,2.027,trim,1.698,2,3);
+    box(u,y-.08,1.75,1.5,.1,.18,frame);
+    box(u,y+2.05,1.74,1.5,.13,.15,trim);
+   }
   }
   for(const s of [-1,1])box(c+s*3.474,.14,1.702,.264,10.751,.218,trim);
   rearSash(c,11.49,1.234,1.272,trim,1.689,2,2);
@@ -305,6 +317,12 @@ function carnevale(h,e,d){
  }
  for(const x of [806.144,815.719])e.planter(x,20.806,.733,.445);
  for(const x of [805.733,815.269])h.models.push(['bench',x,.447,13.121,0,0x343b39]);
+ // Low bronze plaza light bollards flanking the raised garden steps.
+ for(const x of [808.15,812.55]){
+  h.pole(x,.12,11.65,.065,.88,iron,.065,8);
+  h.pole(x,.82,11.65,.072,.12,0xffe4ad,.072,8);
+  h.pole(x,.94,11.65,.08,.045,iron,.05,8);
+ }
  for(const x of [817.687,819.621]){
   for(const y of [.454,.918])face([x,.122+y,9.882],[x,.186+y,9.882],[x,.503+y,16.636],[x,.442+y,16.636],iron);
   for(let j=0;j<5;j++)box(x,.112+j*.079,9.928+1.659*j,.057,.982,.063,iron);
@@ -366,6 +384,11 @@ function convenienceStore(h,e){
   const x=-1.806,y=5.49;
   box(x,3.697,.279,4.712,1.789,.645,0xe9dfc5);
   legend('7-ELEVEN',x,4.109,.651,3.636,.829,null,'#215643','bold','Arial');
+  for(const s of [-1,0,1]){
+   box(x+s*1.45,5.16,.8,.04,.04,.46,iron);
+   h.pole(x+s*1.45,5.03,1.0,.12,.09,iron,.035,8);
+   h.pole(x+s*1.45,5.0,1.0,.07,.025,0xffe4ad,.07,6);
+  }
   for(const s of [-1,1]){
    face([x-2.629,y,s*2.489-1.632],[x+2.629,y,s*2.489-1.632],[x,6.924,-1.632],[x,6.924,-1.632],jade);
    face([x+s*2.629,y,.857],[x+s*2.629,y,-4.121],[x,6.924,-1.632],[x,6.924,-1.632],jade);

@@ -325,10 +325,17 @@ function shops(h){
   box(door,.168,.144,1.078,2.644,.122,brown);
   wall(door,.697,.218,.828,1.949,0xc4a787,'glazing');
   wall(door,.286,.232,.842,.321,0x301f1a);
+  box(door,.19,.235,.86,.16,.025,0xc4a46a,'brass');
   box(core+s*.128,1.092,.272,.038,.562,.092,0xd1ae77,'brass');
-  wall(core+s*1.423,.303,.174,.477,2.401,0xbba489,'glazing')
+  wall(core+s*1.423,.303,.174,.477,2.401,0xbba489,'glazing');
+  // Brass carriage wall sconces flanking the recessed 47 Hulfish timber entry.
+  box(core+s*2.18,2.38,2.24,.14,.18,.18,iron);
+  box(core+s*2.18,2.48,2.34,.18,.34,.18,0xffe4b3);
+  box(core+s*2.18,2.82,2.34,.24,.09,.24,iron)
  }
  wall(core,2.847,.137,3.349,.548,0xa7896c,'glazing');
+ for(const k of [-1,0,1])wall(core+k*.84,2.85,.16,.042,.54,trim);
+ box(core,.142,.28,3.62,.06,.48,stone);
  box(core,3.412,1.246,5.807,.515,2.104,trim);
  box(core,3.887,2.229,5.989,.166,.259,0xd5c4ae);
  mark('officeNo',core,3.479,2.316,.619,.397,iron);
@@ -345,15 +352,21 @@ function shops(h){
    const x=u+i*bay,door=!i;
    const y=door?.224:.609,f=door?.724:1.288;
    box(x,.148,f/2,bay-.02,3.731,f,col);
+   if(!door)box(x,.47,f+.06,bay-.06,.12,.22,stone);
    wall(x,y,f+.021,bay-.231,3.259-y,blue?0xdbcdb1:0x798797,
     door||!blue?'glazing':interior(3,i>0?1:0));
    for(const s of [-1,0,1])box(x+s*(bay-.272)/2,y,f+.024,.07,3.283-y,.104,blue?iron:trim);
    box(x,2.634,f+.021,bay-.134,.089,.106,blue?iron:trim);
+   if(!door)for(const m of [-1,1])wall(x+m*bay*.24,2.68,f+.06,.032,.56,blue?iron:trim);
    if(!blue&&!door)for(let j of [-1,1]){
     wall(x+j*bay*.236,y,f+.086,.031,3.259-y,trim);
     wall(x,1.889,f+.089,bay-.212,.046,trim)
    }
-   if(door)box(x+.229,.966,f+.134,.042,.528,.062,0xb19867,'brass');
+   if(door){
+    box(x+.229,.966,f+.134,.042,.528,.062,0xb19867,'brass');
+    box(x,.23,f+.06,bay-.38,.18,.04,0xb89d68,'brass');
+    box(x,.145,f+.12,bay-.16,.055,.34,stone)
+   }
    if(blue)shade(x,2.837,f+.094,bay-.072,.914,.665,col,.271);
    block(x,bay,f+.107)
   }
@@ -509,6 +522,21 @@ function curbside(h){
   streetAsset('bench',x,northCurb(x)-1.475,PI,.741)
  }
  streetAsset('bike',-194.889,northCurb(-194.889)-1.57,PI-.121,.627);
+ // Cast-iron tree grates under the West Hulfish north curb trees, matching Hulfish East.
+ for(let i=0;i<9;i++){
+  const tx=i===5?-193.463:-156.6-i*8.223,tz=-185.863-i*.021;
+  if(tx<-217)continue;
+  at(tx,tz);
+  for(let j=-12;j<=12;j++)if(Math.abs(j)>4){
+   box(.052*j,.156,0,.024,.013,1.12,0x494540)
+  }else for(let s of [-1,1])box(.052*j,.156,.43*s,.024,.013,.27,0x494540);
+  for(let s of [-1,1])box(0,.155,.57*s,1.34,.018,.032,iron);
+  for(let k=0;k<12;k++){
+   const a=k*PI/6,b=(k+1)*PI/6;
+   quad(xyz(.29*cos(a),.162,.29*sin(a)),xyz(.34*cos(a),.162,.34*sin(a)),
+    xyz(.34*cos(b),.162,.34*sin(b)),xyz(.29*cos(b),.162,.29*sin(b)),iron)
+  }
+ }
  // Paired red sleeves sit at the curb. Above them, hanging baskets
  // continue the planters on the original Palmer Square lamps.
  for(const x of [-171.182,-195.585,-208.383]){
@@ -602,7 +630,15 @@ function portal(h){
   0xb9b29d,'concrete',2.947,1.882);
  quad(p(-2.314,.156,f(-2.314)),p(2.314,.156,f(2.314)),p(2.648,.024,f(2.648)+.757),
   p(-2.648,.024,f(-2.648)+.757),0xb4a998,'concrete',2.947,.481);
- box(0,6.083,1.426,7.538,.236,.399,trim);
+ // Beveled curb-cut flares and painted exit lane arrow on the concrete apron.
+ for(const s of [-1,1]){
+  quad(p(s*2.314,.156,f(s*2.314)),p(s*2.648,.024,f(s*2.648)+.757),
+   p(s*2.82,.156,f(s*2.82)),p(s*2.314,.156,f(s*2.314)),0xc9bfad)
+ }
+ quad(p(-.11,.163,1.25),p(.11,.163,1.25),p(.11,.163,2.35),p(-.11,.163,2.35),0xeae5d8);
+ quad(p(-.32,.163,2.35),p(.32,.163,2.35),p(0,.163,2.85),p(0,.163,2.85),0xeae5d8);
+ // Split horizontal coping cleanly around the 3-pane gable window with sill & header trim.
+ for(const s of [-1,1])box(s*2.36,6.083,1.426,2.82,.236,.399,trim);
  quad(p(-3.624,6.281,1.506),p(3.624,6.281,1.506),p(0,8.908,1.506),p(0,8.908,1.506),
   0xe8c0a2,'redbrick',1,1,.884,[0,0,3.311,0,1.6555,1.481,1.6555,1.481]);
  for(let s of [-1,1]){
@@ -612,12 +648,22 @@ function portal(h){
   rake(a,6.289,0,9.244,1.749,.093,slate)
  }
  box(0,5.247,1.531,1.805,2.302,.178,trim);
+ box(0,5.12,1.57,2.04,.14,.32,stone);
+ box(0,7.55,1.56,2.02,.15,.28,stone);
  wall(0,5.353,1.637,1.581,2.091,0x53616a,'lite');
  for(const s of [-1,1])wall(s*.263,5.353,1.651,.053,2.091,trim);
  for(const y of [6.04,6.74])wall(0,y,1.659,1.632,.048,trim);
+ // Framed red EXIT cabinet with top light hood.
+ box(0,3.84,1.565,1.54,.59,.11,iron);
  box(0,3.872,1.586,1.427,.527,.093,0x973b34);
+ box(0,4.43,1.64,1.46,.055,.22,iron);
  mark('exit',0,3.915,1.651,1.245,.381);
  box(1.877,.154,.858,.392,1.035,.564,0x807c6b);
+ // Yellow guard bollards protecting the masonry jambs at the barrier.
+ for(const s of [-1,1]){
+  h.pole(s*2.18,.15,1.42,.08,1.02,0xdcb635,.08,8);
+  h.pole(s*2.18,1.16,1.42,.082,.05,0x2a2a28,.04,8)
+ }
  box(0,.972,.894,3.978,.149,.079,0xf7f2e9);
  for(let i=-4;i<=4;i++)wall(i*.444,.978,.953,.226,.132,0xaf3835);
  shadow(0,.158,1.284,7.648,1.314);

@@ -1,9 +1,10 @@
 import {nassauBlock,nassauFace} from './palmer-front.js';
+import {centralBuildings} from './nassau-central-buildings.js';
 
-// John Street Alley at Nassau. Based on the two June 2026 views at the mouth.
+// John Street Alley at Nassau. June 2026 views at the mouth and in the lane.
 // The service lane continues to Hulfish. Holder Hall is in west-campus.js.
 export function johnStreet(g){
- const {at,xyz,wall,floor,box,pole,quad,arch,beam,badge,awn,flowers,bush,block,interior,canvas,tree,bay,shadow,directory}=g;
+ const {at,xyz,wall,floor,box,pole,quad,arch,beam,badge,awn,flowers,bush,interior,canvas,tree,bay,shadow,directory}=g;
  const chalk=0xf8f3e9,grey=0xbdb5a5,metal=0x413f39,brick=0xffe9d2;
  const {cos,sin,PI}=Math;
  const mid=-177.49;
@@ -68,14 +69,32 @@ export function johnStreet(g){
   }
   box(x,y-.04,.203,2.24,.104,.121,chalk)
  }
- // White-painted corner shop with a paired set of pale canvas awnings.
- block(-184.52,-18.029,9.56,11.418,10.287,0xf6ecdc,'base');
+ // Madewell. The June view across Nassau shows the glass angling
+ // back into a shallow entry. Keep the walk outside the full footprint.
  at(-184.52,-12.32);
+ const cream=0xf6ecdc;
+ box(0,0,-6.109,9.56,10.287,10.618,cream);
+ box(0,2.437,-.4,9.56,7.85,.8,cream);
+ for(const s of [-1,1])box(s*3.25,0,-.4,3.06,2.437,.8,cream);
+ box(0,10.117,-5.709,9.88,.24,11.738,0xccc2aa);
+ box(0,10.347,-5.709,10.02,.14,11.878,0x5b5447);
+ g.solids.push([-189.30,-23.738,-179.74,-12.32]);
  directory.push({name:'Madewell',x:-184.52,z:-12.32,nx:0,nz:1,width:9.56});
+ // Reuse the illustrated Nassau display glass and splayed doorway.
+ const {display,entry}=centralBuildings(g);
+ function shopWindow(x,z,glass){
+  display(x-1.224,x+1.224,2.79,chalk,{glass,z,panes:1,rail:2.27});
+  box(x,.361,z+.095,2.544,.091,.195,chalk)
+ }
+ function lintel(x,w,y,f){
+  box(x,y,f,w,.113,.218,chalk);
+  box(x,y+.107,f+.032,w+.103,.091,.284,chalk);
+  box(x,y+.194,f+.061,w+.187,.054,.347,chalk)
+ }
  for(let s of [-1,1]){
   let u=3.172*s;
-  window(u,2.309,.487,2.403,interior(1,s+1),false);
-  box(u,2.932,.122,2.632,.154,.28,chalk);
+  shopWindow(u,.062,'clothing');
+  lintel(u,2.487,2.947,.122);
   awn(u,2.367,.118,2.477,1.075,.667,'#e9e4d8','Madewell','#312e29','italic 78px Georgia');
   box(1.725*s,.138,.142,.415,2.878,.35,chalk);
   box(1.587*s,1.812,.407,.118,.434,.128,grey);
@@ -84,21 +103,43 @@ export function johnStreet(g){
   box(p,.154,.823,.66,.512,.647,chalk);box(p,.592,.825,.716,.098,.696,0xeee7d7);
   bush(p,.825,.77,.413,0xb5b482);flowers(p,.826,.85,.312,26);
   shadow(p,.151,.837,1.47,1.51);
-  g.trunks.push([-184.52+p,-11.497,.338]);
-  window(s*.949,.973,.403,1.99,interior(1,1),false)
+  g.trunks.push([-184.52+p,-11.497,.338])
  }
- box(0,.143,.174,1.075,2.338,.285,chalk);
- wall(0,.427,.323,.837,1.829,0xc4c2b9,'display');
- box(.354,1.14,.362,.04,.31,.054,metal);
- box(0,2.437,.146,3.064,.664,.312,chalk);
- badge('Madewell',0,2.526,.315,2.214,.44,'#f8f4eb','#28231e','italic bold 104px Georgia');
- for(let y of [3.486,3.635,10.116])box(0,y,.09,9.647,.148,.398,chalk);
+ box(0,.119,-.265,3.44,.052,1.07,0xbcb4a5);
+ entry(0,3.114,2.405,chalk,{z:-.646,flare:1.004,transom:0});
+ box(0,2.38,-.255,3.44,.062,1.102,chalk);
+ box(0,2.437,.146,3.314,.59,.312,chalk);
+ badge('Madewell',0,2.504,.316,2.298,.43,'#f8f4eb','#28231e','italic bold 104px Georgia');
+ for(const s of [-1,1])box(s*1.169,2.467,.307,.059,.513,.087,chalk);
+ lintel(0,3.383,2.947,.219);
+ box(0,10.116,.09,9.647,.148,.398,chalk);
+ for(let i=-7;i<=7;i++)box(.588*i,9.875,.093,.139,.246,.216,chalk);
  for(let i=-1;i<=1;i++)for(let y of [4.157,7.478])bay(i*3.061,y,1.142,1.874);
- // B1415–17 and the return looking toward Nassau show a mostly blank
- // wall above the display. The rear steps down before the lot.
+ // The cornice turns the corner above the side display. Meet the
+ // two runs on the front wall plane so the end of the cap stays closed.
+ for(const [y,h,f] of [[3.49,.068,.23],[3.558,.164,.274],[3.722,.062,.351]]){
+  at(-184.52,-12.32);
+  box(f/2,y,f/2,9.56+f,h,f,chalk);
+  at(-179.74,-14.163,PI/2);
+  box(0,y,f/2,3.686,h,f,chalk)
+ }
+ at(-184.52,-12.32);
+ for(let i=-31;i<=31;i++)box(.152*i,3.404,.129,.073,.086,.166,chalk);
  at(-179.74,-14.163,PI/2);
- for(let y of [3.486,3.635])box(0,y,.072,3.702,.146,.324,chalk);
- badge('Madewell',0,3.169,.177,1.657,.289,'#f8f4eb','#28231e','italic bold 104px Georgia');
+ for(let i=-12;i<=12;i++)box(.148*i,3.404,.165,.068,.086,.121,chalk);
+ box(0,.035,.069,3.614,3.455,.158,chalk);
+ shopWindow(0,.085,'dress');
+ box(0,2.704,.181,2.481,.359,.076,chalk);
+ badge('Madewell',0,2.754,.226,1.681,.254,'#f8f4eb','#28231e','italic bold 104px Georgia');
+ lintel(0,2.535,3.063,.182);
+ // B1415–16 show the sloping run above the sign. From inside the
+ // lane the pipe drops behind the whole case, then a blank wall
+ // continues to the lower wing, without an intervening service door.
+ pole(-1.754,5.146,.076,.053,4.984,chalk);
+ beam(-1.785,5.124,2.005,3.988,.127,.102,.099,chalk);
+ pole(2.005,.218,.076,.059,3.862,chalk);
+ for(const y of [.637,3.084,3.159,3.966])pole(2.005,y,.076,.071,.036,grey);
+ beam(1.96,.23,2.16,.021,.132,.112,.11,chalk);
  at(-179.74,-18.029,PI/2);
  box(0,10.116,.091,11.514,.157,.416,chalk);
  for(let i=-9;i<=9;i++)box(.588*i,9.875,.093,.139,.246,.216,chalk);

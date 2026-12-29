@@ -1,0 +1,87 @@
+{
+  "id": "john-x-01",
+  "name": "John Street at 150, north of Quarry",
+  "label": "150 John",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -170.0999,
+        -433.7708
+      ],
+      [
+        -169.95,
+        -447.47
+      ],
+      [
+        -169.03,
+        -501.12
+      ],
+      [
+        -168.909,
+        -506.8609
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -171.983,
+    -466.423,
+    -0.017453,
+    0.05236
+  ],
+  "marker": [
+    -169.6257,
+    -466.3821
+  ],
+  "offset": [
+    -23,
+    39
+  ],
+  "scope": "The first residential stretch after Quarry. The separate view at 146 places the speed sign beside the awnings.",
+  "remaining": "Tree sizes, pole spacing and porch depths are estimates. Houses retain their surveyed outlines and approximate upper elevations.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Pink canopies and speed sign at 145",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PMZrqcyHJZYIMQPIOleQdg&heading=12&pitch=2&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -171.983,
+        -466.423,
+        -0.017453,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gyWE93DNDjyD_joSxmFJ7Q&heading=341&pitch=3&fov=86",
+      "observation": "White porches and lattice line the left, behind a large tree and a red parking restriction. Wires follow the parked cars to the right. A red hydrant with a silver top stands beside a pale green porch.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -171.983,
+        -466.423,
+        3.124139,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gyWE93DNDjyD_joSxmFJ7Q&heading=161&pitch=3&fov=86",
+      "observation": "On the left, pink awnings flank a flat canopy above two glazed entries. Across the road are light porch rails and a narrow concrete walk beside the grass. Wires run overhead.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the 20 mph sign, parking restriction, hydrant, trees and overhead span to the previously open verges. Replaced the blank residential entry at 145 with paired glass doors, a flat pink canopy and two sloped awnings.",
+  "files": [
+    "john-review.js",
+    "road-markings.js",
+    "john-fronts.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the projection of the pale green porch and the setback of its entry steps from the hydrant."
+}

@@ -106,7 +106,10 @@ function mountPisgah(g){
      wall(u,y,.358,.822,hh,0x73251f);
      wall(u,y+.046,.364,.739,hh-.086,0x9f3829)
    }
+   wall(u,level+.04,.355,1.02,.12,0xc19553);
    box(.103*s,1.479,.385,.041,.329,.082,0xc19553);
+   box(s*1.58,2.14,.18,.15,.36,.15,iron);
+   wall(s*1.58,2.21,.265,.09,.22,0xffe4a8);
    g.pot(2.046*s,1.136,.343,{base:.119,tub:0x48453b,flowers:true})
  }
  stairs(g,0,level,.305,3.357,2,.773,{rails:false,landing:0});
@@ -180,6 +183,8 @@ function douglass(g){
  body(3.992,2.528,h,facade,g.plaster);
  gable(g,1.996,h,10.324,6.186,facade,slate,.07,g.plaster);
  light(-.69,deck,1.161,2.418,7);
+ box(-1.42,deck+1.78,.1,.13,.3,.13,iron);
+ g.wall(-1.42,deck+1.84,.175,.08,.18,0xffe4a8);
  light(.729,1.671,1.104,2.006,3);
  for(const s of [-1,1]){
    light(s*.674,5.269,1.145,2.04,3);
@@ -233,6 +238,11 @@ function at164(g){
  for(let j=0;j<2;j++)windowsInRow(0,w,1.393+j*3.43,1.669,5,3,{skip:j?[]:[2]});
  light(0,.388,1.354,2.623,8);
  box(0,3.077,.494,2.051,.092,1.073,slate);
+ box(0,3.04,.52,.22,.04,.2,0xffe6ad);
+ for(const s of [-1,1]){
+   box(s*.88,2.14,.1,.12,.28,.12,iron);
+   g.wall(s*.88,2.2,.17,.075,.16,0xffe4a8)
+ }
  stairs(g,0,.419,.024,1.978,2,.612,{rails:false,landing:2.429});
  at()
 }

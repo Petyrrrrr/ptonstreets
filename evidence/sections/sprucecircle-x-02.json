@@ -1,0 +1,149 @@
+{
+  "id": "sprucecircle-x-02",
+  "name": "Spruce Circle by the parking island",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1202.27,
+        -265.91
+      ],
+      [
+        1195.25,
+        -273.19
+      ]
+    ],
+    [
+      [
+        1195.25,
+        -273.19
+      ],
+      [
+        1184.71,
+        -271.27
+      ]
+    ],
+    [
+      [
+        1184.71,
+        -271.27
+      ],
+      [
+        1182.08,
+        -265.45
+      ]
+    ],
+    [
+      [
+        1182.08,
+        -265.45
+      ],
+      [
+        1180.69,
+        -262.41
+      ]
+    ],
+    [
+      [
+        1180.69,
+        -262.41
+      ],
+      [
+        1186.97,
+        -253.72
+      ]
+    ],
+    [
+      [
+        1186.97,
+        -253.72
+      ],
+      [
+        1196.03,
+        -253.34
+      ]
+    ],
+    [
+      [
+        1196.03,
+        -253.34
+      ],
+      [
+        1201.16,
+        -257.87
+      ]
+    ],
+    [
+      [
+        1201.16,
+        -257.87
+      ],
+      [
+        1202.27,
+        -265.91
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1186.4378,
+    -258.3375,
+    -3.106686068549907,
+    0.03490658503988659
+  ],
+  "marker": [
+    1186.4378,
+    -258.3375
+  ],
+  "offset": [
+    0,
+    -53
+  ],
+  "label": "Spruce island",
+  "scope": "The loop at 101 Spruce Circle, between the central lamp and the south parking row.",
+  "remaining": "The brief near view gives only approximate widths, color and stair rise. The number of spaces beyond the angle of view, pole wording and exact wall returns remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach to the central lamp from the drive between the brick ends",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4wyosrDW6V1PK1Auxh3mIw&heading=242&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        1186.4378,
+        -258.3375,
+        -3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ektg25WHpRdpex-OTSjLjg&heading=158&pitch=2&fov=82",
+      "observation": "White parking lines flank a raised brown strip below a bench. Short stairs and dark handrails climb from the bays to a path beside a low cream building. A tall brick chimney rises behind the trees.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        1186.4378,
+        -258.3375,
+        0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ektg25WHpRdpex-OTSjLjg&heading=338&pitch=2&fov=82",
+      "observation": "A timber pole with a small red plate stands inside a pale island edged by yellow radial hatching. Across the open drive are a brick gable, trees and pale low roofs. A wall screens part of the parking on the left.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the radial stripes around the existing pole, a pale pad and a small plate. Set out the visible approach to the bench, stair and white-lined bays outside the mapped road. Left the original lane, footpath and access limits intact.",
+  "files": [
+    "spruce-circle.js",
+    "east-spruce-circle.js",
+    "east-lloyd.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Compare the diagonal white markings and access path with a closer side view of the stair and bench."
+}

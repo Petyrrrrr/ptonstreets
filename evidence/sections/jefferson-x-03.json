@@ -1,0 +1,84 @@
+{
+  "id": "jefferson-x-03",
+  "name": "Jefferson Road between Hawthorne and Franklin",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        374.568,
+        -545.134
+      ],
+      [
+        377.847,
+        -656.085
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    375.169,
+    -596.58,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    375.169,
+    -596.58
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Porch bend",
+  "scope": "The residential stretch around 77, including the paired midblock curb extensions. The two October 2019 views look in from separate ends.",
+  "remaining": "The station is from 2011. The 2019 approaches still show the markers. Its extent and planted edge are estimates and the houses behind the verge remain generalized.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "West marker looking back from 83",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Iqg3qHo2A_ruN8_YlREOOQ&heading=162&pitch=0&fov=74"
+    },
+    {
+      "label": "North to both boards from 69",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N0PpqTKQrck-j8yf3u95Mg&heading=340&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        375.169,
+        -596.58,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vw4JzadtuGSGKM36uT6pjQ&heading=342&pitch=2&fov=82",
+      "observation": "White and dark roofed houses step along the left, a pale gable with chimney is partly obscured on the right. Paired strips of lawn separate the walks from the unmarked road.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        375.169,
+        -596.58,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vw4JzadtuGSGKM36uT6pjQ&heading=162&pitch=2&fov=82",
+      "observation": "The curb cuts inward on both sides. Gray board backs stand by grass and a dormer peeks out of shadow on the left. A pale entrance projects from behind a tree on the right.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "The walk already has the unstriped surface and both sidewalks. Replaced the straight visual edge at the pinch with paired raised tapers and four approach boards. The pole line and hedges are still sparse.",
+  "files": [
+    "jefferson-review.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the east bed length against the drive to the white gabled house from a recent southbound view."
+}

@@ -104,7 +104,8 @@ function upper(g){
    wall(u,y+.034,.085,pane-.068,h-.074,tint,'lite');
    wall(u,y+.041,.09,pane-.077,h-.085,0x92a7b4,'west pane');
    if(shade)wall(u,y+h*(1-shade),.102,pane-.072,h*shade-.039,0xa7a69a,'lite');
-   box(u,y+h*(n===1?.448:.72),.113,pane-.05,.049,.062,ivory)
+   box(u,y+h*(n===1?.448:.72),.113,pane-.05,.049,.062,ivory);
+   if(n===1)box(u,y+.035,.11,.034,h-.07,.044,ivory)
   }
   box(x,y-.131,.09,w+.291,.126,.308,cream);
   box(x,y+h+.047,.055,w+.221,.099,.183,ivory)
@@ -214,7 +215,8 @@ function shops(g){
    wall(u,.321,b+.016,size-.058,ht-.396,0xb8c2c4,'west pane');
    const a=u+(i?-1:1)*(size*.5-.142);
    box(a,1.014,b+.137,.036,.538,.033,bronze,'brass');
-   for(const y of [1.045,1.484])box(a,y,b+.082,.031,.037,.126,bronze,'brass')
+   for(const y of [1.045,1.484])box(a,y,b+.082,.031,.037,.126,bronze,'brass');
+   box(u,.20,b+.042,size-.06,.16,.035,bronze,'brass')
   }
   box(x,.153,b*.46,w,.045,-b+.243,ash);
   box(x,t-.009,b*.42,w,.071,-b+.277,c)
@@ -242,6 +244,11 @@ function shops(g){
  for(const [u,width,a,b] of [[-46.535,2.482,0,480],[-44.828,.837,330,160],[-43.132,2.473,480,544]]){
   const disk=b===160;
   sign(u,2.884,.141,width,.512,a,disk?203:0,b,disk?100:96)
+ }
+ for(const lx of [-46.7,-43.0,-39.5,-36.4,-31.4,-28.3,-26.0]){
+  box(lx,3.49,.28,.045,.045,.36,iron);
+  box(lx,3.42,.44,.15,.08,.15,iron);
+  box(lx,3.40,.44,.11,.025,.11,0xffe4ad)
  }
  door(-44.831,1.381,iron);
  for(const [l,r,j] of [[-47.898,-45.521,-1],[-44.14,-41.828,1]]){

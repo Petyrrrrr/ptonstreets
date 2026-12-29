@@ -1,0 +1,99 @@
+{
+  "id": "north-x-01",
+  "name": "North Stanworth Drive at the parking courts",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -235.78,
+        -763.9
+      ],
+      [
+        -241.11,
+        -767.25
+      ],
+      [
+        -247.49,
+        -769.46
+      ],
+      [
+        -253.65,
+        -770.02
+      ],
+      [
+        -298.57,
+        -769.41
+      ],
+      [
+        -305.953,
+        -769.492
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -270.754,
+    -771.293,
+    1.5882496193148399,
+    0.05235987755982988
+  ],
+  "marker": [
+    -270.754,
+    -771.293
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "East bays",
+  "scope": "Parking and the boundary screen leading west from the garage bend.",
+  "remaining": "The extent and spacing of the bays are not surveyed. Gable shapes are still approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach to the eastern warning sign",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RuEbuvcZUD8owbPvnagCAg&heading=71&pitch=3&fov=86"
+    },
+    {
+      "label": "Garage roofs on the approach to the bend",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XNvslx3i6toa3Sf96aum7Q&heading=339&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -270.754,
+        -771.293,
+        1.5882496193148399,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bPIL7OBzbIVC1c8Gocj19A&heading=249&pitch=3&fov=86",
+      "observation": "Perpendicular parking either side, tall tight row of evergreens along right boundary, white zebra and yellow pedestrian warning beyond it. Gabled houses on left above bank.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -270.754,
+        -771.293,
+        -1.5533430342749535,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bPIL7OBzbIVC1c8Gocj19A&heading=69&pitch=3&fov=86",
+      "observation": "Dark timber fence and head-in bays to left, black railings at pale houses on the right beyond walk. Red brick garage gable at far bend.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a screen of narrow evergreens on the outer edge and used the crossing ahead to anchor the parking frontage.",
+  "files": [
+    "north-review.js",
+    "road-markings.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Measure the width of the gap between the first two parking courts."
+}

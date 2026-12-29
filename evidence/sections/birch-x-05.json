@@ -1,0 +1,101 @@
+{
+  "id": "birch-x-05",
+  "name": "Birch Avenue east of the school crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -170.63,
+        -894.573
+      ],
+      [
+        -170.01,
+        -894.57
+      ],
+      [
+        -164.98,
+        -894.52
+      ],
+      [
+        -158.61,
+        -894.47
+      ],
+      [
+        -73.458,
+        -895.926
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -119.406,
+    -892.699,
+    -1.5533430342749535,
+    0.05235987755982988
+  ],
+  "marker": [
+    -119.406,
+    -892.699
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "School return",
+  "scope": "The warning on the westbound approach, mature trees and the narrow paths between porches.",
+  "remaining": "The angled view is older than the paired panorama. The current shape of the planting bed and the position of the post are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Yellow school plaque and arrow, looking east",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IB47SJQDEZT2NafMPWwVWw&heading=71&pitch=2&fov=84"
+    },
+    {
+      "label": "School crossing, arrow and hydrant looking west",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yNzJGjFN0LnOCp-JLcEnuA&heading=248&pitch=2&fov=84"
+    },
+    {
+      "label": "Striped awning and dark timber poles",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ww2gSg5NCmGTlyyMxCw_dA&heading=81&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -119.406,
+        -892.699,
+        -1.5533430342749535,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Hl-6jPT4m8hmotONMgiMsA&heading=69&pitch=3&fov=86",
+      "observation": "Closely spaced pale gables, white porch railings to left and black to right. Narrow lawn strips, shallow steps and south wires. Brick building ahead.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -119.406,
+        -892.699,
+        1.5882496193148399,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Hl-6jPT4m8hmotONMgiMsA&heading=249&pitch=3&fov=86",
+      "observation": "Fluorescent school warning on yellow post over AHEAD on right. Trees above the north curb and zebra ahead. A hydrant is visible close to left corner.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a crossing arrow at the north corner and a school warning over its AHEAD plate farther east. Carried wires past the close porches.",
+  "files": [
+    "birch-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Verify the north approach sign relative to the westbound crossing from nearer the curb."
+}

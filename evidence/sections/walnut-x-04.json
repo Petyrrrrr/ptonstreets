@@ -1,0 +1,92 @@
+{
+  "id": "walnut-x-04",
+  "name": "Walnut Lane north of Valley Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        747.56,
+        -1303.33
+      ],
+      [
+        747.82,
+        -1311.75
+      ],
+      [
+        750.97,
+        -1403.95
+      ],
+      [
+        752.297,
+        -1438.694
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    752.231,
+    -1381.719,
+    -0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    752.231,
+    -1381.719
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Valley north",
+  "scope": "From the paired stops to the next residential side street. Additional views show the rail, the west walk and two different crossing directions.",
+  "remaining": "The low fence length, grading near the side entrance and the exact limits of the east-side grass are estimated.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "North approach, wood rails beside walk, paired stops and ladder bars",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eNTRNABXG9nS77gcGPANJw&heading=158&pitch=2&fov=84"
+    },
+    {
+      "label": "West walk crosses the striped side street before the 25 sign",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=y5FWOiDSoUoRfK3LwAdJCg&heading=183&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        752.231,
+        -1381.719,
+        -0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j5S79GQj9l_FMXNd5FtPfQ&heading=342&pitch=3&fov=86",
+      "observation": "Zebra and stop bar across the left side street, red hydrant near a light gabled home beyond. Right has a grass verge without a visible walk, wood pole and bar on side street.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        752.231,
+        -1381.719,
+        3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j5S79GQj9l_FMXNd5FtPfQ&heading=162&pitch=3&fov=86",
+      "observation": "White STOP AHEAD below yellow warning with red stop symbol on the right. Paired stops ahead. West path beside wood pickets and dark horizontal rails. Left lawn, pines and wires.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a southbound stop pair with cross-traffic plaques, painted warning and stop bar, with a short double yellow. Added fencing, the striped Loomis mouth and side stop bars. The east edge is grass north of the crossing.",
+  "files": [
+    "walnut-review.js",
+    "valley-review.js",
+    "road-markings.js",
+    "roadside.js"
+  ],
+  "nextReview": "Locate the first continuous slab, if any, behind the east verge north of Valley."
+}

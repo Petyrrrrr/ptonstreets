@@ -167,6 +167,10 @@ function university(h,e,d){
  }
  d.entry(door,.721,{z:.128,leaf:0xa33e31,w:1.144,trim:buff,lights:.263});
  e.arc(door,3.108,.17,.951,.248,buff,0x516166,14,.89);
+ for(const s of [-1,1]){
+  box(door+s*1.28,2.24,.16,.11,.24,.13,0x2a2e2e);
+  wall(door+s*1.28,2.28,.23,.065,.14,0xffe4ad);
+ }
  d.stoop(door,.715,2.463,.811,4);
  front.move(w/2,-2.946,PI/2);
  for(const x of [-1.286,1.587])for(const y of [1.102,4.438,7.524])rearSash(x,y,1.146,1.816,ivory,.019,2,4);
@@ -223,6 +227,11 @@ function cleaners(h,e,d){
   box(0,5.263,.153,11.782,1.551,.311,ivory,e.painted,2.243);
   box(0,6.712,.207,11.884,.198,.413,ivory);
   legend('CRAFT  CLEANERS',0,5.537,.327,8.734,.881,null,'#a33e35','bold','Arial');
+  for(const u of [-3.2,0,3.2]){
+   box(u,6.54,.44,.045,.045,.48,0x333434);
+   h.pole(u,6.4,.64,.12,.1,0x333434,.035,8);
+   h.pole(u,6.37,.64,.075,.028,0xffe4ad,.075,6);
+  }
  });
  move(-5.851,-3.776,-PI/2);
  for(const x of [-2.87,-.657,1.508,2.991]){

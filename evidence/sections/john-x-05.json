@@ -1,0 +1,108 @@
+{
+  "id": "john-x-05",
+  "name": "John Street at Leigh",
+  "label": "Leigh shops",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -163.0945,
+        -747.5179
+      ],
+      [
+        -163.08,
+        -750.15
+      ],
+      [
+        -162.82,
+        -790.41
+      ],
+      [
+        -163.3,
+        -814.77
+      ],
+      [
+        -164.13,
+        -819.8
+      ],
+      [
+        -165.39,
+        -824.58
+      ],
+      [
+        -165.41,
+        -827.06
+      ],
+      [
+        -165.3909,
+        -830.9508
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -164.151,
+    -794.072,
+    0.017453,
+    0.05236
+  ],
+  "marker": [
+    -162.8926,
+    -794.0964
+  ],
+  "offset": [
+    -23,
+    39
+  ],
+  "scope": "The two shop corners either side of Leigh. The oblique views from 280 show their returns along John.",
+  "remaining": "The blue wall represents the background color only. Exact display widths, roof heights and the join to the northeast house are estimates. The mural artwork is omitted.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Ochre frontage and blue return",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31km3F_RxVWzVQecA_R2DQ&heading=206&pitch=5&fov=89"
+    },
+    {
+      "label": "Turquoise shop frames and attached gable",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31km3F_RxVWzVQecA_R2DQ&heading=24&pitch=3&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -164.151,
+        -794.072,
+        0.017453,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZwXGHCzvJe6jOKxs63ZsUA&heading=339&pitch=3&fov=86",
+      "observation": "A mural with a tree fills the blue wall of a low ochre shop on the left. Timber poles carry wires to the corner. Two red stops with left one-way arrows face John. A blue shop with turquoise trim stands across Leigh on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -164.151,
+        -794.072,
+        -3.124139,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZwXGHCzvJe6jOKxs63ZsUA&heading=159&pitch=3&fov=86",
+      "observation": "Brick porch fronts and low eaves line the right. Clapboard gables face them on the left under the wires, alongside parked cars.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Changed the glazed southwest return to a solid blue side with an ochre front and rose fascia. Replaced the tall house on the northeast corner with a low shop, three side windows and the higher gable behind. Added the stop line, signs and pavement beside the existing crosswalks.",
+  "files": [
+    "john-review.js",
+    "road-markings.js",
+    "john-fronts.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the depth of the northeast shop roof against the first window in the white gable behind it."
+}

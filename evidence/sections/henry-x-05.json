@@ -1,0 +1,94 @@
+{
+  "id": "henry-x-05",
+  "name": "Henry Avenue between Linden and Ewing",
+  "label": "Henry east",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        986.0999,
+        -871.3393
+      ],
+      [
+        986.59,
+        -871.32
+      ],
+      [
+        988.27,
+        -871.26
+      ],
+      [
+        1026.51,
+        -869.74
+      ],
+      [
+        1027.8972,
+        -869.6869
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1003.304,
+    -869.949,
+    -1.605703,
+    0.05236
+  ],
+  "marker": [
+    1003.3324,
+    -870.6613
+  ],
+  "offset": [
+    16,
+    39
+  ],
+  "scope": "The separate short link across the school neighborhood. The Linden and Ewing reviews distinguish the two intersection treatments.",
+  "remaining": "The underlying raised edges remain, although the views show uncurbed grass. Exact driveway widths, fence ends and tree heights are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Zebra seen from Linden",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j__oXrLifZYxaz2UG18XgA&heading=333&pitch=4&fov=90"
+    },
+    {
+      "label": "Stop bar seen from Ewing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9_d12Frc90h0waR8BGn17A&heading=330&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1003.304,
+        -869.949,
+        -1.605703,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=03s2-SXW67NS3NE8NY0hXg&heading=72&pitch=3&fov=86",
+      "observation": "Both edges are uncurbed, with a gray fence on the right and a tall spruce on the left. Wires cross the road by a stop sign and single white bar at Ewing.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1003.304,
+        -869.949,
+        1.53589,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=03s2-SXW67NS3NE8NY0hXg&heading=252&pitch=3&fov=86",
+      "observation": "A different fence lines the right, beyond grass, a pole, a red hydrant and a stop sign by a white bar and zebra. A light-barked sapling stands on the left lawn.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the continuous pale paths with grass except at walk and driveway openings. Added timber screens, a hydrant, sapling and spruce. Preserved the single crossing toward Linden and both stop lines.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Measure the grass slope and confirm the position of the driveway opposite the spruce before rebuilding the raised edges."
+}

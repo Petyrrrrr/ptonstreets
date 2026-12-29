@@ -1,0 +1,90 @@
+{
+  "id": "vandeventer-x-01",
+  "name": "Vandeventer at the Garden Theatre",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        237.74,
+        -14
+      ],
+      [
+        237.74,
+        -27
+      ],
+      [
+        232.54,
+        -45.97
+      ],
+      [
+        232.48881393728985,
+        -48.79118531681543
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    231.727,
+    -36.625,
+    0.24434609527920614,
+    0.06981317007977318
+  ],
+  "marker": [
+    231.727,
+    -36.625
+  ],
+  "offset": [
+    62,
+    -8
+  ],
+  "label": "Theatre side",
+  "scope": "From the Nassau crossing to the bend by the theatre wall.",
+  "remaining": "Tree sizes, poster positions and the spacing of the marked bays remain approximate. The queue changes from view to view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 2 Vandeventer the parking tees meet the theatre curb under narrow trees opposite the clipped church hedge.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JAPEJ6KYd6d72_hOkV1CYw&heading=329&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        231.727,
+        -36.625,
+        0.24434609527920614,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jZL6-13NwRqtrfdv0yrliQ&heading=326&pitch=4&fov=90",
+      "observation": "The theatre wall has a stone base below a poster and green side door. White tees mark the left edge beneath trees. A low hedge lines the opposite side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        231.727,
+        -36.625,
+        3.385938748868999,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jZL6-13NwRqtrfdv0yrliQ&heading=146&pitch=4&fov=90",
+      "observation": "The stone church, clipped hedge and stained glass stand on the left. A parking sign faces the street on the right. Double yellow lines end at the signalized Nassau crossing.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the short white parking marks by the theatre wall and clipped planting beside the church walk. Kept the original signal and crossing.",
+  "files": [
+    "wiggins-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau-methodist.js",
+    "nassau-garden.js"
+  ],
+  "nextReview": "Check the theatre wall recess and poster relative to the nearest street tree."
+}

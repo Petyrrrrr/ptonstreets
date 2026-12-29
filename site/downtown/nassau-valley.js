@@ -34,6 +34,8 @@ function wingWindows(g,num,span,rows,{n=4,height=2.114,tone=0xc6c1ae}={}){
    for(let j=0;j<num;j++){
      const x=((j+.5)/num-.5)*span;
      g.wall(x,y-.087,.026,n*w+.244,height+.162,tone);
+     g.box(x,y-.13,.09,n*w+.32,.11,.2,sand);
+     g.box(x,y+height+.06,.06,n*w+.28,.13,.14,cream);
      for(let i=0;i<n;i++)g.light(x+(i-(n-1)/2)*w,y,w,height,2,.061)
    }
  }
@@ -173,6 +175,10 @@ function schoolFront(g,set){
  }
  set(0,.109);
  schoolDoor(g,3.746,6.836,deck);
+ for(const s of [-1,1]){
+   box(s*2.32,deck+1.95,.16,.14,.32,.16,iron);
+   wall(s*2.32,deck+2.0,.25,.08,.2,0xffe4ad)
+ }
  g.landmarks.valleyArch=xyz(0,6.906,.149);
  box(0,0,1.134,7.994,deck-.007,2.321,sand);
  walkup(g,0,deck,2.263,4.991,9,2.882,{rail:iron});
@@ -247,6 +253,7 @@ function witherspoonHall(g){
    wall(.122*s,sill+.896,.226,.055,.659,sand)
  }
  box(0,3.981,.611,2.942,.136,1.422,cream);
+ g.text('400 WITHERSPOON',0,4.16,1.34,2.1,.18,bronze,'600 84px Arial');
  g.landmarks.hallFront=xyz(0,sill,.283);
  g.addShop('Witherspoon Hall','400 Witherspoon St',-5.765,5.765,.236);
  g.directory.at(-1).view=[40.998,-1275.427,PI/2,.079];

@@ -25,8 +25,8 @@
     0
   ],
   "label": "Nassau Inn",
-  "scope": "Matched eight points on the arch in each of two photos. Checked the hotel and Teresa Caffé entrances, both sidewalks and the lanterns in the June 2026 panorama.",
-  "remaining": "The approach is calibrated to the local July drive. The June panorama is higher and offset. Case graphics and hidden side returns are approximations.",
+  "scope": "Matched eight points on the arch in each of two photos. Checked the hotel and Teresa Caffé entrances, both sidewalks and the lanterns in the June 2026 panorama. On the west wall north of the arcade, July 2024 B1569 shows a small white door, B1576 shows the recessed porch and B1581 shows one bay between the porch and the Tap Room case. June 2026 views from 28 and 27 Palmer Square East resolve their order and relative projections.",
+  "remaining": "Only the two July approach cameras are calibrated. The June panorama is higher and offset. Bay curvature, porch and case depths, stone courses and sidewalk covers are visual estimates. The case artwork and interiors are illustrative. The three treads lie beyond the existing walking boundary. The main hotel entrance remains under the bridge.",
   "photos": [
     {
       "label": "F1514",
@@ -69,6 +69,24 @@
       "src": "../streets/img/B1559.jpg",
       "source": "https://kartaview.org/details/9194649/1559",
       "date": "2024-07"
+    },
+    {
+      "label": "B1569",
+      "src": "../streets/img/B1569.jpg",
+      "source": "https://kartaview.org/details/9194649/1569",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1576",
+      "src": "../streets/img/B1576.jpg",
+      "source": "https://kartaview.org/details/9194649/1576",
+      "date": "2024-07"
+    },
+    {
+      "label": "B1581",
+      "src": "../streets/img/B1581.jpg",
+      "source": "https://kartaview.org/details/9194649/1581",
+      "date": "2024-07"
     }
   ],
   "views": [
@@ -95,7 +113,7 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BOWCgRxeTa9TqkgJHivohg&heading=340&pitch=-2&fov=88",
-      "observation": "Looking north under the arch, the light fieldstone hotel has projecting white bays, a pedimented entrance, a notice case and a slender tree. Across the road, the high dark arched louvers sit below a white coping.",
+      "observation": "Looking north, the nearest brick pier hides the small side door. Beyond it two white projecting bays flank a pedimented entrance in the fieldstone wall. The lantern and divided notice case follow the second bay. The toy shop’s high louvered arches are on the right.",
       "date": "Jun 2026"
     },
     {
@@ -107,11 +125,25 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BOWCgRxeTa9TqkgJHivohg&heading=160&pitch=-2&fov=88",
-      "observation": "Looking south, the deep red soffit border wraps the pale underside. Paired downlights lead to stepped brick piers, a red circular restaurant sign and planted sidewalks beyond.",
+      "observation": "Looking south, the fieldstone frontage is behind the camera. Paired downlights and the deep red soffit border lead to stepped brick piers. The hotel gallery and its white grille are on the right, with a red circular restaurant sign beyond the opposite arcade.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Deepened the soffit edge, lightened the fieldstone and built out the window returns, brackets, hood and lobby notice case. Adjusted the north tree and added utility guards at the pier. Turned the service door onto the side return and shifted the bike rack clear of the passage toward Witherspoon.",
+  "panoramas": [
+    {
+      "label": "West wall from the brick pier to the tall shop windows · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=v4-DfsIcOoc3BoY8neCGDw&heading=250&pitch=1&fov=106"
+    },
+    {
+      "label": "Small white door, four-part bay and fanlight · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=v4-DfsIcOoc3BoY8neCGDw&heading=243&pitch=0&fov=40"
+    },
+    {
+      "label": "Porch recess, northern bay and Tap Room case · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M7lLFts96RnsvJjC-8I9pQ&heading=224&pitch=0&fov=36"
+    }
+  ],
+  "changes": "Deepened the soffit edge, lightened the fieldstone and built out the window returns, brackets, hood and lobby notice case. Adjusted the north tree and added utility guards at the pier. Turned the service door onto the side return and shifted the bike rack clear of the passage toward Witherspoon. On the opposite west wall, restored the twelve-light side door under a stone arch. Replaced three flat-fronted bays with two bowed windows on brackets. Set the fanlight door behind the posts and curved porch ceiling, added three stone treads and brought the shallow, divided case and lantern next to the second bay.",
   "files": [
     "inn-bridge.js",
     "inn-ground.js",
@@ -122,5 +154,5 @@
     "inn-coach.js",
     "witherspoon-west.js"
   ],
-  "nextReview": "Compare the depth of the hotel entrance and notice case with the brick pier. Keep the two calibrated arch frames within tolerance."
+  "nextReview": "Find a low, unobstructed side view along the west sidewalk from the northernmost brick pier to compare the porch landing projection with the bay sills and the exact edges of the pavement grilles."
 }

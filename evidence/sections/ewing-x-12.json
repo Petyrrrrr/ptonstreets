@@ -1,0 +1,101 @@
+{
+  "id": "ewing-x-12",
+  "name": "Ewing Street at the 601 drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        845.0164,
+        -2049.8112
+      ],
+      [
+        843.97,
+        -2058.41
+      ]
+    ],
+    [
+      [
+        843.97,
+        -2058.41
+      ],
+      [
+        836.21,
+        -2126.06
+      ]
+    ],
+    [
+      [
+        836.21,
+        -2126.06
+      ],
+      [
+        831.8558,
+        -2159.5057
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    835.532,
+    -2107.637,
+    0.12217304763960307,
+    0.03490658503988659
+  ],
+  "marker": [
+    835.532,
+    -2107.637
+  ],
+  "offset": [
+    -111,
+    -6
+  ],
+  "label": "601 driveway",
+  "scope": "The entrance break in the wooded east path, observed from 610 and 616 Ewing.",
+  "remaining": "The marker and hydrant offsets are approximate. The white plates cannot be read. Drive widths, foliage, hydrant fittings and the yellow paint wear are unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "616 Ewing toward the signs under the trees",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=a24QIuCm89F6XMA1VumoKg&heading=333&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        835.532,
+        -2107.637,
+        0.12217304763960307,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gYAvWfyuZhF2cLZty8HTqw&heading=333&pitch=2&fov=82",
+      "observation": "The asphalt path on the right meets an entrance by a black 601 marker and a red hydrant with a silver top over a drain. There are wires on the left. The yellow paint is worn at the next opening. From 616 the trees shade two white metal plates on the path side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        835.532,
+        -2107.637,
+        3.2637657012293966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gYAvWfyuZhF2cLZty8HTqw&heading=153&pitch=2&fov=82",
+      "observation": "The path continues on the left. A yellow warning diamond, wires and a mailbox stand beside the grass on the right, with no west sidewalk. The double yellow continues down the middle.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the path on the wooded side, broke it at the mapped entrance and added a low 601 plate, silver-topped hydrant and grate near the drive. The opposite side now has a grass verge, mailbox and wires. Added the two white sign backs without guessing restrictions.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Compare the 601 entrance from the opposite edge and measure the spacing from the drain to the hydrant and sign."
+}

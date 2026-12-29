@@ -131,6 +131,10 @@ export function methodistChurch(g){
    }
    lancet(0,3.866,1.594,6.288,{frame:.171,bars:2});
    lancet(0,.292,2.141,3.069,{door:true,frame:.249,rise:.94});
+   for(const s of [-1,1]){
+     box(s*1.58,2.24,.16,.16,.40,.20,iron);
+     box(s*1.58,2.30,.19,.10,.24,.12,0xffe4ad)
+   }
    box(0,0,.454,2.953,.219,1.211,0xb9aa91);
    box(0,.219,.223,2.711,.091,.794,0xc4b8a5);
    box(0,3.602,.106,5.237,.141,.386,coping);
@@ -232,8 +236,12 @@ export function methodistChurch(g){
    g.plant(244.684,v,.684,.522,0x718752,4)
  }
  const sx=250.048,sz=-15.014;
- for(const s of [-1,1])box(sx+s*1.439,.038,sz,.123,1.926,.193,0x443a34);
+ for(const s of [-1,1]){
+   box(sx+s*1.439,.038,sz,.123,1.926,.193,0x443a34);
+   box(sx+s*1.439,1.95,sz,.17,.08,.24,coping)
+ }
  box(sx,.642,sz,2.937,1.241,.162,0x343938);
+ box(sx,1.87,sz,3.08,.09,.24,0x443a34);
  g.text('PRINCETON',sx,1.418,sz+.096,2.153,.326,0xf5eddc,'600 92px Georgia');
  g.text('UNITED METHODIST CHURCH',sx,1.175,sz+.096,2.638,.172);
  wall(sx,.703,sz+.093,2.663,.406,0xe6dfcd);

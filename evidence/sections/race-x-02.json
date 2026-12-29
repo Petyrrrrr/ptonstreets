@@ -1,0 +1,85 @@
+{
+  "id": "race-x-02",
+  "name": "Race Street toward the field",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -349.087,
+        -900.59
+      ],
+      [
+        -349.08,
+        -900.83
+      ],
+      [
+        -349.09,
+        -903.22
+      ],
+      [
+        -350.1,
+        -950.85
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -351.598,
+    -925.442,
+    0.017453292519943295,
+    0.05235987755982988
+  ],
+  "marker": [
+    -351.598,
+    -925.442
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Race north",
+  "scope": "Grass, timber boundaries and the yellow return toward Birch.",
+  "remaining": "Fence openings and sign setbacks are estimates. The far curve is beyond the end of the mapped block.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The two crossings seen from south of Birch",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XrqtV2aIwrC6RiUPusBxOQ&heading=338&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -351.598,
+        -925.442,
+        0.017453292519943295,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b31Ew2o4lAVYwMtG10TKLQ&heading=339&pitch=3&fov=86",
+      "observation": "Timber pole on left and wires running northeast, low vertical wood fences by both sides. A walk continues toward the field on left, curb arcs to right past lawn.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -351.598,
+        -925.442,
+        -3.12413936106985,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b31Ew2o4lAVYwMtG10TKLQ&heading=159&pitch=3&fov=86",
+      "observation": "Stop, white bar and pedestrian crossing ahead. Double yellow and white no parking sign to right, tall hedge beyond. Pale gables on far side of Birch.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added a short wood screen, overhead wires, the yellow approach, stop post, stop bar and zebra across the northern leg.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate the north end of the center pair against the first driveway by the field."
+}

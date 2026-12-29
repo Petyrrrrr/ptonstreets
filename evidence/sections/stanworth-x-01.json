@@ -1,0 +1,92 @@
+{
+  "id": "stanworth-x-01",
+  "name": "Stanworth Lane at the western Oak return",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -438.617,
+        -525.546
+      ],
+      [
+        -433.78,
+        -495.54
+      ],
+      [
+        -431.32,
+        -480.31
+      ],
+      [
+        -432.06,
+        -455.53
+      ],
+      [
+        -431.398,
+        -453.399
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -433.197,
+    -492,
+    -3.0019663134302466,
+    0.05235987755982988
+  ],
+  "marker": [
+    -433.197,
+    -492
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Oak west",
+  "scope": "The first straight south of Oak, parking edge and bend toward the long timber fence.",
+  "remaining": "Parking depth and spacing are estimates. The young trees and house stoops remain generic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Grass bank and fence across the first turn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FpevMgd6vHWlVTyqm4b6dw&heading=135&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        -433.197,
+        -492,
+        -3.0019663134302466,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nN2zjdH8HJGZFYWj6KnTWg&heading=152&pitch=3&fov=86",
+      "observation": "Short white parking separators on right and continuous small trees between curb and walk, flat clipped hedges, pale gables. A pale timber fence closes the view.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        -433.197,
+        -492,
+        0.13962634015954636,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nN2zjdH8HJGZFYWj6KnTWg&heading=332&pitch=3&fov=86",
+      "observation": "White stripes past cars to left. Crosswalk at the end. A placard on the right verge, paths and young trees either side, black handrails on steps.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Outlined the parking spaces along the western curb and carried the fence to the end of the existing boundary.",
+  "files": [
+    "stanworth-review.js",
+    "stanworth-fronts.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Check the accessible parking space and step down to the curb near the first bend."
+}

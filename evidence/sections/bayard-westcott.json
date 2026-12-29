@@ -34,8 +34,8 @@
     0.174533,
     0.069813
   ],
-  "scope": "North of South Stanworth Drive, separate porch steps and two central doors face the western screen of conifers. The South Stanworth crossing connects the east walk on either side of the junction.",
-  "remaining": "The 2015 returns cannot establish the 2016 roof heights. Private approaches, screened buildings at 104 and 110, rear wings and the positions of the young trees are estimates.",
+  "scope": "The east lawn runs from the paired entries and the high corner porch to the lower gable and two stepped timber screens. A gap in the rails frames a narrow path toward the inner court. The opposite evergreen screen breaks at the drive marked 104.",
+  "remaining": "The 2015 returns predate the later Stanworth buildings. Roof heights, hidden porch returns, riser dimensions, panel spacing, planting, terrain and the alignment of the sign to the modeled verge are visual estimates. The drive at 110 and the rear court remain screened.",
   "photos": [],
   "panoramas": [
     {
@@ -53,6 +53,30 @@
     {
       "label": "Evergreens at 110 · Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=240&pitch=4&fov=90&pano=cNh-aX0feDLfSwAwK_6LGA"
+    },
+    {
+      "label": "Path between the two rail ends · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=53&pitch=3&fov=72&pano=EuotFOAIw9hBnfTmCsQqtA"
+    },
+    {
+      "label": "Staggered screens and the north return · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=84&pitch=1&fov=83&pano=EuotFOAIw9hBnfTmCsQqtA"
+    },
+    {
+      "label": "Low gable and one covered entry · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=62&pitch=5&fov=79&pano=WgiqF7prgdSfcTppNNWX4g"
+    },
+    {
+      "label": "Side steps under the long roof pitch · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=106&pitch=4&fov=47&pano=cNh-aX0feDLfSwAwK_6LGA"
+    },
+    {
+      "label": "High front stair and the two lower entries · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=69&pitch=4&fov=48&pano=-5lVBH4YLWezvvhkWSL3GA"
+    },
+    {
+      "label": "Pedestrian warning and the split path · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=15&pitch=3&fov=70&pano=cvGDnQgmM08ht3ifqqYxoA"
     }
   ],
   "pair": [
@@ -65,7 +89,7 @@
         0.069813
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=330&pitch=4&fov=90&pano=cvGDnQgmM08ht3ifqqYxoA",
-      "observation": "A dense screen of mature conifers runs along the left side. Utility poles are on that side of the road. On the right a grass verge and two-storey cream row houses run toward Westcott.",
+      "observation": "The west conifers and utility poles run along the left. On the right, a yellow pedestrian warning with an AHEAD panel stands on the grass verge. The cream roofs and rail fence lead toward the lower crossing near Westcott.",
       "date": "Jun 2026",
       "horizontalFov": 90
     },
@@ -78,17 +102,18 @@
         0.069813
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=150&pitch=4&fov=90&pano=cvGDnQgmM08ht3ifqqYxoA",
-      "observation": "Looking south, a crossing marks South Stanworth Drive on the left. On the right the foliage parts by the drive marked 104.",
+      "observation": "The zebra across South Stanworth Drive lies on the left beyond the separate entry walks. The right-hand screen parts at the drive marked 104. This direction looks away from the screens and the high porch.",
       "date": "Jun 2026",
       "horizontalFov": 90
     }
   ],
-  "changes": "Modeled the two central doors and paired walks near the zebra. Continued the fence and five young trees past the high steps, broad double porch and blank gable to the north. Shifted the 104 marker clear of the drive and varied the conifer crowns. Connected the driveway apron across the grass verge.",
+  "changes": "Retained the 104 marker, apron, central doors and South Stanworth crossing. The lower northern gable has two upper windows, a single covered entry at the south end and two offset timber screens. Moved the high steps to the next gable, opened its side porch and added the timber stair. The dark court path and the front stair each have a break in the fence. Repositioned the young trees and added the advance sign on the east verge.",
   "files": [
     "bayard-stanworth.js",
+    "roadside.js",
     "bayard-gatehouse.js",
     "bayard-lane.js",
     "west-returns.js"
   ],
-  "nextReview": "Check the spacing of the timber privacy panels beside the blank gable and where the rail fence breaks near Westcott Road."
+  "nextReview": "From the crossing nearest Westcott looking south, check the solar beacons, stripe alignment and how far the northern rail continues beyond the narrow path."
 }

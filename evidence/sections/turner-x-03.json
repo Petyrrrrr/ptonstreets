@@ -1,0 +1,271 @@
+{
+  "id": "turner-x-03",
+  "name": "Turner Court around the central lawn",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        355.75,
+        -1436.78
+      ],
+      [
+        358.05,
+        -1433.94
+      ]
+    ],
+    [
+      [
+        358.05,
+        -1433.94
+      ],
+      [
+        361.09,
+        -1431.92
+      ]
+    ],
+    [
+      [
+        361.09,
+        -1431.92
+      ],
+      [
+        364.54,
+        -1430.89
+      ]
+    ],
+    [
+      [
+        364.54,
+        -1430.89
+      ],
+      [
+        368.09,
+        -1430.98
+      ]
+    ],
+    [
+      [
+        368.09,
+        -1430.98
+      ],
+      [
+        371.37,
+        -1432.15
+      ]
+    ],
+    [
+      [
+        371.37,
+        -1432.15
+      ],
+      [
+        374.06,
+        -1434.3
+      ]
+    ],
+    [
+      [
+        374.06,
+        -1434.3
+      ],
+      [
+        375.9,
+        -1437.23
+      ]
+    ],
+    [
+      [
+        375.9,
+        -1437.23
+      ],
+      [
+        376.71,
+        -1440.62
+      ]
+    ],
+    [
+      [
+        376.71,
+        -1440.62
+      ],
+      [
+        376.42,
+        -1444.18
+      ]
+    ],
+    [
+      [
+        376.42,
+        -1444.18
+      ],
+      [
+        375.03,
+        -1447.53
+      ]
+    ],
+    [
+      [
+        375.03,
+        -1447.53
+      ],
+      [
+        372.41,
+        -1450.59
+      ]
+    ],
+    [
+      [
+        372.41,
+        -1450.59
+      ],
+      [
+        368.94,
+        -1452.65
+      ]
+    ],
+    [
+      [
+        368.94,
+        -1452.65
+      ],
+      [
+        365.06,
+        -1453.43
+      ]
+    ],
+    [
+      [
+        365.06,
+        -1453.43
+      ],
+      [
+        361.22,
+        -1452.86
+      ]
+    ],
+    [
+      [
+        361.22,
+        -1452.86
+      ],
+      [
+        357.88,
+        -1451
+      ]
+    ],
+    [
+      [
+        357.88,
+        -1451
+      ],
+      [
+        355.43,
+        -1448.07
+      ]
+    ],
+    [
+      [
+        355.43,
+        -1448.07
+      ],
+      [
+        354.2,
+        -1444.43
+      ]
+    ],
+    [
+      [
+        354.2,
+        -1444.43
+      ],
+      [
+        354.31,
+        -1440.5
+      ]
+    ],
+    [
+      [
+        354.31,
+        -1440.5
+      ],
+      [
+        355.75,
+        -1436.78
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    365.3133,
+    -1431.599,
+    0.40142572795869574,
+    0.03490658503988659
+  ],
+  "marker": [
+    365.3133,
+    -1431.599
+  ],
+  "offset": [
+    0,
+    -62
+  ],
+  "label": "Turner circle",
+  "scope": "The entire mapped loop, with opposite views from its south arc at 38 Turner and a side look toward the hydrant and portico. The far curb is seen across the lawn.",
+  "remaining": "The grade, porch depth, upper sash spacing and rear of the cream house are estimates. The swings, temporary items and opposite gray garage remain unresolved. Portions of the circle are visible only across the lawn.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Portico and hoop on approach from 24 Turner",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0x85-O7yCVaVWj6ILazA7g&heading=75&pitch=2&fov=82"
+    },
+    {
+      "label": "Walk bending toward the pole and hydrant",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zs7EOWtjpuSxXEqlRihDTw&heading=45&pitch=0&fov=90"
+    },
+    {
+      "label": "Front columns and two garage doors",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zs7EOWtjpuSxXEqlRihDTw&heading=68&pitch=3&fov=78"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        365.3133,
+        -1431.599,
+        0.40142572795869574,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zs7EOWtjpuSxXEqlRihDTw&heading=317&pitch=2&fov=82",
+      "observation": "A black portable basketball goal projects over the corner of a grassy island. A large tree has two swings hanging below a low branch. A second, smaller tree stands to the right. Behind them, steep driveways climb toward garages and a streetlight rises above a timber pole.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        365.3133,
+        -1431.599,
+        -2.740166925631097,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zs7EOWtjpuSxXEqlRihDTw&heading=137&pitch=2&fov=82",
+      "observation": "Two white garage doors separated by a brick pier sit below a long light-framed window. A low branching tree screens the right end. A pole stands beside the near walk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Removed the false inner walk and continued the existing grass over the island. Retained its mapped canopy and added the smaller tree, portable goal, poles, light and red hydrant. Set the white gabled portico, shuttered windows and two dark garage doors on footprint 634878410. The neighboring lot’s inferred tree now stands to the left of the portico, clear of the garage approach.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js",
+    "court-houses.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Follow the outer concrete walk past the house with the white portico to confirm its exact end at the hydrant."
+}

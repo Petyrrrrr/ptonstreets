@@ -1,0 +1,94 @@
+{
+  "id": "spruce-x-07",
+  "name": "Spruce Street at the playground wall",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1000,
+        -266.2625
+      ],
+      [
+        1021.16,
+        -265.93
+      ]
+    ],
+    [
+      [
+        1021.16,
+        -265.93
+      ],
+      [
+        1098.57,
+        -265.94
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1061.006,
+    -267.312,
+    -1.5707963267948966,
+    0.03490658503988659
+  ],
+  "marker": [
+    1061.006,
+    -267.312
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "Playground wall",
+  "scope": "The Spruce Lane opening and the last straight length approaching the turnaround, seen from 155 Spruce.",
+  "remaining": "The wall lengths, plank finish and gate depths are estimates. The park notice is too small to transcribe with confidence. The existing play structure represents the site in outline.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Back of the playground from across the traffic island",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ksEWI6Ag2l-19NujcIclZw&heading=252&pitch=2&fov=82"
+    },
+    {
+      "label": "Approach to the Linden stop from the west",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-CRWqO-GXaRgGOKqdnH8ew&heading=71&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1061.006,
+        -267.312,
+        -1.5707963267948966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=otEiGFq1kJb5sFRRT4y_Tg&heading=70&pitch=2&fov=82",
+      "observation": "On the right, a dark stone wall supports mature trees in front of blue and green play equipment. A bin and small notice stand by the entrance. A bicycle symbol and BLVD point out of the loop. Low white porches and a timber utility pole line the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1061.006,
+        -267.312,
+        1.5707963267948966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=otEiGFq1kJb5sFRRT4y_Tg&heading=250&pitch=2&fov=82",
+      "observation": "A continuous gray plank fence and a no-parking sign are on the right. A leaning pole and cables follow the low stone wall on the left, above white curb marks. A red stop and striped crossing appear in the distance.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Extended the western stone edge, added the eastern run and posts beside the playground gate and placed a bin. Added the plank fence, parking restrictions, bays, shade trees and westbound boulevard stencil.",
+  "files": [
+    "spruce-review.js",
+    "road-markings.js",
+    "east-parks.js",
+    "approaches.js"
+  ],
+  "nextReview": "Compare both gateposts and the paved entrance with the near end of the blue play frame from the south walk."
+}

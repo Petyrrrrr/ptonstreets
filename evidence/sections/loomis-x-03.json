@@ -1,0 +1,264 @@
+{
+  "id": "loomis-x-03",
+  "name": "Loomis Court at the wooded island",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        612.31,
+        -1412.52
+      ],
+      [
+        611.72,
+        -1416.12
+      ]
+    ],
+    [
+      [
+        611.72,
+        -1416.12
+      ],
+      [
+        609.96,
+        -1419.36
+      ]
+    ],
+    [
+      [
+        609.96,
+        -1419.36
+      ],
+      [
+        607.43,
+        -1421.69
+      ]
+    ],
+    [
+      [
+        607.43,
+        -1421.69
+      ],
+      [
+        604.32,
+        -1423.12
+      ]
+    ],
+    [
+      [
+        604.32,
+        -1423.12
+      ],
+      [
+        600.95,
+        -1423.52
+      ]
+    ],
+    [
+      [
+        600.95,
+        -1423.52
+      ],
+      [
+        597.63,
+        -1422.9
+      ]
+    ],
+    [
+      [
+        597.63,
+        -1422.9
+      ],
+      [
+        594.72,
+        -1421.26
+      ]
+    ],
+    [
+      [
+        594.72,
+        -1421.26
+      ],
+      [
+        592.51,
+        -1418.77
+      ]
+    ],
+    [
+      [
+        592.51,
+        -1418.77
+      ],
+      [
+        591.23,
+        -1415.68
+      ]
+    ],
+    [
+      [
+        591.23,
+        -1415.68
+      ],
+      [
+        590.98,
+        -1412.31
+      ]
+    ],
+    [
+      [
+        590.98,
+        -1412.31
+      ],
+      [
+        591.82,
+        -1409
+      ]
+    ],
+    [
+      [
+        591.82,
+        -1409
+      ],
+      [
+        593.65,
+        -1406.07
+      ]
+    ],
+    [
+      [
+        593.65,
+        -1406.07
+      ],
+      [
+        596.51,
+        -1403.7
+      ]
+    ],
+    [
+      [
+        596.51,
+        -1403.7
+      ],
+      [
+        599.97,
+        -1402.4
+      ]
+    ],
+    [
+      [
+        599.97,
+        -1402.4
+      ],
+      [
+        603.62,
+        -1402.35
+      ]
+    ],
+    [
+      [
+        603.62,
+        -1402.35
+      ],
+      [
+        607.04,
+        -1403.55
+      ]
+    ],
+    [
+      [
+        607.04,
+        -1403.55
+      ],
+      [
+        609.83,
+        -1405.85
+      ]
+    ],
+    [
+      [
+        609.83,
+        -1405.85
+      ],
+      [
+        611.65,
+        -1408.95
+      ]
+    ],
+    [
+      [
+        611.65,
+        -1408.95
+      ],
+      [
+        612.31,
+        -1412.52
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    591.7289,
+    -1412.973,
+    3.07177948351002,
+    0.03490658503988659
+  ],
+  "marker": [
+    591.7289,
+    -1412.973
+  ],
+  "offset": [
+    0,
+    -62
+  ],
+  "label": "Loomis circle",
+  "scope": "The turning circle from the west arc at 100 Loomis. A third heading looks straight through the island down the street.",
+  "remaining": "The soil edge, log and stone spacing and tree species are estimates. The opposite houses remain generic. The blocked part of the south view and the exact extent of the outer drives are unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Four trunks, west edge stones and timber support",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Qc854Bo4oBpsiD5WcKxwPA&heading=74&pitch=-6&fov=88"
+    },
+    {
+      "label": "Wooded approach from 168 Loomis",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WGMsecazCQAyKTTPgDmNBA&heading=254&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        591.7289,
+        -1412.973,
+        3.07177948351002,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Qc854Bo4oBpsiD5WcKxwPA&heading=164&pitch=2&fov=82",
+      "observation": "A pale split level, dark shutters and garage face an open lawn on the left. Four sawn log rounds line the outside edge of the asphalt. Part of the yard is blurred. A large trunk and a fence remain visible at right.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        591.7289,
+        -1412.973,
+        -0.06981317007977318,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Qc854Bo4oBpsiD5WcKxwPA&heading=344&pitch=2&fov=82",
+      "observation": "Two driveways rise to a gray house with rooftop panels and a pale gable behind a red maple. The road has a dark patch at the drive mouths. Rough stones sit along the grass island at the near right.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Kept the surveyed road and central canopy, removed both false concrete rings and added three more trunks, irregular edge stones, the timber support and four log rounds along the far shoulder.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the east face of the timber support from the fork and map the gap between trunks."
+}

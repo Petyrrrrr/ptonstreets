@@ -1,0 +1,271 @@
+{
+  "id": "hickory-x-03",
+  "name": "Hickory Court at the pale stone island edge",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        609.83,
+        -1201.39
+      ],
+      [
+        609.46,
+        -1204.81
+      ]
+    ],
+    [
+      [
+        609.46,
+        -1204.81
+      ],
+      [
+        608,
+        -1207.95
+      ]
+    ],
+    [
+      [
+        608,
+        -1207.95
+      ],
+      [
+        605.62,
+        -1210.47
+      ]
+    ],
+    [
+      [
+        605.62,
+        -1210.47
+      ],
+      [
+        602.56,
+        -1212.12
+      ]
+    ],
+    [
+      [
+        602.56,
+        -1212.12
+      ],
+      [
+        599.16,
+        -1212.74
+      ]
+    ],
+    [
+      [
+        599.16,
+        -1212.74
+      ],
+      [
+        595.77,
+        -1212.26
+      ]
+    ],
+    [
+      [
+        595.77,
+        -1212.26
+      ],
+      [
+        592.77,
+        -1210.72
+      ]
+    ],
+    [
+      [
+        592.77,
+        -1210.72
+      ],
+      [
+        590.45,
+        -1208.26
+      ]
+    ],
+    [
+      [
+        590.45,
+        -1208.26
+      ],
+      [
+        589.08,
+        -1205.17
+      ]
+    ],
+    [
+      [
+        589.08,
+        -1205.17
+      ],
+      [
+        588.8,
+        -1201.76
+      ]
+    ],
+    [
+      [
+        588.8,
+        -1201.76
+      ],
+      [
+        589.66,
+        -1198.34
+      ]
+    ],
+    [
+      [
+        589.66,
+        -1198.34
+      ],
+      [
+        591.59,
+        -1195.35
+      ]
+    ],
+    [
+      [
+        591.59,
+        -1195.35
+      ],
+      [
+        594.37,
+        -1193.11
+      ]
+    ],
+    [
+      [
+        594.37,
+        -1193.11
+      ],
+      [
+        597.7,
+        -1191.88
+      ]
+    ],
+    [
+      [
+        597.7,
+        -1191.88
+      ],
+      [
+        601.21,
+        -1191.8
+      ]
+    ],
+    [
+      [
+        601.21,
+        -1191.8
+      ],
+      [
+        604.51,
+        -1192.92
+      ]
+    ],
+    [
+      [
+        604.51,
+        -1192.92
+      ],
+      [
+        607.22,
+        -1195.07
+      ]
+    ],
+    [
+      [
+        607.22,
+        -1195.07
+      ],
+      [
+        609.07,
+        -1198
+      ]
+    ],
+    [
+      [
+        609.07,
+        -1198
+      ],
+      [
+        609.83,
+        -1201.39
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    590.0196,
+    -1208.4109,
+    3.0543261909900763,
+    0.03490658503988659
+  ],
+  "marker": [
+    590.0196,
+    -1208.4109
+  ],
+  "offset": [
+    0,
+    -62
+  ],
+  "label": "Hickory circle",
+  "scope": "The full loop from its northwest arc, with another position on the north side. The map title says Hamilton Township, but both coordinates, the approach and the shape of the island put these views at the Hickory terminus.",
+  "remaining": "Only the mapped footprint and road alignment fix the house position. Roof heights, window proportions, solar array sizes, stone spacing and the planter guards are estimates. The hoop may move. The camera lies a few meters north of the island center.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Solar rows, red door and right driveway from the north arc",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=L_uK77rCUZrVD2ZRilSMFQ&heading=298&pitch=4&fov=77"
+    },
+    {
+      "label": "Pole, guards and three young trees on the island",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9KhGiEc3IOwQD3BPxYjr1Q&heading=73&pitch=-4&fov=88"
+    },
+    {
+      "label": "Lamp seen on approach in 2023",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HinGj-FU-Namph-YAm9LVw&heading=253&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        590.0196,
+        -1208.4109,
+        3.0543261909900763,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9KhGiEc3IOwQD3BPxYjr1Q&heading=165&pitch=2&fov=82",
+      "observation": "A dark basketball goal projects from the outside verge. Across the circle a white split level, a carport and two driveways meet the grass. At left a fieldstone and mature tree rise just inside a pale edging strip.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        590.0196,
+        -1208.4109,
+        -0.08726646259971647,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9KhGiEc3IOwQD3BPxYjr1Q&heading=345&pitch=2&fov=82",
+      "observation": "A dark blue split level has a red door and white trim. Solar panels run across both roof pitches. A dark driveway passes to its right, with a hedge, board fence and a small blue shed farther back.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the two concrete walks with lawn. Added a narrow stone rim, boulders, timber lamp pole, yellow guy guards, three saplings and an outer basketball goal. Rebuilt the two roof heights and panel arrays over the outline of 312999432, retaining the pale casings, red door and side drive.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js",
+    "court-houses.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the connection between the drive and the back path from the northeast edge of the circle."
+}

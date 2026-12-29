@@ -1,0 +1,103 @@
+{
+  "id": "state-x-04",
+  "name": "State Road at the park pavilion",
+  "label": "Park pavilion",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -392.23,
+        -1172.605
+      ],
+      [
+        -371.14,
+        -1181.59
+      ]
+    ],
+    [
+      [
+        -371.14,
+        -1181.59
+      ],
+      [
+        -314.01,
+        -1203.52
+      ]
+    ],
+    [
+      [
+        -314.01,
+        -1203.52
+      ],
+      [
+        -266.712,
+        -1222.276
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    -329.312,
+    -1200.643,
+    -1.204277,
+    0.05236
+  ],
+  "marker": [
+    -328.31,
+    -1198.031
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "The open east field and tree-lined west bank north of Mountain Avenue.",
+  "remaining": "The side views establish an open shelter with a light tan roof edge and furniture underneath. Trunks obscure most of the posts. Pitch, post spacing, tree positions and furniture are estimates. The wide concrete walk remains alongside the mapped park path.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Open sides beneath the eave · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mx9O2JvKX2nKgZlDdGH5pA&heading=135&pitch=5&fov=84"
+    },
+    {
+      "label": "Shelter through the trees · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mx9O2JvKX2nKgZlDdGH5pA&heading=113&pitch=5&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        -329.312,
+        -1200.643,
+        -1.204277,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lH0aLwjLqSulMATbHgSjHA&heading=49&pitch=3&fov=86",
+      "observation": "White road edges run straight beside a dark path and a row of trees on the left bank. Tall trees behind the right-hand fence partly screen the low picnic shelter.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        -329.312,
+        -1200.643,
+        1.937315,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lH0aLwjLqSulMATbHgSjHA&heading=229&pitch=3&fov=86",
+      "observation": "A trimmed bank and path are on the right. A very broad tree stands behind the field fence on the left, with the guardrail bend in the distance.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Replaced the inferred three-storey house and front garden in the field with an open pavilion on the same roof axis. Added field mesh and tree screening between the shelter and the road.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Use a view from the field path to count the shelter posts and pin down the eave height."
+}

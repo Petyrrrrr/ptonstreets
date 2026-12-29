@@ -1,0 +1,144 @@
+{
+  "id": "spruce-x-03",
+  "name": "Spruce Street at the bend into Chestnut Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        640,
+        -265.6996
+      ],
+      [
+        645.68,
+        -267.6
+      ]
+    ],
+    [
+      [
+        645.68,
+        -267.6
+      ],
+      [
+        659.47,
+        -270.84
+      ]
+    ],
+    [
+      [
+        659.47,
+        -270.84
+      ],
+      [
+        673.64,
+        -272.27
+      ]
+    ],
+    [
+      [
+        673.64,
+        -272.27
+      ],
+      [
+        702.11,
+        -271.72
+      ]
+    ],
+    [
+      [
+        702.11,
+        -271.72
+      ],
+      [
+        708.26,
+        -271.63
+      ]
+    ],
+    [
+      [
+        708.26,
+        -271.63
+      ],
+      [
+        712.24,
+        -271.55
+      ]
+    ],
+    [
+      [
+        712.24,
+        -271.55
+      ],
+      [
+        723,
+        -271.3253
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    685.607,
+    -270.393,
+    -1.5882496193148399,
+    0.03490658503988659
+  ],
+  "marker": [
+    685.607,
+    -270.393
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "Chestnut west",
+  "scope": "The eastward bend out of Moran and the western approach to Chestnut, near 54 Spruce.",
+  "remaining": "The sidewalk transition, wire heights and stop offsets are visual estimates. The blue house, porch roof and near window hoods remain generic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The far pair of Chestnut stops from 76 Spruce",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BHM1zJiH-ANNSgcuLSwrZg&heading=251&pitch=2&fov=82"
+    },
+    {
+      "label": "The same bend viewed from Moran",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OA6Pq1gmxIeuHAXi9EaKfA&heading=52&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        685.607,
+        -270.393,
+        -1.5882496193148399,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AMXR5zdhl3gAUugOUEe9HQ&heading=71&pitch=2&fov=82",
+      "observation": "Two red stop signs flank the road, with a timber pole just behind the left one. A white stop line spans the right lane. Seven short bars cross the near arm. A dark blue house with white bays and a white fence stands across the junction on the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        685.607,
+        -270.393,
+        1.5533430342749535,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AMXR5zdhl3gAUugOUEe9HQ&heading=251&pitch=2&fov=82",
+      "observation": "A narrow sidewalk passes clipped shrubs below white siding and projecting window hoods on the left. A lawn and timber pole meet the curb on the right as the road bends left. Heavy wires run over the verge.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added paired stop signs and the right-lane stop bar. Set seven bars on the western crossing. Returned the north sidewalk near the corner and carried the wire run to the pole beside the stop.",
+  "files": [
+    "spruce-review.js",
+    "road-markings.js",
+    "network.js",
+    "approaches.js"
+  ],
+  "nextReview": "Find the western end of the north sidewalk in a closer view facing south from the cream house."
+}

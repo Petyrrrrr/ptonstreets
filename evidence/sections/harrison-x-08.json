@@ -1,0 +1,190 @@
+{
+  "id": "harrison-x-08",
+  "name": "North Harrison at the Valley Road signals",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1106.24,
+        -1178.1
+      ],
+      [
+        1104.4448,
+        -1189.15
+      ],
+      [
+        1103.4213,
+        -1195.45
+      ],
+      [
+        1098.06,
+        -1228.45
+      ],
+      [
+        1089.41,
+        -1281.66
+      ],
+      [
+        1089.3742,
+        -1281.88
+      ],
+      [
+        1087.4895,
+        -1293.47
+      ],
+      [
+        1087.27,
+        -1294.82
+      ],
+      [
+        1085.5246,
+        -1305.54
+      ],
+      [
+        1084.8,
+        -1309.99
+      ],
+      [
+        1084.7984,
+        -1310
+      ]
+    ],
+    [
+      [
+        1091.0883,
+        -1178.1
+      ],
+      [
+        1089.28,
+        -1189.15
+      ],
+      [
+        1088.62,
+        -1195.45
+      ],
+      [
+        1083.5304,
+        -1228.45
+      ],
+      [
+        1075.3239,
+        -1281.66
+      ],
+      [
+        1075.29,
+        -1281.88
+      ],
+      [
+        1073.53,
+        -1293.47
+      ],
+      [
+        1073.3119,
+        -1294.82
+      ],
+      [
+        1071.58,
+        -1305.54
+      ],
+      [
+        1070.8624,
+        -1309.99
+      ],
+      [
+        1070.8608,
+        -1310
+      ]
+    ]
+  ],
+  "radius": 4.85,
+  "pose": [
+    1091.876,
+    -1253.157,
+    0.15707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1091.876,
+    -1253.157
+  ],
+  "offset": [
+    -93,
+    8
+  ],
+  "label": "Valley signals",
+  "scope": "Both carriageways at the brick apartments, the central shopping center drive and the southern approaches to the Valley Road signals.",
+  "remaining": "The northbound turn pocket is compressed. Pole offsets, arm heights and the apartment planting are estimates. The static lights show one observed phase.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "A median sign asks drivers to stop for pedestrians. A bicycle symbol and separate buffer precede the striped crossing on the left.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GEnoezq5aPVIygZ_j63NVg&heading=331&pitch=4&fov=90"
+    },
+    {
+      "label": "A painted buffer runs beside the shaded brick apartments. There are no white posts on this side.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GEnoezq5aPVIygZ_j63NVg&heading=151&pitch=4&fov=90"
+    },
+    {
+      "label": "The market entrance has a striped crossing at the signal.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dhR7UA4OI-fronO82YSI5g&heading=58&pitch=-2&fov=90"
+    },
+    {
+      "label": "Behind the crossing, the path and low white shopping center sign frame the stop box.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dhR7UA4OI-fronO82YSI5g&heading=126&pitch=-3&fov=74"
+    },
+    {
+      "label": "Two yellow heads and a turn restriction on the north arm, with a low median signal to the left",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dhR7UA4OI-fronO82YSI5g&heading=331&pitch=8&fov=90"
+    },
+    {
+      "label": "Separate corner masts, curbside street blades and the bicycle crossing on Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dhR7UA4OI-fronO82YSI5g&heading=240&pitch=8&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1091.876,
+        -1253.157,
+        0.15707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i4jbXkTsDFUS6KZYzDhOLA&heading=331&pitch=4&fov=90",
+      "observation": "A left lane marked ONLY and a through/right arrow lead to a green bicycle box before the zebra. Two signals hang on a curved arm across the junction. A shorter signal stands at the median.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1091.876,
+        -1253.157,
+        3.2986722862692828,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i4jbXkTsDFUS6KZYzDhOLA&heading=151&pitch=4&fov=90",
+      "observation": "Posts line the painted strip beside the clipped hedge at left. A planted median separates the east walk from brick apartments on the opposite side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced eight repeated overhead assemblies with four curved corner arms, two low median signals and separate street blades. Retained the green box, bicycle buffer and shopping center entrance.",
+  "files": [
+    "east-harrison-lane.js",
+    "east-harrison-shops.js",
+    "road-markings.js",
+    "harrison-review.js",
+    "roadside.js",
+    "neighborhood.js",
+    "valley-signals.js",
+    "nassau.js"
+  ],
+  "nextReview": "Measure the lane widths and signal footings at the south curb of Valley Road before changing the northbound turn pocket."
+}

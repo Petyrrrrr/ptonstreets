@@ -1,0 +1,90 @@
+{
+  "id": "shirley-x-01",
+  "name": "Shirley Court from Witherspoon to the garage frontage",
+  "label": "Shirley entry",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        13.453,
+        -488.105
+      ],
+      [
+        14.01,
+        -490.21
+      ],
+      [
+        19.72,
+        -490.63
+      ],
+      [
+        35.6,
+        -491.6787
+      ]
+    ]
+  ],
+  "radius": 2.3,
+  "pose": [
+    13.453,
+    -488.105,
+    4.76474885794452,
+    0.06981317007977318
+  ],
+  "marker": [
+    26,
+    -491.045
+  ],
+  "offset": [
+    41,
+    22
+  ],
+  "scope": "The camera stays on Witherspoon at 152. An angle from about ten metres north shows two gray doors under a red brick section beyond the cream corner and another recessed opening farther east. The reviewed reach stops by the paired garage frontage.",
+  "remaining": "No reverse camera inside the lane. The garage setback and the far turn remain uncertain. The striped mouth appears in the October 2019 view, when the south building was under construction. The June 2026 apron is unstriped.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Garage frontage from north of the entrance",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0XVnKZGvQ5TNq4USUs0eOQ&heading=100&pitch=0&fov=55"
+    },
+    {
+      "label": "Earlier stripes and construction at 153",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mqs0GOy483x25l4zNyAQ5w&heading=67&pitch=4&fov=75"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        13.453,
+        -488.105,
+        4.76474885794452,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6OHFVWrlv5yg1B3uhjJbuQ&heading=67&pitch=4&fov=90",
+      "observation": "Two dark lamps flank a pale concrete apron edged in gray. The green Hunan awning sits under a red brick gable at 157. Tan siding, low shrubs and a narrow walk follow the north wall. Wires lead toward a pole beyond the shrubs. The cream brick corner at 153 has a recessed entrance and a roof rail. White crossing bars run across Witherspoon south of the apron.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        13.453,
+        -488.105,
+        1.6231562043547263,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6OHFVWrlv5yg1B3uhjJbuQ&heading=247&pitch=4&fov=90",
+      "observation": "A leafy tree hides part of a light clapboard front with projecting ground-floor windows and a white upper balcony. Green-trimmed windows and a raised grocery entrance stand to the left. A black lamp and a wooden pole frame the right edge.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the old crossing bars at the lane mouth with a pale concrete apron and gray edging. Kept the separate crossing on Witherspoon. The model carries the red brick around the restaurant instead of changing to tan siding. It places a dark glass strip on the street front and omits the tree in front of the opposite balconies.",
+  "files": [
+    "nassau-shirley.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the far garage recess and sidewalk return from the eastern end looking back toward Witherspoon."
+}

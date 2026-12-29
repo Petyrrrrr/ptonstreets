@@ -256,12 +256,6 @@ export function nassauDetails({at,xyz,box,pole,wall,floor,quad,shadow,streetAsse
  streetAsset('hydrant',-180.41,-9.329,0,.191);
  at();pole(-180.01,.142,-11.71,.079,.892,ink,.079,9);
  trunks.push([-180.01,-11.71,.079]);
- at(-179.74,-14.163,PI/2);
- box(0,.151,.069,3.614,3.409,.158,trim);
- wall(0,.611,.172,2.48,2.327,0xdedfd5,'display');
- for(let i of [-1,1])box(1.264*i,.55,.186,.108,2.474,.222,trim);
- box(0,3.045,.156,2.957,.119,.48,trim);
- box(0,.479,.134,2.858,.134,.476,trim);
  streetAsset('hydrant',-237.37,-9.387,0,.236);
  streetAsset('litter',-17.02,9.843,0,.301);
  // A freestanding narrow notice kiosk between the bank and the crosswalk.
@@ -287,21 +281,10 @@ export function nassauDetails({at,xyz,box,pole,wall,floor,quad,shadow,streetAsse
    quad(xyz(-.77,2.768,.782),xyz(-.73,2.768,.782),xyz(0,3.473,0),xyz(0,3.473,0),0x39584b);
  }
  at();pole(cx,3.458,cz,.083,.225,0x3e5248,.032);
- // The June 2026 apron and tactile strips are in john-street.js.
- // The John Alley mouth narrows quickly. Add inset services and high
- // return windows on both sides of the asphalt channel.
- for(let d of [-1,1]){
-   at(d===-1?-179.74:-175.24,-20.7,-d*PI/2);
-   for(let j=-1;j<=1;j++){
-     const u=4.328*j;
-     if(!j&&d<0){
-       box(0,.074,.036,1.424,2.57,.138,ink);box(0,.123,.13,1.22,2.379,.064,0x5e5d58);
-       box(.434,1.112,.191,.187,.042,.095,0xacafad);
-       for(let r=0;r<12;r++)box(0,.34+.059*r,.174,.818,.037,.039,ink)
-     }
-     if(d>0)for(const y of [4.714,7.947,11.13])windowBay(u,y,1.32,1.93,trim)
-   }
-   pole(-6.325,.12,.12,.082,10.814,0x625946)
- }
+ // Upper return on the brick side. The cream wall and its offset
+ // downpipe on the opposite side of the alley belong to john-street.js.
+ at(-175.24,-20.7,-PI/2);
+ for(let j=-1;j<=1;j++)for(const y of [4.714,7.947,11.13])windowBay(4.328*j,y,1.32,1.93,trim);
+ pole(-6.325,.12,.12,.082,10.814,0x625946);
  at()
 }

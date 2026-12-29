@@ -1,0 +1,103 @@
+{
+  "id": "valley-x-01",
+  "name": "Valley Road at the State Road right turn",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -14.45,
+        -1356.24
+      ],
+      [
+        -6.9,
+        -1352.01
+      ]
+    ],
+    [
+      [
+        -6.9,
+        -1352.01
+      ],
+      [
+        3.04,
+        -1349.32
+      ]
+    ],
+    [
+      [
+        3.04,
+        -1349.32
+      ],
+      [
+        26.75,
+        -1347.99
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    25.537,
+    -1349.508,
+    -1.6231562043547263,
+    0.03490658503988659
+  ],
+  "marker": [
+    25.537,
+    -1349.508
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "State turn",
+  "scope": "The short curving west arm between State Road and the existing Mount Lucas review. The June 2026 position is aligned to the westbound lane. The older 2017 view predates the completed rescue bays.",
+  "remaining": "The wedge depth and camera offset are visual estimates. The westbound sign lacks its smaller prohibition panel. The glass shelter and office lot still need work.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Temporary fencing at the rescue site and brick offices opposite",
+      "date": "Aug 2017",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Jap9-SgIbdL4_cd4bSk9aQ&heading=85&pitch=2&fov=82"
+    },
+    {
+      "label": "Earlier view of the striped island and flexible posts facing State Road",
+      "date": "Aug 2017",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Jap9-SgIbdL4_cd4bSk9aQ&heading=265&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        25.537,
+        -1349.508,
+        -1.6231562043547263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Zuo7t1Spp_Sq3nAQYK9UqQ&heading=73&pitch=2&fov=82",
+      "observation": "On the left, black lights and cream bands frame red-brick vehicle bays behind a broad concrete apron. A glass shelter stands on the right. A white line separates the through and left arrow from a right-turn lane before the traffic lights.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        25.537,
+        -1349.508,
+        1.5184364492350666,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Zuo7t1Spp_Sq3nAQYK9UqQ&heading=253&pitch=2&fov=82",
+      "observation": "The office parking lot is on the left. A paired yellow line meets a striped triangular island lined with flexible yellow posts. The right-turn arrow, ONLY and a roadside sign direct traffic toward the wooded guardrail across State Road.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the hatched nose, flexible posts, right-only pavement markings and sign. Set out the two lanes, arrows and stop line toward Mount Lucas from the newer view. Left the 2017 construction fence out.",
+  "files": [
+    "valley-review.js",
+    "road-markings.js",
+    "nassau-rescue.js"
+  ],
+  "nextReview": "Use a side view from the opposite guardrail to measure the striped island against the curb inlet and locate the shelter."
+}

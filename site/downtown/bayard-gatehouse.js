@@ -31,7 +31,7 @@ export function needles(h){
    }
   }
  },'leaf');
- return function conifer(x,z,height,r,tint){
+ return function conifer(x,z,height,r,tint,clearTrunk=0){
   at(x,z);
   pole(0,.027,0,height*.012,height*.921,0x5d5343,height*.005,6);
   trunks.push([x,z,height*.012]);
@@ -46,8 +46,10 @@ export function needles(h){
     const t=phase+j*2.434+(k+.243*sin(f))*2*PI/n,c=cos(t),s=sin(t);
     const p=(r,v,u)=>[x+c*r-s*u,v,z+s*r+c*u];
     const R=b*(1+.206*cos(f*3.72));
-    const y=height*(a+.063*sin(f*2.357+j*.96));
-    const top=height*(a+.22-j*.014+.031*cos(f*1.723));
+    // Mature street pines have higher crowns than the garden spruces.
+    const crown=height-clearTrunk;
+    const y=clearTrunk+crown*(a+.063*sin(f*2.357+j*.96));
+    const top=clearTrunk+crown*(a+.22-j*.014+.031*cos(f*1.723));
     const w=b*(.786+.112*cos(f)),lean=R*.171*sin(f*2.19);
     quad(p(R,y-w*.18,-w+lean),p(R,y+w*.18,w+lean),
      p(.024,top,w*.293),p(.024,top,-w*.293),tint,spray,1,1,.92+.101*sin(f),null,.833)

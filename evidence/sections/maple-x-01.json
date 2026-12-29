@@ -1,0 +1,90 @@
+{
+  "id": "maple-x-01",
+  "name": "Maple Street from Nassau past the first porches",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        870.79,
+        -9.5
+      ],
+      [
+        870.79,
+        -11.6
+      ]
+    ],
+    [
+      [
+        870.79,
+        -11.6
+      ],
+      [
+        879.8262,
+        -98
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    874.185,
+    -54.5548,
+    -0.10471975511965977,
+    0.03490658503988659
+  ],
+  "marker": [
+    874.185,
+    -54.5548
+  ],
+  "offset": [
+    -87,
+    0
+  ],
+  "label": "Maple at Nassau",
+  "scope": "Parking, trees and the two walks on the southern block, seen near 12 Maple.",
+  "remaining": "The yellow house and gabled porch retain approximate facades. Bay lengths and occupancy are estimates. The precise location of the crossing’s stop line cannot be resolved from behind the cars.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking back along the east parking row from 34 Maple",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ukQY6NzzO_rMWflSyj7BLQ&heading=166&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        874.185,
+        -54.5548,
+        -0.10471975511965977,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wrfWq59WkgmCTlJsjspB5w&heading=346&pitch=2&fov=82",
+      "observation": "White stall marks and parked cars line the east curb. West-side wires pass a yellow house with a chimney, red shutters and a dark dormer. A cream gable and deep front porch show through trees opposite. Both walks continue north.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        874.185,
+        -54.5548,
+        3.036872898470133,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wrfWq59WkgmCTlJsjspB5w&heading=166&pitch=2&fov=82",
+      "observation": "White paint bounds the cars at left. A short yellow pair points toward the striped Nassau crossing and the service bays beyond. A timber pole and board fence line the west walk, with a low pitched red roof farther back.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept both corner properties and the Nassau crossing. Added the short yellow approach, marked parking and representative cars on the east side, west poles, timber fence and spreading trees.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "nassau-furniture.js",
+    "east-pine.js",
+    "east-linden.js"
+  ],
+  "nextReview": "Check the shuttered yellow house, chimney and first driveway opening from across the parking aisle."
+}

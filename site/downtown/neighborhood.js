@@ -3,12 +3,22 @@
 // Street names and footprints are mapped. Unsurveyed elevations, materials,
 // porch layouts and leaf positions are visual estimates.
 import * as T from '../streets/three.js';
+import {spruceTree} from './spruce-review.js';
 import {makeLayer,finishLayer,compactAttributes,paintedTexture} from './geometry.js';
 import {envelope} from './roof.js';
 import {indexGround,landscape,sideDrive} from './landscape.js';
 import {frontGarden} from './gardens.js';
 import {hawthorneRoof,hawthornePlanting} from './hawthorne.js';
+import {stateShelter,stateGround,stateShops,stateLabels,stateTree} from './state-review.js';
 import {entrance,frontSteps} from './entrances.js';
+import {terhuneBays,terhuneHeight} from './harrison-terhune.js';
+import {terhuneRoof} from './terhune-review.js';
+import {johnFronts} from './john-fronts.js';
+import {stanworthMaterial} from './stanworth-fronts.js';
+import {lucasHouse,lucasTree} from './lucas-house.js';
+import {courtHouse,courtGarden} from './court-houses.js';
+import {richardHouse,richardTree} from './places-review.js';
+import {lucasBank,lucasOffice,lucasParking} from './lucas-offices.js';
 
 const {max,min,hypot,ceil,floor,sin,cos,PI}=Math;
 const trim=0xfff9eb;
@@ -33,6 +43,7 @@ function finishes(mats){
   t.wrapS=t.wrapT=T.RepeatWrapping;
   materials.set(name,new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide,map:t}))
  }
+ stateLabels(paintMap);
  paintMap('chain mesh',128,(c,w)=>{
   c.strokeStyle='#aaaaaa';c.lineWidth=1.125;
   for(const d of [-1,1])for(let i=-16;i<=32;i++){
@@ -135,7 +146,17 @@ function painter(grade){
 }
 
 function house(g,row,near){
- const {plan,id,roof,type,front}=row;
+ if(richardHouse(g,row,near))return;
+ if(row.id===312999432||row.id===634878410)return courtHouse(g,row,near);
+ if(row.id===635113290)row=courtGarden(row);
+ if(johnFronts(g,row,near))return;
+ if(row.id===1019678661||row.id===631606250)return lucasHouse(g,row,near);
+ if(row.id==='f84892092')return lucasParking(g,near);
+ if(row.id===642343230)row=lucasBank(row);
+ if(row.id==='f87591483')return stateShelter(g,row,near);
+ const {plan,id,type,front}=row;
+ const terhune=id===1442056595;
+ const roof=terhune?[terhuneHeight,...row.roof.slice(1)]:terhuneRoof(row);
  const {grade,quad,draw}=g;
  const [h,,style,x,z,rotation]=roof;
  const seed=+String(id).replace(/^[rf]/,'');
@@ -149,13 +170,20 @@ function house(g,row,near){
   else frontGarden(g,plants,near,seed)
  }
  const home=type==='house',shed=type==='shed',shop=type==='shop';
- const hall=type==='hall',red=(!home&&!shed)||rnd()<.19;
- const key=red&&!hawthorne?'brickwork':'siding';
- const wallColor=hawthorne?0x567772:red?pick(brick):pick(paint),roofColor=pick(slates),sash=pick(shutters);
+ const hall=type==='hall',red=(!home&&!shed)||rnd()<.19||id===1020084268;
+ const pale=id===642343230||id===642343232;
+ const stanworth=stanworthMaterial(id);
+ const key=stanworth?.key??(pale||terhune?'base':red&&!hawthorne?'brickwork':'siding');
+ // Draw both original palette choices so other lots retain their sequence.
+ const original=pale?0xeeeae1:terhune?0xf2efe5:hawthorne?0x567772:red?pick(brick):pick(paint);
+ const roofColor=pick(slates),shutterColor=pick(shutters);
+ const wallColor=stanworth?.color??original,sash=stanworth?.sash??shutterColor;
  const windowRow=floor(rnd()*2),pane=floor(rnd()*6),doorStyle=floor(rnd()*8);
  const casing=red&&rnd()<.41?0xded4bf:trim;
- const hasShutters=home&&rnd()<.6;
- const levels=max(1,min(8,Math.round((h-.26)/(home?2.85:3.57))));
+ // June 2026 views of the pale row and the stone side at the turn.
+ const lane=id===491801976||id===491801977;
+ const hasShutters=home&&rnd()<.6&&!lane;
+ const levels=terhune?4:max(1,min(8,Math.round((h-.26)/(home?2.85:3.57))));
  const story=(h-.27)/levels,soffit=shed?.07:.18;
  const cs=cos(rotation),sn=sin(rotation);
  envelope(plan,roof,points=>{
@@ -165,7 +193,7 @@ function house(g,row,near){
    uv.push((cs*a+sn*b)/4.5,(cs*b-sn*a)/3.76);
    p[1]+=site
   }
-  draw('slates',points,uv,roofColor)
+  draw('slates',points,uv,id===642343230?0x96765d:roofColor)
  },([a,b],[u,v],left,right)=>{
   const length=hypot(u-a,v-b),w=length/(red?2.35:1.76);
   let y0=min(-.2,grade(a,b)-site-.15),y1=min(-.2,grade(u,v)-site-.15);
@@ -178,8 +206,11 @@ function house(g,row,near){
    y0+=sag;y1+=sag
   }
   const yscale=red?2.35:1.53;
-  draw(key,[[u,y1+site,v],[a,y0+site,b],[a,site+left,b],[u,site+right,v]],
-   [w,y1/yscale,0,y0/yscale,0,left/yscale,w,right/yscale],wallColor,[.52,.52,1,1]);
+  const clapboard=id===491801976;
+  const material=lane?(clapboard?'siding':'Local split stone'):key;
+  const tint=lane?(clapboard?0xffe6a2:0xd9bb91):wallColor;
+  draw(material,[[u,y1+site,v],[a,y0+site,b],[a,site+left,b],[u,site+right,v]],
+   [w,y1/yscale,0,y0/yscale,0,left/yscale,w,right/yscale],tint,[.52,.52,1,1]);
   if(!near)return;
   const dx=(v-b)/length,dz=(a-u)/length;
   const p=(x,y,z,r)=>[x+dx*r,site+y,z+dz*r];
@@ -188,7 +219,8 @@ function house(g,row,near){
   quad(p(u,right-.155,v,e),p(a,left-.155,b,e),p(a,left,b,e),p(u,right,v,e),casing);
   quad(p(a,left,b,0),p(u,right,v,0),p(u,right,v,e),p(a,left,b,e),roofColor);
   quad(p(a,left-.155,b,0),p(u,right-.155,v,0),p(u,right-.155,v,e),p(a,left-.155,b,e),0xada495);
-  quad(p(u,y1,v,.01),p(a,y0,b,.01),p(a,.32,b,.01),p(u,.32,v,.01),pick(stone))
+  // Above Cherry Hill the exposed downhill base is itself brick.
+  if(id!==642343231)quad(p(u,y1,v,.01),p(a,y0,b,.01),p(a,.32,b,.01),p(u,.32,v,.01),pick(stone))
  });
  if(shed&&!near)return;
  // Orient the door towards the nearest public street, not just the longest
@@ -213,7 +245,10 @@ function house(g,row,near){
    quad(p(a,y+b,d),p(a,y+b,d+r),p(e,y+b,d+r),p(e,y+b,d),color);
    for(const l of [a,e])quad(p(l,y,d),p(l,y,d+r),p(l,y+b,d+r),p(l,y+b,d),color)
   }
+  if(shop&&lucasOffice({row,i,h,p,quad,draw,beam,plane,len,near,grade,site}))continue;
+  if(shop&&stateShops({row,i,h,p,quad,draw,beam,plane,len,near,grade,site}))continue;
   const n=shed?1:isFront?approach.n:max(1,floor(len/(hall?3.07:2.79)+.33));
+  if(terhune&&terhuneBays({quad,grade,i,p,plane,beam,near,len,n,story}))continue;
   const bay=len/n,entry=floor((n-1)*.5);
   const windowW=min(bay*.48,home?1.02:1.39),windowH=min(story*.52,home?1.52:1.91);
   if(shed){
@@ -312,8 +347,8 @@ export function neighborhood(scene,data,mats,grade=()=>0){
   return tiles.get(id)
  }
  for(const row of data.buildings)home(row.roof[3],row.roof[4]).houses.push(row);
- for(const row of data.trees)home(row[0],row[1]).trees.push(row);
- indexGround(data.landscape,home);
+ for(const row of data.trees)if(stateTree(row)&&lucasTree(row)&&spruceTree(row))home(row[0],row[1]).trees.push(richardTree(row));
+ indexGround(stateGround(data.landscape),home);
  function remove(key){
   const group=active.get(key);
   group.removeFromParent();

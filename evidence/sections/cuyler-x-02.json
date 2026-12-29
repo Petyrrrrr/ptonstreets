@@ -1,0 +1,90 @@
+{
+  "id": "cuyler-x-02",
+  "name": "Cuyler Road between Dempsey and Walnut",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        614.158,
+        -1716.867
+      ],
+      [
+        628.63,
+        -1715.86
+      ],
+      [
+        747.908,
+        -1708.7
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    673.536,
+    -1713.779,
+    4.694935687864747,
+    0.06981317007977318
+  ],
+  "marker": [
+    673.536,
+    -1713.779
+  ],
+  "offset": [
+    -8,
+    54
+  ],
+  "label": "Cuyler center",
+  "scope": "The unmarked roadway between the two side street intersections.",
+  "remaining": "The garage, individual trees and curb profile remain approximate. Pole spacing and the paths through the verges follow visual estimates and the compiled lots.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 76 both stop lines are on Walnut. A pair of street blades stands at the near right corner while Cuyler continues unmarked.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=laJsllk5BhafDE7hGL-eww&heading=72&pitch=-1&fov=82"
+    },
+    {
+      "label": "From 84 Cuyler the unstriped road continues west across Walnut under a wire crossing.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DI-NCn-OsDDPWygtVrNQLA&heading=252&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        673.536,
+        -1713.779,
+        4.694935687864747,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b-6HjKhLBqKExrzd7skezQ&heading=71&pitch=4&fov=90",
+      "observation": "A pine and timber pole stand at the left curb before a white mailbox. Wires run diagonally overhead. Two low red-leaved trees and a pale garage flank a dark driveway on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        673.536,
+        -1713.779,
+        1.5533430342749535,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b-6HjKhLBqKExrzd7skezQ&heading=251&pitch=4&fov=90",
+      "observation": "Looking west, cables span an unmarked intersection. The back of a sign faces the lawn on the left. A pale mailbox stands in front of tall shrubs on the same side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept Cuyler clear through Dempsey and Walnut. Moved the Walnut blades to the southwest corner, added the north-side wire run and separated the drives and paths with grass.",
+  "files": [
+    "cuyler-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the shape of the low garage and the spacing of the two red-leaved trees from the drive opposite."
+}

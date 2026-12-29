@@ -1,0 +1,112 @@
+{
+  "id": "walnut-x-09",
+  "name": "Walnut Lane at the Dempsey Avenue bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        767.189,
+        -1841.993
+      ],
+      [
+        767.66,
+        -1856.69
+      ],
+      [
+        766.75,
+        -1864.01
+      ],
+      [
+        763.61,
+        -1873.8
+      ],
+      [
+        758.62,
+        -1880.27
+      ],
+      [
+        752.36,
+        -1886.12
+      ],
+      [
+        744.54,
+        -1890.85
+      ],
+      [
+        737.25,
+        -1893.56
+      ],
+      [
+        709.85,
+        -1899.13
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    757.372,
+    -1879.737,
+    0.7853981633974483,
+    0.05235987755982988
+  ],
+  "marker": [
+    757.372,
+    -1879.737
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Dempsey turn",
+  "scope": "The curved end of the street finder route. The photo source calls this point Dempsey Avenue. Both views show the unmarked carriageway and grass along the curb.",
+  "remaining": "The exact name transition, individual trees, driveway radii and garage dimensions are uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Wood pole, curb inlets and black mailbox closer to bend",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iEZaHbUTe-KmrXibcZ8a0g&heading=356&pitch=2&fov=84"
+    },
+    {
+      "label": "Inside lawn and drive on curve back to Walnut",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GnwxkygpaeUd_o3av-Bogg&heading=125&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        757.372,
+        -1879.737,
+        0.7853981633974483,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zwIqugbZdb5j0DHyrm9FKw&heading=295&pitch=3&fov=86",
+      "observation": "Curving unstriped lane with lawns to curb. Tree on inner lawn between broad dark apron and roadway. Wires at right above low homes and a pale yellow garage. Panorama label changes to Dempsey.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        757.372,
+        -1879.737,
+        -2.356194490192345,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zwIqugbZdb5j0DHyrm9FKw&heading=115&pitch=3&fov=86",
+      "observation": "Pole and wires along the left beside low gray garage, wide drives and a basketball hoop. Outer curb on right follows lawn below a broad tree, no separate path.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Carried the grass margins and outer utility line around the curve without moving the measured centerline or altering the walking boundary.",
+  "files": [
+    "walnut-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Confirm the transition on the ground against a street blade and the nearest driveway edge."
+}

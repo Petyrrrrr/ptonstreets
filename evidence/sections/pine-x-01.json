@@ -1,0 +1,78 @@
+{
+  "id": "pine-x-01",
+  "name": "Pine Street at the porch row",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        813.589,
+        -81.614
+      ],
+      [
+        821.609,
+        -166.067
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    816.781,
+    -111.108,
+    -0.08726646259971647,
+    0.05235987755982988
+  ],
+  "marker": [
+    816.781,
+    -111.108
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Pine porches",
+  "scope": "White parking tees beneath the wire run between the close east porches and the western treeline.",
+  "remaining": "The pitch and spacing of porches, the upper arched window and the number of spaces are unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The return from the second position on Pine Street",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s1SFWo8vH2uyYizBFfMFRg&heading=165&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        816.781,
+        -111.108,
+        -0.08726646259971647,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=S9jMRe5H5VaKW-QgEFiCog&heading=345&pitch=3&fov=86",
+      "observation": "Pale blue-green gable with arched upper window on left, white parking T marks and wires on right with a pale yellow house and white stair rail. Trees in inset sidewalk pits.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        816.781,
+        -111.108,
+        3.0543261909900763,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=S9jMRe5H5VaKW-QgEFiCog&heading=165&pitch=3&fov=86",
+      "observation": "White T marks to left before wooden pole with a streetlight. Pale yellow house and porch steps on left. Right path against wire fence then short bright white solid fence. Road center unmarked.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added east-side parking tees and wood poles with suspended cables. Left the roadway center unpainted.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Locate the large arched window relative to the first painted parking tee."
+}

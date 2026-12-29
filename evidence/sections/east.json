@@ -30,9 +30,21 @@
     0
   ],
   "label": "Palmer East",
-  "scope": "Side views and the directory guided the shop sequence, window bays and projecting signs north of the Inn. Both sidewalks were tested up to Hulfish.",
-  "remaining": "Parking occupancy and signs vary. The panorama snapped closer to the bridge than the original survey point. Dimensions and upper windows use visual estimates.",
+  "scope": "Side views and the directory guided the shop sequence, window bays and projecting signs north of the Inn. Both sidewalks were tested up to Hulfish. July 2024 frames R1575 and R1589 show the louvered displays and R1597 and R1614 show the entrance under scaffolding. The June 2026 broadside at 27 Palmer Square East resolves two arches flanked by lower square-headed windows, each with an oval date stone.",
+  "remaining": "Parking occupancy and signs vary. The panorama snapped closer to the bridge than the original survey point. Dimensions and upper windows use visual estimates. Leaves hide part of the northern date, so its stone remains unlettered. The toys and shelving are illustrative.",
   "photos": [
+    {
+      "label": "R1575",
+      "src": "../streets/img/R1575.jpg",
+      "source": "https://kartaview.org/details/9194665/1575",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1589",
+      "src": "../streets/img/R1589.jpg",
+      "source": "https://kartaview.org/details/9194665/1589",
+      "date": "2024-07"
+    },
     {
       "label": "B1594",
       "src": "../streets/img/B1594.jpg",
@@ -68,7 +80,7 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=88&pano=v4-DfsIcOoc3BoY8neCGDw",
-      "observation": "Tall projecting bays flank the left curb, with a parking meter and tree nearby. Across the street the toy shop has dark arched heads, stone corner trim and an oval 1985 plaque above a continuous high brick parapet.",
+      "observation": "Tall projecting bays flank the left curb, with a parking meter and tree nearby. Across the street the 1985 oval sits above the low display near the corner. Two dark arched heads and rows of curved lamps recede toward the yellow shop sign.",
       "date": "Jun 2026"
     },
     {
@@ -80,11 +92,25 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=88&pano=v4-DfsIcOoc3BoY8neCGDw",
-      "observation": "The hotel arch frames the view south. Visible details include copper-colored guards and a bicycle on the left, parking signs on the right and the warm soffit beneath the bridge.",
+      "observation": "Looking away from the toy displays, the hotel arch frames the road south. The gallery walk, copper-colored guards and a bicycle are on the left, parking signs on the right and the warm soffit beneath the bridge.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Extended the parapet masonry, coping and corner stones above the toy shop. Raised the date plaque and detailed the display edge, service drain and fire sign. Added a curb meter and iron covers, and opened a gap between parked vehicles. Opened the passage between the gallery and the terrace toward the Witherspoon shops. Moved the Reformation name forward of the vertical trim and cleared the overlap between the post office sash and the black pavilion. The two Hulfish signs now have separate faces and posts.",
+  "panoramas": [
+    {
+      "label": "Paired toy displays and flanking windows · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=78&pitch=7&fov=75&pano=M7lLFts96RnsvJjC-8I9pQ"
+    },
+    {
+      "label": "Southern date stone and service alley · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=76&pitch=11&fov=88&pano=v4-DfsIcOoc3BoY8neCGDw"
+    },
+    {
+      "label": "Northern date stone and canopy · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=35&pitch=16&fov=35&pano=M7lLFts96RnsvJjC-8I9pQ"
+    }
+  ],
+  "changes": "Extended the parapet masonry, coping and corner stones above the toy shop. Raised the date plaque and detailed the display edge, service drain and fire sign. Added a curb meter and iron covers, and opened a gap between parked vehicles. Opened the passage between the gallery and the terrace toward the Witherspoon shops. Moved the Reformation name forward of the vertical trim and cleared the overlap between the post office sash and the black pavilion. The two Hulfish signs now have separate faces and posts. Replaced the three arches at jaZams with two three-pane displays, each with three curved lamps. Restored the central brick pier, square-headed end cases and their paired stones. Centered 1985 above the south case, kept a single projecting sign and revised the dark entrance and transom under the canopy.",
   "files": [
     "inn-north.js",
     "district.js",
@@ -94,5 +120,5 @@
     "witherspoon-west.js",
     "finder.js"
   ],
-  "nextReview": "Check the toy shop parapet and oval plaque against adjacent window heads. Inspect the corner from the hotel sidewalk."
+  "nextReview": "Find a leaf-off view looking east from the Framebridge sidewalk to read the northern date stone and compare the entrance setback with the edge of the canopy."
 }

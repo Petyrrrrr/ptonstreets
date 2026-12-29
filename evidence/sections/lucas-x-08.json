@@ -1,0 +1,122 @@
+{
+  "id": "lucas-x-08",
+  "name": "Mount Lucas Road at the bike lane by 256",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        654.778,
+        -2041.222
+      ],
+      [
+        660.17,
+        -2046.67
+      ],
+      [
+        676.22,
+        -2062.73
+      ],
+      [
+        701.17,
+        -2088.02
+      ],
+      [
+        719.99,
+        -2109.83
+      ],
+      [
+        733.237,
+        -2126.505
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    693.533,
+    -2084.917,
+    -0.767944870877505,
+    0.03490658503988659
+  ],
+  "marker": [
+    693.533,
+    -2084.917
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Bike lane",
+  "scope": "The widening at the bike lane. The view from 248 shows the painted bicycle, hydrant and two speed panels. Side views from 256 and 264 separate four pines from a low cream bungalow. The light fence runs beside the drive across the street.",
+  "remaining": "The camera projects toward the west curb. Sign positions, distances, fence length and tree forms are estimates. Side views confirm the appearance of the bungalow but not its ridge height or the depth of the garage.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "264 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zAtLayhukLJY7symgKtxqA&heading=202&pitch=2&fov=82"
+    },
+    {
+      "label": "248 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=L7VHVvjQuJxqCBV2Pnz1iw&heading=27&pitch=2&fov=76"
+    },
+    {
+      "label": "256 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6LzZiEjEmy5iFuHODLa7Sg&heading=310&pitch=3&fov=90"
+    },
+    {
+      "label": "264 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zAtLayhukLJY7symgKtxqA&heading=267&pitch=4&fov=90"
+    },
+    {
+      "label": "256 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6LzZiEjEmy5iFuHODLa7Sg&heading=78&pitch=3&fov=90"
+    },
+    {
+      "label": "264 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zAtLayhukLJY7symgKtxqA&heading=142&pitch=2&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        693.533,
+        -2084.917,
+        -0.767944870877505,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6LzZiEjEmy5iFuHODLa7Sg&heading=24&pitch=2&fov=82",
+      "observation": "The pale walk runs close beside the curb under pines at left, in front of a low light house with dark shutters. The right asphalt path crosses a dark drive. A pale timber fence starts beyond it. Wires follow that side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        693.533,
+        -2084.917,
+        2.3736477827122884,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6LzZiEjEmy5iFuHODLa7Sg&heading=204&pitch=2&fov=82",
+      "observation": "A red parking restriction marked BIKE LANE stands on the right. A speed sign and a white arrow with a bicycle are farther down that lane. A red hydrant stands between the left curb and the dark path beyond the back of a sign.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the lane sign opposite the 30 panel, the second speed sign, red hydrant, southbound bicycle and arrow. Continued the white edges and asphalt path and set the light board fence beyond the drive. Restored the four pines by the sidewalk and the low cream bungalow with a triple window, dark shutters, garage and drive. Removed one inferred tree that obscured the front. Extended the four pine stems through the upper branches.",
+  "files": [
+    "lucas-north.js",
+    "lucas-middle.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js",
+    "lucas-house.js"
+  ],
+  "nextReview": "Check the actual west walk setback at the four pines and measure the width and depth of the bungalow garage against a plan."
+}

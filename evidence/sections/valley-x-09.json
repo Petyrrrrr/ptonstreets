@@ -1,0 +1,126 @@
+{
+  "id": "valley-x-09",
+  "name": "Valley Road from Ewing Street to North Harrison Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        966.2,
+        -1290.65
+      ],
+      [
+        983.46,
+        -1289.66
+      ]
+    ],
+    [
+      [
+        983.46,
+        -1289.66
+      ],
+      [
+        1016.34,
+        -1289.61
+      ]
+    ],
+    [
+      [
+        1016.34,
+        -1289.61
+      ],
+      [
+        1066.35,
+        -1292.99
+      ]
+    ],
+    [
+      [
+        1066.35,
+        -1292.99
+      ],
+      [
+        1073.53,
+        -1293.47
+      ]
+    ],
+    [
+      [
+        1073.53,
+        -1293.47
+      ],
+      [
+        1087.27,
+        -1294.82
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    1033.03,
+    -1293.847,
+    -1.5009831567151233,
+    0.03490658503988659
+  ],
+  "marker": [
+    1033.03,
+    -1293.847
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "Harrison turns",
+  "scope": "The end of the striped bike lanes and the signalized approach opposite the shopping center. The camera near 247 Valley is on the westbound side of the turn pocket.",
+  "remaining": "The three lanes and crossing are compressed into the existing 8.85 m carriageway. Sizes and lateral offsets are estimates. Tactile panels and garage details still need closer inspection.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "East side of the Ewing junction without another crossing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZC5360EjPH7iH2OqpY3S2Q&heading=73&pitch=1&fov=86"
+    },
+    {
+      "label": "White and green bars, paired signal faces and curved arms from the Valley stop line",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pwH_fe1n1-6f8QzMIqfD4g&heading=66&pitch=0&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1033.03,
+        -1293.847,
+        -1.5009831567151233,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aYqbDEkuzkaH3xPiwDC-iA&heading=66&pitch=2&fov=82",
+      "observation": "The yellow pair shifts to make room for a left-only pocket beside a through and right arrow. A westbound shared-lane symbol, green bicycle bars and broad white crossing lead to mast-arm signals. Woods lie left, low brickwork right and the shopping center beyond.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1033.03,
+        -1293.847,
+        1.6406094968746698,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aYqbDEkuzkaH3xPiwDC-iA&heading=246&pitch=2&fov=82",
+      "observation": "A pale house and pines stand on the right, a double garage below a tan gable on the left. The curve has paired yellow lines without white bicycle edges. A crossroad diamond rises above the right hedge.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Ended the bicycle lines at Ewing and added the turn pocket, arrows, shared-lane symbol and trees on the north side. Raised the white and green bars above the driveway and restored the curved masts at Harrison.",
+  "files": [
+    "valley-review.js",
+    "road-markings.js",
+    "approaches.js",
+    "harrison-review.js",
+    "roadside.js",
+    "valley-signals.js"
+  ],
+  "nextReview": "Check the distance from the west mast to the tactile paving at the north end of the zebra."
+}

@@ -1,0 +1,102 @@
+{
+  "id": "state-x-10",
+  "name": "State Road at Mayflower Cleaners",
+  "label": "Mayflower",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        155.865,
+        -1620.992
+      ],
+      [
+        171.59,
+        -1646.88
+      ]
+    ],
+    [
+      [
+        171.59,
+        -1646.88
+      ],
+      [
+        206.11,
+        -1708.17
+      ]
+    ],
+    [
+      [
+        206.11,
+        -1708.17
+      ],
+      [
+        225.991,
+        -1743.303
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    186.096,
+    -1678.345,
+    -0.506145,
+    0.05236
+  ],
+  "marker": [
+    188.537,
+    -1676.97
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "The shopping frontage and its recessed central court north of Cherry Hill Road.",
+  "remaining": "The new west grass verge retains the height and walk limits of the original sidewalk. Store and door widths, bollard spacing, clock hands and court grade are estimates. The directory and unconfirmed tenant lettering are omitted.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "North shop signs · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Iw_ZDvnsjxMh6GGXCwugAA&heading=79&pitch=2&fov=90"
+    },
+    {
+      "label": "Clock and recessed court · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Iw_ZDvnsjxMh6GGXCwugAA&heading=135&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        186.096,
+        -1678.345,
+        -0.506145,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Iw_ZDvnsjxMh6GGXCwugAA&heading=9&pitch=3&fov=86",
+      "observation": "A dark green awning runs past a pale flat fascia on the right. MAYFLOWER CLEANERS and a stand-alone directory are visible ahead. Woods and poles line the opposite verge without a sidewalk.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        186.096,
+        -1678.345,
+        2.635447,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Iw_ZDvnsjxMh6GGXCwugAA&heading=189&pitch=3&fov=86",
+      "observation": "The green fabric wraps back along the shopfront on the left below rooftop lights. White bollards stand near the wall. White edges and a double yellow center lead south past grass and woods.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Wrapped the mapped shopping court in dark teal awnings and two raised pale fascias. Added the two legible Mayflower panels, white bollards and paved apron. The side view places a black frame and cream clock over a red path between planters. Removed the two inferred saplings at the frame and awning. Continued the paving texture across court joints and changed the west verge to grass.",
+  "files": [
+    "state-review.js",
+    "neighborhood.js",
+    "landscape.js",
+    "network.js"
+  ],
+  "nextReview": "Check the directory wording and door order along the recessed side of the court."
+}

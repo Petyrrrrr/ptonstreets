@@ -33,6 +33,10 @@ function details({xyz,quad,wall,box}){
   wall(x,y+.067,f+.012,w-.113,h-.139,0x88a0b3,'west pane');
   if(shade)wall(x,y+h*(1-shade),f+.016,w-.105,shade*h-.063,0xb2ad9f,'lite');
   wall(x,y+h*.449,f+.023,w,.063,cream);
+  if(w>.7){
+   wall(x,y+.05,f+.023,.036,h-.10,cream);
+   wall(x,y+h*.72,f+.023,w-.08,.032,cream)
+  }
   for(const d of both)wall(x+d*(w/2-.041),y,f+.021,.052,h,cream)
  }
  return {band,stroke,window}
@@ -95,7 +99,12 @@ function ground(g,front){
     for(const y of [1.041,1.647])box(x+u,y,z+.113,.031,.027,.082,brass,'brass')
    }
    box(x,.153,z+.024,2*r,.126,.082,jamb);
-   box(x,2.361,z+.04,2*r,.093,.089,jamb)
+   box(x,.18,z+.058,2.04,.16,.035,brass,'brass');
+   box(x,2.361,z+.04,2*r,.093,.089,jamb);
+   if(front){
+    pole(x,2.82,z*.48,.018,.34,bronze,.018,6);
+    pole(x,2.64,z*.48,.11,.16,0xffe6b3,.11,8)
+   }
   }else{
    box(x,.032,-.406,2*r,bottom-.032,.931,pink);
    box(x,bottom-.178,.034,2*r+.206,.163,.288,front?cream:white);
@@ -335,7 +344,9 @@ function office({at,box,wall,pole,solids,trunks,window,canvas}){
   trunks.push([x+1.012,-u,.237])
  }
  box(door,3.331,.655,3.937,.381,1.483,white);
- box(door,3.706,.681,4.012,.116,1.594,cream)
+ box(door,3.706,.681,4.012,.116,1.594,cream);
+ box(door,.21,.255,1.92,.16,.035,brass,'brass');
+ for(const dl of [-1.1,0,1.1])box(door+dl,3.31,.72,.22,.025,.22,0xffe6b3)
 }
 
 // Set the metal seat against the west edge of the existing tree bed.

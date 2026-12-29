@@ -1,0 +1,87 @@
+{
+  "id": "franklin-x-04",
+  "name": "Franklin Avenue between Jefferson Road and Moore Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        485.052,
+        -704.875
+      ],
+      [
+        482.79,
+        -705.05
+      ],
+      [
+        386.35,
+        -713.98
+      ],
+      [
+        384.869,
+        -714.127
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    432.03,
+    -709.361,
+    -1.6580627893946132,
+    0.05235987755982988
+  ],
+  "marker": [
+    432.03,
+    -709.361
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "East of Jefferson",
+  "scope": "The block between two crossings, including the walks around the garage aprons and the view back to Jefferson.",
+  "remaining": "The entrance paths, fence rhythm and the partly screened warning are visual estimates. The neighboring crossing belongs to the earlier Jefferson review.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Garages, timber and walks looking back to Jefferson",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cWqTJugP34Ppq4bBIc1u1Q&heading=258&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        432.03,
+        -709.361,
+        -1.6580627893946132,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h8mRAfEF75jMWbYkVXESEw&heading=75&pitch=3&fov=86",
+      "observation": "A pale house, timber and shrubs to the left. High scalloped wood fence behind the right walk at a garage apron. Narrow strips of grass and short yellow pair near junction, white regulation plates on slender posts.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        432.03,
+        -709.361,
+        1.4835298641951802,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h8mRAfEF75jMWbYkVXESEw&heading=255&pitch=3&fov=86",
+      "observation": "Down toward a red stop, a partially screened yellow warning with red octagon at the right. Hedges and pale siding above the left path, wires on the right. Short twin center lines near the crossing.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the westbound warning with a red octagon and short double yellow approaches to Jefferson and Moore. The middle of the block remains unstriped.",
+  "files": [
+    "franklin-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Compare the fence return at the south garage with a perpendicular view along its driveway."
+}

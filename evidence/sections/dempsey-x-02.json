@@ -1,0 +1,98 @@
+{
+  "id": "dempsey-x-02",
+  "name": "Dempsey Avenue approaches Cuyler Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        625.561,
+        -1631.671
+      ],
+      [
+        628.32,
+        -1706.85
+      ],
+      [
+        628.63,
+        -1715.86
+      ],
+      [
+        629.05,
+        -1727.08
+      ],
+      [
+        629.89,
+        -1749.592
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    625.997,
+    -1682.962,
+    -0.03490658503988659,
+    0.06981317007977318
+  ],
+  "marker": [
+    625.997,
+    -1682.962
+  ],
+  "offset": [
+    -63,
+    -8
+  ],
+  "label": "Cuyler stop",
+  "scope": "The short yellow pairs and stop bars on Dempsey either side of Cuyler.",
+  "remaining": "Stop locations follow the mapped points. The stripe lengths and spans are estimates. The bench under the willow is unresolved and the trailer and cones may have been temporary.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 66 both white stop lines meet short yellow pairs. Wires cross the road above a willow and bench at the left corner.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AyPpG2Q3gvM1q7Ia8jTLrg&heading=162&pitch=1&fov=86"
+    },
+    {
+      "label": "From 72, the stop and center markings sit beyond the lawn and the tall upright shrubs.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JHnQT46gbyOd0yqvaPaiVw&heading=162&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        625.997,
+        -1682.962,
+        -0.03490658503988659,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=brZ_wRtE7OwlDsO_5cgD_Q&heading=342&pitch=4&fov=90",
+      "observation": "The double yellow begins just before a white stop bar in the right lane. Its red sign is on the right by tall shrubs. A second yellow pair and the back of an octagon appear beyond Cuyler, opposite a wide lawn and mature pine.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        625.997,
+        -1682.962,
+        3.106686068549907,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=brZ_wRtE7OwlDsO_5cgD_Q&heading=162&pitch=4&fov=90",
+      "observation": "The road is unstriped past a black mailbox and the pole on the left verge. A tall clipped hedge fronts the lawn on the right. Dark drives meet the edge of the asphalt.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the short double yellow pairs to both Dempsey approaches, plain metal backs to the two mapped stops, grass between garden entrances and the wires over the junction.",
+  "files": [
+    "cuyler-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "lucas-middle.js"
+  ],
+  "nextReview": "Locate the willow canopy and the overhead wire crossing from the east side of Cuyler."
+}

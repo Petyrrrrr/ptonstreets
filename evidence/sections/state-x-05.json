@@ -1,0 +1,104 @@
+{
+  "id": "state-x-05",
+  "name": "State Road at the Mountain Avenue advance sign",
+  "label": "Advance sign",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -266.712,
+        -1222.276
+      ],
+      [
+        -204.97,
+        -1246.76
+      ]
+    ],
+    [
+      [
+        -204.97,
+        -1246.76
+      ],
+      [
+        -158.83,
+        -1265.01
+      ]
+    ],
+    [
+      [
+        -158.83,
+        -1265.01
+      ],
+      [
+        -144.44,
+        -1270.37
+      ]
+    ],
+    [
+      [
+        -144.44,
+        -1270.37
+      ],
+      [
+        -143.885,
+        -1270.614
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    -206.907,
+    -1248.521,
+    -1.186824,
+    0.05236
+  ],
+  "marker": [
+    -206.04,
+    -1246.336
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "The straight between the pavilion and the next bend, looking back along the grassy west bank.",
+  "remaining": "The sign location, pole heights and lamp shape are visual estimates. The sign and lamp are set back from the mapped walk. The real narrow dark path and bank profile differ from the model.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        -206.907,
+        -1248.521,
+        -1.186824,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZsQXudQaNAB8WXwmoryLwA&heading=48&pitch=3&fov=86",
+      "observation": "The double yellow leads past evenly spaced trees along the left bank and path. The thick screen on the right opens toward the bend.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        -206.907,
+        -1248.521,
+        1.954769,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZsQXudQaNAB8WXwmoryLwA&heading=228&pitch=3&fov=86",
+      "observation": "The wooded edge is on the left. A green MOUNTAIN AVE and NEXT RIGHT sign stands on two legs by the path on the right, with a lamp just before it.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Added a green two-line advance board and a lamp on the approach to Mountain Avenue. Kept the surveyed road and existing tree line.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the sign setback and the path alignment from a closer southbound camera beside the lamp."
+}

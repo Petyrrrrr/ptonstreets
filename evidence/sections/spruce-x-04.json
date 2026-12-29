@@ -1,0 +1,84 @@
+{
+  "id": "spruce-x-04",
+  "name": "Spruce Street from Chestnut to the Pine approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        723,
+        -271.3253
+      ],
+      [
+        811,
+        -269.4877
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    767.417,
+    -269.835,
+    -1.5882496193148399,
+    0.03490658503988659
+  ],
+  "marker": [
+    767.417,
+    -269.835
+  ],
+  "offset": [
+    0,
+    51
+  ],
+  "label": "Chestnut east",
+  "scope": "East of Chestnut, the residential curb row and stone-backed hedge approaching Pine. The camera is near 76 Spruce.",
+  "remaining": "The hedge breaks and parking lengths are estimates. The porch glazing, transom trim and individual front steps still need work.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking across the four striped arms of Chestnut from 54 Spruce",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AMXR5zdhl3gAUugOUEe9HQ&heading=71&pitch=2&fov=82"
+    },
+    {
+      "label": "Opposite side of the Pine crossing from 102 Spruce",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gWNy95SyR_2DxAHp_jV2KQ&heading=251&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        767.417,
+        -269.835,
+        -1.5882496193148399,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BHM1zJiH-ANNSgcuLSwrZg&heading=71&pitch=2&fov=82",
+      "observation": "Both sides have sidewalks. A clipped hedge on a low stone wall lines the right behind parked cars and a utility pole. On the left, glazed porches with white trim face the street. A fluorescent pedestrian diamond is visible ahead.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        767.417,
+        -269.835,
+        1.5533430342749535,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BHM1zJiH-ANNSgcuLSwrZg&heading=251&pitch=2&fov=82",
+      "observation": "The hedge and parked cars continue on the left under wires. The nearest light gable on the right has concrete steps with dark rails. Two red stops bracket the westbound approach before the white bars across Chestnut.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Placed the second pair of stops, the westbound stop line and a shared-lane symbol east of Chestnut. Added the low stone course, planted hedge and south-side parking marks while keeping the open drive clear.",
+  "files": [
+    "spruce-review.js",
+    "road-markings.js",
+    "nassau-furniture.js",
+    "approaches.js"
+  ],
+  "nextReview": "Locate the two ends of the hedge against the open parking drive from a closer south-facing view."
+}

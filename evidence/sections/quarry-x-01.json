@@ -1,0 +1,90 @@
+{
+  "id": "quarry-x-01",
+  "name": "Quarry Street west of Witherspoon Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        4.742,
+        -425.652
+      ],
+      [
+        -22.82,
+        -426.95
+      ],
+      [
+        -33.56,
+        -427.44
+      ],
+      [
+        -63.75,
+        -428.89
+      ],
+      [
+        -82.469,
+        -429.531
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -38.801,
+    -425.559,
+    1.5184364492350666,
+    0.05235987755982988
+  ],
+  "marker": [
+    -38.801,
+    -425.559
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Quarry pole",
+  "scope": "The entrance, opposite parking edge and uninterrupted overhead lines.",
+  "remaining": "Parking plate text, the yellow warning sign and front gate widths need closer views. Setbacks are visual estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The return from the second position on Quarry Street",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ge_a-YVjAetZ0GpHs-rR_g&heading=72&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -38.801,
+        -425.559,
+        1.5184364492350666,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wslgQPXsmOBhLDvyJAgrMw&heading=253&pitch=3&fov=86",
+      "observation": "Hedges left, wooden utility poles with wires along the grassy strip left, pale porches, parallel parking on right with a yellow child warning over parking plates.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -38.801,
+        -425.559,
+        -1.6231562043547263,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wslgQPXsmOBhLDvyJAgrMw&heading=73&pitch=3&fov=86",
+      "observation": "Dark gate set in tan fence on left under trees. White house with black rails at the steps across the street. Short white bars at the T past pole and narrow verge on right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a short hedge and wood poles with suspended wires on the south side. Preserved the eastern crossing.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the warning sign position relative to the first paired tree pits."
+}

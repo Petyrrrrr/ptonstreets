@@ -1,7 +1,46 @@
 // Road paint outside the original loop. Nodes and crossing styles are
 // mapped in paint.py. Widths, stop setbacks, lane shifts and hatch spacings
 // are estimated from the approach views, in model metres.
+import {stateReview} from './state-review.js';
+import {johnReview} from './john-review.js';
+import {schoolAvenues} from './school-avenues.js';
+import {lucasSouth} from './lucas-south.js';
+import {lucasMiddle} from './lucas-middle.js';
+import {lucasNorth} from './lucas-north.js';
+import {spruceCircleReview} from './spruce-circle.js';
+import {shortTurns} from './short-turns.js';
+import {mansgroveReview} from './mansgrove-review.js';
+import {placesReview} from './places-review.js';
+import {downtownLanes} from './downtown-lanes.js';
+import {wigginsReview,wigginsParking} from './wiggins-review.js';
+import {residentialReview} from './residential-review.js';
+import {carnahanAlbert} from './carnahan-albert.js';
+import {courtsReview} from './courts-review.js';
+import {northReview} from './north-review.js';
+import {southReview} from './south-review.js';
+import {eastReview} from './east-review.js';
+import {sideReview} from './side-review.js';
+import {oaklandHamilton} from './oakland-hamilton.js';
+import {chestnutReview} from './chestnut-review.js';
+import {greenviewReview} from './greenview-review.js';
+import {stanworthReview} from './stanworth-review.js';
+import {cuylerReview,cuylerBlades} from './cuyler-review.js';
+import {schoolReview} from './school-review.js';
+import {leighReview} from './leigh-review.js';
+import {birchReview} from './birch-review.js';
+import {laurelReview} from './laurel-review.js';
+import {harrisReview} from './harris-review.js';
+import {walnutReview} from './walnut-review.js';
+import {franklinReview} from './franklin-review.js';
+import {mooreReview,mooreBlades} from './moore-review.js';
+import {spruceReview} from './spruce-review.js';
+import {valleyReview} from './valley-review.js';
+import {lindenReview} from './linden-review.js';
+import {terhuneReview} from './terhune-review.js';
+import {jeffersonLine} from './jefferson-north.js';
+import {ewingStreet,ewingPaint} from './ewing-street.js';
 import {roadside} from './roadside.js';
+import {hamiltonTurn,westHarrison,clearviewPaint,clearviewDash} from './harrison-review.js';
 const {sin,cos,PI,hypot,ceil,round,min,max,abs,atan2}=Math;
 
 export function offset(x,z,t,a=0,b=0){
@@ -23,8 +62,17 @@ function stripe(p){
  }
 }
 
+// The shopping center has a protected lane. Its paint replaces the
+// generic dashed line and shared-lane stencils on this carriageway.
+// Check both axes to leave the parallel southbound road untouched.
+function protectedHarrison(x,z){
+ const a=x-1142,b=z+1165,u=a*.1611+b*.98694,v=-a*.98694+b*.1611;
+ return u>=-335.2&&u<=236.6&&v>30&&v<34;
+}
+
 function lanes(g,p,{lines,bikes,crossings,stops},mark){
  const {white,yellow}=p;
+ clearviewPaint(p,mark);
  // On Bayard the spare lane changes hands. A yellow hatched lens precedes
  // the crossing, followed by a central left-turn lane towards Stanworth.
  function bayard(y){
@@ -36,6 +84,9 @@ function lanes(g,p,{lines,bikes,crossings,stops},mark){
   return [shift,width]
  }
  for(const [type,path] of lines){
+  if(type==='center'&&hamiltonTurn(path,p,mark))continue;
+  if(type==='center'&&jeffersonLine(path,mark,p))continue;
+  if(type==='dash'&&westHarrison(path,g,p,mark))continue;
   let prev=0;
   for(let i=1;i<path.length;i++){
    const [x,z]=path[i-1],[u,v]=path[i],l=hypot(u-x,v-z),t=atan2(v-z,u-x);
@@ -44,7 +95,9 @@ function lanes(g,p,{lines,bikes,crossings,stops},mark){
    if(type==='dash'||type==='white'){
     if(type==='white')mark(path[i-1],path[i],.109);
     else for(let a=-(prev%9);a<l;a+=9){
-     if(a+3.1>0)mark(at(max(0,a),0),at(min(l,a+3.1),0),.123)
+     if(a+3.1<=0)continue;
+     const from=at(max(0,a),0),to=at(min(l,a+3.1),0);
+     if(!protectedHarrison(...from)&&!clearviewDash(...from))mark(from,to,.123)
     }
    }else if(type==='bayard'){
     const n=ceil(l/2.7);
@@ -95,7 +148,9 @@ function lanes(g,p,{lines,bikes,crossings,stops},mark){
    if(split&&i%2===1)mark(pt(i,1,-.12),pt(i+1,-1,.12),.268,yellow,.025)
   }
  }
- for(const [x,z,t,side] of bikes)p.sharrow(x,z,side,bearing(t)+(side===1?0:PI));
+ for(const [x,z,t,side] of bikes){
+  if(!protectedHarrison(x,z))p.sharrow(x,z,side,bearing(t)+(side===1?0:PI));
+ }
  // Two southbound arrows appear in the June 2026 view from 106
  // Witherspoon. The approach widens to allow a left into Wiggins.
  mark([6.46,-276.396],[7.416,-313.468],.117);
@@ -118,6 +173,15 @@ function lanes(g,p,{lines,bikes,crossings,stops},mark){
  // marked as broad, thermoplastic bars with a short unpainted gutter.
  for(const [x,z,t,w,style,id] of crossings){
   const at=(d,b)=>offset(x,z,t,d,b);
+  // Shirley Court had white bars in October 2019. The June 2026
+  // view from 152 Witherspoon shows a flush pale apron in their place.
+  if(id===8942467711){
+   g.at(x,z,-t);
+   g.floor(0,.021,0,2.38,w-.06,0xd3cebf,'concrete');
+   g.at();
+   for(const d of [-1.16,1.16])mark(at(d,-w*.5+.03),at(d,w*.5-.03),.093,0x85827c,.025);
+   continue
+  }
   const brick=id===10839840655||id===10839840657||id===8942922937;
   if(brick){
    // The two approaches on John and the mouth of Green use red pavers.
@@ -128,9 +192,12 @@ function lanes(g,p,{lines,bikes,crossings,stops},mark){
   if(style||brick)for(const d of [-1.14,1.14])mark(at(d,-w*.5+.1),at(d,w*.5-.1),.212,white,.027);
   else{
    const n=id===103982745?5:max(3,round(w/1.171)),step=(w-.29)/n;
+   // The two crossings at Valley Road clear the higher driveway
+   // apron and the continuous green paint on the protected lane.
+   const y=(id===11427918628||id===8949756601) ? .076 : .027;
    for(let i=0;i<n;i++){
     const v=(i+.5-n/2)*step;
-    mark(at(-1.153,v),at(1.153,v),.491,white,.027)
+    mark(at(-1.153,v),at(1.153,v),.491,white,y)
    }
   }
  }
@@ -180,12 +247,49 @@ function schoolCurbs(p,mark){
 }
 
 export function roadMarkings(g,p){
- const paint=g.town.neighborhood.paint;
+ const paint=ewingPaint(g.town.neighborhood.paint);
  const mark=stripe(p);
  g.at();
- lanes(g,p,paint,mark);
+ const reviewed=g.withSeed(945871,()=>stateReview(g,p,paint,mark));
+ const south=g.withSeed(126471,()=>lucasSouth(g,p,reviewed,mark));
+ const middle=g.withSeed(653021,()=>lucasMiddle(g,p,south,mark));
+ const north=g.withSeed(815150,()=>lucasNorth(g,p,middle,mark));
+ const terhune=g.withSeed(848352,()=>terhuneReview(g,p,north,mark));
+ const linden=g.withSeed(342759,()=>lindenReview(g,p,terhune,mark));
+ const valley=g.withSeed(3672026,()=>valleyReview(g,p,linden,mark));
+ const spruce=g.withSeed(11644773,()=>spruceReview(g,p,valley,mark));
+ const moore=g.withSeed(116432,()=>mooreReview(g,p,spruce,mark));
+ const franklin=g.withSeed(11646398,()=>franklinReview(g,p,moore,mark));
+ const walnut=g.withSeed(34275122,()=>walnutReview(g,p,franklin,mark));
+ const harris=g.withSeed(11647885,()=>harrisReview(g,p,walnut,mark));
+ const laurel=g.withSeed(11642076,()=>laurelReview(g,p,harris,mark));
+ const birch=g.withSeed(56780723,()=>birchReview(g,p,laurel,mark));
+ const leigh=g.withSeed(116463,()=>leighReview(g,p,birch,mark));
+ const school=g.withSeed(1164078,()=>schoolReview(g,p,leigh,mark));
+ const cuyler=g.withSeed(116444,()=>cuylerReview(g,p,school,mark));
+ const stanworth=g.withSeed(11642030,()=>stanworthReview(g,p,cuyler,mark));
+ const greenview=g.withSeed(11644126,()=>greenviewReview(g,p,stanworth,mark));
+ const chestnut=g.withSeed(11640344,()=>chestnutReview(g,p,greenview,mark));
+ const oakland=g.withSeed(289741,()=>oaklandHamilton(g,p,chestnut,mark));
+ const side=g.withSeed(11641942,()=>sideReview(g,p,oakland,mark));
+ const eastDrive=g.withSeed(11647224,()=>eastReview(g,p,side,mark));
+ const southDrive=g.withSeed(11640672,()=>southReview(g,p,eastDrive,mark));
+ const northDrive=g.withSeed(11640451,()=>northReview(g,p,southDrive,mark));
+ const courts=g.withSeed(11641042,()=>courtsReview(g,p,northDrive,mark));
+ const carnahan=g.withSeed(11648376,()=>carnahanAlbert(g,p,courts,mark));
+ const residential=g.withSeed(11642685,()=>residentialReview(g,p,carnahan,mark));
+ const wiggins=g.withSeed(365793300,()=>wigginsReview(g,p,residential,mark));
+ const central=g.withSeed(148126690,()=>downtownLanes(g,p,wiggins,mark));
+ const places=g.withSeed(11643466,()=>placesReview(g,p,central,mark));
+ const mansgrove=g.withSeed(11651200,()=>mansgroveReview(g,p,places,mark));
+ const turns=g.withSeed(11646580,()=>shortTurns(g,p,mansgrove,mark));
+ const circle=g.withSeed(29082023,()=>spruceCircleReview(g,p,turns,mark));
+ lanes(g,p,circle,mark);
+ g.withSeed(168953,()=>johnReview(g,p,mark));
+ g.withSeed(428513,()=>schoolAvenues(g,p,mark));
  schoolCurbs(p,mark);
  setts(g,p,mark);
- roadside(g,p,paint,mark);
+ const ewing=g.withSeed(376931,()=>ewingStreet(g,p,paint,mark));
+ roadside(g,p,wigginsParking(cuylerBlades(mooreBlades(ewing))),mark);
  g.at()
 }

@@ -1,0 +1,78 @@
+{
+  "id": "valley-x-06",
+  "name": "Valley Road approaching Walnut Lane from the west",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        590.29,
+        -1313.79
+      ],
+      [
+        724,
+        -1304.8772
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    653.35,
+    -1308.633,
+    -1.6406094968746698,
+    0.03490658503988659
+  ],
+  "marker": [
+    653.35,
+    -1308.633
+  ],
+  "offset": [
+    0,
+    51
+  ],
+  "label": "Walnut west",
+  "scope": "The shaded block from the eastern Jefferson homes to the west approach warning at Walnut. Both views near 151 Valley date to June 2023.",
+  "remaining": "The warning distance and shade tree positions are approximate. The steps, mailbox and door color remain generic in the model.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The approaching Walnut crossing from farther east at 172 Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BflXyhJ0nPBZk6Fx5zkMiw&heading=73&pitch=1&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        653.35,
+        -1308.633,
+        -1.6406094968746698,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-0tYEIjCIo7rCA8xmUPn4g&heading=74&pitch=2&fov=82",
+      "observation": "A black cross on a yellow diamond stands on the right grass verge beyond a pole. A mailbox and a dark blue split-level with white steps and rails are on this side. The center pair continues between white margins.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        653.35,
+        -1308.633,
+        1.5009831567151233,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-0tYEIjCIo7rCA8xmUPn4g&heading=254&pitch=2&fov=82",
+      "observation": "On the left a gray split-level under the trees has a yellow door and brick chimney. Wires follow this verge. A heavy canopy drapes over the right walk along the paired yellow lines and long white strips.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the advance crossroad warning, continuous white bicycle edges, a run of poles and mature crowns behind the sidewalks.",
+  "files": [
+    "valley-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the advance sign distance from the first Walnut zebra using the pole visible by the blue split-level."
+}

@@ -1,0 +1,95 @@
+{
+  "id": "bayard-x-02",
+  "name": "Bayard Lane at North Stanworth Drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -539.707,
+        -762.376
+      ],
+      [
+        -541.98,
+        -774.37
+      ],
+      [
+        -549.53,
+        -815.1
+      ],
+      [
+        -550.89,
+        -822.17
+      ],
+      [
+        -554.658,
+        -843.63
+      ]
+    ]
+  ],
+  "radius": 8.76,
+  "pose": [
+    -545.656,
+    -802.747,
+    0.19198621771937624,
+    0.05235987755982988
+  ],
+  "marker": [
+    -545.656,
+    -802.747
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "North entrance",
+  "scope": "Both approaches to the pedestrian crossing and turn pocket.",
+  "remaining": "Lane transitions are approximate. The warning panel detail and corner building heights are unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Front walk between trees and side drive",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=E0vv68-Yhmw5tRDDvDPD-A&heading=77&pitch=2&fov=84"
+    },
+    {
+      "label": "From North Stanworth Drive to the west bank",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mgoJSkxuew2YlGsjmxT3_A&heading=256&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -545.656,
+        -802.747,
+        0.19198621771937624,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=E0vv68-Yhmw5tRDDvDPD-A&heading=329&pitch=3&fov=86",
+      "observation": "White zebra across Bayard with walking-person diamond right and lower diagonal arrow. Red hydrant by west verge. White zebra crosses side road on east outside low grey building. Wires above.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -545.656,
+        -802.747,
+        -2.949606435870417,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=E0vv68-Yhmw5tRDDvDPD-A&heading=149&pitch=3&fov=86",
+      "observation": "Speed limit 30 sign on right followed by a yellow warning diamond. Turn pocket with white arrow. Ladder over North Stanworth, narrow walkway, gabled homes and rail on east.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added the west-side 30 mph sign, hydrant and white turn arrow. Marked the crossing on the mouth of North Stanworth and retained the mapped Bayard crossing.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "north-review.js"
+  ],
+  "nextReview": "Locate the edge of the taper relative to the hydrant and verify the reverse warning plate."
+}

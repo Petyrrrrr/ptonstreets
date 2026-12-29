@@ -1,0 +1,102 @@
+{
+  "id": "henry-x-04",
+  "name": "Henry Avenue between Jefferson and Moore",
+  "label": "90 Henry",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        392.1127,
+        -912.6821
+      ],
+      [
+        393.08,
+        -912.58
+      ],
+      [
+        396.04,
+        -912.26
+      ],
+      [
+        434.23,
+        -908.12
+      ],
+      [
+        487.28,
+        -904.07
+      ],
+      [
+        490.27,
+        -903.87
+      ],
+      [
+        491.7835,
+        -903.7598
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    446.22,
+    -909.7,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    445.9833,
+    -907.2227
+  ],
+  "offset": [
+    -13,
+    -39
+  ],
+  "scope": "The approach to the stop at each end of this block. The two cross-street reviews establish the adjacent crossings and signs.",
+  "remaining": "The switch between concrete and grass on the north side is approximate. Garden fence spacing and the shape of the cabinet are visual estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Jefferson crossings from the north",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B8_RfXJ9owsWbvOBc8xmCQ&heading=162&pitch=2&fov=82"
+    },
+    {
+      "label": "Hedge and corner from Moore",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7mLN5WzQVOuyrOqSWtY55A&heading=162&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        446.22,
+        -909.7,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kaclfQkM0HUFVVURD15-QQ&heading=74&pitch=3&fov=86",
+      "observation": "A tall clipped hedge, two-storey gray house and utility cabinet on a pole line the right. Grass meets the gray fence to the left. A short faded yellow pair leads to a stop.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        446.22,
+        -909.7,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kaclfQkM0HUFVVURD15-QQ&heading=254&pitch=3&fov=86",
+      "observation": "Weathered boards and upright conifers follow the right side. Narrow walks flank the approach. A hedge on the left leads to the stop, warning sign, white stripes and end of a yellow line pair.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the separated yellow pairs, screen on the north side, upright evergreens, south hedge, utility spans and cabinet. Retained the mapped stop bars and crossings.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate the end of the concrete path at the west end of the gray fence."
+}

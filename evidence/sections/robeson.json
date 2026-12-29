@@ -147,7 +147,7 @@
       "horizontalFov": 90
     }
   ],
-  "changes": "Built a pair of rounded brick bays, the diagonal entrance, an attached row and separate openings over the main steps and vehicle lane. Added a high wood fence, globe lamps, hydrants, a blue canopy and the gabled building on John Street.",
+  "changes": "Built a pair of rounded brick bays, the diagonal entrance, an attached row and separate openings over the main steps and vehicle lane. Added a high wood fence, globe lamps, hydrants, a blue canopy and the gabled building on John Street. Added paired black-iron colonial carriage lanterns and brass kickplates across all townhouse portals and the corner turret entrance.",
   "files": [
     "robeson-place.js",
     "west-landmarks.js",

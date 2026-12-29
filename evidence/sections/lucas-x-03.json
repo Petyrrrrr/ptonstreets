@@ -1,0 +1,125 @@
+{
+  "id": "lucas-x-03",
+  "name": "Mount Lucas Road at the office footbridges",
+  "label": "Office decks",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        174.191,
+        -1540.211
+      ],
+      [
+        182.7,
+        -1548.72
+      ]
+    ],
+    [
+      [
+        182.7,
+        -1548.72
+      ],
+      [
+        201.52,
+        -1567.45
+      ]
+    ],
+    [
+      [
+        201.52,
+        -1567.45
+      ],
+      [
+        227.64,
+        -1593.82
+      ]
+    ],
+    [
+      [
+        227.64,
+        -1593.82
+      ],
+      [
+        273.177,
+        -1637.786
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    220.395,
+    -1583.24,
+    -0.785398,
+    0.05236
+  ],
+  "marker": [
+    218.762,
+    -1584.857
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "The two west offices, parking access at 75 Mount Lucas Road and the approach toward Laurel Road.",
+  "remaining": "Ramp slopes, incoming door positions, supporting posts, rail spacing, parking stalls and glazing divisions are estimates. Cars are background scenery. The directory is unlettered and the rear of the lot is uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Brown frame and dark glazing · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gEO0LQAw1YFFE7f3y24XdQ&heading=255&pitch=3&fov=86"
+    },
+    {
+      "label": "Parking lot and driveway bars · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gEO0LQAw1YFFE7f3y24XdQ&heading=304&pitch=2&fov=64"
+    },
+    {
+      "label": "Oak and approach from 67 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6ZfQc6I8-coZRqcKmVAmng&heading=357&pitch=3&fov=86"
+    },
+    {
+      "label": "Two office fronts and deck · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6ZfQc6I8-coZRqcKmVAmng&heading=284&pitch=3&fov=86"
+    },
+    {
+      "label": "Open corner beside the office · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6ZfQc6I8-coZRqcKmVAmng&heading=347&pitch=1&fov=72"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        220.395,
+        -1583.24,
+        -0.785398,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gEO0LQAw1YFFE7f3y24XdQ&heading=25&pitch=3&fov=86",
+      "observation": "A striped crossing follows the walk past the west parking entrance on the left. A hydrant and small sign stand by the driveway. Poles rise beside the asphalt walk on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        220.395,
+        -1583.24,
+        2.356194,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gEO0LQAw1YFFE7f3y24XdQ&heading=205&pitch=3&fov=86",
+      "observation": "On the right a brown-framed office building and a letterboard face the road. The left asphalt walk continues under shrubs and wires.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the inferred two-storey house on f84892092 with the open parking area confirmed from 67 and 75. Kept the surveyed roof heights of the two offices. The smaller one has a pale front, brick entrance, two window pairs and a wood ramp. The brown building has pale beams, two glazed bands over an exposed lower level and a concrete bridge to the right of the oak. Added the striped entrance, directory, hydrant, poles and asphalt walks.",
+  "files": [
+    "lucas-south.js",
+    "lucas-offices.js",
+    "neighborhood.js",
+    "landscape.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Confirm the entrance height and number of upper bays behind the oak from the west parking entrance."
+}

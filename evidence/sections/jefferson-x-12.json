@@ -1,0 +1,87 @@
+{
+  "id": "jefferson-x-12",
+  "name": "Jefferson Road north of Terhune",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        467.728,
+        -1596.849
+      ],
+      [
+        468.64,
+        -1621.64
+      ],
+      [
+        472.5,
+        -1726.72
+      ],
+      [
+        472.502,
+        -1726.761
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    470.785,
+    -1650.291,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    470.785,
+    -1650.291
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Split rail",
+  "scope": "The open residential length leading to Cuyler Road. A reverse view at 343 separates the two advance signs from the stops near Terhune.",
+  "remaining": "Setbacks and planting depths are visual estimates. The old pines and pale trunks are more prominent in the references. The bright pair of houses still use background geometry.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "343 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xeooylS3jZmiPOsmOq7C-Q&heading=162&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        470.785,
+        -1650.291,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b7CXW12l3TqMuVPWoHvigw&heading=342&pitch=2&fov=82",
+      "observation": "A low mat of ivy runs under the pines on the left. The right sidewalk is distant across a broad green strip. Utility wires run above it and the asphalt is unstriped.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        470.785,
+        -1650.291,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b7CXW12l3TqMuVPWoHvigw&heading=162&pitch=2&fov=82",
+      "observation": "Paired drains flank the road. A split rail lines the right walk. A timber pole and mature mottled trunk stand left. Beyond the orange panel two STOP AHEAD diamonds flank the lane.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a short split-rail run, low planted edge, overhead line, paired warnings and southbound pavement words. Left the orange notice out pending a newer view.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the exact path-to-curb setback and drain positions where the right strip widens."
+}

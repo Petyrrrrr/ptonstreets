@@ -1,0 +1,108 @@
+{
+  "id": "jefferson-x-02",
+  "name": "Jefferson Road at the Hawthorne Avenue crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        380.427,
+        -422.39
+      ],
+      [
+        379.31,
+        -432.22
+      ],
+      [
+        376.59,
+        -460.67
+      ],
+      [
+        376.28,
+        -465.29
+      ],
+      [
+        374.82,
+        -490.39
+      ],
+      [
+        374.67,
+        -500
+      ],
+      [
+        374.17,
+        -531.66
+      ],
+      [
+        374.568,
+        -545.134
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    375.763,
+    -476.048,
+    0.05235987755982988,
+    0.03490658503988659
+  ],
+  "marker": [
+    375.763,
+    -476.048
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Hawthorne",
+  "scope": "The Hawthorne T and the north crossing of Jefferson. The closer view back across both zebra markings shows how the sidewalk and curb return on each side.",
+  "remaining": "The offsets and post heights are approximate. The model has fewer utility wires and simpler drains and ramp textures. The sign near the white steps to the south needs a closer view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "South across the bars at Hawthorne",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P15ihLvpRS4b-PBJruUISQ&heading=161&pitch=0&fov=74"
+    },
+    {
+      "label": "North from 40 to the approach boards",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oO2p8h-a3Vj00_bXpBfX9A&heading=337&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        375.763,
+        -476.048,
+        0.05235987755982988,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k2YzR3P8znA3_-jrwy3VTA&heading=337&pitch=2&fov=82",
+      "observation": "A black and yellow board marks the right curb by a timber pole and two drains. White bars cross Hawthorne at right and Jefferson beyond it. A fluorescent school warning stands north of the mouth.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        375.763,
+        -476.048,
+        -3.0892327760299634,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k2YzR3P8znA3_-jrwy3VTA&heading=157&pitch=2&fov=82",
+      "observation": "No line separates the lanes. Grass and pale steps rise on the right, a 25 sign stands farther along that side and overhead wires run down the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The existing two zebra crossings agree with the junction views. Added the missing narrowing on both approaches and the northbound school warning. Kept the cross street and driveway mouths clear.",
+  "files": [
+    "jefferson-review.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate the western drain against the end of the Jefferson bars from a side-on view across Hawthorne."
+}

@@ -197,7 +197,7 @@ function eastPair(h){
   h.rake(x*1.31,3.468,0,4.17,1.856,.127,white)
  }
  steps(h,0,1.685,2.167,.963,5,4.852,true);
- // The small rear service roof on 135 occupies the north half only.
+ // The small rear service roof on the blue pair occupies the north half.
  const next=bayardFrontage(h,-162.11,-419.158,-PI/2-.0161);
  next.block(0,0,10.058,10.074,5.991,0x9caeba);
  next.block(-2.454,-10.022,5.057,2.817,3.328,pale);
@@ -205,7 +205,7 @@ function eastPair(h){
  next.chimney(.127,-7.818,6.03,9.276,.715);
  for(let i of [-1.5,-.5,.5,1.5]){
   light(h,i*2.527,3.956,1.022,1.41);
-  if(Math.abs(i)>1)door(h,i*2.527,.685,.042,0x435055,1.053);
+  if(Math.abs(i)>1)porchDoor(h,i*2.527);
   else light(h,i*2.527,1.217,1.126,1.655)
  }
  for(let k of [-1,1]){
@@ -214,7 +214,9 @@ function eastPair(h){
   light(h,0,6.382,.834,1.279)
  }
  next.set();
- box(0,.034,.894,9.956,.572,1.852,0xbca992,'masonry',1.883);
+ // Extend the porch and planter through the grass at -.08. Keep both
+ // top surfaces and the threshold in place.
+ box(0,-.113,.894,9.956,.719,1.852,0xbca992,'masonry',1.883);
  box(0,.591,.913,10.005,.107,1.911,white);
  hip(h,0,2.056,10.519,4.572,3.27,3.816,0x687074);
  for(let k of [-1,1]){
@@ -225,84 +227,171 @@ function eastPair(h){
   steps(h,k*3.793,1.867,1.663,.692,3,2.971,true)
  }
  next.rail(0,1.571,.689,5.48,.811);
- box(0,.098,2.327,5.467,.188,.795,ash,'masonry',1.077);
+ box(0,-.113,2.327,5.467,.399,.795,ash,'masonry',1.077);
  for(let i=-3;i<=3;i++)privet(i*.723,.213,2.337,.775,.527+.029*(i%3),.657);
  next.set(-2.49,-12.836,PI);
  for(let k of [-1,1])light(h,k*1.103,1.198,1.059,1.237);
  at()
 }
 
-// Street-level treatments resolve two different fronts inside a single
-// supplementary plan. The low blue wing and taller tan block also have
-// very different ridges in the 2015 profile.
+function houseNumber(h,digits,vertical=false){
+ const w=vertical?64:192,t=vertical?192:64;
+ return h.canvas('John Street '+digits,w,t,g=>{
+  g.fillStyle='#fff';g.fillRect(0,0,w,t);
+  g.fillStyle='#242629';g.font='bold 54px Arial';g.textAlign='center';
+  if(vertical)for(let i=0;i<3;i++)g.fillText(digits[i],32,51+i*64);
+  else g.fillText(digits,96,51)
+ })
+}
+
+// One entrance at each end of the full porch. Only the south door's
+// number is legible in the oblique view through the tree.
+function porchDoor(h,x){
+ const {box,wall}=h;
+ box(x,.689,.075,1.306,2.276,.149,cream);
+ wall(x,.699,.159,1.105,2.183,0x797b78);
+ wall(x,.711,.17,1.053,2.145,white);
+ for(const k of [-1,1]){
+  box(x+k*.226,.906,.177,.343,1.176,.032,pale)
+ }
+ for(const k of [-1,0,1])for(const y of [2.413,2.591]){
+  wall(x+k*.278,y,.181,.241,.144,0x536266,'lite')
+ }
+ box(x+.423,1.634,.196,.079,.145,.081,iron);
+ box(x+.366,1.687,.247,.161,.029,.037,iron);
+ if(x>0){
+  wall(x,2.214,.183,.348,.116,white,houseNumber(h,'133'));
+  box(x-.844,2.034,.088,.151,.273,.189,iron);
+  wall(x-.844,2.074,.19,.106,.166,0xffe3be)
+ }
+}
+
+// The low blue porch and the taller tan facade share a footprint in the
+// supplementary plan. The 2015 height profile separates their rooflines.
 function westPair(h){
- const {at,wall,box,quad,xyz}=h;
- const azure=0xc2d7df,tan=0xe4cda9;
  const blue=bayardFrontage(h,-177.091,-407.403,PI/2+.049);
- const w=5.908,body=13.85;
+ const high=bayardFrontage(h,-176.82,-415.289,PI/2+.064);
+ h.level(-177.091,-407.403,()=>stonePorch(h,blue));
+ h.level(-177.122,-412.354,()=>tallFront(h,high));
+
+ // The brick forecourt and drive follow grade. The houses stand at a
+ // slight angle to John, so meet the sidewalk along its own bearing.
+ high.set();
+ const pt=(x,f)=>h.xyz(x,.131,f);
+ const edge=x=>pt(x,1.146+.086*x);
+ h.quad(edge(-4.795),edge(4.795),pt(4.795,-1.475),pt(-4.795,-1.475),
+  0xe4a28a,'masonry',5.149,1.458);
+ h.quad(edge(4.795),edge(7.946),pt(7.946,-12.778),pt(4.795,-12.778),
+  0xc4b8a6,'concrete',1.976,8.932);
+ h.privet(8.319,.023,-.422,.683,1.013,3.204);
+ h.at()
+}
+
+function stonePorch(h,blue){
+ const {wall,box,pole,rake}=h;
+ const azure=0xc2d7df,w=5.908,body=13.85;
  blue.block(0,-1.561,w,body,5.891,azure);
- blue.gable(0,-1.558,w,body,5.862,7.159,azure);
- // A flat cornice above the row of three hides the low roof.
- box(0,5.688,-1.547,w+.276,.355,.368,white);
- box(0,6.005,-1.544,w+.397,.081,.492,cream);
+ // Keep the measured low ridge, set back behind the flat front cornice.
+ hip(h,0,-1.436,w+.297,body+.285,5.891,7.159);
+ box(0,5.688,-1.547,w+.276,.449,.368,white);
+ box(0,6.099,-1.544,w+.397,.081,.492,cream);
  for(let i of [-1,0,1]){
   light(h,i*1.802,3.693,1.073,1.594,-1.551);
-  if(i===-1)door(h,-1.819,.48,-1.432,iron);
+  if(i===-1)door(h,-1.819,.48,-1.492,0x6d797f);
   else light(h,i*1.771,1.081,1.037,1.543,-1.441)
  }
  wall(0,.419,-1.533,w,2.601,0xc5baa8,'masonry',3.355,1.587);
- box(0,.021,-.711,w,.396,1.697,0x938576,'masonry',1.474);
+ box(0,0,-.711,w,.417,1.697,0x938576,'masonry',1.474);
  box(0,.413,-.702,w+.09,.089,1.767,ash);
  box(0,3.003,-.729,w+.247,.201,1.883,cream);
- for(let i of [-1,0,1])box(i*2.712,.478,-.099,.139,2.559,.153,white);
- blue.rail(1.024,-.121,.49,3.242,.754);
- steps(h,-1.811,.161,1.372,.491,2,.78);
+ // Four turned posts on gray plinths. The left opening meets the steps.
+ for(const x of [-2.712,-.904,.904,2.712]){
+  box(x,.492,-.099,.294,.568,.308,0x9da29f);
+  box(x,1.048,-.099,.346,.088,.359,0xb5b7b2);
+  pole(x,1.129,-.099,.091,.354,white,.062);
+  pole(x,1.479,-.099,.062,1.231,white,.082);
+  for(const y of [1.184,1.441,2.659])pole(x,y,-.099,.104,.065,white,.1);
+  box(x,2.708,-.099,.171,.312,.173,white);
+  for(const k of [-1,1])if(Math.abs(x+.301*k)<2.903)rake(x,2.739,x+.301*k,3.023,-.086,.081,white);
+ }
+ blue.rail(.904,-.121,.492,3.616,.754);
+ steps(h,-1.811,.161,1.372,.502,2,1.228);
  blue.set(-w/2,-8.459,-PI/2);
  for(let i of [-2,-1,0,1,2])for(let y of [1.024,3.617])light(h,i*2.627,y,.987,1.364);
  blue.set(0,-15.421,PI);
- for(let j of [-1,1])for(let y of [1.103,3.625])light(h,j*1.326,y,.998,1.61);
- const high=bayardFrontage(h,-176.82,-415.289,PI/2+.064);
- high.block(0,-1.459,9.589,12.767,8.728,tan);
+ for(let j of [-1,1])for(let y of [1.103,3.625])light(h,j*1.326,y,.998,1.61)
+}
+
+function tallFront(h,high){
+ const {box,sash}=h;
+ const tan=0xe4cda9,face=-1.459;
+ high.block(0,face,9.589,12.767,8.728,tan);
  high.lateral(0,-1.456,9.589,6.341,8.714,10.407,tan);
  high.gable(0,-4.809,9.59,9.415,8.733,10.292,tan);
  high.chimney(-.229,-4.518,9.477,11.76,.793);
- for(let y of [4.049,6.82])for(let i of [-1,0,1])light(h,2.875*i,y,1.228,1.542,-1.447);
- for(let k of [-1,1]){
-  high.set(4.792*k,-7.765,k*PI/2);
-  for(let y of [4.019,6.836])for(let j of [-1.5,-.5,.5,1.5])light(h,j*3.031,y,1.049,1.446)
+ for(const y of [4.049,6.82])for(const i of [-1,0,1]){
+  sash(2.875*i,y,1.228,1.542,face,{cols:1,rows:2,col:white,depth:.063,sill:false});
  }
+ // The exposed south wall above the blue roof is blank in the oblique view.
+ high.set(4.792,-7.765,PI/2);
+ for(let y of [4.019,6.836])for(let j of [-1.5,-.5,.5,1.5])light(h,j*3.031,y,1.049,1.446);
  high.set(0,-14.234,PI);
  for(let y of [1.268,4.119,6.797])for(let i of [-1,0,1])light(h,i*2.638,y,1.103,1.479);
  high.set();
- // Keep the column line and projecting shop-sized bay out of the
- // walking envelope, including the return at the bottom of the steps.
- const doorX=-2.943;
- door(h,doorX,.808,-1.279,iron,1.311);
- box(doorX,.02,-1.029,2.124,.793,.887,0xc48f76,'redbrick',1.747);
- const t=(u,y,f)=>xyz(u,y,f);
- quad(t(-4.746,3.169,.153),t(4.749,3.169,.153),t(4.749,3.62,-1.496),t(-4.746,3.62,-1.496),slate);
- box(0,3.044,.073,9.502,.132,.154,0x82827c);
- for(let x of [-4.432,-1.472,4.348])box(x,.144,-.073,.119,2.928,.119,cream);
+ // The projection in the oblique view belongs to the hood. The large
+ // gridded light sits against the same clapboard wall as the black door.
+ sash(1.612,.904,4.333,1.914,face,{cols:7,rows:4,col:white,bar:.036,depth:.061,sill:false});
+ box(1.612,.782,face+.058,4.587,.091,.19,white);
+ shedHood(h,face);
+ brickEntry(h,face)
+}
+
+function shedHood(h,face){
+ const {box,quad,xyz,pole}=h;
+ const edge=face+1.128,w=9.721,r=w/2;
+ // A short soffit closes the bottom. The shingled roof bears against the
+ // wall, with triangular cheeks at its ends and no columns on the walk.
+ box(0,3.136,face+.526,w,.113,1.089,white);
+ quad(xyz(-r,3.261,edge),xyz(r,3.261,edge),xyz(r,3.695,face-.035),xyz(-r,3.695,face-.035),
+  slate,h.slates,4.694,.635);
+ for(const x of [-r,r])quad(xyz(x,3.236,edge),xyz(x,3.23,face),
+   xyz(x,3.681,face),xyz(x,3.261,edge),cream);
+ box(0,3.082,edge-.075,w,.184,.133,white);
+ box(0,3.139,edge+.027,w+.085,.114,.092,0xb9b9af);
+ const drain=-4.657;
+ box(drain,3.092,face+.599,.091,.085,1.035,white);
+ pole(drain,.096,face+.117,.057,3.044,white,.057);
+ for(const y of [.531,2.581])box(drain,y,face+.093,.142,.047,.169,0xbab9ad)
+}
+
+function brickEntry(h,face){
+ const {box,wall,quad,xyz}=h;
+ const x=-2.943,landing=.811,run=.273,rise=.167,rear=-.972,start=-.542;
+ door(h,x,landing,face+.013,iron,1.074);
+ wall(x+.603,1.844,face+.131,.111,.333,white,houseNumber(h,'132',true));
+ box(x+.996,1.441,face+.103,.427,.314,.196,iron);
+ box(x+.996,1.722,face+.133,.471,.057,.246,iron);
+ box(x+.993,2.183,face+.108,.167,.312,.221,iron);
+ wall(x+.993,2.244,face+.227,.10,.162,0xffe3a3);
+
+ // The top tread continues back to the threshold. All four brick risers
+ // have a pale cap, and the posts meet the rails at their actual ends.
  for(let i=0;i<4;i++){
-  const top=.81-i*.165;
-  box(doorX,.024,-.51+i*.262,1.995,top-.024,.266,0xb98169,'redbrick',1.74);
-  box(doorX,top-.03,-.51+i*.262,2.045,.041,.274,0xb4765c)
+  const y=landing-i*rise,front=start+(i+.5)*run,back=i?front-run:face;
+  box(x,0,(front+back)/2,1.995,y-.055,front-back,0xd18a76,'redbrick',1.76);
+  box(x,y-.055,(front+back+.023)/2,2.034,.055,front-back+.023,0xc2bcb0,'concrete',1.34)
  }
- for(let j of [-1,1]){
-  high.set();
-  const x=doorX+j*.935;
-  for(let f of [-.884,-.466,.251])box(x,.245,f,.054,1.055-f*.513,.054,iron);
-  high.set(x,-.127,PI/2);
-  h.rake(.759,1.747,-.702,1.002,.01,.077,iron)
+ for(const k of [-1,1]){
+  const u=x+k*.921;
+  for(const [f,y] of [[rear,landing],[start,landing],[start+3*run,landing-3*rise]]){
+   box(u,y,f,.041,.842,.041,iron)
+  }
+  box(u,landing+.821,(rear+start)/2,.053,.048,start-rear,iron);
+  const p=(j,y,s)=>xyz(u+.026*s,landing+.821-j*rise+y,start+j*run);
+  for(const s of [-1,1])quad(p(0,0,s),p(3,0,s),p(3,.048,s),p(0,.048,s),iron);
+  for(const y of [0,.048])quad(p(0,y,-1),p(0,y,1),p(3,y,1),p(3,y,-1),iron);
+  quad(p(3,0,-1),p(3,0,1),p(3,.048,1),p(3,.048,-1),iron)
  }
- high.set(1.612,-.264);
- box(0,.06,-.621,4.541,2.999,1.298,0xebdec9);
- for(let x of [-1.383,0,1.383]){
-  wall(x,.852,.051,1.371,2.117,white);
-  wall(x,.943,.067,1.218,1.887,0x58615d,'lite')
- }
- box(0,.678,.087,4.608,.171,.187,cream);
- at()
 }
 
 export function johnNorth(h){

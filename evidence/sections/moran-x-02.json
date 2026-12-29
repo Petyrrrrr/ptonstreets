@@ -1,0 +1,83 @@
+{
+  "id": "moran-x-02",
+  "name": "Moran Avenue approaching the northern junction",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        619.305,
+        -166.227
+      ],
+      [
+        615.61,
+        -251.61
+      ],
+      [
+        615.605,
+        -251.72
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    616.704,
+    -209.45,
+    0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    616.704,
+    -209.45
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Moran end",
+  "scope": "Contrast between the western screen of greenery and the red brick row opposite.",
+  "remaining": "The exact stopping control and individual porch posts remain uncertain under tree cover.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The approach from the first position on Moran Avenue",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xr0DgEL6yOrDfNApOWMt6w&heading=338&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        616.704,
+        -209.45,
+        0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AP2LCai8eaXWPA5uBv38FQ&heading=338&pitch=3&fov=86",
+      "observation": "Low red brick row and white porch posts on right. Wires and wooden pole on left, almost hidden stop to left before white crossing at T. Dense foliage through fence.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        616.704,
+        -209.45,
+        -3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AP2LCai8eaXWPA5uBv38FQ&heading=158&pitch=3&fov=86",
+      "observation": "Blue gable, ivy and white porch to left, with line of cars. Chain link on narrow grassy right strip between trees and shrubs right against curb.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Continued the curbside mesh and wires to the north, keeping the crossing and the eastern pavement clear.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "network.js",
+    "approaches.js"
+  ],
+  "nextReview": "Confirm which side carries the stop control by the last utility pole."
+}

@@ -38,7 +38,10 @@ function coffee(g){
  });
  const trim=0x2b2b2a;
  display(32.31,35.942,2.63,trim,{bottom:.326,panes:3,rail:0,glass:'espresso'});
+ box(34.126,.31,.11,3.66,.05,.15,stone);
  entry(36.729,1.574,2.621,trim,{glass:'counter',flare:.112,z:-.521,panel:.26});
+ box(36.729,.14,-.46,1.52,.07,.22,stone);
+ box(36.729,.23,-.46,1.38,.16,.04,0xb79c69,'brass');
  for(const [u,width] of [[31.98,.895],[37.678,.337]])box(u,.144,.018,width,3.34,.269,offWhite);
  for(const u of [32.349,35.931,37.537])box(u,.148,.162,.171,3.329,.229,trim);
  box(x,2.538,.019,w,.885,.206,offWhite);
@@ -60,6 +63,9 @@ function alley(g){
  // The changing displays further in are illustrative.
  for(const s of [-1,1]){
    box(s*1.427,.094,-.15,.192,1.265,.264,grey);
+   box(s*1.427,1.34,-.14,.24,.09,.31,stone);
+   box(s*1.42,1.88,.04,.13,.32,.16,ink);
+   box(s*1.42,1.94,.08,.08,.18,.09,0xffe4ad);
    pole(s*1.37,.104,.47,.047,.914,0xb13737,.047,10);
    pole(s*1.37,1.007,.47,.056,.054,offWhite,.051,10);
    trunks.push([x+s*1.37,z+.47,.079]);
@@ -240,10 +246,13 @@ function tacoria(g){
    box(u,.566,.136,2.217,.092,.315,0x88aaa1)
  }
  entry(x,1.625,2.587,frame,{glass:'grill',doors:2,z:-.485,flare:.069});
+ box(x,.14,-.42,1.58,.07,.22,stone);
+ box(x,.23,-.42,1.44,.16,.04,0xb79c69,'brass');
  box(x,2.457,.082,b-a,.993,.298,frame);
  box(x,2.555,.249,b-a-.166,.827,.062,offWhite);
  text('tacoria',x,2.614,.29,3.793,.777,ink,'800 92px Arial');
  box(x,2.411,.295,b-a,.114,.691,ink);
+ for(const dl of [-1.8,0,1.8])box(x+dl,2.39,.44,.22,.025,.14,0xffe6b3);
  addShop('Tacoria',110,a,b);
  landmarks.tacoriaPeak=xyz(x,12.948,.334);
  landmarks.tacoriaRidge=xyz(a-.11,peak,ridge);
@@ -345,10 +354,17 @@ function bookstore(g){
  display(85.188,89.063,3.441,frame,{bottom:.57,rail:2.889,glass:books,panes:1});
  display(91.254,96.948,3.444,frame,{bottom:.57,rail:2.889,glass:books,panes:2});
  entry(90.152,2.194,3.424,frame,{doors:2,z:-.633,flare:.102});
+ box(90.152,.14,-.56,2.12,.07,.24,cap);
+ box(90.152,.23,-.56,1.96,.16,.04,0xb79c69,'brass');
  for(const u of [84.99,97.13])box(u,.115,.111,.364,3.574,.424,brick,'redbrick',2.04);
  for(const [u,w] of [[87.111,3.837],[94.026,5.716]])box(u,.124,.046,w,.345,.33,brick,'redbrick',2.04);
  awning(91.074,11.923,2.903,0x75747a,{rise:.574,reach:1.171,valance:.226});
  text('LABYRINTH BOOKS',91.163,3.971,.059,5.968,.438,0x4a3028,'600 92px Georgia');
+ for(const lx of [88.6,91.16,93.7]){
+  box(lx,4.52,.24,.045,.045,.42,ink);
+  box(lx,4.44,.43,.16,.09,.16,ink);
+  box(lx,4.42,.43,.11,.025,.11,0xffe4ad)
+ }
  text('LABYRINTH',91.102,2.916,1.207,2.134,.198,cap,'500 92px Georgia');
  addShop('Labyrinth Books',122,85.173,b);
  g.level(x,z,()=>{

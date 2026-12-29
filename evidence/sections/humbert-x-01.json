@@ -1,0 +1,86 @@
+{
+  "id": "humbert-x-01",
+  "name": "Humbert Street north of Wiggins Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        275.08,
+        -294.73
+      ],
+      [
+        274.57,
+        -299.56
+      ],
+      [
+        270.53,
+        -336.34
+      ],
+      [
+        266.989,
+        -368.724
+      ]
+    ]
+  ],
+  "radius": 4.25,
+  "pose": [
+    268.327,
+    -332.903,
+    0.10471975511965977,
+    0.05235987755982988
+  ],
+  "marker": [
+    268.327,
+    -332.903
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Humbert garage",
+  "scope": "The crossing, close curbside walk and utility poles along the garage side.",
+  "remaining": "The garage door, red sign text and overhead service branches are unresolved. Most front elevations remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The return from the second position on Humbert Street",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=92eNe0U12KKInu4mRWR8Yg&heading=154&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        268.327,
+        -332.903,
+        0.10471975511965977,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Paa60T73AqoYybgSgd5HPA&heading=334&pitch=3&fov=86",
+      "observation": "House steps down to curbside walk at left. Small white garage at right behind wood pole in the sidewalk. Heavy wire bundles pass over empty center.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        268.327,
+        -332.903,
+        -3.036872898470133,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Paa60T73AqoYybgSgd5HPA&heading=154&pitch=3&fov=86",
+      "observation": "Tall clipped hedge along left walk by pole, blue gable with white trim to right. Red rectangular traffic sign at right before white crossing at Wiggins.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Placed the eastern utility run and short hedge by the crossing. Kept the sidewalk clear by offsetting the poles toward its outer edge.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the red traffic panel on approach to the Wiggins crossing."
+}

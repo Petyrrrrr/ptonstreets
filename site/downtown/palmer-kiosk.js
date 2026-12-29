@@ -105,6 +105,8 @@ function stands(g){
    box(-.685,.976,.19,4.087,.113,.396,joint);
    box(1.992,.621,.071,1.233,2.313,.101,joint);
    wall(1.992,.692,.131,1.079,2.157,0x414141,'glazing');
+   box(1.992,.70,.138,.98,.17,.022,0xc29e62,'brass');
+   box(2.38,1.46,.16,.04,.34,.055,0xc8a468,'brass');
    // Narrow stone threshold bridges the sloping apron.
    box(1.992,.371,.139,1.242,.322,.226,joint);
    box(1.992,.654,.157,1.267,.045,.281,cream)
@@ -152,7 +154,9 @@ function copperRoof({at,box,xyz,quad}){
    }
   }
  }
- box(0,6.009,0,.137,.097,.137,0x86573d)
+ box(0,6.009,0,.137,.097,.137,0x86573d);
+ box(0,6.10,0,.09,.11,.09,0xc8804e);
+ box(0,6.20,0,.038,.14,.038,0x86573d)
 }
 
 export function palmerKiosk(g){

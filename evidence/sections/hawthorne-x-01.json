@@ -1,0 +1,94 @@
+{
+  "id": "hawthorne-x-01",
+  "name": "Hawthorne Avenue between Jefferson and Moore",
+  "label": "5 Hawthorne",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        380.1557,
+        -489.93
+      ],
+      [
+        381.78,
+        -489.79
+      ],
+      [
+        427.86,
+        -485.81
+      ],
+      [
+        475.32,
+        -484.63
+      ],
+      [
+        475.7245,
+        -484.6036
+      ]
+    ]
+  ],
+  "radius": 7.18,
+  "pose": [
+    426.424,
+    -487.279,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    426.3062,
+    -485.9442
+  ],
+  "offset": [
+    -13,
+    -39
+  ],
+  "scope": "The garage drives, verge and short approach to both intersections. The Jefferson and Moore reviews locate the ends of this block.",
+  "remaining": "The model still has houses where pale garage doors appear. The relation of the grey dormers to the two mapped lots needs another frontal view. Drive lengths and tree positions are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Jefferson review at the west mouth",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k2YzR3P8znA3_-jrwy3VTA&heading=337&pitch=2&fov=82"
+    },
+    {
+      "label": "Moore crossing from the next block",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t6u9RuA8Nv8X3QZJbnbJOw&heading=255&pitch=3&fov=86",
+      "date": "Jun 2026"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        426.424,
+        -487.279,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ydAkHTUNrqDh18e0utKRqg&heading=74&pitch=3&fov=86",
+      "observation": "A pale double garage and a gray house with three shed dormers stand behind the north lawn. Cars park near a green sign on the right. White bars and a short double yellow strip appear toward Moore.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        426.424,
+        -487.279,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ydAkHTUNrqDh18e0utKRqg&heading=254&pitch=3&fov=86",
+      "observation": "A path passes garden planting at left. To the right, a timber fence returns toward a garage. Lawn meets the curb. Short yellow lines lead to white crossing bars and a stop at Jefferson.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the short yellow pairs, two stop signs, curbside planting, timber fence, parking plates and a break in the north walk for the lawn and drives. Kept the existing crossing bars.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate the two garage openings and the three dormers from a second position on the south walk before revising the roof heights."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "witherspoon-x-02",
+  "name": "Witherspoon Lane at the stone house and court",
+  "label": "Lane court",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        112.1454,
+        -655.4782
+      ],
+      [
+        120.34,
+        -656.12
+      ],
+      [
+        120.73,
+        -687.58
+      ]
+    ]
+  ],
+  "radius": 2.33,
+  "pose": [
+    120.286,
+    -660.802,
+    3.124139,
+    0.05236
+  ],
+  "marker": [
+    120.398,
+    -660.8
+  ],
+  "offset": [
+    34,
+    24
+  ],
+  "scope": "The elbow by number 24 and the short dead end between the stone wall and perpendicular parking.",
+  "remaining": "The side stair and parking intervals are approximate. The garden depth and the projecting yellow bay remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Yellow row leading up to the corner at 24",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=izxKxpiEZuZYQKT_9QWTnA&heading=65&pitch=3&fov=86"
+    },
+    {
+      "label": "Porch and hedge looking back down the lane",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3QB-1Bu_E5gUKpxb38OaTA&heading=245&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        120.286,
+        -660.802,
+        3.124139,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3QB-1Bu_E5gUKpxb38OaTA&heading=161&pitch=3&fov=86",
+      "observation": "The trunk of the lane runs across the view below a metal fence hidden by tall evergreens and trailing ivy. The vegetation is lower beside a row of bins on the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        120.286,
+        -660.802,
+        -0.017453,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3QB-1Bu_E5gUKpxb38OaTA&heading=341&pitch=3&fov=86",
+      "observation": "A long tan fieldstone side wall with white sash windows, a narrow garden strip, pale walk and black stair leads to a projecting yellow bay on the left. Head-in parking and faint white divisions occupy the right edge of the turning area.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Gave the long side return a tan stone finish with plain windows. Added its narrow path, garden strip and dark metal stair. Extended the parking surface to the hedge behind the stalls.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the position of the outside stair, upper landing and yellow bay from the far end of the lot."
+}

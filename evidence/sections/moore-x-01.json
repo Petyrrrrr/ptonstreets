@@ -1,0 +1,108 @@
+{
+  "id": "moore-x-01",
+  "name": "Moore Street beside St. Paul’s Church",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        491.099,
+        -13.996
+      ],
+      [
+        488.74,
+        -54.11
+      ],
+      [
+        487.19,
+        -87.81
+      ],
+      [
+        486.97,
+        -91.44
+      ],
+      [
+        486.48,
+        -102.48
+      ],
+      [
+        485.88,
+        -109.6
+      ],
+      [
+        485.573,
+        -115.34
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    485.309,
+    -78.404,
+    0.05235987755982988,
+    0.06981317007977318
+  ],
+  "marker": [
+    485.309,
+    -78.404
+  ],
+  "offset": [
+    -80,
+    -12
+  ],
+  "label": "Church meters",
+  "scope": "The first block north from Nassau Street through the Park Place crossing, including the church parking exit.",
+  "remaining": "The parking run and pole spacing are estimates. The gravel strip, bollards, lot ramp, curb drains and house porches are simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 10 Moore, paired meters on the left face white T marks. A pole stands near the right-hand path before the parking exit.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Do-gzvxh3SCYR141JVHn5w&heading=337&pitch=1&fov=90"
+    },
+    {
+      "label": "From 22 Moore, the Park Place blades stand on the right opposite a pole with two transformers. Bars cross the side street and Moore.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M6bmtQxhoqwuYssWewuHzQ&heading=157&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        485.309,
+        -78.404,
+        0.05235987755982988,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zo6yP-Xr2xVZnc-44cZaSA&heading=337&pitch=4&fov=90",
+      "observation": "White T marks and paired meters line the left curb under a mottled tree. On the right, a yellow bollard and tilted sign mark the lot exit. A pole with two transformers stands by the zebra.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        485.309,
+        -78.404,
+        3.193952531149623,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zo6yP-Xr2xVZnc-44cZaSA&heading=157&pitch=4&fov=90",
+      "observation": "Tall pointed windows rise above the church lawn on the left. Utility cables cross the sky and the line of meters continues on the right toward Nassau.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the meter pairs and white bay ends on the west, put the Park Place street names on the northwestern corner and added the east wire run with twin transformers.",
+  "files": [
+    "moore-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau-furniture.js",
+    "east-parish.js",
+    "east-st-pauls.js"
+  ],
+  "nextReview": "Use the north end of the lot to align the concrete apron, yellow posts and low railing with the Park Place crossing."
+}

@@ -1,0 +1,124 @@
+{
+  "id": "state-x-06",
+  "name": "State Road by the police parking area",
+  "label": "Police lot",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -143.885,
+        -1270.614
+      ],
+      [
+        -125.9,
+        -1278.53
+      ]
+    ],
+    [
+      [
+        -125.9,
+        -1278.53
+      ],
+      [
+        -101.8,
+        -1291.88
+      ]
+    ],
+    [
+      [
+        -101.8,
+        -1291.88
+      ],
+      [
+        -75.69,
+        -1309.25
+      ]
+    ],
+    [
+      [
+        -75.69,
+        -1309.25
+      ],
+      [
+        -60.9,
+        -1319.03
+      ]
+    ],
+    [
+      [
+        -60.9,
+        -1319.03
+      ],
+      [
+        -47.53,
+        -1328.74
+      ]
+    ],
+    [
+      [
+        -47.53,
+        -1328.74
+      ],
+      [
+        -44.95,
+        -1330.607
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    -79.763,
+    -1309.543,
+    -0.977384,
+    0.05236
+  ],
+  "marker": [
+    -78.379,
+    -1307.461
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "From the bend north of the playing fields to the approach to the wooded creek.",
+  "remaining": "The parking edge and hillside are background estimates. The text on the smaller white notice is unresolved.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        -79.763,
+        -1309.543,
+        -0.977384,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9b2FzFuTlZnqwgb3udSEjw&heading=36&pitch=3&fov=86",
+      "observation": "Double yellow stripes and white edges lead toward the woods. A black asphalt path and a pole border the left side. Grass and shade trees separate the police parking area on the right.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        -79.763,
+        -1309.543,
+        2.164208,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9b2FzFuTlZnqwgb3udSEjw&heading=216&pitch=3&fov=86",
+      "observation": "A 35 speed sign stands above a smaller white restriction sign on the grassy right bank. The road rises toward the police parking area on the left.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Placed the 35 sign and smaller plate on the west bank. The post stays behind the mapped walk.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the verge width and read the lower restriction plate from a closer southbound view."
+}

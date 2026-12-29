@@ -1,0 +1,88 @@
+{
+  "id": "linden-x-09",
+  "name": "Linden Lane at the Guyot Avenue end",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        972.983,
+        -938.296
+      ],
+      [
+        958.01,
+        -1067.13
+      ],
+      [
+        957.82,
+        -1068.75
+      ],
+      [
+        957.02,
+        -1075.6
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    963.805,
+    -1020.204,
+    0.12217304763960307,
+    0.06981317007977318
+  ],
+  "marker": [
+    963.805,
+    -1020.204
+  ],
+  "offset": [
+    -80,
+    -12
+  ],
+  "label": "Guyot",
+  "scope": "The last residential reach and the stop at Guyot, checked from 222 and 234.",
+  "remaining": "The solar roof and side fence are still generic. Trees hide the transfer of the wires to the west side. The model retains both walks and straightens the worn crossing.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "234 Linden. Worn zebra bars, a faded yellow pair and a stop line. Solar panels cover most of the opposite left roof.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SyFcMPXhvY9Sq0s8D-g1Jg&heading=333&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        963.805,
+        -1020.204,
+        0.12217304763960307,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rV5wOqrNxkkj_7PoYGBUOQ&heading=333&pitch=4&fov=90",
+      "observation": "On the right, dense leaves give way to vertical boards beside a narrow walk. A stop sign, striped crossing and a steep roof with solar panels mark the end of the street.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        963.805,
+        -1020.204,
+        3.2637657012293966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rV5wOqrNxkkj_7PoYGBUOQ&heading=153&pitch=4&fov=90",
+      "observation": "A rough shoulder and hedge follow the left walk. The poles now stand on the right, between the road and open lawns in front of low houses.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Adjusted the zebra bars, added the faded double yellow and placed the west utility run. Kept the stop at its mapped position and corrected its rear face.",
+  "files": [
+    "linden-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js"
+  ],
+  "nextReview": "Check the panel pitch and roof width from Guyot, looking back at the house opposite Linden."
+}

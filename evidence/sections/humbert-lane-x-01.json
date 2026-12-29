@@ -1,0 +1,96 @@
+{
+  "id": "humbert-lane-x-01",
+  "name": "Humbert Lane at the timber fence",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        263.041,
+        -386.036
+      ],
+      [
+        264.83,
+        -388.47
+      ],
+      [
+        268.03,
+        -388.61
+      ],
+      [
+        280.65,
+        -389.047
+      ]
+    ]
+  ],
+  "radius": 2.18,
+  "pose": [
+    263.041,
+    -386.036,
+    -1.3089969389957472,
+    0.05235987755982988
+  ],
+  "marker": [
+    274,
+    -388.817
+  ],
+  "offset": [
+    14,
+    -24
+  ],
+  "label": "Lane fence",
+  "scope": "The entrance and first stretch beside the long timber fence. The September 2019 view from 24 Humbert Street shows the lane before work on the south corner. June 2026 confirms the north return and hydrant from a position about two metres farther south. The estimate stops near the end of the fence.",
+  "remaining": "The houses are still schematic. The south corner has changed since the earlier view. A truck obscures the far end in June 2026 and the western drive is partly blurred in 2019. The fence length, height and setback are visual estimates. The interior beyond the fence remains outside this review.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "North fence, hydrant and temporary construction fence from 25 Humbert",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R2v2QHvU6qBNKvXS09WARg&heading=48&pitch=3&fov=86"
+    },
+    {
+      "label": "The south corner during foundation work",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R2v2QHvU6qBNKvXS09WARg&heading=68&pitch=3&fov=86"
+    },
+    {
+      "label": "Driveways and planting opposite the lane",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R2v2QHvU6qBNKvXS09WARg&heading=248&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        263.041,
+        -386.036,
+        -1.3089969389957472,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PW6FnBYJsiczsM5Yvyf9QA&heading=55&pitch=3&fov=86",
+      "observation": "A brown plank fence turns past the pole and follows the left side toward a pale gabled house. The hydrant is at the near corner. Porch steps and brick piers stand close to the lane on the right.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        263.041,
+        -386.036,
+        1.8325957145940461,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PW6FnBYJsiczsM5Yvyf9QA&heading=235&pitch=3&fov=86",
+      "observation": "A dark blue house with a projecting bay and short white fence stands on the left. A pale house with dark shutters faces a lawn and driveway on the right. Blur obscures the center.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Turned the short Humbert Street fence along the north edge of the lane. Retained the corner hydrant, overhead run and open drive. Left out the temporary barriers, excavation and vehicles.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Look back toward Humbert Street from beside the first gable to locate the end post and check how far the rebuilt south facade stands from the lane."
+}

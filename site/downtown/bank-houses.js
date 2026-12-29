@@ -261,9 +261,13 @@ function house(h,side,row,index){
   const paint=[0x614730,0x535f55,0xf0e9dd,0x663931,0x635843,0x4c5861];
   const tint=peach?(k<0?0x44688a:chalk):blue||side<0&&index===3?chalk:paint[(index+2+side+k)%paint.length];
   wall(a,f0,.111,1.028,2.161,tint);
+  box(a,f0+.016,.119,.92,.16,.022,0xb8965d,'brass');
   wall(a,f0+.986,.125,.799,1.053,0x716960,'glazing');
   wall(a,f0+2.228,.118,.981,.218,0x514941,'glazing');
-  wall(a+.316,f0+.846,.139,.059,.164,0xb5a07b);
+  box(a+.316,f0+.855,.142,.048,.18,.044,0xc4a168,'brass');
+  const lx=a+(k<0?-.67:.67);
+  box(lx,f0+1.76,.11,.13,.26,.11,coal);
+  wall(lx,f0+1.795,.17,.082,.175,0xffe4b3);
   const start=porchX+(wide?k*(pw/2-stepW*.577):k*.663);
   const count=blue?4:5,run=.938/count,rise=(f0-.126)/count;
   const apron=setback-deck;

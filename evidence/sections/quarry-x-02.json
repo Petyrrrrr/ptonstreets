@@ -1,0 +1,90 @@
+{
+  "id": "quarry-x-02",
+  "name": "Quarry Street near the western hydrant",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -82.469,
+        -429.531
+      ],
+      [
+        -139.65,
+        -431.49
+      ],
+      [
+        -160.51,
+        -432.34
+      ],
+      [
+        -163.87,
+        -432.48
+      ],
+      [
+        -164.947,
+        -432.544
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -126.346,
+    -428.322,
+    1.53588974175501,
+    0.05235987755982988
+  ],
+  "marker": [
+    -126.346,
+    -428.322
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Quarry rail",
+  "scope": "The dark rail on the brick side and hydrant across the roadway.",
+  "remaining": "Hydrant position and fence extents are estimates. The low white return and individual porch steps remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The approach from the first position on Quarry Street",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wslgQPXsmOBhLDvyJAgrMw&heading=253&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -126.346,
+        -428.322,
+        1.53588974175501,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ge_a-YVjAetZ0GpHs-rR_g&heading=252&pitch=3&fov=86",
+      "observation": "Low white fence by blue gable ahead to left, brick steps and large trees closer. Pole with street lamp and black wires, parking restriction across on right. White line near far T.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -126.346,
+        -428.322,
+        -1.605702911834783,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ge_a-YVjAetZ0GpHs-rR_g&heading=72&pitch=3&fov=86",
+      "observation": "Low black metal fence at red brick building on left with clipped hedges and trees. Red fire hydrant on grass below wires right of street, porch row beyond.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a low metal fence, the red hydrant, wires and a parking restriction farther west.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Measure the metal fence break against the entrance to the brick building."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "south-x-01",
+  "name": "South Stanworth Drive near Bayard Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -499.673,
+        -597.243
+      ],
+      [
+        -431.35,
+        -615.62
+      ],
+      [
+        -424.697,
+        -616.828
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -456.255,
+    -608.355,
+    -1.3089969389957472,
+    0.05235987755982988
+  ],
+  "marker": [
+    -456.255,
+    -608.355
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Bayard rail",
+  "scope": "Compare the low rail, crossing near the entrance and transition from lawns to parking.",
+  "remaining": "The full head-in parking layout and blue accessibility signs have no independent depth measurement. The grass forecourts remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Parking edge from the east",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MxBZW6lLInEGgiRxaqKJGQ&heading=240&pitch=3&fov=86"
+    },
+    {
+      "label": "South Stanworth intersection and curved shelter roof",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y6SJkiKzT-roMA5LGlW08w&heading=345&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -456.255,
+        -608.355,
+        -1.3089969389957472,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4CYkMR8GYavQ8OPmgUkBug&heading=55&pitch=3&fov=86",
+      "observation": "Light gabled houses with dark trim on both sides, short split rail on right beside service box, head-in stalls tucked into right lawn, cars along left curb.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -456.255,
+        -608.355,
+        1.8325957145940461,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4CYkMR8GYavQ8OPmgUkBug&heading=235&pitch=3&fov=86",
+      "observation": "Facing Bayard, rows of marked head-in spaces either side. Blue accessibility signs and markings, clipped hedge at right, zebra markings by brick return before red stop and tall pole at junction.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Retained the modeled entrance crossing and split rail. Added the white curbside outline farther along the approach and matched pale block finishes near the lane.",
+  "files": [
+    "south-review.js",
+    "road-markings.js",
+    "stanworth-fronts.js",
+    "stanworth-review.js",
+    "bayard-stanworth.js"
+  ],
+  "nextReview": "Measure the first accessible bay from the return of the split rail."
+}

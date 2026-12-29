@@ -1,0 +1,81 @@
+{
+  "id": "leigh-x-01",
+  "name": "Leigh Avenue from Witherspoon Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        15.714,
+        -822.405
+      ],
+      [
+        -95.273,
+        -820.684
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -39.689,
+    -820.233,
+    1.5882496193148399,
+    0.06981317007977318
+  ],
+  "marker": [
+    -39.689,
+    -820.233
+  ],
+  "offset": [
+    -8,
+    -64
+  ],
+  "label": "Leigh east",
+  "scope": "The western ramp of the Witherspoon crossing and the first block of Leigh Avenue toward John Street.",
+  "remaining": "The poles are upright and approximately spaced. The grade changes at the steps, porch lattice and clipped hedges remain simplified. The street blades are on a different corner.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "5 Leigh shows a one-way arrow at the northwest corner, street blades opposite, ramps and a freestanding sculpture by Avalon.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0CsEJAd-jIheKTKYfB8RTQ&heading=70&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -39.689,
+        -820.233,
+        1.5882496193148399,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bxBhkVSuiaY8knz7Z6OJXQ&heading=249&pitch=4&fov=90",
+      "observation": "A leaning pole and a bundle of wires run past the gray gable and yellow porch on the left. A red hydrant stands by the curb. The right side has a blue door, parked cars and a speed sign.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -39.689,
+        -820.233,
+        4.729842272904633,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bxBhkVSuiaY8knz7Z6OJXQ&heading=69&pitch=4&fov=90",
+      "observation": "The view back to Witherspoon has pale porches and hedges on the left. Low concrete walls step up to white stairs and two tall conifers on the right. The wires lead back toward Avalon.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the south-side wire run, hydrant, one-way arrow at the north corner and the 25 mph panel farther west.",
+  "files": [
+    "leigh-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau.js"
+  ],
+  "nextReview": "Use a view from across Witherspoon to place the Leigh street blades relative to the southern pole and curb ramp."
+}

@@ -1,0 +1,94 @@
+{
+  "id": "east-x-02",
+  "name": "East Stanworth Drive toward North Stanworth Drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -223.348,
+        -692.115
+      ],
+      [
+        -224.43,
+        -745.92
+      ],
+      [
+        -227.48,
+        -753.25
+      ],
+      [
+        -231.31,
+        -759.45
+      ],
+      [
+        -235.78,
+        -763.9
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -222.914,
+    -727.255,
+    0.017453292519943295,
+    0.05235987755982988
+  ],
+  "marker": [
+    -222.914,
+    -727.255
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Garage bend",
+  "scope": "Connector at the garage bend. The North Stanworth Drive panorama label applies to the imagery, and the route follows the mapped East Stanworth segment.",
+  "remaining": "Apron widths, steps, door subdivisions and the hydrant setback need direct measurements.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "North through the crossing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9Zq3o-7_Q6J03nhDDkIWzA&heading=357&pitch=3&fov=86"
+    },
+    {
+      "label": "Red garage gable from beyond the bend",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bPIL7OBzbIVC1c8Gocj19A&heading=69&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -222.914,
+        -727.255,
+        0.017453292519943295,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XNvslx3i6toa3Sf96aum7Q&heading=339&pitch=3&fov=86",
+      "observation": "Red hydrant beside path on left and black handrails beyond. Road curves left past several small red brick gables with grey roofs, white garage doors and aprons.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -222.914,
+        -727.255,
+        -3.12413936106985,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XNvslx3i6toa3Sf96aum7Q&heading=159&pitch=3&fov=86",
+      "observation": "Unmarked street apart from white parking dividers and edge. Left garage wall and black lamp, wood fence behind perpendicular bays and tall trees. Pale houses opposite.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Placed a second hydrant along the inside approach. Kept the bend and the garage section free of a center stripe.",
+  "files": [
+    "east-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the hydrant position against the break in the garage row."
+}

@@ -1,0 +1,97 @@
+{
+  "id": "terhune-x-06",
+  "name": "Terhune Road at Dempsey Avenue and the houses near 177",
+  "label": "Dempsey",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        601.6709,
+        -1516.0739
+      ],
+      [
+        621.27,
+        -1514.75
+      ],
+      [
+        707.4512,
+        -1509.254
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    656.498,
+    -1514.248,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    656.3868,
+    -1512.5105
+  ],
+  "offset": [
+    -18,
+    -44
+  ],
+  "scope": "The entrance to Dempsey, the change from sidewalk to lawn and the two facing houses visible from 170 and 177.",
+  "remaining": "The estimated eaves are 6.49 m south and 6.68 m north. Roof profiles, paint, porch depths, garage openings and window groups are generic. Tree cover obscures the north ridge.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The streetlight and lawn beyond Dempsey from 163",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mHmCo8cJ1ZDOnR9SD-wS7A&heading=75&pitch=1&fov=72"
+    },
+    {
+      "label": "The south pair from 170",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y_KrRYe7T0kACoNEXXbi3A&heading=144&pitch=5&fov=86"
+    },
+    {
+      "label": "Two floors above the south lawn at 177",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8ccUl4HzS5MMV7MAyaojug&heading=164&pitch=5&fov=78"
+    },
+    {
+      "label": "Two levels on the opposite side",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8ccUl4HzS5MMV7MAyaojug&heading=344&pitch=5&fov=78"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        656.498,
+        -1514.248,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y_KrRYe7T0kACoNEXXbi3A&heading=74&pitch=3&fov=86",
+      "observation": "Lawns and drives run up to both curbs. A pale two-storey house with dark-framed glazing stands left of a utility pole. On the right another two-storey house has blue shutters and a projecting gable.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        656.498,
+        -1514.248,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y_KrRYe7T0kACoNEXXbi3A&heading=254&pitch=3&fov=86",
+      "observation": "The double yellow breaks at the right-hand side street. A single curved lamp arm reaches out from the pole there. Grass meets both curbs, with a pale walk beyond the corner.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The south house was four storeys and the north one was one. Both views from 177 show two levels. Lowered the south roof and raised the north one on their mapped plans. Added the corner lamp arm, a break in the double yellow and grass up to the curb beyond Dempsey, with openings for paths and drives.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the front gable and attached garage widths at 177 and measure the ridge behind the tree opposite."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "state-x-11",
+  "name": "State Road at the south woodland edge",
+  "label": "South woods",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        225.991,
+        -1743.303
+      ],
+      [
+        227.41,
+        -1745.81
+      ]
+    ],
+    [
+      [
+        227.41,
+        -1745.81
+      ],
+      [
+        297.983,
+        -1866.859
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    261.491,
+    -1811.349,
+    -0.523599,
+    0.05236
+  ],
+  "marker": [
+    264.573,
+    -1809.552
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "North of the shopping court to the dense woodland along the west shoulder.",
+  "remaining": "The west ditch depth, utility spans, precise position of the speed sign and view through the vegetation are estimates. Both curbs and the east concrete walk remain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach to the 35 sign · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LADQAJb11Y0Bbaw3b7SE_g&heading=10&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        261.491,
+        -1811.349,
+        -0.523599,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6FE3Ni_dLdSP-2jb5yXWXw&heading=10&pitch=3&fov=86",
+      "observation": "White lines flank the double yellow and leave a slightly wider shoulder on the left. Timber poles, a ditch and thick shrubs line the woodland. Shrubs also screen the right side.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        261.491,
+        -1811.349,
+        2.617994,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6FE3Ni_dLdSP-2jb5yXWXw&heading=190&pitch=3&fov=86",
+      "observation": "Wires run above the wooded right verge. On the left only a sliver of a white building shows through the trees.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Continued the grassy verge and overhead wires from opposite the stores. Added low foliage below the tree canopy and a 35 sign from the nearer approach at 50 County Road 533.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check where the east grass verge begins by the last parking entrance."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "harris-x-01",
+  "name": "Harris Road at Franklin Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        261.44,
+        -725.82
+      ],
+      [
+        261.67,
+        -731.54
+      ]
+    ],
+    [
+      [
+        261.67,
+        -731.54
+      ],
+      [
+        264.234,
+        -799
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    261.756,
+    -751.63,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    261.756,
+    -751.63
+  ],
+  "offset": [
+    -88,
+    0
+  ],
+  "label": "Harris south",
+  "scope": "From the Franklin crossing past the first pair of porches, seen near 6 Harris.",
+  "remaining": "The pair and the closer view date from September 2019. The current state of the opposite lot and exact pole offsets are unknown. The house fronts remain estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Closer look across Franklin from 2 Harris",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2WHN1iHntwrDkjTz3dPYnw&heading=162&pitch=-1&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        261.756,
+        -751.63,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vmS-BC24A3OwjOar9fQsXQ&heading=342&pitch=2&fov=82",
+      "observation": "Twin walks run north behind narrow grass verges. Trees, a timber pole and red and green parking panels stand by cars on the east curb. On the left are dark siding, a pale garage and paired front porches.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        261.756,
+        -751.63,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vmS-BC24A3OwjOar9fQsXQ&heading=162&pitch=2&fov=82",
+      "observation": "The short double yellow line reaches a white stop stripe before seven wide bars across Harris. A stop sign and red hydrant stand to the right. A second crossing heads over Franklin at left toward an open paved lot.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Corrected the six-bar crossing to seven, added the stop, hydrant and yellow approach, and carried the overhead line north along the east curb. Curbside parking is illustrative.",
+  "files": [
+    "harris-review.js",
+    "road-markings.js",
+    "approaches.js",
+    "nassau-furniture.js"
+  ],
+  "nextReview": "Find a newer view from Franklin across the stop line to check the hydrant setback and whether the far parking edge still aligns with the crossing."
+}

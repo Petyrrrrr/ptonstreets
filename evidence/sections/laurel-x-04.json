@@ -1,0 +1,89 @@
+{
+  "id": "laurel-x-04",
+  "name": "Laurel Road just north of Jefferson",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        434.784,
+        -1950.101
+      ],
+      [
+        493.89,
+        -2024.416
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    460.935,
+    -1981.987,
+    -0.6632251157578452,
+    0.05235987755982988
+  ],
+  "marker": [
+    460.935,
+    -1981.987
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Boards to pickets",
+  "scope": "The west board fence, gap and transition to white pickets. A view toward Jefferson separates the stop from the crossing behind it.",
+  "remaining": "The exact transition follows modeled drives. The fence height and evergreens are approximate. The basketball hoop looks movable.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Near stop line and two striped crossings from the south",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qrDWjQA4AV1kilgwGZRCEQ&heading=15&pitch=2&fov=84"
+    },
+    {
+      "label": "Opposite stop by the timber privacy fence",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Gvk0kymK1R9UH_XLm7Imxw&heading=197&pitch=2&fov=84"
+    },
+    {
+      "label": "Pickets and low split rails at the sidewalk turn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aPMclMJDvvjdEWg0MjnL7A&heading=29&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        460.935,
+        -1981.987,
+        -0.6632251157578452,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t9h4CB1-AUT_L_a7I-PRTg&heading=18&pitch=3&fov=86",
+      "observation": "Tall weathered wood fence on left backed by evergreens gives way to white pickets beyond the driveway. Pale two-storey with dark shutters on right behind lawn. Narrow paths either side, wires on right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        460.935,
+        -1981.987,
+        2.478367537831948,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t9h4CB1-AUT_L_a7I-PRTg&heading=198&pitch=3&fov=86",
+      "observation": "Double yellow stops at zebra crossing, STOP on right. Tall boards past the right driveway and a portable hoop nearby. Overgrown grass, utility poles and crossing wires on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the short yellow pair north of the Jefferson crossing and a weathered fence with evergreens west of the path. After the drive it changes to white pickets.",
+  "files": [
+    "laurel-review.js",
+    "road-markings.js",
+    "jefferson-north.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the board fence end from the driveway between the two fence styles."
+}

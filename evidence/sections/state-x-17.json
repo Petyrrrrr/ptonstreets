@@ -1,0 +1,79 @@
+{
+  "id": "state-x-17",
+  "name": "State Road at the Ewing Street turn",
+  "label": "Ewing turn",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        602.433,
+        -2366.314
+      ],
+      [
+        628.42,
+        -2407.56
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    625.44,
+    -2396.571,
+    -0.558505,
+    0.05236
+  ],
+  "marker": [
+    622.617,
+    -2398.349
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "The last State Road approach up to the Ewing Street centerline.",
+  "remaining": "The meadow edge, distant gable, pole locations and changes in timber color are approximate. The July view looks back from beyond the modeled State Road limit.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking back across the split · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8F2TISZJSplZLBajBAp3EA&heading=192&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        625.44,
+        -2396.571,
+        -0.558505,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=u-JggOaT32ynVtL5JhCvEg&heading=12&pitch=3&fov=86",
+      "observation": "A stop bar fronts the right-hand junction, where the double yellow breaks. Wires cross above the turn. Dark boards and newer cedar line the left side opposite an open meadow.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        625.44,
+        -2396.571,
+        2.583087,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=u-JggOaT32ynVtL5JhCvEg&heading=192&pitch=3&fov=86",
+      "observation": "Low evergreens and a utility pole stand to the left. Three colors of plank fencing run along the right. White lines mark both shoulders.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Stopped the State Road yellow pair short of the turn. Added the three fence tones with a house path gap, the low hedge and a transverse utility span. Side street markings are separate.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the west fence break and the direction of the transverse wires from the Ewing approach."
+}

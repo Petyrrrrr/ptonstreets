@@ -1,0 +1,85 @@
+{
+  "id": "race-x-01",
+  "name": "Race Street south of Birch Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -347.515,
+        -825.02
+      ],
+      [
+        -349.21,
+        -887.17
+      ],
+      [
+        -349.27,
+        -889.23
+      ],
+      [
+        -349.266,
+        -889.989
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -348.869,
+    -866.839,
+    0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    -348.869,
+    -866.839
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Race south",
+  "scope": "Short center markings, the stop and both legs of the Birch crossing.",
+  "remaining": "The exact start of each yellow pair and the hedge return are estimates. Trees can obscure the stop sign.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach from the field side",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b31Ew2o4lAVYwMtG10TKLQ&heading=159&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -348.869,
+        -866.839,
+        0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XrqtV2aIwrC6RiUPusBxOQ&heading=338&pitch=3&fov=86",
+      "observation": "Double yellow with stop line and white zebra before a stop on right. High wires over the junction and a squared hedge along the walk to left. More yellow beyond crossing.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -348.869,
+        -866.839,
+        -3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=XrqtV2aIwrC6RiUPusBxOQ&heading=158&pitch=3&fov=86",
+      "observation": "Parallel parking to left below trees, restriction sign across on right. Middle briefly unmarked before double yellow resumes at the far junction.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Matched the short double-yellow approach, added a hedge and kept the opening between the painted sections. Continued utility wires over the crossing.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Measure the bare section between yellow markings south of the Birch stop."
+}

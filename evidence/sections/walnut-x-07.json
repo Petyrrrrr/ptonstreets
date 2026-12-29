@@ -1,0 +1,91 @@
+{
+  "id": "walnut-x-07",
+  "name": "Walnut Lane by the northern stop line",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        761.18,
+        -1667.759
+      ],
+      [
+        762.39,
+        -1698.76
+      ],
+      [
+        762.74,
+        -1707.81
+      ],
+      [
+        763.26,
+        -1719.54
+      ],
+      [
+        764.689,
+        -1764.084
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    761.48,
+    -1727.299,
+    -0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    761.48,
+    -1727.299
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Upper stop",
+  "scope": "Opposing stop bars, short pairs of center markings and the unstriped crossing.",
+  "remaining": "The gutter structures, hedge corners and arm lengths are estimates from 2019. There is no basis for a new striped crossing here.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Opposing stop bar, hydrant-free hedge corner and wire crossing",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PO3gR_JWaG8mZ6QHByX6TA&heading=344&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        761.48,
+        -1727.299,
+        -0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P2ZuVWjh265Bgzvshe8toQ&heading=342&pitch=3&fov=86",
+      "observation": "Double yellow ends just ahead. Dark drive and dense cover to left. Pale split-level, shrubs and grassy edge on right with wires. No continuous sidewalk visible.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        761.48,
+        -1727.299,
+        3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P2ZuVWjh265Bgzvshe8toQ&heading=162&pitch=3&fov=86",
+      "observation": "White stop bar and stop sign to the right. Short paired yellow on both approaches. Iron drains in both gutters, hedges and wires crossing overhead, no zebra in this view.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added short double yellow approaches to the existing stop bars at Cuyler. Continued the grassy edges between corners, retaining the unstriped intersection and the pole line.",
+  "files": [
+    "walnut-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the north approach drain grates and stop line against a view from the opposite corner."
+}

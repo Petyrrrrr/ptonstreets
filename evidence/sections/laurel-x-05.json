@@ -1,0 +1,83 @@
+{
+  "id": "laurel-x-05",
+  "name": "Laurel Road at Mansgrove",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        493.89,
+        -2024.416
+      ],
+      [
+        502.42,
+        -2035.14
+      ],
+      [
+        548.82,
+        -2095.764
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    526.976,
+    -2066.739,
+    -0.6457718232379019,
+    0.05235987755982988
+  ],
+  "marker": [
+    526.976,
+    -2066.739
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "End of the walk",
+  "scope": "White pickets, corner and change from paths to grass on the way north. The side view shows the path turning with the cross street.",
+  "remaining": "Grass margins preserve the existing walkable area. Picket spacing and individual driveway cuts remain estimates. The mailbox is unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Pickets and low split rails at the sidewalk turn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aPMclMJDvvjdEWg0MjnL7A&heading=29&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        526.976,
+        -2066.739,
+        -0.6457718232379019,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GaFfyYtbg7oLtfLX57xe7g&heading=17&pitch=3&fov=86",
+      "observation": "Road narrows to open grass margins without visible paths. Black mailbox and dark driveway on the left by a white house with dark trim. Young ornamental trees and overhead lines on right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        526.976,
+        -2066.739,
+        2.4958208303518914,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GaFfyYtbg7oLtfLX57xe7g&heading=197&pitch=3&fov=86",
+      "observation": "Long white picket fence on right up to the corner. No path on this stretch. Left driveway near two poles, a lamp beyond the intersection and light sidewalks further on.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Carried the lower pickets beyond Mansgrove and replaced the false continuous walks north of the junction with grass between drives.",
+  "files": [
+    "laurel-review.js",
+    "road-markings.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Measure where the path rounds the tree and low rail on the southeast corner."
+}

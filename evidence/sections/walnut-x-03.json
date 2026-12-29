@@ -1,0 +1,92 @@
+{
+  "id": "walnut-x-03",
+  "name": "Walnut Lane approaching Valley Road from the south",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        743.751,
+        -1203.911
+      ],
+      [
+        747.17,
+        -1293.27
+      ],
+      [
+        747.3,
+        -1296.46
+      ],
+      [
+        747.56,
+        -1303.33
+      ]
+    ]
+  ],
+  "radius": 7.12,
+  "pose": [
+    746.498,
+    -1257.892,
+    -0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    746.498,
+    -1257.892
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Valley south",
+  "scope": "The painted advance warning, paired stop faces and ladder crossing. A closer 2026 view confirms two red supports under each face.",
+  "remaining": "A car hides part of the 2026 lane marking. The older pair still shows the double yellow. The western side street has a separate Valley review.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Red twin supports with cross-traffic plates on south arm",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VdkayJ-LBirass8jEij-SA&heading=344&pitch=2&fov=84"
+    },
+    {
+      "label": "Valley Road from west of Walnut",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BflXyhJ0nPBZk6Fx5zkMiw&heading=73&pitch=1&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        746.498,
+        -1257.892,
+        -0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=es4mK_lvXQJSXEE055SKbQ&heading=342&pitch=3&fov=86",
+      "observation": "STOP then AHEAD on right lane, short double yellow up to stop bar, zebra and two red stops. White house with dark shutters behind clipped hedge and pole at right.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        746.498,
+        -1257.892,
+        3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=es4mK_lvXQJSXEE055SKbQ&heading=162&pitch=3&fov=86",
+      "observation": "White SPEED LIMIT 25 plate by the right path in front of wood boards. Hedge, poles and wires on left. Both sides have narrow grass strips and concrete paths.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the northbound STOP AHEAD marking, short paired yellow, two red-legged stop assemblies with yellow cross-traffic plaques, a return 25 plate and wood fence. Kept the original zebra and approach bar.",
+  "files": [
+    "walnut-review.js",
+    "valley-review.js",
+    "road-markings.js",
+    "roadside.js"
+  ],
+  "nextReview": "Check how far south the double yellow extends in an unobstructed recent view."
+}

@@ -1,0 +1,171 @@
+{
+  "id": "ewing-x-13",
+  "name": "Ewing Street at Mount Lucas Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        831.8558,
+        -2159.5057
+      ],
+      [
+        829.62,
+        -2176.68
+      ]
+    ],
+    [
+      [
+        829.62,
+        -2176.68
+      ],
+      [
+        826.91,
+        -2192.37
+      ]
+    ],
+    [
+      [
+        826.91,
+        -2192.37
+      ],
+      [
+        823.7,
+        -2205.37
+      ]
+    ],
+    [
+      [
+        823.7,
+        -2205.37
+      ],
+      [
+        818.99,
+        -2217.52
+      ]
+    ],
+    [
+      [
+        818.99,
+        -2217.52
+      ],
+      [
+        816.39,
+        -2221.74
+      ]
+    ],
+    [
+      [
+        816.39,
+        -2221.74
+      ],
+      [
+        813.12,
+        -2227.04
+      ]
+    ],
+    [
+      [
+        813.12,
+        -2227.04
+      ],
+      [
+        806.41,
+        -2235.33
+      ]
+    ],
+    [
+      [
+        806.41,
+        -2235.33
+      ],
+      [
+        805.6,
+        -2236.38
+      ]
+    ],
+    [
+      [
+        805.6,
+        -2236.38
+      ],
+      [
+        804.6,
+        -2237.69
+      ]
+    ],
+    [
+      [
+        804.6,
+        -2237.69
+      ],
+      [
+        788.6292,
+        -2258.2031
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    819.594,
+    -2210.158,
+    0.3665191429188092,
+    0.03490658503988659
+  ],
+  "marker": [
+    819.594,
+    -2210.158
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "640 Ewing",
+  "scope": "Both Ewing approaches to the signal, including the east path and the low wall to the west.",
+  "remaining": "The bar offsets, wall length and warning position are estimated from the approaches. The signal arms, individual homes and concrete ramps are still schematic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "642 Ewing looking back across Mount Lucas",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dBse2ZHJgxP574L3WbNHOQ&heading=122&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        819.594,
+        -2210.158,
+        0.3665191429188092,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ieS1f9C_iQDfruEihW_FfQ&heading=319&pitch=2&fov=82",
+      "observation": "Ladder crossings meet all four arms. A white stop bar is visible ahead on the right. Overhead traffic lights, green street blades on the left and concrete ramp panels frame the crossing. The view at 642 confirms the silver masts and painted approaches.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        819.594,
+        -2210.158,
+        3.5081117965086026,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ieS1f9C_iQDfruEihW_FfQ&heading=139&pitch=2&fov=82",
+      "observation": "A dark path follows the left curb by open grass. The right white line passes a CAUTION HIDDEN DRIVEWAYS diamond against a low gray block wall and single-storey brown houses.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the two Ewing stop bars behind the existing ladder markings. The eastern asphalt path leads to the corner apron. Added the west warning and block wall. The signal geometry and Mount Lucas markings are handled separately.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the stop bar setback on each Ewing approach from side views along Mount Lucas and compare the ramp returns against the path end."
+}

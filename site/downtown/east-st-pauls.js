@@ -284,6 +284,12 @@ function churchyard(h,e,X,Z){
   at(X,Z);
   box(0,.032,1.133,10.776,1.062,2.61,0xdbd4c4,'concrete',1.782);
   stair(0,4.349,.139,6,10.646,.32,.159);
+  // Central and outer wrought-iron handrails along the broad church entrance steps.
+  for(const u of [-4.6,0,4.6]){
+   pole(u,1.06,2.35,.025,.92,0x2a2c2b,.025,6);
+   pole(u,.16,4.28,.025,.92,0x2a2c2b,.025,6);
+   face([u-.022,1.95,2.35],[u+.022,1.95,2.35],[u+.022,1.05,4.28],[u-.022,1.05,4.28],0x2a2c2b);
+  }
   for(const s of [-1,1]){
    box(s*5.478,.073,1.818,.417,1.251,4.202,0xefebe4,stone,wallScale);
    box(s*5.481,1.298,1.817,.488,.103,4.304,limestone);
@@ -348,7 +354,11 @@ function school(h,e){
   shell(558.886,569.46,-23.438,32.789,6.196,brick,buff,0,2.461);
   gable(0,0,10.574,32.817,6.196,3.453,brick,buff,roof,trim,.138);
   for(const [x,w] of [[-3.241,1.069],[-1.951,1.069],[1.955,1.069],[3.241,1.069]]){
-   for(const y of [1.055,3.95])sash(x,y,w,1.627,trim,.007,2,3,0x68747a);
+   for(const y of [1.055,3.95]){
+    sash(x,y,w,1.627,trim,.007,2,3,0x68747a);
+    box(x,y-.08,.07,w+.16,.09,.16,limestone);
+    box(x,y+1.65,.05,w+.14,.11,.13,0xd8cbb4);
+   }
   }
   sash(0,6.736,1.267,.861,trim,.011,3,2,0x4a5b68);
   box(0,.029,.022,10.531,.696,.121,0xcfbfa1);
@@ -370,6 +380,8 @@ function school(h,e){
    sash(s*4.059,.426,2.415,6.29,0x9eabae,.019,3,7,0x566f80);
    box(s*2.698,.044,.036,.268,6.885,.211,trim);
    door(s*.618,.259,.11,1.196,2.274,0x52616a,'glazing',.815);
+   box(s*1.58,1.98,.16,.11,.26,.13,0x2c3233);
+   wall(s*1.58,2.02,.23,.065,.15,0xffe4ad);
   }
   box(0,-.179,.21,2.781,.437,.566,limestone);
   box(0,2.545,.098,5.271,1.106,.281,0xeadcc6);

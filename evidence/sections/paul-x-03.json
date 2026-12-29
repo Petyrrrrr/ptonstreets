@@ -1,0 +1,90 @@
+{
+  "id": "paul-x-03",
+  "name": "Paul Robeson Place at the Chambers approach",
+  "label": "Court signal",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -227.4419,
+        -327.7077
+      ],
+      [
+        -222.64,
+        -326.55
+      ],
+      [
+        -215,
+        -322.8
+      ],
+      [
+        -213.4826,
+        -321.7575
+      ]
+    ]
+  ],
+  "radius": 5.84,
+  "pose": [
+    -220.655,
+    -324.025,
+    -1.989675,
+    0.05236
+  ],
+  "marker": [
+    -220.0407,
+    -325.2742
+  ],
+  "offset": [
+    -34,
+    -22
+  ],
+  "scope": "The short signal approach between the blue basketball court and the Chambers corner opposite the church.",
+  "remaining": "The church crossing paint is worn. Its spacing and the exact stop line angle remain estimates. Orange work mesh near the lights was temporary.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Court and approach looking east",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=90&pano=EEXvhegLzWBNeOKFT3zGtg"
+    },
+    {
+      "label": "Chambers approach to the signals",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=333&pitch=3&fov=90&pano=qW123BaqA42TKnTTlBaOvQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -220.655,
+        -324.025,
+        -1.989675,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Suryu0B4yO-1k9AKfXuUbQ&heading=94&pitch=3&fov=86",
+      "observation": "A white stop line, lane divider and part of a painted arrow precede the signal. The church with two gables is beyond the left crossing. A yellow pedestrian sign and arrow point to faded zebra bars on the far side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -220.655,
+        -324.025,
+        1.151917,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Suryu0B4yO-1k9AKfXuUbQ&heading=274&pitch=3&fov=86",
+      "observation": "The blue court, black mesh fence, large trunks and concrete sidewalk run along the right side. Wires pass a timber pole at the left corner. A low weathered wooden fence and red brick wall follow that curb.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the stop line and divider before the church junction, retaining the existing arrow and the crossing beyond the signal.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate the pedestrian warning and separate yellow arrow relative to the existing far-side signal pole."
+}

@@ -5,28 +5,28 @@ const {PI,sin,cos}=Math;
 const chalk=0xf6f3e8,ivory=0xefe8da,iron=0x283333,stone=0xb6a692;
 const green=0x304639,slate=0x535862,roof=0x444d53;
 
-function garden(h,frontage,atInn){
+function villaGarden(h,frontage){
  const {box,xyz,quad,floor,plant}=h;
  const {set}=frontage;
- const reach=atInn?14.76:12.834,porch=atInn?3.071:.268;
- const gate=atInn?0:1.086;
+ const reach=12.834,porch=.268;
+ const gate=1.086;
  set();
- const width=atInn?18.889:18.465;
- const from=atInn?2.487:-1.521,to=reach-1.48;
+ const width=18.465;
+ const from=-1.521,to=reach-1.48;
  box(0,.042,(to+from)/2,width,.699,to-from,0x958371,'masonry',1.292);
  floor(0,.748,(to+from)/2,width-.01,to-from-.01,0xb4b98f,'grass',3.42,2.169);
- const walk=atInn?2.746:2.468;
+ const walk=2.468;
  floor(gate,.769,(to+porch)/2,walk,to-porch+.197,0xcbbda9,'concrete',1.373,5.337);
  for(let j=0;j<4;j++){
   const top=.769-.155*j;
   box(gate,.027,to+.177+j*.357,walk+.172,top-.027,.362,stone,'masonry',1.292);
   box(gate,top-.052,to+.188+j*.357,walk+.249,.062,.366,0xd6ccba)
  }
- // Timber stairs under the villa roof and a stone flight at the inn.
+ // Timber stairs under the villa roof.
  for(let j=0;j<5;j++){
   const top=1.492-.144*j;
-  box(gate,.732,porch+.162+j*.322,walk,top-.732,.327,atInn?stone:ivory);
-  box(gate,top-.034,porch+.172+j*.322,walk+.07,.043,.351,atInn?0xcbb9a3:chalk)
+  box(gate,.732,porch+.162+j*.322,walk,top-.732,.327,ivory);
+  box(gate,top-.034,porch+.172+j*.322,walk+.07,.043,.351,chalk)
  }
  for(const k of [-1,1]){
   const x=gate+k*(walk/2-.041);
@@ -35,33 +35,11 @@ function garden(h,frontage,atInn){
    const p=(s,y)=>xyz(x,t-r*s+y,f+d*s);
    quad(p(0,.802),p(1,.802),p(1,.872),p(0,.872),tint)
   }
-  if(!atInn)rail(to,.77,1.446,.607,iron);
-  rail(porch,1.602,1.67,.721,atInn?iron:chalk);
-  if(!atInn){
-   const [a,,b]=xyz(gate+k*3.883,0,to-1.297);
-   plant(a,b,2.182,1.863,0x637f45,17);
-   plant(a+.15,b+.317,1.486,1.412,0x728552,10);
-   continue
-  }
-  // Inside edge of each flower bed curls toward the street. Use
-  // actual wall depth here since the beds are low enough to see over.
-  const arc=(i,q,y)=>{
-   const a=i*PI/24;
-   return xyz(k*(1.598+(2.419+q)*(1-cos(a))),y,to-1.243+(2.46+q)*sin(a))
-  };
-  for(let i=0;i<12;i++){
-   const j=i+1;
-   for(let q of [0,-.601]){
-    quad(arc(i,q,.055),arc(j,q,.055),arc(j,q,.86),arc(i,q,.86),stone,'masonry',.248,.61)
-   }
-   quad(arc(i,.049,.892),arc(j,.049,.892),arc(j,-.668,.892),arc(i,-.668,.892),0xd7c8ae);
-   const [a,,b]=arc(i,-.378,.936);
-   plant(a,b,1.094,.417,0x809458,5);
-   plant(a+.023,b,1.288,.197,i%3?0xeca89b:0xe8e0c6,5)
-  }
-  box(k*6.658,.02,to+.804,5.159,.849,.688,stone,'masonry',1.251);
-  box(k*6.648,.831,to+.793,5.224,.117,.816,0xccbca8);
-  frontage.hedge(k*6.651,to+.522,4.985,1.179,.621,0x75894c)
+  rail(to,.77,1.446,.607,iron);
+  rail(porch,1.602,1.67,.721,chalk);
+  const [a,,b]=xyz(gate+k*3.883,0,to-1.297);
+  plant(a,b,2.182,1.863,0x637f45,17);
+  plant(a+.15,b+.317,1.486,1.412,0x728552,10)
  }
 }
 
@@ -116,106 +94,420 @@ function tenBayard(h,front){
   }
  }
  rail(-3.451,.093,1.658,6.123);rail(4.416,.099,1.653,3.658);
- garden(h,f,false);
+ villaGarden(h,f);
  hedge(-6.422,8.572,4.477,1.413,.953);
  hedge(7.162,8.741,4.037,1.493,.99);
  floor(12.439,.051,-7.263,3.289,40.364,0x989491,'asphalt',1.431,15.224);
  h.at()
 }
 
-function veranda(h,front){
- const {box,wall,quad,xyz,pole,sash,directory}=h;
- const f=front(h,-467.332,-120.795,1.66944);
- const {set,block,ends,window,chimney,lateral,column,door,rail,hedge}=f;
+const siding=0xc8baaa,wood=0x50372c,stonework=0xaba6a0,cap=0xd0c9bc;
+const porch=3.074,deck=1.629;
+
+// The road falls toward the driveway. Keep the house, square posts
+// and projecting upper bay on one datum above the sloping foundation.
+function hotel(h,f){
+ const {box,wall,quad,xyz,sash}=h;
+ const {set,block,ends,chimney,lateral}=f;
  // The long back extension recedes from both corners of the main
  // façade. Its roof turns perpendicular to the original gambrel.
- block(-1.428,-10.669,13.86,8.616,7.808,ivory);
- f.gable(-1.433,-10.69,13.838,8.62,7.81,11.987,ivory);
+ block(-1.428,-10.669,13.86,8.616,7.808,siding);
+ f.gable(-1.433,-10.69,13.838,8.62,7.81,11.987,siding);
  ends(-1.428,-10.669,13.86,8.616,3,[1.854,5.179]);
- block(.078,-19.07,5.934,3.511,7.846,ivory);
- f.gable(.078,-19.07,5.934,3.511,7.846,10.667,ivory);
- block(-9.11,-6.987,2.284,13.54,4.167,ivory);
- block(0,0,15.993,11.618,7.834,chalk,h.boards,1.462,1.611);
- lateral(0,0,15.993,11.618,7.831,12.083,chalk,10.936,0x666760);
+ block(.078,-19.07,5.934,3.511,7.846,siding);
+ f.gable(.078,-19.07,5.934,3.511,7.846,10.667,siding);
+ block(-9.11,-6.987,2.284,13.54,4.167,siding);
+ block(0,0,15.993,11.618,7.834,siding,h.boards,1.462,1.611);
+ lateral(0,0,15.993,11.618,7.831,12.083,siding,10.936,0x666760);
  ends(0,0,15.993,11.618,4,[2.044,5.337]);
  for(let k of [-1,1]){
-  for(let z of [-3.412,-8.313])chimney(k*2.37,z,10.765,12.91,.849);
-  for(let a of [3.211,6.218]){
+  chimney(k*1.973,-3.412,10.765,12.91,.849);
+  for(let a of [3.537,6.473]){
    const u=k*a;
-   sash(u,2.127,1.322,1.817,.014,{cols:3,rows:6,shutter:green});
-   sash(u,5.077,1.271,1.991,.018,{cols:3,rows:6,shutter:green})
+   sash(u,2.127,1.241,1.817,.014,{cols:3,rows:6,shutter:green});
+   sash(u,5.077,1.176,1.991,.018,{cols:3,rows:6,shutter:green})
   }
  }
- // Three low shed dormers stand just in front of the change of pitch.
+ // The center dormer is paired. The side dormers each have one light.
  for(let u of [-5.224,0,5.224]){
-  const w=u?2.687:3.246;
-  box(u,8.131,-.806,w,1.681,2.181,chalk);
-  box(u,9.784,-.801,w+.302,.103,2.352,roof);
-  for(let k of [-1,1])window(u+k*w*.212,8.28,w*.339,1.314,.288)
+  const w=u?1.636:3.046;
+  box(u,8.031,-.806,w,1.781,2.181,siding,h.boards,1.462);
+  box(u,9.716,-.801,w+.205,.101,2.331,chalk);
+  box(u,9.812,-.801,w+.302,.103,2.394,roof);
+  for(let x of u?[u]:[-.694,.694])sash(x,8.285,1.12,1.333,.284,{rows:4})
  }
- // Centered square bay above a dark, shallow standing-seam roof.
- box(0,4.597,.923,4.332,3.157,2.087,chalk,h.boards,1.433);
- box(0,7.643,.962,4.727,.262,2.306,ivory);
- for(let i of [-1,1]){
-  sash(i*.747,4.891,1.101,2.317,1.987,{rows:6});
-  set(2.166*i,.896,i*PI/2);window(0,4.921,1.092,2.224);
-  set()
+ // The two angled cheeks carry narrower sashes. Each projects clear
+ // of the porch roof, whose seams stop at the base of this bay.
+ const shape=[[-2.319,-.071],[-1.509,2.117],[1.509,2.117],[2.319,-.071]];
+ function rim(y,t,lip,tint,key){
+  const p=(i,Y)=>xyz(shape[i][0]+(i<2?-lip:lip),Y,shape[i][1]+lip);
+  for(let i=0;i<3;i++)quad(p(i,y),p(i+1,y),p(i+1,y+t),p(i,y+t),tint,key,
+   (i===1?3.018:2.333)/1.462,t/1.462);
+  for(let Y of [y,y+t])quad(p(0,Y),p(1,Y),p(2,Y),p(3,Y),tint)
  }
- rail(0,2.211,4.747,3.594,.732);
- door(0,1.627,.022,1.667,2.116,green);
- box(0,.041,1.498,16.228,1.588,3.152,ivory,'Bank porch lattice',1.327);
- box(0,4.13,1.501,16.357,.154,3.382,chalk);
- const p=(u,f)=>xyz(u,4.323+.152*(3.464-f),f);
+ rim(4.482,3.197,0,siding,h.boards);
+ rim(4.623,.134,.069,chalk);
+ rim(7.458,.236,.081,ivory);
+ rim(7.689,.12,.147,chalk);
+ rim(7.808,.068,.161,roof);
+ for(let k of [-1,1]){
+  set();
+  sash(k*.696,4.974,1.103,2.089,2.12,{rows:6});
+  set(1.914*k,1.023,k*Math.atan2(2.188,.81));
+  sash(0,4.974,.947,2.089,0,{rows:6})
+ }
+ set();
+ // Recessed entry framed by a pair of pale casings on the dark porch.
+ f.door(0,deck,.022,1.667,2.116,wood);
+ box(0,-.018,1.498,16.228,deck+.018,3.152,0xb29c83,'Bank porch lattice',1.327);
+ box(0,deck-.14,1.537,16.31,.14,porch,wood);
+ box(0,4.13,1.557,16.478,.167,3.406,wood);
+ const p=(u,v,y=0)=>xyz(u,4.323+.152*(3.464-v)+y,v);
  quad(p(-8.267,3.472),p(8.267,3.472),p(8.267,-.116),p(-8.267,-.116),roof);
  for(let j=-14;j<=14;j++){
-  const u=j*.561;
-  quad(p(u,3.469),p(u,-.083),xyz(u,4.91,-.083),xyz(u,4.376,3.469),iron)
+  const u=j*.561,v=Math.abs(j)<3?2.105:-.083;
+  quad(p(u,3.469),p(u,v),p(u,v,.041),p(u,3.469,.041),iron)
  }
- box(0,4.237,3.401,16.669,.159,.183,iron);
- for(let u of [-7.786,-4.621,-1.762,1.762,4.621,7.786]){
-  column(u,2.779,1.631,4.164,.147);
-  for(let k of [-1,1])h.rake(u,3.689,u+k*.478,4.137,2.836,.074,chalk)
- }
- for(let k of [-1,1])rail(k*4.783,2.803,1.662,6.123,.782);
- garden(h,f,true);
- // The two small lights and the banner belong to the garden. Give
- // both faces of the banner original typography, without a crest.
- for(let s of [-1,1]){
-  const u=s*2.848;
-  pole(u,.66,11.189,.089,2.109,iron,.054,7);
-  pole(u,2.746,11.189,.113,.414,0xeee4bc,.177,6);
-  pole(u,3.149,11.189,.212,.183,iron,.051,6);
-  for(let i=0;i<6;i++){
-   const a=PI*i/3;
-   pole(u+.146*cos(a),2.755,11.189+.146*sin(a),.017,.41,iron,.017,4)
+ box(0,4.171,3.354,16.571,.167,.255,wood);
+ for(const k of [-1,1]){
+  const end=(f,y)=>p(k*8.267,f,y);
+  quad(end(3.472,0),end(-.116,0),end(-.116,-.177),end(3.472,-.177),wood);
+  for(let i of [1.781,4.714,7.817]){
+   const u=i*k;
+   box(u,deck,2.803,.249,4.147-deck,.276,wood);
+   for(let y of [deck,deck+.24,3.871,4.016])box(u,y,2.803,.326,.123,.347,wood);
+   for(let j of [-1,1]){
+    h.rake(u,3.483,u+j*.657,4.125,2.846,.087,wood);
+    h.rake(u,3.648,u+j*.486,4.125,2.932,.081,wood)
+   }
   }
-  hedge(s*5.737,11.491,5.673,1.138,.982);
-  hedge(s*2.148,8.266,1.202,1.366,.791,0x667a46)
+  ironRail(h,k*1.788,k*7.819,2.816,deck,deck,2)
  }
- const post=8.921;
- box(post,.025,13.291,.172,3.282,.168,green);
- box(post,2.976,12.616,.129,.134,2.009,green);
- pole(post,3.29,13.291,.152,.167,0xb09260,.036,6);
- for(let j of [-1,1])box(post,2.69,12.352+j*.392,.026,.299,.039,iron);
- box(post,1.029,12.352,.063,1.692,1.024,0xbe7a37);
- for(let s of [-1,1]){
-  set(post,12.352,s*PI/2);
-  wall(0,1.117,.043,.916,1.498,0xe2b66f);
-  h.mark('peacock',0,1.927,.055,.913,.196,0x3f3a29);
-  h.mark('inn',0,1.716,.056,.532,.191,0x403827);
-  wall(0,2.213,.054,.521,.022,0x8d7544)
+ // A small oval over the entry, lettering on the same atlas as the
+ // hanging panel. Omit the fine crest, which is hidden from the walk.
+ const oval=(q,z,a)=>xyz(.851*q*cos(a),3.976+.312*q*sin(a),z);
+ for(let i=0;i<24;i++){
+  const a=i*PI/12,b=a+PI/12;
+  quad(oval(0,3.502,a),oval(1,3.502,a),oval(1,3.502,b),oval(0,3.502,b),wood);
+  quad(oval(.921,3.512,a),oval(1,3.512,a),oval(1,3.512,b),oval(.921,3.512,b),0xbfa774)
  }
- // Red café umbrellas read through the tree on the south. The pale
- // canopy on the other side stops short of the mapped service lane.
- set();
- for(const [u,v,tint] of [[-6.956,5.719,0xb74238],[-4.849,8.316,0xb23e37],[6.311,5.259,chalk]]){
-  pole(u,.744,v,.037,2.869,iron,.037,6);
-  pole(u,3.072,v,1.594,.639,tint,.121,8);
-  pole(u,2.964,v,1.581,.117,tint,1.594,8);
-  pole(u,.759,v,.126,.626,iron,.079,7);
-  box(u,1.383,v,1.049,.074,1.051,0x897460)
+ h.mark('peacock',0,3.988,3.52,1.035,.163,chalk);
+ h.mark('inn',0,3.828,3.52,.466,.134,chalk)
+}
+
+// Inclined iron panels with narrow pickets and a continuous top rail.
+function ironRail(h,a,b,v,y,t,posts){
+ const {box,quad,xyz}=h;
+ const n=Math.ceil(Math.abs(b-a)/.136);
+ for(let j=0;j<=n;j++){
+  const q=j/n;
+  box(a+(b-a)*q,y+(t-y)*q+.122,v,.021,.741,.023,iron)
  }
- directory.push({name:'The Peacock Inn',address:'20 Bayard Ln',
+ for(let j=0;j<=posts;j++){
+  const q=j/posts;
+  box(a+(b-a)*q,y+(t-y)*q,v,.059,.926,.062,iron)
+ }
+ const p=(u,Y,d)=>xyz(u,Y,v+d);
+ for(let r of [.112,.85]){
+  for(let k of [-.028,.028])quad(p(a,y+r,k),p(b,t+r,k),p(b,t+r+.051,k),p(a,y+r+.051,k),iron);
+  quad(p(a,y+r+.051,-.028),p(b,t+r+.051,-.028),p(b,t+r+.051,.028),p(a,y+r+.051,.028),iron)
+ }
+}
+
+// Short level return then a sloping walk along the driveway. The
+// distant end is screened. Keep the drive clear around the back.
+function driveSide(h,f){
+ const {box,xyz,quad}=h;
+ f.set(7.926,0,PI/2);
+ const a=-3.068,b=-.891,c=10.539,d=1.127,last=.121;
+ const panel=(l,r,y,t)=>{
+  const p=(x,Y,z)=>xyz(x,Y,z);
+  quad(p(l,y,0),p(r,t,0),p(r,t,d),p(l,y,d),0x987f6c);
+  quad(p(l,y,d),p(r,t,d),p(r,-.017,d),p(l,-.017,d),0x887460,'Bank porch lattice',Math.abs(l-r),1.73);
+  ironRail(h,l,r,d-.086,y,t,Math.ceil((r-l)/2.36))
+ };
+ panel(a,b,deck,deck);
+ panel(b,c,deck,last);
+ box(a+.061,-.017,d/2,.124,deck+.017,d,wood);
+ for(let i=0;i<=5;i++){
+  const x=b+(c-b)*i/5,y=deck+(last-deck)*i/5;
+  box(x,-.017,d-.051,.17,y+.973,.151,wood);
+  box(x,y+.954,d-.051,.218,.073,.217,ivory)
+ }
+ f.set();
+ ironRail(h,7.809,8.98,2.815,deck,deck,1);
+ f.set(-8.019,0,-PI/2);
+ ironRail(h,.11,2.814,0,deck,deck,1);
+ f.set()
+}
+
+// Six visible stone risers at each end of the terrace. Rail posts sit
+// on treads, with a short level return at each end of the sloped bar.
+function flight(h,v,top,bottom,width,run){
+ const {box,quad,xyz}=h;
+ const rise=(top-bottom)/6;
+ for(let j=0;j<6;j++){
+  const y=top-rise*j,z=v+(j+.5)*run;
+  box(0,bottom-.036,z,width,y-bottom+.019,run+.006,stonework,'masonry',1.224);
+  box(0,y-.053,z+.013,width+.068,.053,run+.041,cap)
+ }
+ for(let k of [-1,1]){
+  const u=k*(width/2-.106);
+  for(let i of [0,2,5])box(u,top-i*rise-.014,v+(.5+i)*run,.048,.898,.05,iron);
+  const p=(q,d,r)=>xyz(u+d,top+.853-q*rise+r,v+(.5+q)*run);
+  for(let d of [-.034,.034])quad(p(0,d,0),p(5,d,0),p(5,d,.059),p(0,d,.059),iron);
+  quad(p(0,-.034,.059),p(5,-.034,.059),p(5,.034,.059),p(0,.034,.059),iron);
+  for(let i of [0,5])box(u,top+.853-i*rise,v+(i?5.933:.067)*run,.068,.059,run,iron)
+ }
+}
+
+function gardenLight(h,u,v){
+ const {pole,box}=h;
+ pole(u,-.013,v,.146,.396,iron,.11);
+ pole(u,.383,v,.091,1.666,iron,.054);
+ for(let y of [.388,1.949])pole(u,y,v,.103,.083,iron,.088);
+ pole(u,2.006,v,.081,.169,iron,.158,6);
+ pole(u,2.172,v,.141,.43,0xffedba,.214,6);
+ pole(u,2.589,v,.261,.066,iron,.256,6);
+ pole(u,2.648,v,.248,.162,iron,.049,6);
+ pole(u,2.81,v,.064,.078,iron,.02,6);
+ for(let i=0;i<6;i++){
+  const a=PI*i/3;
+  box(u+.166*cos(a),2.164,v+.166*sin(a),.024,.449,.024,iron)
+ }
+}
+
+function flower(h,u,y,v,i){
+ const {quad,xyz}=h;
+ const tint=[0xf4aaa2,0xf0d2c2,0xd95362,0xf9e1d0,0xf68185][i%5];
+ const r=.055+.017*cos(i*7);
+ const q=(x,a,z)=>xyz(u+r*x,y+r*a,v+r*z);
+ quad(q(-1,.25,0),q(0,-.8,.4),q(1,.36,0),q(.34,.76,-.18),tint);
+ quad(q(.07,.92,-1),q(.32,-.59,-.2),q(-.23,-.18,1),q(-.17,.78,.6),tint)
+}
+
+// Curl the retaining wall back toward the bottom steps. The entire
+// coping and its planting sit behind the independent western sidewalk.
+function borders(h,k,landing){
+ const {box,quad,xyz,pole,plant}=h;
+ const center=3.264,r=2.093,end=k===1?6.847:7.861;
+ const base=10.017,top=landing+.047;
+ const pt=(i,q,y)=>{
+  const a=i*PI/24;
+  return xyz(k*(center-(r+q)*cos(a)),y,base+(r+q)*sin(a))
+ };
+ // Preserve the original inn’s 436 leaf quads across these beds and
+ // the hedge by the drive to keep seeded planting stable farther north.
+ const pos=(u,v,y,R,col,n)=>{
+  const [x,,z]=xyz(u,0,v);
+  plant(x,z,y,R,col,n)
+ };
+ function roses(u,v,i){
+  const y=top+.118+.048*sin(1.831*i);
+  pos(u,v,y,.345,0xb0c183,5);
+  for(let j=0;j<4;j++){
+   const a=i*4+j;
+   flower(h,u+.149*cos(a*2),y+.167+.087*sin(a*5),v+.167*sin(a*2),a)
+  }
+ }
+ for(let i=0;i<12;i++){
+  const j=i+1;
+  for(let q of [0,-.554])quad(pt(i,q,-.022),pt(j,q,-.022),pt(j,q,top-.075),pt(i,q,top-.075),
+   stonework,'masonry',.218,.95);
+  for(let q of [.042,-.593])quad(pt(i,q,top-.095),pt(j,q,top-.095),pt(j,q,top),pt(i,q,top),cap);
+  quad(pt(i,.042,top),pt(j,.042,top),pt(j,-.593,top),pt(i,-.593,top),cap);
+  const hub=xyz(k*center,landing-.074,base);
+  quad(hub,pt(i,-.554,landing-.074),pt(j,-.554,landing-.074),hub,0xa5b281,'grass');
+  const a=(i+.5)*PI/24;
+  roses(k*(center-(r-.269)*cos(a)),base+(r-.269)*sin(a),i)
+ }
+ const w=end-center,u=k*(center+w/2);
+ box(u,-.016,base+1.022,w,landing-.022,2.046,stonework,'masonry',1.312);
+ box(u,top-.093,base+1.816,w+.036,.093,.631,cap);
+ for(let j=0;j<10;j++)roses(k*(center+w*(j+.5)/10),base+1.827,j+12);
+ for(let j=0;j<4;j++)pos(k*(2.749+(end-2.749)*j/4),11.043,landing+.233,.654,0x879761,7);
+ for(let j=0;j<2;j++)pos(k*1.819,6.345+j*1.682,landing+.236,.484,0x7f9a61,8);
+ // Urns flank the path clear of the handrails.
+ for(let v of [5.174,9.636]){
+  const x=k*1.766;
+  box(x,landing-.082,v,.53,.18,.533,iron);
+  pole(x,landing+.093,v,.207,.167,iron,.104);
+  pole(x,landing+.253,v,.105,.302,iron,.376,10);
+  pole(x,landing+.544,v,.404,.097,iron,.383,10);
+  pos(x,v,landing+.757,.448,0xb4cb85,9);
+  for(let j=0;j<7;j++)flower(h,x+.215*cos(j),landing+.96+.07*cos(7*j),v+.21*sin(j),j)
+ }
+ gardenLight(h,k*1.856,11.979);
+ for(let j=0;j<3;j++){
+  if(k===1){
+   const x=4.223+.654*sin(j*2.37),z=8.68+.613*cos(j*2.37);
+   pos(x,z,landing+3.294-.451*j,1.097,0x9aaf72,8);
+   for(let i=0;i<9;i++)flower(h,x+.531*cos(i),landing+3.312-.441*j+.423*sin(i),z+.496,i)
+  }else pos(-2.843-j*.631,9.437,landing+.311,.593,0x829857,8)
+ }
+ if(k===1){
+  pole(4.236,landing-.121,8.68,.115,2.994,0x64503e,.054);
+  for(let j of [-1,1])h.rake(4.236,landing+1.282,4.236+j*.764,landing+2.664,8.695,.092,0x64503e)
+ }
+ // A pair of planters below the outer brackets.
+ pos(k*3.326,2.864,landing+3.122,.379,0x9db875,8);
+ pole(k*3.326,landing+2.83,2.864,.139,.204,wood,.273);
+ pole(k*3.326,landing+3.023,2.864,.016,.472,iron,.016,4)
+}
+
+// Two red umbrellas on the raised south patio. The pale one shades a
+// host stand down beside the service lane, outside the garden.
+function umbrella(h,u,v,y,tint,host=false){
+ const {box,pole}=h;
+ const r=host?1.331:1.484;
+ pole(u,y-.017,v,.043,2.743,wood,.035,7);
+ pole(u,y+2.24,v,r,.578,tint,.044,8);
+ pole(u,y+2.132,v,r,.117,tint,r,8);
+ box(u,y+2.788,v,.094,.094,.091,wood);
+ for(let j=0;j<8;j++){
+  const a=PI*j/4;
+  pole(u+r*cos(a),y+2.124,v+r*sin(a),.014,.131,ivory,.014,4)
+ }
+ if(host){
+  box(u,y-.054,v,.537,1.113,.573,wood);
+  box(u,y+1.054,v,.75,.093,.747,iron)
+ }else{
+  pole(u,y,v,.143,.689,iron,.079,7);
+  box(u,y+.668,v,1.049,.074,1.051,0xa2856c)
+ }
+}
+
+function terrace(h,f,high){
+ const {box,floor,quad,xyz}=h;
+ const low=.162,landing=(high+low)/2;
+ // Leave a break for the short garden connection on the drive side.
+ function slab(l,r,a,b){
+  const u=(l+r)/2,v=(a+b)/2;
+  box(u,-.018,v,r-l,landing-.046,b-a,stonework,'masonry',1.292);
+  floor(u,landing-.019,v,r-l,b-a,0xc8b79e,'concrete',(r-l)/1.823,(b-a)/1.823)
+ }
+ slab(-7.861,3.521,2.994,10.017);
+ slab(3.521,6.847,2.994,6.203);
+ slab(3.521,6.847,7.884,10.017);
+ floor(0,landing,6.54,2.551,6.961,0xe3d7c6,'concrete',1.373,3.681);
+ for(let i=0;i<7;i++)floor(0,landing+.004,5.302+i*.713,2.539,.015,0x998a79);
+ flight(h,porch,high,landing,2.237,.326);
+ flight(h,10.009,landing,low,2.217,.317);
+ for(let k of [-1,1])borders(h,k,landing);
+ umbrella(h,-6.066,5.153,landing-.018,0xb72f29);
+ umbrella(h,-3.693,7.618,landing-.018,0xc03a30);
+ const p=(u,y,v)=>xyz(u,y,v);
+ quad(p(3.515,landing-.02,6.202),p(3.515,landing-.02,7.886),
+  p(6.324,.708,7.886),p(6.324,.708,6.202),0xd9c9b4,'concrete',.971,1.478);
+ for(let i=0;i<3;i++)box(6.49+.334*i,-.013,7.044,.337,.722-i*.192,1.688,cap,'concrete',1.326);
+ f.set()
+}
+
+// Keep the two roadside signs on one sheet. Opaque backgrounds carry
+// the thin cream lettering when the banner is viewed along the lane.
+function bayardSigns({canvas,quad,xyz}){
+ const key=canvas('Bayard Lane signs',1024,1024,c=>{
+  c.fillStyle='#85523a';c.fillRect(0,0,512,1024);
+  for(let j=0;j<190;j++){
+   c.fillStyle=j%2?'#f5d8b310':'#241d1611';
+   c.fillRect(19+283*cos(j*.43),j*5.39,329,1.9)
+  }
+  c.strokeStyle='#d9b88d';c.lineWidth=4;c.strokeRect(19,44,474,936);
+  // Small, original fan ornament in place of the crest.
+  c.strokeStyle='#f2dcaa';c.lineWidth=5;
+  for(let j=-2;j<=2;j++){
+   c.beginPath();
+   c.ellipse(256+33*j,231+9*j*j,15,43,-.372*j,0,2*PI);c.stroke()
+  }
+  c.fillStyle='#f3dec2';c.fillRect(177,343,158,4);c.fillRect(96,651,320,4);
+  c.fillStyle='#fff4d9';c.textAlign='center';
+  c.font='bold 83px Georgia';c.fillText('PEACOCK',256,476,422);
+  c.font='bold 76px Georgia';c.fillText('I N N',256,576,327);
+  c.font='bold 35px Georgia';c.fillText('RESTAURANT & BAR',256,749,383);
+  c.fillText('BOUTIQUE HOTEL',256,807,365);
+  c.save();c.translate(512,0);c.scale(2,2);
+  c.fillStyle='#f4f3e9';c.fillRect(0,0,256,320);
+  c.fillStyle='#2c578c';c.beginPath();c.arc(128,97,82,0,2*PI);c.fill();
+  c.fillStyle='#fff';c.font='bold 143px Arial';c.fillText('P',128,149);
+  c.fillStyle='#222725';c.fillRect(0,191,256,56);
+  c.beginPath();c.moveTo(25,284);c.lineTo(69,256);c.lineTo(69,311);c.closePath();c.fill();
+  c.fillRect(66,277,151,14);
+  c.fillStyle='#fff';c.font='bold 28px Arial';c.fillText('PARKING GARAGE',128,229,235);
+  c.restore()
+ });
+ return (y,v,w,t,garage=false)=>{
+  const x=garage?.506:.006,r=x+.488,b=garage?.38:.005;
+  const pt=(u,Y)=>xyz(u*w,Y,v);
+  quad(pt(-.5,y),pt(.5,y),pt(.5,y+t),pt(-.5,y+t),0xffffff,key,1,1,1,[x,b,r,b,r,.994,x,.994])
+ }
+}
+
+// Short, weathered timber rails on the north side of the drive. Stop
+// where the visible length disappears into the Mann–Osborn hedge.
+function driveFence(h,f){
+ const {box,xyz,plant}=h;
+ f.set(14.338,10.136,PI/2+.022);
+ for(let u of [-1.928,0,1.928]){
+  box(u,-.063,0,.111,1.008,.127,0xaea89c);
+  box(u,.937,0,.126,.041,.136,0xc8c1b2)
+ }
+ for(let y of [.371,.751])box(0,y,-.074,3.951,.103,.066,0xbeb6a7);
+ for(let j=0;j<4;j++){
+  const [x,,z]=xyz(-1.129+j*.874,0,1.082);
+  plant(x,z,.84-.091*sin(j),.779,0x87a05b,7)
+ }
+ f.set()
+}
+
+// The sign is on the roadside verge. The drive already crosses the
+// sidewalk on a light apron before the darker pavement beyond it.
+function verge(h,f){
+ const {box,pole,xyz,trunks,floor}=h;
+ f.set();
+ const post=5.739,sign=bayardSigns(h);
+ function stem(u,v,r){
+  const [x,,z]=xyz(u,0,v);
+  trunks.push([x,z,r])
+ }
+ floor(post,.163,15.394,1.073,1.607,0xe1c69b,'concrete',.552,.766);
+ box(post,.142,15.435,.169,3.225,.177,wood);
+ box(post,3.011,14.998,.082,.093,1.421,iron);
+ pole(post,3.36,15.435,.152,.155,0xbc9c60,.041,6);
+ for(let k of [-1,1])box(post,2.698,14.866+k*.293,.027,.319,.038,iron);
+ box(post,1.138,14.866,.079,1.588,.882,0x654134);
+ stem(post,15.435,.11);
+ stem(post,14.747,.17);
+ for(let k of [-1,1]){
+  f.set(post,14.866,k*PI/2);
+  sign(1.151,.051,.863,1.56)
+ }
+ // Southbound view towards the blue garage sign by the church.
+ f.set(-8.932,15.721,PI/2);
+ pole(0,.144,0,.042,2.996,0x868683,.041,7);
+ stem(0,0,.065);
+ box(0,2.119,.057,.88,1.067,.048,0xa9a8a2);
+ sign(2.129,.085,.867,1.045,true);
+ f.set()
+}
+
+function veranda(h,front){
+ const f=front(h,-467.332,-120.795,1.66944);
+ // Set the raised building and the lower entrance to their own local
+ // grades. Share the landing height so the last riser meets the porch.
+ const house=[-462.356,-121.287],stair=[-455.49,-121.967];
+ h.level(...house,()=>{
+  hotel(h,f);
+  driveSide(h,f)
+ });
+ h.level(...stair,()=>terrace(h,f,deck+h.grade(...house)-h.grade(...stair)));
+ // Follow the grade between the steps and the edge of the asphalt.
+ h.box(8.136,-.013,5.911,2.596,.13,4.034,0xc9bba5,'concrete',1.514);
+ const [x,,z]=h.xyz(7.712,0,5.364);
+ h.level(x,z,()=>umbrella(h,7.712,5.364,.117,ivory,true));
+ h.floor(0,.162,12.414,4.007,1.097,0xd7cbb8,'concrete',1.862,.574);
+ driveFence(h,f);
+ verge(h,f);
+ h.directory.push({name:'The Peacock Inn',address:'20 Bayard Ln',
   aliases:['The Perch at Peacock Inn'],x:-467.332,z:-120.795,
   nx:sin(1.66944),nz:cos(1.66944),width:15.993,
   view:[-449.356,-122.571,1.669,.141]});

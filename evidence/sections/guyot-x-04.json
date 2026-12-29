@@ -1,0 +1,125 @@
+{
+  "id": "guyot-x-04",
+  "name": "Guyot Avenue between the middle school and Ewing Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        908.1,
+        -1079.0525
+      ],
+      [
+        914.57,
+        -1078.64
+      ]
+    ],
+    [
+      [
+        914.57,
+        -1078.64
+      ],
+      [
+        957.02,
+        -1075.6
+      ]
+    ],
+    [
+      [
+        957.02,
+        -1075.6
+      ],
+      [
+        991.27,
+        -1073.25
+      ]
+    ],
+    [
+      [
+        991.27,
+        -1073.25
+      ],
+      [
+        993.7,
+        -1073.08
+      ]
+    ],
+    [
+      [
+        993.7,
+        -1073.08
+      ],
+      [
+        1000.33,
+        -1072.62
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    941.3578,
+    -1077.5157,
+    -1.6406094968746698,
+    0.03490658503988659
+  ],
+  "marker": [
+    941.3578,
+    -1077.5157
+  ],
+  "offset": [
+    0,
+    51
+  ],
+  "label": "Guyot at Linden",
+  "scope": "The two-walk approach beyond the original middle-school camera, including the Linden mouth and Ewing stop, seen near 244 Guyot.",
+  "remaining": "The model camera sits 1.53 m south of the projected panorama. The blue-post building, curb length and fence returns are approximate. Cars obscure the western driveway.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Earlier Ewing review of the red ramp at Guyot",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AjCzAT8s9Db2LKtRbIBT1w&heading=330&pitch=2&fov=82"
+    },
+    {
+      "label": "Earlier Linden view of the crossing at Guyot",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SyFcMPXhvY9Sq0s8D-g1Jg&heading=333&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        941.3578,
+        -1077.5157,
+        -1.6406094968746698,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zC0zWowOdm67-Fv9h4YDlg&heading=74&pitch=2&fov=82",
+      "observation": "There is a pale low building with blue posts on the left. A wooden fence wraps the right corner behind a worn crossing over Linden. A bicycle marking and yellow lines face the stop before Ewing. The asphalt otherwise has no stripe.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        941.3578,
+        -1077.5157,
+        1.5009831567151233,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zC0zWowOdm67-Fv9h4YDlg&heading=254&pitch=2&fov=82",
+      "observation": "The walk at left passes driveways, a wooden fence and a high red wall with gridded upper windows and a red door. A short yellow curb is visible near that door. The opposite walk passes trees and a parking entrance.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Retained the existing crosswalk and ramp work on Linden and Ewing and both Guyot walks. Added the board fence return, poles, canopy trees, short yellow curb, yellow pair and bicycle stencil. The existing school frontage remains in place.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "approaches.js",
+    "ewing-street.js",
+    "linden-review.js"
+  ],
+  "nextReview": "Check the shallow entry roof, blue columns and driveway width on the north side from an unobstructed south-side angle."
+}

@@ -1,0 +1,110 @@
+{
+  "id": "lucas-x-09",
+  "name": "Mount Lucas Road at the Ewing Street lights",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        733.237,
+        -2126.505
+      ],
+      [
+        807.72,
+        -2220.26
+      ],
+      [
+        813.12,
+        -2227.04
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    783.371,
+    -2193.717,
+    -0.6632251157578452,
+    0.03490658503988659
+  ],
+  "marker": [
+    783.371,
+    -2193.717
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Ewing lights",
+  "scope": "The last residential stretch and near approach to Ewing Street. The views at 294 and from the intersection at 642 Ewing separate the two zebra crossings and their stop bars. Two oblique views separate the dark house, driveway and the short block wall to its north.",
+  "remaining": "The stripe spacing, signal cabinet, wall setback and timber lengths are visual estimates. The roof and siding follow the street views, while the mapped house corner projects farther right. The far arm is scenery outside the walk.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "294 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VhWn3sCWCqQIS_e8MOETOg&heading=18&pitch=0&fov=78"
+    },
+    {
+      "label": "642 Ewing St",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=cRCRG9uzPyOLBV7b5GogXA&heading=20&pitch=-5&fov=85"
+    },
+    {
+      "label": "301 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ktpC1z0GdmCIRUvUcmvoA&heading=141&pitch=1&fov=90"
+    },
+    {
+      "label": "301 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ktpC1z0GdmCIRUvUcmvoA&heading=64&pitch=1&fov=90"
+    },
+    {
+      "label": "301 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ktpC1z0GdmCIRUvUcmvoA&heading=107&pitch=2&fov=64"
+    },
+    {
+      "label": "294 Mt Lucas Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VhWn3sCWCqQIS_e8MOETOg&heading=149&pitch=1&fov=72"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        783.371,
+        -2193.717,
+        -0.6632251157578452,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ktpC1z0GdmCIRUvUcmvoA&heading=18&pitch=2&fov=82",
+      "observation": "The right edge line has ended. The left one continues toward a drain, short of a white crossing below the signals. A white bar caps the right lane. The dark right path meets a light corner ramp beside the street blades.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        783.371,
+        -2193.717,
+        2.478367537831948,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ktpC1z0GdmCIRUvUcmvoA&heading=198&pitch=2&fov=82",
+      "observation": "The double yellow and both white lines are visible down the straight. On the left, wires run above a dark walk beside a weathered split rail. A light concrete walk follows the grass and broad lawns on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The player had three marked arms. Adjusted the near zebra, added the missing fourth crossing and both stop bars, ended the two edge stripes separately and brought the dark path to the ramp. Added the timber rail and short block edge. Replaced the estimated red brick face with low dark siding, a white double sash and a recessed entry.",
+  "files": [
+    "lucas-north.js",
+    "lucas-middle.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js",
+    "lucas-house.js"
+  ],
+  "nextReview": "Check the near bar spacing from the curb ramp and the offset of the signal cabinet against the west sidewalk after the temporary logs are gone."
+}

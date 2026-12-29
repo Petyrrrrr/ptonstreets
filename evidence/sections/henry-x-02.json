@@ -1,0 +1,82 @@
+{
+  "id": "henry-x-02",
+  "name": "Henry Avenue east of Carnahan Place",
+  "label": "45 Henry",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        153.6663,
+        -929.3096
+      ],
+      [
+        264.5434,
+        -924.0893
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    206.724,
+    -929.609,
+    -1.623156,
+    0.05236
+  ],
+  "marker": [
+    206.4841,
+    -926.8228
+  ],
+  "offset": [
+    -13,
+    -39
+  ],
+  "scope": "The service garage, traffic markings and open north lawns. The closer view at 32 places the side crossing beside the main one.",
+  "remaining": "The open ground beside drives and the ends of the wire spans are approximate. The plate at the back of the roadwork sign is not represented.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Hydrant and garage at the Carnahan corner",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yHmMAiXTsMAYPVAa2Td0TQ&heading=72&pitch=-4&fov=85"
+    },
+    {
+      "label": "Approach from the opposite end of the garage",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_AoLZMnYhWIQsDfiJwcCEg&heading=72&pitch=3&fov=86",
+      "date": "Jun 2026"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        206.724,
+        -929.609,
+        -1.623156,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=joVsuIKTQvZ7RQLZWMc2uw&heading=73&pitch=3&fov=86",
+      "observation": "Timber poles stand opposite each other. Bundled wires follow the narrow walk on the right. A pale flat garage faces open grass without a path on the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        206.724,
+        -929.609,
+        1.518436,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=joVsuIKTQvZ7RQLZWMc2uw&heading=253&pitch=3&fov=86",
+      "observation": "A long dark opening runs through the brick parking façade behind a pale sidewalk on the left. The backs of signs face the street. The right side has lawn, drives and clipped planting. White bars are visible in the distance.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Continued overhead wires east of the twin transformers and added the opposite pole, a lamp, verge planting and grass across the unsupported concrete walk. Kept driveway cuts and the existing Carnahan stop.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate the first northern driveway east of Carnahan and confirm whether paving meets the curb there."
+}

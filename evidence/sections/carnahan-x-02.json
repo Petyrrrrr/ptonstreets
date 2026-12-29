@@ -1,0 +1,82 @@
+{
+  "id": "carnahan-x-02",
+  "name": "Upper Carnahan Place at the Guyot bend",
+  "label": "38 Carnahan",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        156.8527,
+        -1032.569
+      ],
+      [
+        160.47,
+        -1130.01
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    158.272,
+    -1081.198,
+    3.106686,
+    0.05236
+  ],
+  "marker": [
+    158.6574,
+    -1081.1837
+  ],
+  "offset": [
+    37,
+    22
+  ],
+  "scope": "The open lawns at number 38 and the final turn toward Guyot Avenue. The corner name blades, concrete walk on the west and two transformers to the east locate the bend.",
+  "remaining": "Lamp offsets, planting intervals and the end of the grass at the bend are visual estimates. The spaces between houses remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Bend toward Guyot",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q9qEMsj-bp1CeejktPEK4g&heading=342&pitch=1&fov=40"
+    },
+    {
+      "label": "Walk behind the west lawn at 14",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xcQRVG6BnmkGundJTd85Qw&heading=342&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        158.272,
+        -1081.198,
+        3.106686,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q9qEMsj-bp1CeejktPEK4g&heading=162&pitch=3&fov=86",
+      "observation": "The unpainted roadway passes blacktop drives and open lawns on both sides. A transformer and curved light arm sit on a pole to the left. A white parking sign and a young tree stand before the walk on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        158.272,
+        -1081.198,
+        -0.034907,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q9qEMsj-bp1CeejktPEK4g&heading=342&pitch=3&fov=86",
+      "observation": "A narrow sidewalk stands beyond the grass on the left. Small trees and a dark drive interrupt the lawn on the right. A transformer and a streetlight are visible by the unstriped bend.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Retained the unpainted approach and the separate Guyot crossing. Continued the east lawn to the corner, keeping short walks and driveways open. Added small trees, the west sign and the overhead line with light arms and transformers.",
+  "files": [
+    "carnahan-albert.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check how the sidewalk wraps the northwest inside corner from a position on Guyot next to the crossing."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "maclean-x-01",
+  "name": "Maclean Street at the side-road arrow",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -23.989,
+        -565.975
+      ],
+      [
+        -56.87,
+        -567.74
+      ],
+      [
+        -93.184,
+        -569.01
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -60.175,
+    -567.919,
+    1.53588974175501,
+    0.05235987755982988
+  ],
+  "marker": [
+    -60.175,
+    -567.919
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Maclean turn",
+  "scope": "The one-way plate and bordering fences in September 2019.",
+  "remaining": "The one-way plate is based on the 2019 appearance. Its mounting height and the planter walls remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The return from the second position on Maclean Street",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r3j_OfUet0_f9XzqBd4xhA&heading=72&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -60.175,
+        -567.919,
+        1.53588974175501,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CGSx374ED7kt-CdrNE0dPA&heading=252&pitch=3&fov=86",
+      "observation": "Porches with raised wood planter wall and dark railing along left edge and parallel parking to that side. Right has trees and utility pole beside short hedge.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -60.175,
+        -567.919,
+        -1.605702911834783,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CGSx374ED7kt-CdrNE0dPA&heading=72&pitch=3&fov=86",
+      "observation": "Black and white ONE WAY arrow pointing right on wood pole at left. Cars on right under trees with low wire fence. Back of octagonal sign and tall wood palings at near side street.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added a right-pointing ONE WAY panel at the pole line, low wire fence and overhead cables.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Verify whether the plate remains on the wood pole at the side street."
+}

@@ -1,0 +1,114 @@
+{
+  "id": "albert-x-01",
+  "name": "Albert Way from Henry to the apartment bridge",
+  "label": "Albert bridge",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        102.8258,
+        -926.2826
+      ],
+      [
+        102.84,
+        -924.63
+      ],
+      [
+        100.52,
+        -870.62
+      ],
+      [
+        100.25,
+        -864.5
+      ],
+      [
+        99.99,
+        -856.82
+      ],
+      [
+        99.1013,
+        -832.3589
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    96.966,
+    -858.842,
+    3.106686,
+    0.05236
+  ],
+  "marker": [
+    100.0549,
+    -858.7377
+  ],
+  "offset": [
+    -37,
+    -22
+  ],
+  "scope": "The north end of Albert Way, its intersection with Pauline Drive and the paired brick supports on the passage between apartment buildings.",
+  "remaining": "The roof and deck heights, outer window groups hidden by trees, planter widths and parking signs are approximate. The garage ramp and cabinets at the corner still need closer study.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Two rows of glazing above the drive",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sc-lHjqo8c4bJtviI_OjJQ&heading=162&pitch=23&fov=82"
+    },
+    {
+      "label": "Three brick crossing strips at Pauline",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1IiDF_7WQmvVn5Q3bnbN3A&heading=337.52&pitch=-14.92&fov=75"
+    },
+    {
+      "label": "Glass corner and crossing strips",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hLOVja3V6EL6UP7m3xbRTQ&heading=337.52&pitch=-14.92&fov=75"
+    },
+    {
+      "label": "Brick supports and the narrowing yellow edges",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VXpXBtyH1du0syrt2c5-KQ&heading=337.52&pitch=-14.92&fov=75"
+    },
+    {
+      "label": "Albert Way bridge from number 201",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mRT0t99pyszvSblp6nO1_g&heading=342&pitch=13&fov=80"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        96.966,
+        -858.842,
+        3.106686,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sc-lHjqo8c4bJtviI_OjJQ&heading=162&pitch=3&fov=86",
+      "observation": "A white glazed walkway bridges the street between paired square brick supports with stone feet. Yellow edges narrow around the planting beds. A white forward arrow points toward the brighter paving.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        96.966,
+        -858.842,
+        -0.034907,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sc-lHjqo8c4bJtviI_OjJQ&heading=342&pitch=3&fov=86",
+      "observation": "An orange and dark gray two-storey corner with Elite Five lettering faces a long open garage with pale edges. Red brick crossings with light borders run across Albert and the side road.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Reworked the single blue bridge as a white span with two window tiers, masonry piers and angled brackets. Replaced zebra bars at Pauline with three brick walks, added yellow edges and planted beds, and faced the garage bands in pale concrete.",
+  "files": [
+    "carnahan-albert.js",
+    "road-markings.js",
+    "nassau-avalon.js"
+  ],
+  "nextReview": "Verify the bridge spring height and the count of window lights at the two ends using an unobstructed side view."
+}

@@ -1,0 +1,113 @@
+{
+  "id": "valley-x-07",
+  "name": "Valley Road at the Walnut Lane school crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        724,
+        -1304.8772
+      ],
+      [
+        741.51,
+        -1303.71
+      ]
+    ],
+    [
+      [
+        741.51,
+        -1303.71
+      ],
+      [
+        747.56,
+        -1303.33
+      ]
+    ],
+    [
+      [
+        747.56,
+        -1303.33
+      ],
+      [
+        755.58,
+        -1302.91
+      ]
+    ],
+    [
+      [
+        755.58,
+        -1302.91
+      ],
+      [
+        845,
+        -1297.6603
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    787.579,
+    -1303.248,
+    -1.6231562043547263,
+    0.03490658503988659
+  ],
+  "marker": [
+    787.579,
+    -1303.248
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "Walnut school",
+  "scope": "Both Valley crossings at Walnut and the timber rail, clipped hedge and speed sign seen from 187 Valley.",
+  "remaining": "The garden depth, rail endpoints and pole positions are visual estimates. The two Walnut side approaches belong to the separate Walnut review.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Ten west bars, eight east bars and the two Walnut mouths at 172 Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BflXyhJ0nPBZk6Fx5zkMiw&heading=73&pitch=1&fov=88"
+    },
+    {
+      "label": "Sign, timber pole and three rails from another position near 187 Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RPpLi7B4roMhal-gmK8aUg&heading=73&pitch=1&fov=70"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        787.579,
+        -1303.248,
+        -1.6231562043547263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rGyyHgvcN_ZZbF1OgzCHBg&heading=73&pitch=2&fov=82",
+      "observation": "A SPEED LIMIT 25 sign stands in front of a timber pole on the right beside a driveway and clipped hedges at a brick ranch. Three timber rails edge a low garden on the left. Tall trees stand beyond both walks.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        787.579,
+        -1303.248,
+        1.5184364492350666,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rGyyHgvcN_ZZbF1OgzCHBg&heading=253&pitch=2&fov=82",
+      "observation": "A two-person school sign with a diagonal arrow stands on the right before Walnut. Yellow and white lines stop at the crossings. A bicycle stencil sits on the left beside a clipped hedge. A blue house rises behind the rail on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Set ten bars across the west approach, retained the eastern crossing and broke the bicycle stripes at the junction. Added paired school signs, the speed limit, three rails and the hedge runs.",
+  "files": [
+    "valley-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Use the view north along Walnut to confirm the hedge setback and the distance between the first rail post and the east ramp."
+}

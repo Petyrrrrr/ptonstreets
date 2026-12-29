@@ -1,0 +1,107 @@
+{
+  "id": "lucas-x-07",
+  "name": "Mount Lucas Road at the hedge opposite 222",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        567.173,
+        -1953.526
+      ],
+      [
+        589.81,
+        -1978.19
+      ],
+      [
+        610.54,
+        -1998.46
+      ],
+      [
+        649.55,
+        -2035.94
+      ],
+      [
+        654.778,
+        -2041.222
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    599.843,
+    -1988.114,
+    -0.8028514559173915,
+    0.03490658503988659
+  ],
+  "marker": [
+    599.843,
+    -1988.114
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Speed signs",
+  "scope": "From the straight after Red Hill to the bend past 232. The view at 227 separates the two speed signs. The older view at 232 confirms the side of the return sign.",
+  "remaining": "The paired views are from winter 2021. A parked van and privacy blur obscure parts of the east frontage. The apparent sign offsets, hedge lengths and pole heights are estimates. House forms remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "227 Mt Lucas Rd",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GNwT32NnSCCr2AcCwU20Hw&heading=206&pitch=2&fov=82"
+    },
+    {
+      "label": "232 Mt Lucas Rd",
+      "date": "Jun 2016",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JFK8SFdYRQloKQZFEoySVQ&heading=208&pitch=-2&fov=76"
+    },
+    {
+      "label": "222 Mt Lucas Rd",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_DbytZqfWiKlQsnwfBKjvg&heading=322&pitch=2&fov=90"
+    },
+    {
+      "label": "227 Mt Lucas Rd",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GNwT32NnSCCr2AcCwU20Hw&heading=136&pitch=2&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        599.843,
+        -1988.114,
+        -0.8028514559173915,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_DbytZqfWiKlQsnwfBKjvg&heading=26&pitch=2&fov=82",
+      "observation": "A white SPEED LIMIT 30 panel stands at the right curb, between white edge paint and a dark path. A clipped hedge and evergreen screen the houses. Across the road a pale walk runs behind the back of another sign.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        599.843,
+        -1988.114,
+        2.3387411976724013,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_DbytZqfWiKlQsnwfBKjvg&heading=206&pitch=2&fov=82",
+      "observation": "A single yellow diamond with a red octagon warns of a stop ahead on the right. The pale walk bends past a drive and a white gable. The dark left walk follows the utility poles. Blur hides part of the frontage.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Both model walks looked alike and the speed signs and lane edges were missing. Added the two 30 panels and the southbound warning, edged both lanes, darkened the east path and added the hedge and overhead line. Connected the crown of the lone pine above the east hedge to its trunk.",
+  "files": [
+    "lucas-north.js",
+    "lucas-middle.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the current sign setbacks beside 227 and the west walk width from a summer view clear of parked vehicles."
+}

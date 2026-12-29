@@ -1,0 +1,109 @@
+{
+  "id": "lucas-x-04",
+  "name": "Mount Lucas Road at Laurel Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        273.177,
+        -1637.786
+      ],
+      [
+        273.72,
+        -1638.31
+      ],
+      [
+        286.96,
+        -1650.35
+      ],
+      [
+        302.21,
+        -1664.21
+      ],
+      [
+        307.71,
+        -1669.59
+      ],
+      [
+        342.97,
+        -1701.26
+      ],
+      [
+        364.8783,
+        -1722.7003
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    313.291,
+    -1674.079,
+    5.480333851262194,
+    0.06981317007977318
+  ],
+  "marker": [
+    313.291,
+    -1674.079
+  ],
+  "offset": [
+    -68,
+    -24
+  ],
+  "label": "Laurel",
+  "scope": "The two approaches to Laurel Road and the east walk past the low wall. The views from 103 and 121 separate the stonework and driveway from the split rails across the road.",
+  "remaining": "The first painted stripe south of Laurel, wall lengths and fence setbacks are estimates. The model keeps its continuous west path. Foliage hides where the driveway leads and obscures the houses.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "121 looking back toward Laurel. A pale drive interrupts the stonework on the left. A pedestrian diamond and AHEAD panel stand beside the two-rail fence on the right.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rhV13erwvV0bXVA0cn88CQ&heading=206&pitch=4&fov=90"
+    },
+    {
+      "label": "121 looking across the east walk. Low reddish stone continues under dense planting.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rhV13erwvV0bXVA0cn88CQ&heading=115&pitch=2&fov=90"
+    },
+    {
+      "label": "121 looking toward the edge of the drive. Shrubs conceal the continuation behind the wall.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rhV13erwvV0bXVA0cn88CQ&heading=165&pitch=2&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        313.291,
+        -1674.079,
+        5.480333851262194,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ERUFiINudLh8lI1boBqEMw&heading=26&pitch=4&fov=90",
+      "observation": "White lines bound both shoulders. A dashed stretch and a bicycle symbol are on the left. On the right a narrow dark walk runs between the curb and a low dry-stone edge beneath shrubs.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        313.291,
+        -1674.079,
+        2.3387411976724013,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ERUFiINudLh8lI1boBqEMw&heading=206&pitch=4&fov=90",
+      "observation": "Eight white bars span Mount Lucas near the side street on the right, where a stop sign faces traffic leaving Laurel. The east walk stays under evergreens. A path continues south on the west side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Retained the eight existing bars. Added the Laurel stop, the pedestrian warning, split rails, shoulder lines and the bicycle marking. A dark path now passes a low stone wall broken by a pale apron. The wall height of about 45 cm above the path is a visual estimate.",
+  "files": [
+    "lucas-middle.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js"
+  ],
+  "nextReview": "Compare another northeast view between 75 and 103 to locate the first white lines relative to the Laurel crossing."
+}

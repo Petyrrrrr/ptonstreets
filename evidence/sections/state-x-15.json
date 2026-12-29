@@ -1,0 +1,103 @@
+{
+  "id": "state-x-15",
+  "name": "State Road at the clipped evergreens",
+  "label": "Evergreens",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        477.425,
+        -2166.147
+      ],
+      [
+        536.64,
+        -2259.93
+      ]
+    ],
+    [
+      [
+        536.64,
+        -2259.93
+      ],
+      [
+        541.41,
+        -2267.72
+      ]
+    ],
+    [
+      [
+        541.41,
+        -2267.72
+      ],
+      [
+        546.603,
+        -2276.21
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    514.603,
+    -2221.362,
+    -0.558505,
+    0.05236
+  ],
+  "marker": [
+    512.948,
+    -2222.407
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "The residential drives between the Mansgrove crossing and the approach to Hill Top Drive.",
+  "remaining": "The exact speed sign setback is uncertain. The mailbox, low wall, stairs and advance warning signs are omitted. Buildings are background estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Speed limit and evergreens · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ju5dQlyeYJbN9K9_AdEDfw&heading=17&pitch=1&fov=22"
+    },
+    {
+      "label": "Drives from 226 County Road 533 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kJ7gR5eN0TnmDnqFKZKapQ&heading=192&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        514.603,
+        -2221.362,
+        -0.558505,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ju5dQlyeYJbN9K9_AdEDfw&heading=12&pitch=3&fov=86",
+      "observation": "Driveways open on both sides. A white fence and clipped evergreens on the right partly hide a 35 sign. A mailbox sits by a low stone wall and steps on the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        514.603,
+        -2221.362,
+        2.583087,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ju5dQlyeYJbN9K9_AdEDfw&heading=192&pitch=3&fov=86",
+      "observation": "Weathered timber fencing stands on both sides. Wires and an advance pedestrian warning are visible on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the white panels, five clipped evergreens, west utility line and speed sign. The close north view resolves the small pale sign as a speed limit. Fence gaps follow the existing paths and driveways.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate the mailbox and stone steps at the west drive from the opposite curb."
+}

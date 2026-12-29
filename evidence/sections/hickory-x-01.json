@@ -1,0 +1,104 @@
+{
+  "id": "hickory-x-01",
+  "name": "Hickory Court at Walnut Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        743.36,
+        -1193.6
+      ],
+      [
+        736.35,
+        -1193.98
+      ]
+    ],
+    [
+      [
+        736.35,
+        -1193.98
+      ],
+      [
+        733.33,
+        -1194.15
+      ]
+    ],
+    [
+      [
+        733.33,
+        -1194.15
+      ],
+      [
+        673.4778321380429,
+        -1197.6587424722313
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    707.8592,
+    -1196.4365,
+    1.5184364492350666,
+    0.03490658503988659
+  ],
+  "marker": [
+    707.8592,
+    -1196.4365
+  ],
+  "offset": [
+    0,
+    -53
+  ],
+  "label": "Hickory entry",
+  "scope": "The entrance from 182 Hickory, with a nearer view of the crossing from 173.",
+  "remaining": "The modeled pose is 1.28 m closer to the road center than the projected camera. Paint wear, curb face, drainage and sign text remain approximate. The left yard is partly obscured.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Eleven crossing bars and corner ramps from 173 Hickory",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=o76RU91f5N8ze3-Dk0gK_g&heading=73&pitch=-4&fov=82"
+    },
+    {
+      "label": "Wires and north-side hydrant toward Walnut",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HinGj-FU-Namph-YAm9LVw&heading=73&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        707.8592,
+        -1196.4365,
+        1.5184364492350666,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B8Mg9LtJNO4tSoEpRSNRMQ&heading=253&pitch=2&fov=82",
+      "observation": "The grass verge meets the unmarked road at right, with orange flowers, overhead wires and a pale house with a dark door and iron stair rails. Cars stand on both sides. Part of the left frontage is blurred.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        707.8592,
+        -1196.4365,
+        -1.6231562043547263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B8Mg9LtJNO4tSoEpRSNRMQ&heading=73&pitch=2&fov=82",
+      "observation": "Two worn yellow lines lead toward the white stop bar and crossing at Walnut. A stop sign and a parking restriction stand at right. A drain, grass verge and the back of a diamond sign are at left. The opposite street also has white bars.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Replaced the six generic crossing bars with eleven at the same anchor, shortening the outer pair. Added short yellow approach lines, the one-sided stop face and parking posts. Converted the long concrete strips to grass while keeping the Walnut returns.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Locate the drain inlet and the limits of both tactile panels from the north side of Walnut."
+}

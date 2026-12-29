@@ -208,12 +208,20 @@ function showroom(h,e,d){
  pitchedShowroom(h,e,d);
  box(-2.628,.071,.025,9.161,.568,.191,0xd1c4ae);
  const bays=[-4.771,-1.936,fan,3.418,6.106];
- for(const x of bays)sash(x,4.327,1.058,1.619,ivory,.034,3,4,0x5d737e,dark,true);
+ for(const x of bays){
+  sash(x,4.327,1.058,1.619,ivory,.034,3,4,0x5d737e,dark,true);
+  box(x,4.24,.09,1.22,.1,.17,ivory);
+  box(x,5.96,.07,1.22,.11,.14,0xe0d6c2);
+ }
  for(const x of bays.slice(0,2)){
   sash(x,1.081,1.167,1.916,ivory,.047,3,4,0x61767f,dark);
   box(x,3.011,.099,1.321,.168,.146,ivory);
  }
  d.entry(fan,.364,{leaf:0x3f3734,lights:.223,w:1.148,height:2.447,fan:.488,glass:true});
+ for(const s of [-1,1]){
+  box(fan+s*1.04,2.14,.14,.11,.25,.13,dark);
+  wall(fan+s*1.04,2.18,.21,.065,.15,0xffe4ad);
+ }
  d.stoop(fan,.362,1.913,.273,1,0,0xcaaba0,.246);
  // Keep the broad shop glass distinct from the taller residential lights.
  const tiles=h.canvas('Charlton tile showroom',512,256,g=>{
@@ -250,6 +258,11 @@ function showroom(h,e,d){
  const c=4.532;
  box(c,3.583,.105,5.389,.522,.319,0x55524d);
  legend('GARDEN STATE TILE',4.721,3.664,.273,4.671,.372,null,'#f4f3ec','600','Arial');
+ for(const u of [2.95,4.72,6.48]){
+  box(u,4.18,.38,.04,.04,.46,dark);
+  h.pole(u,4.05,.58,.11,.09,dark,.03,8);
+  h.pole(u,4.02,.58,.07,.025,0xffe4ad,.07,6);
+ }
  box(c,4.082,.171,5.426,.079,.36,ivory);
  const p0=(x,y,z)=>[x,3.664-z*.282+y,z];
  e.face(p0(1.797,0,.105),p0(7.281,0,.105),p0(7.281,0,.881),p0(1.797,0,.881),0x505153);
@@ -369,6 +382,10 @@ function frameOffices(h,e,d){
  white.move();
  d.entry(-3.711,.728,{leaf:0x4c413b,glass:true,w:.994});
  d.entry(3.327,.728,{leaf:0x213f32,glass:true,w:1.116,z:-.043});
+ for(const u of [-2.95,2.45,4.15]){
+  box(u,2.38,.09,.1,.22,.12,dark);
+  h.wall(u,2.42,.16,.06,.13,0xffe4ad);
+ }
  d.porch(-2.514,4.816,.724,2.715,1.245,[-2.337,.123,2.201,4.673],[2.272,4.427],ivory,true);
  d.hip(1.151,1.163,7.113,2.828,3.582,.463);
  d.stoop(3.327,.723,2.024,.211,4,1.245);
@@ -406,6 +423,10 @@ function frameOffices(h,e,d){
  box(0,.09,.873,11.997,.557,1.769,0xb9afa0);
  box(-2.962,2.981,1.733,1.42,.391,.071,0x564635);
  e.legend('TAILORBIRD',-2.962,3.021,1.777,1.321,.291,'#523b2d','#f5e7c6','600','Arial');
+ for(const s of [-1,1]){
+  box(s*1.74,2.48,.09,.1,.22,.12,dark);
+  h.wall(s*1.74,2.52,.16,.06,.13,0xffe4ad);
+ }
  for(const s of [-1,1]){
   pair.move(s*6.147,-6.634,s*PI/2);
   for(const u of [-5.041,-2.747,-.207,2.318,4.947]){

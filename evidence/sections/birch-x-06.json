@@ -1,0 +1,92 @@
+{
+  "id": "birch-x-06",
+  "name": "Birch Avenue approaching Witherspoon",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -73.458,
+        -895.926
+      ],
+      [
+        16.2,
+        -897.46
+      ],
+      [
+        19.61,
+        -897.51
+      ],
+      [
+        19.98,
+        -897.514
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -27.425,
+    -894.152,
+    -1.5533430342749535,
+    0.05235987755982988
+  ],
+  "marker": [
+    -27.425,
+    -894.152
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Birch east",
+  "scope": "Short yellow pair and striped stop, overhead transformer, clipped hedge and the view to the brick complex.",
+  "remaining": "The end building and striped awning are background details. The transformer height and east hedge break are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Striped awning and dark timber poles",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ww2gSg5NCmGTlyyMxCw_dA&heading=81&pitch=2&fov=84"
+    },
+    {
+      "label": "Terminal center line, stop and crosswalk",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bejMKqGovez9E4UC5wqGOA&heading=57&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -27.425,
+        -894.152,
+        -1.5533430342749535,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=COKQIYXS8IYJ7HoNAOfWZA&heading=69&pitch=3&fov=86",
+      "observation": "Short double yellow toward a striped crossing with a stop sign, modern red brick and glass beyond it. Narrow right path beneath wires next to close-cut hedge, timber and a wooden pole.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -27.425,
+        -894.152,
+        1.5882496193148399,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=COKQIYXS8IYJ7HoNAOfWZA&heading=249&pitch=3&fov=86",
+      "observation": "Utility transformer on left above low hedge. Pale gables on left and broad trees screening porches on right. Faint longitudinal trace in right lane.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the transformer, clipped hedge and short yellow pair ending by the Witherspoon stop bar. Kept the existing crossing.",
+  "files": [
+    "birch-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the hedge end and lower awning line on the south approach."
+}

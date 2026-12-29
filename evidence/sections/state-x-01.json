@@ -1,0 +1,159 @@
+{
+  "id": "state-x-01",
+  "name": "State Road at the Bayard bend",
+  "label": "Bayard bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -567.68,
+        -921.07
+      ],
+      [
+        -567.99,
+        -923.91
+      ]
+    ],
+    [
+      [
+        -567.99,
+        -923.91
+      ],
+      [
+        -569.18,
+        -935.09
+      ]
+    ],
+    [
+      [
+        -569.18,
+        -935.09
+      ],
+      [
+        -569.21,
+        -945.75
+      ]
+    ],
+    [
+      [
+        -569.21,
+        -945.75
+      ],
+      [
+        -569.21,
+        -949.16
+      ]
+    ],
+    [
+      [
+        -569.21,
+        -949.16
+      ],
+      [
+        -567.81,
+        -963.19
+      ]
+    ],
+    [
+      [
+        -567.81,
+        -963.19
+      ],
+      [
+        -564.98,
+        -976.94
+      ]
+    ],
+    [
+      [
+        -564.98,
+        -976.94
+      ],
+      [
+        -559.84,
+        -992.56
+      ]
+    ],
+    [
+      [
+        -559.84,
+        -992.56
+      ],
+      [
+        -552.82,
+        -1007.38
+      ]
+    ],
+    [
+      [
+        -552.82,
+        -1007.38
+      ],
+      [
+        -546.615,
+        -1017.475
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    -571.291,
+    -966.989,
+    -0.20944,
+    0.05236
+  ],
+  "marker": [
+    -567.201,
+    -966.147
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "The first right-hand bend north of Bayard Lane, from the brick building to the field.",
+  "remaining": "The side view shows three rounded window brows above an upper strip of gray siding over brick. The roof, trim and openings are still generic. The drive sign, reverse arrow and overhead lines remain unresolved. The temporary green fence is omitted.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Three rounded window brows · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2ozsTXA459DCRTPdOhG7-w&heading=115&pitch=5&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -571.291,
+        -966.989,
+        -0.20944,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2ozsTXA459DCRTPdOhG7-w&heading=352&pitch=3&fov=86",
+      "observation": "Two black right arrows on yellow boards stand on the wooded left verge. Diagonal yellow bars fill a taper between two lines. The field path, mesh fence and ALL TURNS FROM RIGHT LANE board are on the right.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -571.291,
+        -966.989,
+        2.932153,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2ozsTXA459DCRTPdOhG7-w&heading=172&pitch=3&fov=86",
+      "observation": "A gray roof and dormer-like openings top the two-level brick building on the left near a Do Not Enter sign. A left arrow, overhead wires and a temporary green fence follow the trees on the right.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Added both yellow direction boards, a turn instruction, hatched taper and a section of field mesh. Changed the background wall to brick at the drive. The offsets use the mapped bend and projected photo rays.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the brick building’s roof openings and the drive entrance from the south side of the bend."
+}

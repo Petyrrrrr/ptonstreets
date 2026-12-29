@@ -130,7 +130,12 @@ function pharmacy(h,e){
   // spaces between the white jambs and the outer brick piers.
   wall(0,-.144,-.392,12.586,3.321,0xb79786,'redbrick',5.849,1.547);
   box(0,6.91,-8.83,12.81,.091,17.76,0xa89e8c);
-  for(const x of [-4.94,-2.45,0,2.45,4.94])oldSash(x,4.07,1.37,1.91,.005,0xfffff7);
+  box(0,6.68,.08,12.88,.14,.26,chalk);
+  for(const x of [-4.94,-2.45,0,2.45,4.94]){
+   oldSash(x,4.07,1.37,1.91,.005,0xfffff7);
+   box(x,3.98,.08,1.52,.1,.18,chalk);
+   box(x,6.01,.06,1.52,.13,.14,0xddd3c1);
+  }
   for(const x of [-6.17,-.42,1.34,6.15])box(x,.02,0,.31,3.12,.29,0xf4e1d5,'redbrick',2.3);
   // West window with a recessed right-hand entry.
   display(-4.16,.131,.032,3.77,2.51,chalk,0,3,.48);
@@ -138,6 +143,12 @@ function pharmacy(h,e){
   for(const x of [-2.197,-.757])box(x,.125,-.11,.157,2.56,.53,chalk);
   box(-3.51,2.63,.056,5.38,.49,.298,chalk);
   legend('Santé  Integrative  Pharmacy',-3.51,2.675,.213,5.13,.382,'#353630','#fff1d5','500');
+  // Gooseneck sign lamps above Santé Pharmacy and Varsity Liquors fascias.
+  for(const x of [-5.1,-3.51,-1.9,2.05,3.95]){
+   box(x,3.26,.34,.04,.04,.46,graphite);
+   h.pole(x,3.12,.54,.12,.1,graphite,.035,8);
+   h.pole(x,3.09,.54,.075,.028,0xffe4ad,.075,6);
+  }
   // Liquor store with a separate central upstairs entrance.
   for(const x of [.44,5.32]){
    door(x,.187,-.156,1.05,2.395,0x403933,'glazing',.74);
@@ -172,6 +183,42 @@ function pharmacy(h,e){
  }
 }
 
+// The green side opening at 236 has a closed lower panel. Its small
+// rectangular light and three horizontal bars fit inside the brick arch.
+function chestnutSideDoor(h,e){
+ const {box,wall}=h;
+ const {face}=e;
+ const x=-.793,r=.49,head=2.571,leaf=-.069,green=0x286353;
+ // One shallow stone sill sits in the reveal. The pavement slopes across it.
+ box(x,.043,-.036,r*2,.334,.176,0xb7a991,'concrete',.86);
+ wall(x,.372,leaf,r*2,head-.371,green);
+ wall(x,.379,leaf+.005,.969,.108,0x245948);
+ wall(x,.485,leaf+.011,.972,.015,0x3d7462);
+ wall(x,head-.104,leaf+.006,.975,.018,0x143f35);
+ const point=(a,radius,v)=>[x+radius*cos(a),head+radius*sin(a),v];
+ const count=23;
+ for(let i=0;i<count;i++){
+  const a=PI*i/count,b=PI*(i+1)/count;
+  const p=point(a,r,.035),q=point(b,r,.035);
+  face([x,head,leaf],point(a,r,leaf),point(b,r,leaf),[x,head,leaf],green);
+  face(point(a,r,leaf),p,q,point(b,r,leaf),0x8c704d);
+  // Close the brick spandrels up to the second storey. Each wedge is
+  // slightly proud of the mortar and covers the joint beside the reveal.
+  // Use wall coordinates at all four corners so the brick courses stay
+  // horizontal as the lower edge turns through the arch.
+  const u=t=>(t[0]+4.05)/2.1,v=t=>(t[1]+.155)/2.1,top=3.34;
+  h.quad(h.xyz(...q),h.xyz(...p),h.xyz(p[0],top,.035),h.xyz(q[0],top,.035),
+    0xfff3db,e.buff,1,1,.85,[u(q),v(q),u(p),v(p),u(p),3.495/2.1,u(q),3.495/2.1]);
+  const s=a+.006,t=b-.006;
+  face(point(s,r,.049),point(s,r+.112,.049),point(t,r+.112,.049),point(t,r,.049),
+    [0xc8a475,0xccaa80,0xc29d70,0xd2b387][i%4]);
+ }
+ wall(x,head-.019,leaf+.012,.654,.387,0x14352f);
+ wall(x,head+.002,leaf+.018,.618,.342,0x555f60,'lite',.618,.342,.5);
+ for(const sign of [-1,1])wall(x+sign*.214,head+.005,leaf+.023,.035,.339,0x938f84);
+ for(const offset of [.078,.164,.25])box(x,head+offset,leaf+.042,.621,.012,.014,0xbfbdb0);
+}
+
 function salon(h,e){
  const {at,box,wall,solids}=h;
  const {apron,display,door,arc,sash,legend,gable,dormer,visit,planter}=e;
@@ -182,14 +229,18 @@ function salon(h,e){
  e.paving([678.361,.136,-11.57],[678.369,.136,-11.57],[680.174,.136,-25.281],[678.361,.136,-25.281],0xf6ede1,'concrete',.945,7.791);
  h.level(677.393,-10.844,()=>{
   at(mid,front);
-  // The gable faces Nassau. Both dormers are on the slope facing Chestnut.
+  // The gable faces Nassau. Both dormers are on the buff brick side.
   box(0,3.34,-7.65,w,3.62,15.3,tan,e.buff,2.1);
   solids.push([left,front-15.3,right,front]);
   box(0,-.148,-14.8,w,3.488,.94,tan,e.buff,2.1);
   gable(0,0,w,15.3,6.96,3.86,tan,e.buff,0x43413d,chalk,.237);
   box(0,6.78,-7.65,w+.281,.192,15.6,chalk);
   sash(0,7.97,.76,1.29,chalk,0,2,2);
-  for(const x of [-5.15,-2.65,-1.58,1.22,2.24,4.73])sash(x,4.4,.853,1.46,chalk,0,1,2);
+  for(const x of [-5.15,-2.65,-1.58,1.22,2.24,4.73]){
+   sash(x,4.4,.853,1.46,chalk,0,1,2);
+   box(x,4.31,.07,1.02,.09,.15,chalk);
+   box(x,5.88,.05,1.02,.1,.12,0xdfd5be);
+  }
   // Keep the blind arch between the two windows. The upper corner is square.
   for(const x of [-6.16,-.362,1.057,4.52])box(x,.02,-.035,.344,3.32,.27,tan,e.buff,2.1);
   display(-3.226,.124,-.083,5.321,2.68,chalk,2,3,.412,tan);
@@ -200,23 +251,43 @@ function salon(h,e){
   display(2.771,.128,.013,3.156,2.412,chalk,2,1,.425,tan);
   box(3.718,2.515,.058,5.391,.777,.334,0xeeede5);
   legend('T H E O S',3.442,2.693,.237,2.3,.401,'#eeeae0','#242b2a','700','Arial');
+  for(const x of [2.5,4.4]){
+   box(x,3.36,.36,.04,.04,.44,graphite);
+   h.pole(x,3.22,.56,.11,.09,graphite,.03,8);
+   h.pole(x,3.19,.56,.07,.025,0xffe4ad,.07,6);
+  }
   box(0,3.287,.092,w+.27,.131,.513,chalk);
   box(0,3.407,.091,w+.39,.085,.59,0xd8d2bd);
   at(right,front-7.65,PI/2);
-  box(.37,-.155,-.078,8.77,3.491,.228,tan,e.buff,2.1);
-  box(6.676,-.155,-.08,2.18,3.493,.229,tan,e.buff,2.1);
-  for(const x of [-5.22,-1.55,-.417,3.12,4.257])sash(x,4.37,.908,1.49,chalk,0);
-  for(const x of [-4.693,2.356])dormer(x,-1.129,7.093,2.443,1.817,.604,0xf6eccf);
-  // The walk alongside the salon climbs about 25 cm from this corner.
-  // The rear side door meets that higher pavement under the same band.
-  box(5.11,-.118,.062,1.484,.579,.398,0xaea795);
-  door(5.11,.474,-.031,1.194,2.105,0x364e38,'lite');
-  arc(5.11,2.567,-.035,.59,.117,0xad865d);
-  display(-5.029,.135,-.041,1.963,2.39,chalk,2,1,.443,tan);
-  box(-5.795,2.523,.071,3.823,.764,.316,0xedece6);
+  // Both dormers belong above the brick. The arch aligns with the
+  // northern window pair, before the taller porch gable.
+  box(-2.6665,-.155,-.079,2.767,3.495,.228,tan,e.buff,2.1);
+  box(3.678,-.155,-.079,7.962,3.495,.228,tan,e.buff,2.1);
+  for(const x of [-5.824,-3.846,-2.925,-1.265,-.321])sash(x,4.37,.782,1.49,chalk,0);
+  for(const x of [-3.3855,-.793])box(x,4.231,.091,1.934,.094,.237,0xb59f81);
+  for(const x of [-4.693,-.793])dormer(x,-1.129,7.093,2.443,1.817,.604,0xf6eccf);
+  chestnutSideDoor(h,e);
+  box(1.755,.115,.089,.137,6.668,.109,0xe8e2d8);
+  display(-5.029,.135,-.041,1.963,2.39,chalk,2,1,.581,tan);
+  wall(-5.029,-.141,.011,1.963,.815,tan,e.buff,1.963/2.1,.815/2.1,.85);
+  box(-5.795,2.523,.071,3.823,.775,.316,0xedece6);
   legend('T H E O S',-5.843,2.697,.24,2.12,.421,'#eeeae0','#242b2a','700','Arial');
-  box(0,3.293,.092,15.641,.125,.51,chalk);
-  box(0,3.409,.092,15.722,.08,.588,0xd8d2bd);
+  // The white fascia stops at the salon display. The brick continues
+  // unbroken above the arched side opening.
+  box(-5.795,3.293,.092,3.864,.125,.51,chalk);
+  box(-5.795,3.409,.092,3.939,.08,.588,0xd8d2bd);
+  // The pale plaster projects just past the masonry cornice. The tree
+  // hides the north end, so only the visible window groups are placed.
+  const pale=0xf3eddd,green=0x21463a;
+  box(4.817,-.206,.053,5.642,7.92,.506,pale,plaster,2.59);
+  box(4.817,6.794,-1.254,5.642,.924,3.011,pale,plaster,2.59);
+  gable(4.817,.306,5.642,6.178,7.714,3.09,pale,plaster,0x43413d,chalk,.148);
+  for(const x of [4.032,5.602])sash(x,7.839,.657,1.37,chalk,.306);
+  for(const x of [2.783,3.631])sash(x,5.22,.739,1.489,chalk,.306);
+  sash(2.928,1.91,.912,1.59,chalk,.306);
+  door(4.669,1.382,.335,.946,2.241,green,'lite',.786);
+  for(const s of [-1,1])wall(4.669+.124*s,1.671,.368,.028,1.749,green);
+  for(let i=1;i<5;i++)wall(4.669,1.652+.35*i,.367,.746,.03,green);
   // Angled green door recessed behind two corner reveals.
   at(right-.841,front-.841,PI/4);
   for(const s of [-1,1]){
@@ -230,14 +301,11 @@ function salon(h,e){
  });
  planter(677.063,-9.469,.32);
  visit('Theo’s of Princeton Salon','236',677.14,-10.387,4.62,[681.98,-2.49,.55,.127]);
- // A shallower, lower volume occupies the western part of the rear lot.
- // Its roof is visible beyond the Chestnut Street slope from the north.
+ // The lower wing sits behind both the shop and its gabled side porch.
  h.level(675.125,-30.033,()=>{
-  e.shell(667.737,675.119,-25.182,9.822,6.573,tan,e.buff);
-  box(0,6.565,-4.912,7.492,.122,9.898,0x615f5a);
+  e.shell(667.737,675.119,-25.182,9.822,5.925,0xffedbd,e.lap);
   at(675.119,-30.093,PI/2);
-  for(const u of [-3.519,.011,3.538])sash(u,4.338,.931,1.413,chalk,.014);
-  door(.06,.179,.046,1.044,2.164,graphite,'lite',.48);
+  e.pitched(0,0,9.822,7.382,5.925,2.186,0xffedbd,e.lap);
  });
 }
 
@@ -264,6 +332,11 @@ function terrace(h,e){
   }
   box(0,3.439,.09,1.874,.191,.267,chalk);
   legend('SC HOUSE',0,3.694,.104,3.161,.475,'#982932','#f8e9dd','600','Arial');
+  for(const s of [-1,1]){
+   box(s*.95,4.28,.24,.04,.04,.38,graphite);
+   pole(s*.95,4.15,.4,.11,.09,graphite,.03,8);
+   pole(s*.95,4.12,.4,.065,.025,0xffe4ad,.065,6);
+  }
   box(0,1.16,.316,2.26,.235,.685,0xb7aea0);
   stair(0,2.255,.458,5,2.192,.32,.187);
  });
@@ -285,6 +358,10 @@ function terrace(h,e){
    const X=a+j*(b-a)/n;
    box(X,.389,-9.882,.253,.83,.247,brick,'redbrick',1.542);
    box(X,1.194,-9.882,.281,.076,.26,0x605953);
+   if(j===0||j===n){
+    box(X,1.27,-9.882,.11,.19,.11,graphite);
+    wall(X,1.31,-9.825,.065,.11,0xffe4ad);
+   }
   }
   for(let j=0;j<(b-a)/.168;j++)wall(a+j*.168,.45,-9.854,.024,.634,0x837f77);
  }
@@ -422,8 +499,16 @@ function sandwich(h,e){
   box(0,9.184,-7.074,6.96,.098,14.27,0x524d44);
   wall(0,8.541,.019,6.887,.22,0xc8b18d);
   for(const y of [4.081,6.685]){
-   for(const x of [-2.12,2.12])sash(x,y,.796,1.343,chalk,0,1,2,0x837d71);
-   for(const x of [-.438,.438])sash(x,y,.784,1.355,chalk,0,1,2,0x747471);
+   for(const x of [-2.12,2.12]){
+    sash(x,y,.796,1.343,chalk,0,1,2,0x837d71);
+    box(x,y-.08,.06,.96,.09,.15,chalk);
+    box(x,y+1.36,.05,.96,.1,.12,0xd4c6b2);
+   }
+   for(const x of [-.438,.438]){
+    sash(x,y,.784,1.355,chalk,0,1,2,0x747471);
+    box(x,y-.08,.06,.94,.09,.15,chalk);
+    box(x,y+1.37,.05,.94,.1,.12,0xd4c6b2);
+   }
   }
   for(const x of [-3.302,1.603,3.311])box(x,.044,-.06,.274,3.187,.227,red,'redbrick',2.152);
   box(2.433,2.326,-.071,1.438,.91,.235,red,'redbrick',2.16);
@@ -452,6 +537,7 @@ function sandwich(h,e){
    box(x,3.548,.256,.037,.036,.612,graphite);
    box(x,3.437,.53,.042,.136,.05,graphite);
    pole(x,3.34,.53,.135,.14,graphite,.062,6);
+   pole(x,3.305,.53,.08,.03,0xffe4ad,.08,6);
   }
   // The party wall above the pizza shop is painted rather than bare brick.
   at(725.77,-16.912,PI/2);
@@ -478,6 +564,11 @@ function sandwich(h,e){
   box(0,2.415,.111,1.261,.512,.198,0x665447);
   legend('PIZZA|DEN',0,2.411,.223,.956,.516,'#e0c178','#312c2f','800','Georgia');
   box(0,2.973,.091,6.388,.133,.423,black);
+  for(const s of [-1,1]){
+   box(s*1.25,3.26,.28,.04,.04,.44,graphite);
+   pole(s*1.25,3.13,.47,.11,.09,graphite,.03,8);
+   pole(s*1.25,3.10,.47,.07,.025,0xffe4ad,.07,6);
+  }
  });
  // A small public menu board projects between the dining window and door.
  at(730.141,-9.263,-.199);
@@ -575,6 +666,11 @@ function teaAndBurgers(h,e){
   for(const x of [-1.667,3.818])box(x,-.156,.194,.221,3.413,.81,red);
   box(1.096,3.245,.264,5.815,.18,.99,red);
   legend('BurgerRunn',1.017,3.486,.136,2.446,.424,'#272629','#f39379','800','Arial');
+  for(const x of [-.35,1.02,2.4]){
+   box(x,3.96,.3,.04,.04,.44,coal);
+   h.pole(x,3.83,.5,.11,.09,coal,.03,8);
+   h.pole(x,3.80,.5,.07,.025,0xffe4ad,.07,6);
+  }
   // Carry the dark plinth around the angled view from the Ivy Inn.
   box(4.034,-.163,.156,.284,4.006,.541,coal);
   at(747.797,-12.786,PI/2);

@@ -3,9 +3,10 @@ import {atlasPanel} from './atlas.js';
 import {shopEntries,shopView,namedShop,cleanName} from './finder.js';
 import {makeWalk,walkTarget} from './walking.js';
 import {tourControls} from './tour.js';
+import {followRider} from './rider.js';
 import {neighborhood} from './neighborhood.js';
 import {spatialBatches} from './spatial.js';
-import {reviewBar,reviewLens} from './bearings.js';
+import {compassHeading,compassLabel,reviewBar,reviewLens} from './bearings.js';
 import {terrain} from './terrain.js';
 import {gradeAt,raiseTown} from './relief.js';
 import {shadeArcade} from './inn-light.js';
@@ -21,6 +22,8 @@ const $=id=>document.getElementById(id),pi=Math.PI,{sin,cos,abs,hypot,max,min}=M
 const clamp=(x,a,b)=>min(b,max(a,x));
 window.addEventListener('error',e=>{if(!$('loading').hidden)$('status').textContent=e.message});
 async function init(){
+const params=new URLSearchParams(location.search);
+let riding=params.get('view')!=='walk';
 const data=assets();let animateCrowd=null, lastAnimation=0, activeCrowd=!matchMedia("(prefers-reduced-motion: reduce)").matches,worldTime=0;
 const town=await (await fetch('town.json')).json();
 const cv=$('view'),renderer=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});
@@ -175,7 +178,7 @@ const guide=$('help'),hint=$('hint');
 let timer;
 function showHint(){
  clearTimeout(timer);hint.style.opacity=1;
- hint.innerHTML=mode?'<kbd>W S</kbd> Follow route <em></em> <kbd>A D</kbd> Switch view <em></em> Drag to lean':'<kbd>W A S D</kbd> Walk <em></em> Drag to look <em></em> <kbd>P</kbd> Compare';
+ hint.innerHTML=mode?'<kbd>W S</kbd> Follow route <em></em> <kbd>A D</kbd> Switch view <em></em> Drag to lean':'<kbd>W A S D</kbd> '+(riding?'Ride':'Walk')+' <em></em> Drag to look <em></em> <kbd>V</kbd> '+(riding?'Walk':'Ride');
  timer=setTimeout(()=>hint.style.opacity=0,7600);
 }
 function hideHint(){hint.style.opacity=0}
@@ -366,7 +369,7 @@ function setMode(want){
   origin=null;panX=panY=slideX=slideY=0
  }
  $('track').hidden=!want;$('date').hidden=!want;$('stick').style.visibility=want?'hidden':'';
- $('model').setAttribute('aria-pressed',String(!want));$('photos').setAttribute('aria-pressed',String(want));
+ viewButtons();
  showHint();redraw()
 }
 function jump(i){
@@ -378,7 +381,24 @@ function jump(i){
 const jumpBtns=stops.map(([n],i)=>{
  let b=btn($('stops'),n,()=>jump(i));b.title='Jump to '+n+' ('+(i+1)+')';return b;
 });
-$('model').onclick=()=>setMode(false);$('photos').onclick=()=>setMode(true);
+function viewButtons(){
+ const label=reviewPose?'Review station. Drag to look. Escape returns to the street.':
+  mode?'Street photos. W and S move along the route. A and D change lenses.':
+  (riding?'Ride with the pelican':'Walk at eye level')+'. W A S D to move. Drag to look. V switches to '+(riding?'walking.':'riding.');
+ cv.setAttribute('aria-label',label);
+ $('ride').setAttribute('aria-pressed',String(!mode&&riding));
+ $('model').setAttribute('aria-pressed',String(!mode&&!riding));
+ $('photos').setAttribute('aria-pressed',String(mode))
+}
+function changeView(bike){
+ riding=bike;
+ if(mode)setMode(false);
+ else{viewButtons();showHint();redraw()}
+}
+$('ride').onclick=()=>changeView(true);
+$('model').onclick=()=>changeView(false);
+$('photos').onclick=()=>setMode(true);
+viewButtons();
 $('prev').onclick=()=>advance(-1);$('next').onclick=()=>advance(1);
 $('info').onclick=$('sources').onclick=()=>{keys.clear();goal=null;pauseTour();guide.showModal()};
 guide.onclick=e=>{if(e.target===guide&&e.clientX<guide.getBoundingClientRect().left)guide.close()};
@@ -432,14 +452,20 @@ function visitDrive(i){
  jump(5);[,x,z,yaw,pitch]=driveViews[i];redraw()
 }
 driveViews.forEach(([id],i)=>$(id).onclick=()=>visitDrive(i));
+// Reuse the live compass when the station viewer hides the walking HUD.
+const compassHome=$('compass').parentElement;
 const review=reviewBar(auditData.areas,(pose,fov,original)=>{
  originalLens=original;
- if(!reviewPose)previousMotion=activeCrowd;
+ if(!reviewPose){
+  previousMotion=activeCrowd;
+  document.body.append($('compass'))
+ }
  $('hud').hidden=true;$('restore').hidden=true;activeCrowd=false;
  endTour();if(mode)setMode(false);keys.clear();goal=null;origin=null;streetFocus=innFocus=false;
- reviewPose=pose;reviewFov=fov;[x,z,yaw,pitch]=pose;elevation=sidewalk();bob=0;redraw()
+ reviewPose=pose;viewButtons();reviewFov=fov;[x,z,yaw,pitch]=pose;elevation=sidewalk();bob=0;redraw()
 },()=>{
- reviewPose=null;$('hud').hidden=false;activeCrowd=previousMotion;
+ compassHome.append($('compass'));
+ reviewPose=null;viewButtons();$('hud').hidden=false;activeCrowd=previousMotion;
  keys.clear();hideHint();redraw()
 });
 const audit=coverage(auditData,town,area=>{
@@ -454,7 +480,7 @@ function openAudit(id){
 }
 $('auditOpen').onclick=()=>openAudit();
 auditDialog.onclose=()=>{keys.clear();redraw()};
-const {allowed}=makeWalk(solids,trunks,town.network,walks);
+const {allowed,cameraClear}=makeWalk(solids,trunks,town.network,walks);
 const atlas=streetAtlas(town,allowed);
 const atlasDialog=$('atlas');
 function arrive(pose){
@@ -507,8 +533,19 @@ $('map').onclick=e=>{
  [x,z,yaw]=point(d,branch);pitch=.065;goal=null;
  if(mode)toPhoto(branch?'E':'F');redraw()
 };
+let lastHeading;
 function hud(){
  if(review.current)review.track(x,z,yaw,pitch);
+ if(mode!==prevPos[3])$('compass').hidden=mode;
+ if(!mode&&(yaw!==prevPos[2]||mode!==prevPos[3])){
+  const {degrees,point}=compassHeading(yaw);
+  if(degrees!==lastHeading){
+   $('needle').style.transform=`rotate(${degrees}deg)`;
+   $('degrees').textContent=degrees+'°';
+   $('compass').setAttribute('aria-label',compassLabel(point,degrees));
+   lastHeading=degrees
+  }
+ }
  $('name').textContent=innArea()&&z< -99&&z> -113&&sin(yaw)<-.67?'Teresa Caffé':place();
  $('innLinks').hidden=mode||!innArea();
  $('westLinks').hidden=mode||!inWest();
@@ -567,6 +604,7 @@ window.addEventListener('keydown',e=>{
  if(e.target.closest?.('#journey button')&&k===' ')return;
  if(review.current){
   if(k==='escape'){review.quit();return}
+  if(k==='v'){review.quit();changeView(true);return}
   if(e.target.tagName==='SELECT')return;
   if(k==='h'){review.quit();return}
   if(k==='c'){e.preventDefault();openAudit(review.current);return}
@@ -582,6 +620,7 @@ window.addEventListener('keydown',e=>{
  if(k==='b'&&!mode&&innArea()){toggleCoach();return}
  if(k==='p'){if(!mode&&innArea())compare('inn',z< -81?inn.near:inn.view);else if(!mode&&hypot(x-roadX,z-roadZ)<9)compare('road');else setMode(!mode);return}
  if(k==='h'){toggleHUD();return}
+ if(k==='v'){changeView(!riding);return}
  if(k==='t'){activeCrowd=!activeCrowd;return}
  if(k==='?'||k==='/'){pauseTour();guide.showModal();keys.clear();return}
  if(k==='r'){jump(2);return}
@@ -722,7 +761,8 @@ function frame(t){
   // Use the higher vehicle camera only at the review station. Walking
   // away returns continuously to eye height, including quick direction changes.
   const survey=reviewPose&&!aligned&&!innShot?clamp(1-hypot(x-reviewPose[0],z-reviewPose[1])/2,0,1):0;
-  const match=f*f*(3-2*f)*(1-survey);
+  const bike=riding&&!reviewPose&&!overlay.open&&!innPlate;
+  const match=bike?0:f*f*(3-2*f)*(1-survey);
   const scale=shot.size[0]/shot.size[1],ratio=eye.aspect;
   const normalized=2*Math.atan(Math.tan(shot.fov*pi/360)*min(1,scale/ratio))*180/pi;
   const F=59+match*(normalized-59)+survey*(reviewLens(reviewFov,ratio,originalLens)-59);
@@ -732,9 +772,17 @@ function frame(t){
    eye.projectionMatrix.elements[8]-=2*shift/ratio;
    eye.projectionMatrixInverse.copy(eye.projectionMatrix).invert()
   }
-  eye.position.set(x,grade(x,z)+1.63+.82*survey+(shot.cameraHeight-1.63)*match+(elevation+bob)*(1-match),z);sky.position.copy(eye.position);
-  eye.rotation.set(pitch,yaw,(innShot?.roll||0)*match,'YXZ');renderer.render(scene,eye);
- }else photo.draw(eye.aspect,slideX,slideY,lean,dt);
+  if(bike)dirty=rider.follow(eye,x,z,yaw,pitch,dt,worldTime);
+  else{
+   rider.hide();
+   eye.position.set(x,grade(x,z)+1.63+.82*survey+(shot.cameraHeight-1.63)*match+(elevation+bob)*(1-match),z);
+   eye.rotation.set(pitch,yaw,(innShot?.roll||0)*match,'YXZ')
+  }
+  sky.position.copy(eye.position);renderer.render(scene,eye);
+ }else{
+  rider.hide();
+  photo.draw(eye.aspect,slideX,slideY,lean,dt)
+ }
  if(x!==prevPos[0]||z!==prevPos[1]||yaw!==prevPos[2]||mode!==prevPos[3]||pitch!==prevPos[4]){
   hud();prevPos=[x,z,yaw,mode,pitch];
  }
@@ -753,7 +801,6 @@ if(driveViews.some(([key])=>key===stopParam))visitDrive(driveViews.findIndex(([k
 if(['side','alley','graduate','south','hulfish-west','east','witherspoon','hulfish'].includes(stopParam))[x,z,yaw,pitch]=auditData.areas.find(a=>a.id===stopParam).pose;
 if(stopParam==='door')visitInn();
 if(stopParam==='cafe')visitInn('teresa');
-const params=new URLSearchParams(location.search);
 const area=auditData.areas.find(a=>a.id===stopParam);
 if(area&&auditData.areas.indexOf(area)>=17)arrive(area.pose||stops[area.stop-1].slice(1,5));
 const street=atlas.streets.find(d=>d.name===params.get('street'));
@@ -774,6 +821,7 @@ sun.position.set(-94,92,-120);sun.target.position.set(-64,0,-75);
 renderer.shadowMap.needsUpdate=true;capture(renderer,scene,town.survey.nassau.coach);
 const drive=traffic(scene,town.survey.nassau,grade);
 const coach=makeInnCoach(scene);
+const rider=followRider(scene,mats.get('shade'),grade,ground,cameraClear);
 animateCrowd=await pedestrians(scene);loaded=true;finish();$('date').hidden=true;requestAnimationFrame(frame);
 const section=new URLSearchParams(location.search).get('review');
 if(section)review.show(section,Number(new URLSearchParams(location.search).get('reverse')==='1'));

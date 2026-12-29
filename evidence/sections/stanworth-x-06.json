@@ -1,0 +1,101 @@
+{
+  "id": "stanworth-x-06",
+  "name": "Stanworth Lane north of South Stanworth Drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -350.926,
+        -625.702
+      ],
+      [
+        -351.82,
+        -630.29
+      ],
+      [
+        -353.02,
+        -636.82
+      ],
+      [
+        -356.01,
+        -653.17
+      ],
+      [
+        -358.6,
+        -661.09
+      ],
+      [
+        -371.999,
+        -691.59
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -359.819,
+    -658,
+    0.2792526803190927,
+    0.05235987755982988
+  ],
+  "marker": [
+    -359.819,
+    -658
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Bus shelter",
+  "scope": "North approach, striped crossing and shelter at the far side of the lawn.",
+  "remaining": "The shelter width, seat and roof profile are visual estimates. Individual bike stands are unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "South Stanworth intersection and curved shelter roof",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y6SJkiKzT-roMA5LGlW08w&heading=345&pitch=2&fov=84"
+    },
+    {
+      "label": "Bar, zebra crossing, planted lawn and parking rows",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zKI5EkgocRyBBnTH4-_Wyg&heading=95&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -359.819,
+        -658,
+        0.2792526803190927,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vBcT6qZPWZ6tT0jeryPulw&heading=324&pitch=3&fov=86",
+      "observation": "A green utility box on each verge and pale concrete paths. Porch posts and black rails near left steps, a dark street lamp on right at parking entrance.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -359.819,
+        -658,
+        -2.8623399732707,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vBcT6qZPWZ6tT0jeryPulw&heading=144&pitch=3&fov=86",
+      "observation": "STOP and white bar on right just before striped crossing. Transparent dark framed transit shelter with a gently curved roof and a silver bike rack on the left near the signs.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a dark framed shelter with a curved roof and clear side panels, the north stop bar and two small service cabinets. Changed both large brick blocks to pale siding.",
+  "files": [
+    "stanworth-review.js",
+    "stanworth-fronts.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Locate the rack between the crossing and shelter using a side view along South Stanworth."
+}

@@ -1,0 +1,102 @@
+{
+  "id": "south-x-02",
+  "name": "South Stanworth Drive approaching Stanworth Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -424.697,
+        -616.828
+      ],
+      [
+        -357.98,
+        -628.94
+      ],
+      [
+        -351.82,
+        -630.29
+      ],
+      [
+        -345.79,
+        -631.07
+      ],
+      [
+        -343.546,
+        -631.155
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -392.145,
+    -620.585,
+    -1.3962634015954636,
+    0.05235987755982988
+  ],
+  "marker": [
+    -392.145,
+    -620.585
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Approach box",
+  "scope": "Approach from the west, with the curbside outline and the first marked crossing ahead of the junction.",
+  "remaining": "The use and extent of the outline are estimated. The steep entry walks and hedge around the parking cut remain simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "South Stanworth intersection and curved shelter roof",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Y6SJkiKzT-roMA5LGlW08w&heading=345&pitch=2&fov=84"
+    },
+    {
+      "label": "Bar, zebra crossing, planted lawn and parking rows",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zKI5EkgocRyBBnTH4-_Wyg&heading=95&pitch=2&fov=84"
+    },
+    {
+      "label": "Approach past gables and a low rail",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4CYkMR8GYavQ8OPmgUkBug&heading=55&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -392.145,
+        -620.585,
+        -1.3962634015954636,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MxBZW6lLInEGgiRxaqKJGQ&heading=60&pitch=3&fov=86",
+      "observation": "White outline box in left lane before paired zebra and stop. Right has green slope and broad steps with black metal rails to pale house.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -392.145,
+        -620.585,
+        1.7453292519943295,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MxBZW6lLInEGgiRxaqKJGQ&heading=240&pitch=3&fov=86",
+      "observation": "Perpendicular bays on left behind low hedge with boxy hedge by inside corner. Parallel parking at right. Tan gables, narrow walks beside grass and no middle marking.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Painted a single white parking outline before the crossing. Kept the junction clear of the new markings and used warm siding on the mapped block at the corner.",
+  "files": [
+    "south-review.js",
+    "road-markings.js",
+    "stanworth-fronts.js",
+    "stanworth-review.js",
+    "bayard-stanworth.js"
+  ],
+  "nextReview": "Locate the end of the painted box relative to the first pair of railings."
+}

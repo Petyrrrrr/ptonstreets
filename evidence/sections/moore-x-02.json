@@ -1,0 +1,98 @@
+{
+  "id": "moore-x-02",
+  "name": "Moore Street past Willow Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        485.573,
+        -115.34
+      ],
+      [
+        484.86,
+        -128.68
+      ],
+      [
+        484.54,
+        -133.53
+      ],
+      [
+        482.06,
+        -176.71
+      ],
+      [
+        480.443,
+        -205.193
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    481.112,
+    -158.678,
+    0.05235987755982988,
+    0.06981317007977318
+  ],
+  "marker": [
+    481.112,
+    -158.678
+  ],
+  "offset": [
+    80,
+    -12
+  ],
+  "label": "Willow mouth",
+  "scope": "From the Park Place corner to the fenced grounds opposite Willow Street, ending short of Spruce.",
+  "remaining": "The fence and foliage density vary along the cemetery edge. The side-street plaques are hard to read and the worn bicycle markings have not been surveyed.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking back from 25 Moore, NO OUTLET panels flank the Willow crossing. A pale-topped hydrant stands across it beside a timber fence.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4THwBCEFDgLSg7XuxsCVcA&heading=157&pitch=1&fov=90"
+    },
+    {
+      "label": "From 22 Moore, the Park Place blades stand on the right opposite a pole with two transformers. Bars cross the side street and Moore.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=M6bmtQxhoqwuYssWewuHzQ&heading=157&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        481.112,
+        -158.678,
+        0.05235987755982988,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P_vpSCOOE53e2c27nKAPSQ&heading=337&pitch=4&fov=90",
+      "observation": "Two yellow NO OUTLET diamonds frame the side street on the left. A red hydrant with a pale cap stands before the crossing and a brown brick block rises beyond it. Wires follow the opposite hedge.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        481.112,
+        -158.678,
+        3.193952531149623,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=P_vpSCOOE53e2c27nKAPSQ&heading=157&pitch=4&fov=90",
+      "observation": "The belfry appears behind greenery and wires on the left. Driveways break the west walk on the right, and a faint bicycle stencil lies ahead.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Moved the Willow blades to the west side, added two warning diamonds and a hydrant, and continued the wire run beside broken foliage on the east fence.",
+  "files": [
+    "moore-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "east-parish.js"
+  ],
+  "nextReview": "Locate the two ends of the tall timber fence behind Willow’s south corner from the side street."
+}

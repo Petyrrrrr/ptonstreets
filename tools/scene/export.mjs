@@ -8,14 +8,18 @@ const scene=new T.Scene(),town=JSON.parse(fs.readFileSync('town.json'));
 build(scene,town);
 raiseTown(scene,gradeAt(town.neighborhood.relief));
 fs.mkdirSync('../../workbench',{recursive:true});
-let out=[],catalog=[];
-for(let m of scene.children){
- if(/^shade|^leaves/.test(m.name))continue;
- const g=m.geometry,P=g.attributes.position.array;
- let I=new Uint32Array(g.index.array);
- catalog.push([m.name,P.length/3,I.length]);
- out.push(Buffer.from(P.buffer,P.byteOffset,P.byteLength),Buffer.from(I.buffer));
-}
-fs.writeFileSync('../../workbench/townmesh.bin',Buffer.concat(out));
+// Preserve the bake order without allocating a second town-sized buffer.
+const catalog=[],file=fs.openSync('../../workbench/townmesh.bin','w');
+try{
+ for(const m of scene.children){
+  if(/^shade|^leaves/.test(m.name))continue;
+  const {attributes,index}=m.geometry;
+  const positions=attributes.position.array;
+  const indices=index.array instanceof Uint32Array?index.array:new Uint32Array(index.array);
+  catalog.push([m.name,positions.length/3,indices.length]);
+  fs.writeFileSync(file,positions);
+  fs.writeFileSync(file,indices)
+ }
+}finally{fs.closeSync(file)}
 fs.writeFileSync('../../workbench/objects.json',JSON.stringify(catalog));
 console.log(catalog.length,'layers')

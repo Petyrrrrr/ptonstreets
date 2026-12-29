@@ -54,8 +54,45 @@ export function checkCentral(T,landmarks,height){
  assert.ok(Math.abs(counter[1]-gate[1]-1.09)<.01,'Garden Theatre counter height');
  assert.ok(Math.abs((entry[2]-gate[2])/(gate[1]-entry[1])-17)<.1,'Garden Theatre east slope');
  const auditorium=[212.563,-45.49],garage=[214.101,-74.584],lobby=[217.395,-24.737];
+ // Four jambs in a June 2026 oblique view of 53 North Tulane.
+ // Scale horizontal pixel offsets from a 1187 × 1208 frame to 1280 × 720
+ // using the same vertical field of view. See evidence/tulane-north.md.
+ const jamb=u=>.5+(u-1187/2)*(720/1208)/1280;
+ const pair=[150.76,-217.14];
+ // June 2026 on Wiggins. The two gates are also checked from the
+ // corner at Sylvia Beach Way. See evidence/wiggins-west.md for the
+ // 1187 × 1209 view sizes and the estimated common concrete datum.
+ const u=x=>.5+(x-1187/2)*(720/1209)/1280,v=y=>y*720/1209;
+ const concrete=[121.1,-241.88],blueHouse=[118.65,-264.97];
  let count=0,worst=0;
  for(const [x,z,heading,pitch,fov,targets] of [
+   [101.94,-270.15,340,5,90,[
+     ['wigginsWestL',u(770)],['wigginsWestR',u(896)],
+     ['wigginsStoneL',u(843)],['wigginsStoneR',u(1086)]
+   ]],
+   [121.673,-277.072,298,-3,88,[
+     ['wigginsWestL',u(343)],['wigginsWestR',u(423)],
+     ['wigginsEastL',u(853)],['wigginsEastR',u(1143)],
+     ['wigginsSlab0',u(550)],['wigginsSlab1',u(637)]
+   ]],
+   [121.673,-277.072,158,8,87,[
+     ['wigginsBlue0',u(587),undefined,blueHouse],['wigginsBlue1',u(755),undefined,blueHouse],
+     ['wigginsBlue2',u(919),undefined,blueHouse]
+   ]],
+   [101.882,-256.356,90,0,90,[
+     ['wigginsSylviaN',u(442),v(545),concrete],['wigginsSylviaS',u(1061),v(557),concrete]
+   ]],
+   [137.575,-232.377,295,0,75,[
+     ['wigginsTulaneS',u(535),v(397),concrete],['wigginsTulaneN',u(782),v(467),concrete]
+   ]],
+   [29.395,-268.97,175,18,84,[
+     ['sandsPier0',u(10)],['sandsPier1',u(300)],['sandsPier2',u(743)],
+     ['sandsSash3',u(251)],['sandsSash4',u(494)],['sandsSash5',u(674)]
+   ]],
+   [136.62,-223.75,90,13,82,[
+     ['tulaneNorthL',jamb(508),undefined,pair],['tulaneNorthR',jamb(621),undefined,pair],
+     ['tulaneSouthL',jamb(671),undefined,pair],['tulaneSouthR',jamb(762),undefined,pair]
+   ]],
    [365.596,2.614,340,6,63,[
      ['citizensSign',884/1280,411,[369.025,-10.43]],
      ['mediterraneanSign',519/1280,411,[369.025,-10.43]],
@@ -208,6 +245,13 @@ export function checkCentral(T,landmarks,height){
      ['libraryDoorPier',1049/1280,455],['libraryDoorNorth',920/1280],['libraryDoorSouth',1045/1280],
      ['libraryTree0',208/1280],['libraryTree1',576/1280],['libraryPoster',811/1280]
    ]],
+   // The June 2026 view back from the crossing at 54 Witherspoon.
+   // Check the two bands independently of the closer entrance view.
+   [2.404,-184.78,54,6,90,[
+     ['libraryCornerPier',363/1280,444],['libraryCornerBelt',374/1280,296],
+     ['libraryCornerCornice',381/1280,197],['libraryReturn',480/1280,434],
+     ['libraryRoofEdge',485/1280,242],['plazaCurbNorth',484/1280,480],['plazaCurbSouth',900/1280,505]
+   ]],
    [13.744,-498.048,70,6,90,[
      ['hunanNorth',397/1280],['hunanSouth',687/1280],
      ['shirleyGarageEast',843/1280],['shirleyGarageWest',938/1280]
@@ -345,6 +389,43 @@ export function checkCentral(T,landmarks,height){
    (1280*worst).toFixed(1),'px')
 }
 
+// The market's level datum also applied to a shifted return and roof
+// unit over Vandeventer. Check the actual pre-relief vertices here.
+// The mapped L and its canopy fit inside the same small envelope.
+export function checkMarketRoof(scene){
+ const targets=[
+   ['service roof','base',93.56,20.105,-104.34],
+   ['support below unit','base',93.56,17.614,-104.34],
+   ['Tulane wall','redbrick',111.41,17.506,-117.02],
+   ['Tulane cap','base',111.41,17.607,-117.02],
+   ['rear wing join','base',108.8,17.607,-109.67]
+ ];
+ const found=new Set();
+ for(const {name,geometry} of scene.children){
+   const p=geometry.attributes.position;
+   for(const {start,end,anchor:[x,z]} of geometry.userData.levels||[]){
+     if(Math.hypot(x-94.731,z+133.674)>.02)continue;
+     for(let i=start;i<end;i++){
+       const a=p.getX(i),b=p.getZ(i);
+       assert.ok(a>63&&a<115&&b> -137&&b< -91,
+         'Spring market geometry left the block at '+[a,b])
+     }
+     // These particular roofs are axis-aligned horizontal quads.
+     for(let i=start;i+3<end;i+=4){
+       const y=p.getY(i);
+       if(y<17.4||p.getY(i+1)!==y||p.getY(i+2)!==y||p.getY(i+3)!==y||
+          p.getX(i)!==p.getX(i+3)||p.getZ(i)!==p.getZ(i+1))continue;
+       for(const [label,key,u,h,v] of targets){
+         if(key===name&&Math.abs(y-h)<.04&&
+            (u-p.getX(i))*(u-p.getX(i+2))<0&&(v-p.getZ(i))*(v-p.getZ(i+2))<0)
+           found.add(label)
+       }
+     }
+   }
+ }
+ for(const [label] of targets)assert.ok(found.has(label),'Missing Spring market '+label)
+}
+
 // These passages are narrow enough for a misplaced hedge or rear wall
 // to seal the route. Sample the two connections to Spring, the plaza,
 // the library entrance, the gates at the cemetery, and both the raised
@@ -355,10 +436,22 @@ export function checkCentralPaths({allowed,heightAt,directory}){
    'West passage to Spring':[[32.51,-140],[32.51,-165.28]],
    'East passage to Spring':[[63.12,-140],[63.12,-165.28]],
    'Spring staircase approach':[[101.584,-146.411],[101.584,-151.954]],
+   'Wiggins library corner to North Tulane':[
+     [15.56,-262.92],[55.62,-265.61],[101.13,-270.39],[139.49,-274.41],[151.22,-276.08]
+   ],
+   'Wiggins north sidewalk past both gates':[
+     [151.22,-288.21],[139.49,-286.55],[101.13,-282.53],[55.62,-277.75],[15.56,-275.06]
+   ],
+   'Sylvia Beach Way east outlet':[[102.41,-228.62],[101.55,-270.44],[101.13,-276.56]],
+   'North Tulane fence and approach to 54':[[135.666,-227.2],[136.672,-160.3]],
+   'North Tulane garage and utility pole':[[145.932,-160.3],[144.926,-227.2]],
    'South Tulane service apron':[[114.967,-100.138],[110.446,-100.138],[109.319,-100.138]],
    'Lincoln Court paired steps':[[136.713,-96.407],[136.681,-94.124]],
    'Lincoln Court single steps':[[131.829,-96.368],[131.79,-93.706]],
    'Across Hinds Plaza':[[15.332,-183],[39.127,-183]],
+   'Hinds Plaza from the crossing':[[4.58,-186.78],[23.72,-188.17],[39.33,-188.41]],
+   'Library café walk to Sylvia Beach Way':[[11.4,-199.5],[50,-199.5]],
+   'Between the Hinds screens':[[10,-193.37],[23.42,-193.37],[23.42,-199.5]],
    'Library entrance':[[15.33,-189],[23.717,-188.17],[23.717,-199.555]],
    'Open gate to 185 Nassau':[[415.951,9.266],[415.951,11.927],[416.566,12.302]],
    'Witherspoon doors at the library':[[11.671,-226.723],[11.01,-207.56],[14.513,-207.561]],
@@ -446,11 +539,21 @@ export function checkCentralPaths({allowed,heightAt,directory}){
      }
    }
  }
+ for(const p of [[107.835,-284.858],[120.054,-286.144],[119,-269.579],[133.54,-244.24]])
+   assert.ok(!allowed(...p),'Wiggins gates and work site should remain scenery at '+p);
+ for(const p of [[42.5,-188.5],[42.5,-179.5],[11.419,-192.433],[11.707,-181.527],[14.26,-181]])
+   assert.ok(!allowed(...p),'Missing Hinds tree or hedge at '+p);
  const upper=heightAt(7.129,-466.683),lower=heightAt(8.376,-466.683);
  assert.ok(upper>lower+.084&&upper<=.32,'Lost the raised walk at Chapin');
  for(const x of [439.741,440.665,441.23,442.088,442.728,443.511,443.833])
    assert.ok(!allowed(x,10.824),'The east gate and fence at 185 should be closed');
  assert.ok(!allowed(37.828,-812.926),'The walk should pass around the sculpture plinth');
+ // The driveway crosses the curb with a shallow lip. Its two bays
+ // share a level sidewalk and its separate paths stay off the route.
+ for(const z of [-219.5,-217.14,-214.78]){
+   const toe=heightAt(143.13,z),sill=heightAt(143.872,z);
+   assert.ok(toe>.015&&sill>toe+.059&&sill<=.155,'Check the North Tulane curb at '+z)
+ }
  const top=heightAt(110.08,-84.296),bottom=heightAt(112.622,-84.296);
  assert.ok(top>bottom+.095&&top<=.32,'Lost the sloped entrance at 20 South Tulane');
  const landing=heightAt(349.441,19.099),start=heightAt(349.112,10.513);

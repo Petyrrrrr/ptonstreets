@@ -1,0 +1,84 @@
+{
+  "id": "walnut-x-06",
+  "name": "Walnut Lane among the lawns north of Terhune",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        756.662,
+        -1551.94
+      ],
+      [
+        761.18,
+        -1667.759
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    758.743,
+    -1608.288,
+    -0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    758.743,
+    -1608.288
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "North lawns",
+  "scope": "The unmarked residential block and grass verges on both sides between the protected junctions.",
+  "remaining": "Front gardens, individual shrubs and drive materials remain illustrative. The 2019 offset view shows an earlier state.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "North stop, red hydrant and twin yellow ends across Terhune",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3KrrfXx_rN1hC9afHlX7BA&heading=163&pitch=2&fov=84"
+    },
+    {
+      "label": "West driveway, white panel and planted verge without sidewalk",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ELgfYXm9aUDO9YJKBVlaJQ&heading=178&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        758.743,
+        -1608.288,
+        -0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fVqAlFPGt3NoK5Z_dgO8XA&heading=342&pitch=3&fov=86",
+      "observation": "Unpainted asphalt, grass to both curbs and no continuous footway. Ornamental grasses by a long low house at left. Drive apron and overhead lines at right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        758.743,
+        -1608.288,
+        3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fVqAlFPGt3NoK5Z_dgO8XA&heading=162&pitch=3&fov=86",
+      "observation": "Wood pole on grass at left with bundled lines overhead and a gray garage beyond it. Clipped conical bushes at the right drive and open lawns. Parked cars incidental.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Continued the east-side poles and wire run. Treated the generic sidewalk strips as grass north of Terhune, keeping space for driveway approaches and leaving the travel surface unmarked.",
+  "files": [
+    "walnut-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Measure one west driveway width and the depth of the nearest planted strip."
+}

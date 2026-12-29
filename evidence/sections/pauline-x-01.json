@@ -1,0 +1,100 @@
+{
+  "id": "pauline-x-01",
+  "name": "Pauline Drive from Franklin Avenue toward the garage",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        197.2,
+        -729.33
+      ],
+      [
+        197.35,
+        -736.79
+      ],
+      [
+        197.55,
+        -739.86
+      ],
+      [
+        198.74,
+        -758.98
+      ],
+      [
+        201.77,
+        -852.93
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    200.515,
+    -794.418,
+    -0.03490658503988659,
+    0.06981317007977318
+  ],
+  "marker": [
+    200.515,
+    -794.418
+  ],
+  "offset": [
+    -8,
+    -53
+  ],
+  "label": "Pauline south",
+  "scope": "The northbound arm off Franklin to its mapped end at the parking structure.",
+  "remaining": "The 2019 pair predates the closer 2026 garage view. The garage entrance bays, open bands and east retaining wall remain simplified. The arrows have estimated lengths and spacing.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The closer northern view confirms two access openings under the pale bands of parking decks. A red hydrant stands on the right near the apron.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vg1IyZxFZqx_lRkxfWV5Lg&heading=342&pitch=1&fov=84"
+    },
+    {
+      "label": "The lower angle toward Franklin shows short opposing arrows, a metal cover by the southbound head, a guard above the right walk and a dark planted strip at the left curb.",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nxhF3XLlFlvCNNm4zN-arQ&heading=162&pitch=-12&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        200.515,
+        -794.418,
+        -0.03490658503988659,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nxhF3XLlFlvCNNm4zN-arQ&heading=342&pitch=4&fov=90",
+      "observation": "Opposing drains sit near pale apartment walls and slender trees on the left. A planted strip and retaining wall run under white signs on the right. Open bands in a pale parking structure face the road ahead.",
+      "date": "Oct 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        200.515,
+        -794.418,
+        3.106686068549907,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nxhF3XLlFlvCNNm4zN-arQ&heading=162&pitch=4&fov=90",
+      "observation": "Two short white arrows point in opposite directions by a round utility cover. A dark planting bed borders the left curb. Black railings stand on low brickwork beside the right sidewalk toward the stop at Franklin.",
+      "date": "Oct 2019"
+    }
+  ],
+  "changes": "Added the opposing arrow pair and curb drains. Estimated the brick plinth and metal railing along the west walk and the planted strip opposite. Preserved the Franklin crossing and gave the stop a plain metal back. Added the curb hydrant confirmed in the 2026 garage view.",
+  "files": [
+    "side-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "franklin-review.js",
+    "nassau-avalon.js",
+    "nassau-henry.js"
+  ],
+  "nextReview": "Locate the entrance and exit headers against the concrete piers from an oblique view near the hydrant."
+}

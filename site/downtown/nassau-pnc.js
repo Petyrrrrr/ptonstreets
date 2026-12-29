@@ -60,15 +60,22 @@ function above({box,wall},width,clerestoryOnly=false){
    box(x,y-.042,.019,1.53,2.058,.104,0x908471);
    wall(x,y+.033,.079,1.425,1.948,0x363632);
    wall(x,y+.09,.089,1.319,1.847,[0x4b535a,0x494844,0x61676b][(i+4*j)%3],'lite');
+   const blind=[0,.28,.44,.18,.36,0][(i+2*j)%6];
+   if(blind)wall(x,y+.09+1.847*(1-blind),.093,1.319,1.847*blind,0xb8b3a4,'lite');
    wall(x,y+.09,.096,1.319,1.847,0x9eb3be,'west pane');
+   // Projecting bronze mullions, transom bar, stone sill and header lintel.
+   box(x,y+.09,.106,.052,1.85,.046,bronze);
+   box(x,y+1.26,.108,1.34,.048,.048,bronze);
    for(const d of side)wall(x+d*.733,y,.103,.041,1.994,sill);
-   box(x,y-.054,.09,1.598,.088,.206,sill)
+   box(x,y-.054,.09,1.598,.088,.206,sill);
+   box(x,y+1.98,.072,1.598,.108,.165,sill)
   }
   for(const d of side){
    const u=x+d*pitch/4;
    wall(u,14.621,-.164,pitch*.5-.053,2.714,0x42413b);
    wall(u,14.688,-.157,pitch*.5-.146,2.519,i%3?0x677378:0x596460,'lite');
-   wall(u,14.688,-.143,pitch*.5-.146,2.519,0x9fb5c2,'west pane')
+   wall(u,14.688,-.143,pitch*.5-.146,2.519,0x9fb5c2,'west pane');
+   box(u,16.12,-.136,pitch*.5-.12,.05,.05,bronze)
   }
   box(x,14.649,-.133,.065,2.567,.093,bronze);
   box(x-pitch/2,14.643,-.089,.341,2.762,.484,marble)
@@ -113,9 +120,10 @@ function lobby({box,floor,wall,office,sign},square){
   if(!square){
    box(x,transom-.069,.245,4.893,.118,1.589,iron);
    box(x,transom-.098,1.047,4.894,.114,.127,bronze);
-   for(const d of side)box(x+d*1.154,transom-.11,.701,.224,.021,.082,0xf5eac2)
+   for(const d of [-1,0,1])box(x+d*1.35,transom-.11,.66,.26,.024,.14,0xffe8ba)
   }
   box(x,sillY+.013,back+.032,door,.185,.145,iron);
+  box(x,sillY+.02,back+.092,door-.10,.17,.035,brass,'brass');
   for(const d of side){
    box(x+d*.171,sillY+.676,back+.154,.027,.773,.031,brass,'brass');
    for(const h of [.715,1.419])box(x+d*.171,sillY+h,back+.099,.04,.024,.111,brass,'brass')
@@ -195,7 +203,10 @@ export function nassauPnc(g){
    const y=5.068+3.093*i;
    box(-11.453,y,.031,1.402,2.026,.097,shadow);
    g.wall(-11.453,y+.086,.095,1.291,1.855,0x586263,'lite');
-   box(-11.453,y,.088,1.456,.084,.167,sill)
+   box(-11.453,y+.09,.106,.048,1.85,.04,bronze);
+   box(-11.453,y+1.26,.106,1.30,.046,.04,bronze);
+   box(-11.453,y,.088,1.456,.084,.167,sill);
+   box(-11.453,y+1.98,.075,1.456,.10,.14,sill)
   }
  });
  at()

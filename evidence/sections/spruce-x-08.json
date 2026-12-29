@@ -1,0 +1,261 @@
+{
+  "id": "spruce-x-08",
+  "name": "Spruce Street around the park turnaround",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1102.58,
+        -258.48
+      ],
+      [
+        1105.18,
+        -257.14
+      ]
+    ],
+    [
+      [
+        1105.18,
+        -257.14
+      ],
+      [
+        1108.03,
+        -256.65
+      ]
+    ],
+    [
+      [
+        1108.03,
+        -256.65
+      ],
+      [
+        1110.86,
+        -257.05
+      ]
+    ],
+    [
+      [
+        1110.86,
+        -257.05
+      ],
+      [
+        1113.4,
+        -258.31
+      ]
+    ],
+    [
+      [
+        1113.4,
+        -258.31
+      ],
+      [
+        1115.41,
+        -260.3
+      ]
+    ],
+    [
+      [
+        1115.41,
+        -260.3
+      ],
+      [
+        1116.68,
+        -262.83
+      ]
+    ],
+    [
+      [
+        1116.68,
+        -262.83
+      ],
+      [
+        1117.09,
+        -265.98
+      ]
+    ],
+    [
+      [
+        1117.09,
+        -265.98
+      ],
+      [
+        1116.39,
+        -269.12
+      ]
+    ],
+    [
+      [
+        1116.39,
+        -269.12
+      ],
+      [
+        1114.67,
+        -271.89
+      ]
+    ],
+    [
+      [
+        1114.67,
+        -271.89
+      ],
+      [
+        1112.12,
+        -273.94
+      ]
+    ],
+    [
+      [
+        1112.12,
+        -273.94
+      ],
+      [
+        1109.07,
+        -275.02
+      ]
+    ],
+    [
+      [
+        1109.07,
+        -275.02
+      ],
+      [
+        1105.87,
+        -275.01
+      ]
+    ],
+    [
+      [
+        1105.87,
+        -275.01
+      ],
+      [
+        1102.9,
+        -273.92
+      ]
+    ],
+    [
+      [
+        1102.9,
+        -273.92
+      ],
+      [
+        1100.52,
+        -271.86
+      ]
+    ],
+    [
+      [
+        1100.52,
+        -271.86
+      ],
+      [
+        1099.02,
+        -269.1
+      ]
+    ],
+    [
+      [
+        1099.02,
+        -269.1
+      ],
+      [
+        1098.57,
+        -265.94
+      ]
+    ],
+    [
+      [
+        1098.57,
+        -265.94
+      ],
+      [
+        1099.11,
+        -263.1
+      ]
+    ],
+    [
+      [
+        1099.11,
+        -263.1
+      ],
+      [
+        1100.49,
+        -260.53
+      ]
+    ],
+    [
+      [
+        1100.49,
+        -260.53
+      ],
+      [
+        1102.58,
+        -258.48
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1115.698,
+    -262.073,
+    -1.605702911834783,
+    0.03490658503988659
+  ],
+  "marker": [
+    1115.698,
+    -262.073
+  ],
+  "offset": [
+    0,
+    51
+  ],
+  "label": "Spruce island",
+  "scope": "The one-way loop around the traffic island at the end of Spruce. Both views were taken from the eastern curve near 199 Spruce.",
+  "remaining": "The curb and loop retain their mapped dimensions. Bough shape, plant counts, notice position and the visible sides of the enclosure are estimates. The distant boundary and exact path branches remain uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The central tree and approaching curb from 155 Spruce",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=otEiGFq1kJb5sFRRT4y_Tg&heading=70&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1115.698,
+        -262.073,
+        -1.605702911834783,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ksEWI6Ag2l-19NujcIclZw&heading=72&pitch=2&fov=82",
+      "observation": "Beyond the curb a brown Habitat Restoration in Progress notice stands by a dark path. Timber posts and wire mesh enclose rows of small plants on the left. An open lawn, benches and picnic tables lie on the right below a tree line.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1115.698,
+        -262.073,
+        1.53588974175501,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ksEWI6Ag2l-19NujcIclZw&heading=252&pitch=2&fov=82",
+      "observation": "A single evergreen with low drooping branches fills the central grass island. There is a curb around the island and no interior sidewalk. A path branches toward the fenced playground and its blue equipment on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Changed the inner concrete ring to turf and replaced one estimated deciduous crown at the measured location with a low-branch spruce of the same height. Added the habitat notice, near garden fence, young planting and lawn trees beyond the road. Gave the existing park path a dark asphalt finish without changing its course.",
+  "files": [
+    "spruce-review.js",
+    "road-markings.js",
+    "network.js",
+    "neighborhood.js",
+    "east-canopy.js",
+    "east-parks.js"
+  ],
+  "nextReview": "Use the view from the open lawn back toward the loop to align the habitat sign with the garden corner and the path fork."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "laurel-x-02",
+  "name": "Laurel Road by the open lawns",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        324.625,
+        -1764.394
+      ],
+      [
+        377.372,
+        -1855.561
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    350.518,
+    -1807.521,
+    -0.5235987755982988,
+    0.05235987755982988
+  ],
+  "marker": [
+    350.518,
+    -1807.521
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Open lawns",
+  "scope": "Paired walks, drive breaks and an east-side line of utility poles approaching the long straight.",
+  "remaining": "The transformer position is apparent relative to the camera. Roof colors, low hedges and the number of intervening poles remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Speed 25 at the triangular grass verge",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZV_5lSiH6TcNuhd-TKaBnQ&heading=7&pitch=2&fov=84"
+    },
+    {
+      "label": "Blue gable and paired sidewalks southward",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jpWZTjFELWxam49Bq0Wzfw&heading=192&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        350.518,
+        -1807.521,
+        -0.5235987755982988,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9ctYCz0uxjBqyv1zeJ5HuQ&heading=10&pitch=3&fov=86",
+      "observation": "Unmarked pavement and pale curbs, open turf interrupted by concrete walks and dark driveways. A can on the right pole, overhead wires and light green gable trim. Large tree beside the west path.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        350.518,
+        -1807.521,
+        2.6179938779914944,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9ctYCz0uxjBqyv1zeJ5HuQ&heading=190&pitch=3&fov=86",
+      "observation": "Small blue gable behind the left pole, a two-storey cream house with a small projecting porch on right. Grass between path and curb on both sides toward the curve. Parked cars are incidental.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Carried the poles up the east verge, added the transformer by the lawns and kept the open driveways.",
+  "files": [
+    "laurel-review.js",
+    "road-markings.js",
+    "lucas-middle.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Obtain a view across the right verge and check the transformer against both drives."
+}

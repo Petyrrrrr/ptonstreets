@@ -1,0 +1,86 @@
+{
+  "id": "cuyler-x-01",
+  "name": "Cuyler Road near the Jefferson crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        472.5,
+        -1726.72
+      ],
+      [
+        614.158,
+        -1716.867
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    532.838,
+    -1723.053,
+    4.677482395344803,
+    0.06981317007977318
+  ],
+  "marker": [
+    532.838,
+    -1723.053
+  ],
+  "offset": [
+    -8,
+    -54
+  ],
+  "label": "Cuyler west",
+  "scope": "The first residential block from Jefferson Road toward Dempsey Avenue.",
+  "remaining": "The driveway breaks follow generated lots. The white house, blue spruce and large mottled trunks remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 1 Cuyler seven white bars cross the road between two red tactile pads. The stop is on the right beside one white bar and a drain.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5D8kLFzcdjhzs-3C-8YIBQ&heading=252&pitch=-2&fov=82"
+    },
+    {
+      "label": "From 48, Cuyler runs unmarked through Dempsey between open lawn to the left and taller trees to the right.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=b-6HjKhLBqKExrzd7skezQ&heading=251&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        532.838,
+        -1723.053,
+        4.677482395344803,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Dck81tjxojUOidisLUPEQw&heading=72&pitch=4&fov=90",
+      "observation": "A white mailbox stands by a drive beneath a blue spruce on the left. Mature mottled trunks overhang the right verge. The narrow unmarked road continues through alternating patches of shade.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        532.838,
+        -1723.053,
+        1.53588974175501,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Dck81tjxojUOidisLUPEQw&heading=252&pitch=4&fov=90",
+      "observation": "The reverse shows two matching gutter drains, a pole on the left, open lawn to the right and a short double yellow before the stop and zebra. A white dormer house faces the junction across Jefferson.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added seven white bars, red curb panels, a westbound stop and its bar, a short yellow pair and curb drains. Moved the street blades north and added utility spans and grass between the house approaches.",
+  "files": [
+    "cuyler-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "jefferson-north.js"
+  ],
+  "nextReview": "Compare the three dormers and portico opposite Cuyler from both sides of the Jefferson crossing."
+}

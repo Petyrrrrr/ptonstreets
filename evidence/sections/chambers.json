@@ -121,7 +121,7 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Added the ZOË fire escape, bench, board, tapered median, campus parking and deeper canopy. Removed the false campus wall and hotel shutters. Rebuilt the hotel with eleven main bays, a copper mansard and a double-sided blade. Restored the doorway and shop order at 20 Nassau with earlier names in the finder. Replaced the repeated campus shells with the six tall Madison windows, recessed ramp, Holder Tower and daylight through the passage. Shifted the nearest trees to clear the entrances.",
+  "changes": "Added the ZOË fire escape, bench, board, tapered median, campus parking and deeper canopy. Removed the false campus wall and hotel shutters. Rebuilt the hotel with eleven main bays, a copper mansard and a double-sided blade. Restored the doorway and shop order at 20 Nassau with earlier names in the finder. Replaced the repeated campus shells with the six tall Madison windows, recessed ramp, Holder Tower and daylight through the passage. Shifted the nearest trees to clear the entrances. Added brass kickplates across all 20 Nassau shop doors, recessed portal downlight at 20 Nassau, and bronze portico hanging lanterns plus brass kickplates at Nassau Presbyterian Church.",
   "files": [
     "nassau-edge.js",
     "campus-returns.js",

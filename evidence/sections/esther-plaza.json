@@ -79,7 +79,7 @@
       "horizontalFov": 90
     }
   ],
-  "changes": "Replaced a single rounded end with two octagonal bays and curved roof profiles. Added the open court entrance, beds, benches, paired meters, globe lamps and white gable. Built a separate recessed vehicle door under a shallow arch farther east.",
+  "changes": "Replaced a single rounded end with two octagonal bays and curved roof profiles. Added the open court entrance, beds, benches, paired meters, globe lamps and white gable. Built a separate recessed vehicle door under a shallow arch farther east. Added projecting cast-stone arch keystones and flanking residential entry carriage sconces along Esther Plaza and the gabled wings.",
   "files": [
     "palmer-residences.js",
     "robeson-edge.js",

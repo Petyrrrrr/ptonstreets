@@ -30,8 +30,8 @@
     0.002,
     0.048
   ],
-  "scope": "The June 2026 pair records the paver band and corners at the open mouth on Nassau. A second station inside the alley shows the lower rear wing at Madewell opposite the white infill bays. The John Alley section continues north to Hulfish. Looking south, dormers sit above groups of two to five narrow lights. The high tower rises west of the sightline.",
-  "remaining": "The brick cornice hides the Urban Outfitters roof. Its upper setback, the sash spacing behind the tree, the exact step in the cream side wall and the campus roof heights are estimates. Foliage obscures the exact dormer spacing. Details across Holder Court are background estimates.",
+  "scope": "The June 2026 pair records the paver band and corners at the open mouth on Nassau. July 2024 frames B1415–16 show the pipe sloping above the Madewell display. Looking back from inside the alley in June 2026, it drops beyond the projecting cap and sign. A plain cream wall continues to a lower rear wing opposite the white infill bays. The John Alley section continues north to Hulfish. Looking south, dormers sit above groups of two to five narrow lights. The high tower rises west of the sightline.",
+  "remaining": "The Madewell door recess, trim projections, downpipe offsets and step in the cream wall are visual estimates. The window merchandise is illustrative. The brick cornice hides the Urban Outfitters roof. Its upper setback, the sash spacing behind the tree and the campus roof heights are estimates. Foliage obscures the exact dormer spacing. Details across Holder Court are background estimates.",
   "photos": [
     {
       "label": "B1415",
@@ -98,7 +98,7 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=-2&fov=101&pano=9dN1kTawkGcpbAedWQKguA",
-      "observation": "The entrance lies between Madewell’s two cream awnings and a fanlight at Urban Outfitters. Gray pavers run across the opening between two white bars.",
+      "observation": "Gray pavers run between two white bars at the mouth. The alley opens between Madewell’s two cream awnings and a fanlight at Urban Outfitters. At left, glass angles back to the shop door. The pale cornice turns over a tall side display with a transom.",
       "date": "Jun 2026",
       "horizontalFov": 101
     },
@@ -111,14 +111,15 @@
         -0.035
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=-2&fov=101&pano=9dN1kTawkGcpbAedWQKguA",
-      "observation": "The gap in the yellow median points at the alley. Parked cars and mature trees frame grouped stone windows and roof dormers on the campus side.",
+      "observation": "The gap in the yellow median points at the alley. Across Nassau, parked cars obscure the base of the grouped stone windows. Roof dormers show between tree crowns. The shop corner is behind the camera.",
       "date": "Jun 2026",
       "horizontalFov": 101
     }
   ],
-  "changes": "Rebuilt the paired corner shops, apron and dormered campus wing. Stepped the cream wall down behind the street block and separated the display and blind openings. Angled the four upper rows of white sash and the walk beneath them back to the John Street return. Added collision at the planters. Removed the brick overlay and the misplaced eastern tower. Rebuilt the lower range with stone gables, chimneys and a projecting eastern bay.",
+  "changes": "Rebuilt the paired corner shops, apron and dormered campus wing. Stepped the cream wall down behind the street block and separated the display and blind openings. Angled the four upper rows of white sash and the walk beneath them back to the John Street return. Added collision at the planters. Removed the brick overlay and the misplaced eastern tower. Rebuilt the lower range with stone gables, chimneys and a projecting eastern bay. Recessed the Madewell door between angled panes and continued the cornice around the corner. Added the side transom, sill and stepped cap, moved the downpipe clear of the glass and lettering, and removed the extra service door from the cream wall.",
   "files": [
     "john-street.js",
+    "nassau-edge.js",
     "nassau.js",
     "build.js",
     "john-returns.js",
@@ -127,7 +128,7 @@
     "college-stone.js",
     "holder-hall.js"
   ],
-  "nextReview": "Recheck the narrow sash between the large windows and the tree from the opposite curb. Follow the projecting cap back into the alley to locate the drop in the Madewell roof.",
+  "nextReview": "From the Urban Outfitters side of the alley, align the last tall window and the rear display to locate the drop in the Madewell roof.",
   "panoramas": [
     {
       "label": "Urban Outfitters upper windows · Jun 2026",
@@ -136,6 +137,14 @@
     {
       "label": "Madewell return toward Nassau · Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=190&pitch=9&fov=90&pano=6Q-1n_k7RsCD3tH94dH5jg"
+    },
+    {
+      "label": "Madewell display and downpipe from the alley · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=190&pitch=9&fov=75&pano=lZStbta6uf97_pJjf1euEA"
+    },
+    {
+      "label": "Madewell entrance across Nassau · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=342&pitch=5&fov=75&pano=9ZC1DzR-P5kpihqQcX4dKA"
     },
     {
       "label": "Holder dormers over Nassau · Jun 2026",

@@ -1,0 +1,85 @@
+{
+  "id": "red-hill-x-01",
+  "name": "Red Hill Road between Mount Lucas and Jefferson",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        510.5330289588332,
+        -1901.1670407093081
+      ],
+      [
+        508.13,
+        -1902.34
+      ],
+      [
+        485.618078079973,
+        -1913.272132620436
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    499.729,
+    -1909.46,
+    1.1519173063162575,
+    0.06981317007977318
+  ],
+  "marker": [
+    499.729,
+    -1909.46
+  ],
+  "offset": [
+    62,
+    -8
+  ],
+  "label": "Red Hill east",
+  "scope": "From the Mount Lucas crossing to the Jefferson bend. The central pair records the August 2011 layout.",
+  "remaining": "The mapped double yellow is stronger than in the older images. The 2011 yield, stop and hydrant positions lack newer confirmation.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Red Hill crossing from Mount Lucas",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QMX3JMkY92NUzBQOlHmIjw&heading=18&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        499.729,
+        -1909.46,
+        1.1519173063162575,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sndNS-HgHPd41k_h13oVqw&heading=274&pitch=4&fov=90",
+      "observation": "A YIELD faces the approach on the right beside the narrow grass verge and pale walk. A red hydrant stands farther ahead. A side street joins from the left where the road curves.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        499.729,
+        -1909.46,
+        4.293509959906051,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sndNS-HgHPd41k_h13oVqw&heading=94&pitch=4&fov=90",
+      "observation": "White crossing bars span the mouth. A red stop sign appears on the right. Utility poles stand by the left ramp with a low brick house across Mount Lucas behind the trees.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Checked the crossing and the Jefferson bend against the connector pair. The later view from Mount Lucas also shows the white bars. Retained the existing geometry and crossing.",
+  "files": [
+    "road-markings.js",
+    "approaches.js",
+    "network.js",
+    "lucas-middle.js",
+    "jefferson-north.js",
+    "roadside.js"
+  ],
+  "nextReview": "Check both signs and the center stripe from a current position on Red Hill between Jefferson and Mount Lucas."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "state-x-12",
+  "name": "State Road by the clearing south of Red Hill",
+  "label": "Clearing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        297.983,
+        -1866.859
+      ],
+      [
+        359.431,
+        -1972.254
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    327.28,
+    -1924.055,
+    -0.523599,
+    0.05236
+  ],
+  "marker": [
+    330.303,
+    -1922.293
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "Wooded shoulders around 88 US 206 and the opening toward Red Hill Road.",
+  "remaining": "The posts, foliage height, fence ends and bank are estimates. The west grass follows the former concrete profile. Retained the existing grade and house outlines.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Hydrant and timber pole · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JOPwvtDHWiuc_Rbi-HV2Zg&heading=6&pitch=-1&fov=24"
+    },
+    {
+      "label": "Fence lines from 98 US 206 · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hNM6p0T4VH1Uas59iRyeOw&heading=190&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        327.28,
+        -1924.055,
+        -0.523599,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JOPwvtDHWiuc_Rbi-HV2Zg&heading=10&pitch=3&fov=86",
+      "observation": "The tree canopy shades a plank fence high on the right. A small red hydrant stands beside a timber pole on the left before the clearing.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        327.28,
+        -1924.055,
+        2.617994,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JOPwvtDHWiuc_Rbi-HV2Zg&heading=190&pitch=3&fov=86",
+      "observation": "Bushes partly obscure a nearby pole on the right. Wires follow that side above the grass, with no visible sidewalk.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Placed the west hydrant just south of its pole using the closer view. Added planks behind the shrub line on both sides and retained the opening to Red Hill.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Find the end of the plank fence on the east bank from the Red Hill approach."
+}

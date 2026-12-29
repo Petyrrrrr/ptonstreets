@@ -1,0 +1,108 @@
+{
+  "id": "leigh-x-05",
+  "name": "Leigh Avenue turn lanes at Bayard Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -436.241,
+        -821.716
+      ],
+      [
+        -496.27,
+        -823.07
+      ],
+      [
+        -514.16,
+        -822.78
+      ],
+      [
+        -540.67,
+        -822.42
+      ],
+      [
+        -544.1,
+        -822.38
+      ],
+      [
+        -550.89,
+        -822.17
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -498.24,
+    -822.765,
+    1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    -498.24,
+    -822.765
+  ],
+  "offset": [
+    -8,
+    -64
+  ],
+  "label": "Bayard turns",
+  "scope": "The last residential frontages, small parking lots and the split into left and right turns at Bayard.",
+  "remaining": "The start of the divider and sign setbacks are estimated where the 2023 center is blurred. The stone front, chain-link lot fence, one-way post near the porch and bike marker remain approximate or absent.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 183 the later view still shows two ONLY words, separate turns and a solid divider leading to the stop.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=RYDbLPEenRercIaB14mjUw&heading=250&pitch=1&fov=90"
+    },
+    {
+      "label": "186 confirms paired instruction panels, the two curved arrows and a full white bar before the zebra. The center is partly blurred.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GjxQi3WzbJBUGGs7VkaAcw&heading=250&pitch=-4&fov=90"
+    },
+    {
+      "label": "The reverse from 186 shows the twin transformer cans and small lot entrance opposite the clerestory and hydrant.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GjxQi3WzbJBUGGs7VkaAcw&heading=70&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -498.24,
+        -822.765,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ghkXRT-O9kBhU2UJAgXsuA&heading=250&pitch=4&fov=90",
+      "observation": "Two ONLY words and curved arrows are divided by a white line approaching the stop and zebra. Turn signs stand on both sides. Transformer cans rise above a fence on the left, opposite a stone frontage and clerestory.",
+      "date": "Aug 2017"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -498.24,
+        -822.765,
+        4.71238898038469,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ghkXRT-O9kBhU2UJAgXsuA&heading=70&pitch=4&fov=90",
+      "observation": "Looking east, a one-way arrow and porch steps stand on the right under the cables. A long hedge, a strip of stones and parking line the left side.",
+      "date": "Aug 2017"
+    }
+  ],
+  "changes": "Added the white divider, left and right arrows with separate ONLY markings, paired instruction panels, a hydrant and twin transformers. The existing stop now has a plain back. Its line and crossing remain in place.",
+  "files": [
+    "leigh-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau.js",
+    "lucas-middle.js"
+  ],
+  "nextReview": "Check the height and setback of the north clerestory from across the small parking lot at 186 Leigh."
+}

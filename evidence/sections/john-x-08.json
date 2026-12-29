@@ -1,0 +1,98 @@
+{
+  "id": "john-x-08",
+  "name": "John Street beside the recreation courts",
+  "label": "Court bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -163.76,
+        -981.17
+      ],
+      [
+        -163.75,
+        -987.48
+      ],
+      [
+        -162.72,
+        -991.14
+      ],
+      [
+        -160.34,
+        -994.93
+      ],
+      [
+        -155,
+        -997.73
+      ],
+      [
+        -75.8599,
+        -999.1373
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -138.011,
+    -999.194,
+    -1.553343,
+    0.05236
+  ],
+  "marker": [
+    -137.9908,
+    -998.0325
+  ],
+  "offset": [
+    28,
+    -39
+  ],
+  "scope": "The bend and eastbound arm past the tennis courts and maintenance yard. A displaced view along the parked rows gives their orientation.",
+  "remaining": "Stall counts, shed proportions and fence ends are estimates. The curved storage roof and details behind the mesh need further work.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Yard row and bend looking back",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jUzziSQhckkhXTytMvNFiA&heading=247&pitch=0&fov=83"
+    },
+    {
+      "label": "Parallel spaces and service fence",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jUzziSQhckkhXTytMvNFiA&heading=67&pitch=0&fov=80"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -138.011,
+        -999.194,
+        -1.553343,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DsgdnRWbCOpoVzMMy_YTUQ&heading=69&pitch=3&fov=86",
+      "observation": "A pale walk and chain-link fence border the recreation area on the left. Short white T markings define parallel bays. Perpendicular spaces on the right face a fenced yard, with a curved storage roof behind.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -138.011,
+        -999.194,
+        1.58825,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DsgdnRWbCOpoVzMMy_YTUQ&heading=249&pitch=3&fov=86",
+      "observation": "The walk curves past chain link and blue courts on the right. A small tan shed stands on the grass inside the curve to the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the low shed, court-side walk, mesh fencing and short white T markings. Added a separate paved row with perpendicular stripes facing the yard.",
+  "files": [
+    "john-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate the last parallel bay relative to the fence return toward the school."
+}

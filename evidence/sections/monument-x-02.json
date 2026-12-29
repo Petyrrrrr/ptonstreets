@@ -1,0 +1,77 @@
+{
+  "id": "monument-x-02",
+  "name": "Monument Drive at the street approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -483.489,
+        -2.931
+      ],
+      [
+        -441.539,
+        -3.583
+      ]
+    ]
+  ],
+  "radius": 2.32,
+  "pose": [
+    -465.897,
+    -2.769,
+    -1.5533430342749535,
+    0.05235987755982988
+  ],
+  "marker": [
+    -465.897,
+    -2.769
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Gravel gate",
+  "scope": "The opening in the planted rows near the bollards, looking east and back along the tree line.",
+  "remaining": "The eastern panorama has blurred patches. Exact bollard count, hues and locations need a new close view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Toward the gravel gate from near the monument",
+      "date": "Apr 2017",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID4p9rMeA&heading=69&pitch=3&fov=86&viewpoint=40.3480312,-74.6654132"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -465.897,
+        -2.769,
+        -1.5533430342749535,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID4p8qUaA&heading=69&pitch=3&fov=86&viewpoint=40.3481885,-74.6648741",
+      "observation": "Three short dark bollards across the end of the gravel approach. Thick black lamp to right and painted crossing to left beyond walk.",
+      "date": "Apr 2017"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -465.897,
+        -2.769,
+        1.5882496193148399,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID4p8qUaA&heading=249&pitch=3&fov=86&viewpoint=40.3481885,-74.6648741",
+      "observation": "Flowering trees on either side align with the distant monument. Short side paths open through grass, with dark benches farther in.",
+      "date": "Apr 2017"
+    }
+  ],
+  "changes": "Compared the opening and added benches in the shaded section farther west. Retained four bollards. Only three are clear in the partly blurred source.",
+  "files": [
+    "stockton.js",
+    "battle-monument.js"
+  ],
+  "nextReview": "Count the bollards from the opposite sidewalk and check the outermost gap."
+}

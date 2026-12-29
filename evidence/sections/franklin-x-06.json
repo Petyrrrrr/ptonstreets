@@ -1,0 +1,116 @@
+{
+  "id": "franklin-x-06",
+  "name": "Franklin Avenue at the field bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        939.34,
+        -764.941
+      ],
+      [
+        938.93,
+        -768.23
+      ],
+      [
+        935.59,
+        -776.08
+      ],
+      [
+        931.28,
+        -782.54
+      ],
+      [
+        925.8,
+        -788.06
+      ],
+      [
+        919.99,
+        -792.18
+      ],
+      [
+        913.03,
+        -795.46
+      ],
+      [
+        906.3,
+        -797.28
+      ],
+      [
+        869.38,
+        -801.11
+      ],
+      [
+        857.7,
+        -801.933
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    912.573,
+    -794.555,
+    -2.0245819323134224,
+    0.05235987755982988
+  ],
+  "marker": [
+    912.573,
+    -794.555
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Field bend",
+  "scope": "The transition from the school fence to the pale garden wall at the first curve.",
+  "remaining": "The return of the fence near the garden steps is partly hidden by evergreens. Trees, pine spacing and sign heights are illustrative.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Goal frames, grass and school beyond perimeter wire",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=L676mm4rGTlETzRr86aYCQ&heading=341&pitch=2&fov=84"
+    },
+    {
+      "label": "White lattice gate, short stair and transition to wood",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WzINwqN-sOyGWVSZjI2-Wg&heading=31&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        912.573,
+        -794.555,
+        -2.0245819323134224,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gm9SEgV0kEL5YT0wjb1XLw&heading=96&pitch=3&fov=86",
+      "observation": "Outer side of right bend on the left has a right-pointing black chevron on yellow, white vinyl fence trailing into weathered wood and lamp at curb walk. Right walk set behind grass and a slim regulation post.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        912.573,
+        -794.555,
+        1.117010721276371,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gm9SEgV0kEL5YT0wjb1XLw&heading=276&pitch=3&fov=86",
+      "observation": "Back along the field a row of tall pines punctuates the right low black chain fence, with goal, grass and brick school beyond. Left path set behind a verge, trees and parking.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Continued the low field fence to the curve. Added a right chevron and a white fence turning toward the houses along the outside of the bend.",
+  "files": [
+    "franklin-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Look across the white lattice gate to check the four treads and grade change behind the sidewalk."
+}

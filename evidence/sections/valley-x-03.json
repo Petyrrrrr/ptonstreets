@@ -1,0 +1,94 @@
+{
+  "id": "valley-x-03",
+  "name": "Valley Road at the field gate and Harris Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        219,
+        -1340.6821
+      ],
+      [
+        284.44,
+        -1337.1
+      ]
+    ],
+    [
+      [
+        284.44,
+        -1337.1
+      ],
+      [
+        341,
+        -1332.0836
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    266.423,
+    -1339.536,
+    -1.6231562043547263,
+    0.03490658503988659
+  ],
+  "marker": [
+    266.423,
+    -1339.536
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "Harris corner",
+  "scope": "The school bleachers, fence return and Harris side street. The camera near 50 Valley is aligned to the westbound lane.",
+  "remaining": "The gate width, bleacher setback and camera offset are approximate. The hoop, house materials and cycle-route plaque need closer comparison.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Bench, two bleacher tiers, bin and taller inner screen at 42 Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-S71CbYEKIvDc0JykN20AQ&heading=193&pitch=0&fov=90"
+    },
+    {
+      "label": "Harris stop line and hydrant from the east at 63 Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QSVVq7sH0DSQRmuir1VffQ&heading=253&pitch=1&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        266.423,
+        -1339.536,
+        -1.6231562043547263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=96HCbRqi4rGK4jr3-ZpT6w&heading=73&pitch=2&fov=82",
+      "observation": "A gray house over a stone base and a basketball hoop are on the left. On the right, a hydrant, street blades and a DEAD END diamond mark the striped Harris entrance. The yellow pair breaks across the junction. The opposite white edge continues.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        266.423,
+        -1339.536,
+        1.5184364492350666,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=96HCbRqi4rGK4jr3-ZpT6w&heading=253&pitch=2&fov=82",
+      "observation": "The school fence and silver benches run along the left walk toward the brick classrooms. A no-parking sign for the bike lane stands by a timber pole on the right. The margins are offset from the center markings.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the low fence with a gate opening, taller screen, two bleacher rows, bench and bin. Placed the hydrant and warning sign, reserved the bike lane, interrupted the center pair and marked the Harris stop line.",
+  "files": [
+    "valley-review.js",
+    "road-markings.js",
+    "east-parks.js",
+    "approaches.js"
+  ],
+  "nextReview": "Look back down Harris toward the gate to pin the hydrant and bleacher ends to the corner curb."
+}

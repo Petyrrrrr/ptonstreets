@@ -1,0 +1,85 @@
+{
+  "id": "terhune-x-03",
+  "name": "Terhune Road near the wooded verge at 80",
+  "label": "Wooded bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        273.2157,
+        -1502.0861
+      ],
+      [
+        279.08,
+        -1503.32
+      ],
+      [
+        316.03,
+        -1509.88
+      ],
+      [
+        382.4515,
+        -1521.7819
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    331.975,
+    -1515.407,
+    -1.396263,
+    0.05236
+  ],
+  "marker": [
+    332.4386,
+    -1512.8202
+  ],
+  "offset": [
+    23,
+    44
+  ],
+  "scope": "The footways and fence changes on the curve between Turner Court and the Jefferson warning signs. The second view from 98 looks back down the wooded side.",
+  "remaining": "The exact end of paving is hidden by the curve. Fence breaks, pole heights and shrub density are estimates. Houses behind the north bank are background scenery.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The wooded edge from 98",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ctMmwBcNIIVBuoR_bbBjjg&heading=253&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        331.975,
+        -1515.407,
+        -1.396263,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SFu8pjCAhnCYt9vkAdSd_g&heading=60&pitch=3&fov=86",
+      "observation": "A timber pole stands at the grassy left curb under dense growth. Across the road a narrow walk passes a long fence that changes from new pale pickets to darker boards.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        331.975,
+        -1515.407,
+        1.745329,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SFu8pjCAhnCYt9vkAdSd_g&heading=240&pitch=3&fov=86",
+      "observation": "A three-rail fence runs behind the left sidewalk. A 25 mph sign and a pole stand by the right drive as the yellow lines bend away.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Changed the north pavement to a grass verge beyond the speed sign where the walk disappears. Added the 25 mph sign, utility poles and low planting. A three-rail fence and a short stretch of light and dark boards follow the opposite walk.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate the last north-side sidewalk panel before the grassy bank from a closer driveway view."
+}

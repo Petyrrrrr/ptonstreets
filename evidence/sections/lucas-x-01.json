@@ -1,0 +1,130 @@
+{
+  "id": "lucas-x-01",
+  "name": "Mount Lucas Road at the rescue squad and Terhune",
+  "label": "Terhune fork",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        65.154,
+        -1353.891
+      ],
+      [
+        67.1,
+        -1359.66
+      ]
+    ],
+    [
+      [
+        67.1,
+        -1359.66
+      ],
+      [
+        90.33,
+        -1414.77
+      ]
+    ],
+    [
+      [
+        90.33,
+        -1414.77
+      ],
+      [
+        95,
+        -1425.82
+      ]
+    ],
+    [
+      [
+        95,
+        -1425.82
+      ],
+      [
+        105.17,
+        -1449.86
+      ]
+    ],
+    [
+      [
+        105.17,
+        -1449.86
+      ],
+      [
+        105.948,
+        -1451.71
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    78.544,
+    -1399.723,
+    -0.401426,
+    0.05236
+  ],
+  "marker": [
+    83.166,
+    -1397.775
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "North of the Valley crossing, along the rescue squad’s east wall and past the split at Terhune Road.",
+  "remaining": "The projected camera falls on the modeled west sidewalk. The street width, curb heights, height of the sign, step direction and lane widths are estimates. Retained the existing rescue station wall and its window spacing.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Brick sign and lamp · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QR6thuPCkLae4JHd_7Xj7g&heading=306&pitch=-4&fov=74"
+    },
+    {
+      "label": "Valley turn arrows · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QR6thuPCkLae4JHd_7Xj7g&heading=183&pitch=-11&fov=80"
+    },
+    {
+      "label": "Terhune crossings and island · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Z9S9JpliHRFOLPECKAWK3A&heading=105&pitch=3&fov=86"
+    },
+    {
+      "label": "Reverse view of the sign · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Z9S9JpliHRFOLPECKAWK3A&heading=219&pitch=-1&fov=70"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        78.544,
+        -1399.723,
+        -0.401426,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QR6thuPCkLae4JHd_7Xj7g&heading=3&pitch=3&fov=86",
+      "observation": "On the left a brick sign reads PRINCETON FIRST AID & RESCUE SQUAD beside pale steps and a black lamp. A concrete walk runs along the west side. Two pairs of yellow lines taper together, with a white hatched box at the turn on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        78.544,
+        -1399.723,
+        2.740167,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QR6thuPCkLae4JHd_7Xj7g&heading=183&pitch=3&fov=86",
+      "observation": "A white ONLY and turn arrow point toward the lights. Slim trees and a long brick wall with a pale base and red-framed openings follow the right sidewalk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Located the two piers from the views at 9 and 2 Mount Lucas. Added the double-sided sign, pale steps and lamp clear of the driveway. The fork has a concrete island with red panels, a keep-right arrow, a no-entry sign, a short and a long crossing and a stop bar. Replaced the solid stripes through the white box with dashed yellow and marked the Valley turn lanes.",
+  "files": [
+    "lucas-south.js",
+    "road-markings.js",
+    "nassau-rescue.js",
+    "roadside.js"
+  ],
+  "nextReview": "Measure the west curb position relative to the sign and the northern point of the Terhune island."
+}

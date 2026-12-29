@@ -67,6 +67,8 @@ function portal(h,dir,x,z,d){
   const u=k*(r+pier/2);
   box(u,.053,-d/2,pier,3.989,d,skin,'redbrick',2.192);
   box(u,.134,.031,pier,.387,.084,stone);
+  // Cast-stone impost springblocks flanking the segmental arch.
+  box(k*(r+.16),spring-.08,.045,.36,.15,.14,stone);
   const x2=x-dir*d;
   solids.push([Math.min(x,x2),z+(k<0?-face:r),Math.max(x,x2),z+(k<0?-r:face)])
  }
@@ -75,11 +77,12 @@ function portal(h,dir,x,z,d){
  for(let j=0;j<28;j++){
   const a=PI*j/28,b=PI*(j+1)/28;
   const hi=(t,f)=>xyz(cos(t)*r,spring+rise,f);
-  // The face, rear, soffit and a course of radial soldier bricks.
+  // The face, rear, soffit and a course of radial soldier bricks with stone crown keystone.
   for(const f of [0,-d])quad(p(a,0,f),p(b,0,f),hi(b,f),hi(a,f),skin,'redbrick',
     (cos(a)-cos(b))*.83,.327);
   quad(p(a,0,.014),p(a,0,-d),p(b,0,-d),p(b,0,.014),0x92745c,'brickwork',d/2.132,.069);
-  quad(p(a,0,.037),p(a,.247,.037),p(b,.247,.037),p(b,0,.037),j%2?0xaf7154:0xb67d5f);
+  const key=j===13||j===14;
+  quad(p(a,0,.037),p(a,key?.295:.247,.037),p(b,key?.295:.247,.037),p(b,0,.037),key?0xd8cfbe:(j%2?0xaf7154:0xb67d5f));
   quad(p(a,0,.042),p(a,.247,.042),p(a+.005,.247,.042),p(a+.005,0,.042),stone)
  }
  box(0,3.844,.076,width+.072,.176,.259,cream);
@@ -98,10 +101,21 @@ function portal(h,dir,x,z,d){
   // The narrow service strip meets the front edge of both piers.
   floor(0,.142,.414,width+.12,.909,0xcdbfac,'concrete',4.964,.579);
   floor(3.143,.16,.242,1.374,.458,stone,'concrete',.913,.32);
+  box(3.143,2.50,.06,1.44,.15,.16,stone);
   box(3.143,.154,.029,1.252,2.348,.134,cream);
   wall(3.143,.239,.109,1.089,2.117,ivory);
-  wall(3.143,1.324,.121,.832,.954,0x565c5b,'glazing');
-  box(2.74,1.112,.151,.072,.174,.051,bronze);
+  // Recessed lower panel, stainless kickplate, divided lite glazing and lever hardware.
+  box(3.143,.239,.116,1.02,.21,.025,0x9fa39f);
+  box(3.143,.52,.118,.82,.64,.026,0xe5dfd0);
+  wall(3.143,.56,.135,.72,.56,ivory);
+  box(3.143,1.29,.115,.90,1.02,.032,cream);
+  wall(3.143,1.324,.134,.82,.94,0x667478,'glazing');
+  wall(3.143,1.324,.142,.82,.94,0x9fb8c0,'west pane');
+  box(3.143,1.79,.143,.84,.032,.024,ivory);
+  box(3.143,1.324,.143,.032,.95,.024,ivory);
+  box(2.74,1.05,.152,.068,.24,.045,bronze);
+  box(2.79,1.12,.175,.14,.032,.038,bronze);
+  box(2.74,1.21,.155,.048,.048,.038,bronze);
   for(const s of [-1,1]){
    const u=s*.769;
    for(const [y,radius,hgt,c] of [[.145,.127,.097,iron],[.234,.083,.851,iron],
@@ -135,13 +149,16 @@ function portal(h,dir,x,z,d){
    const l=i<0?.002:.502,r=l+.496;
    quad(p(-.568,.973),p(.568,.973),p(.568,2.699),p(-.568,2.699),ivory,posters,1,1,
     1,[l,0,r,0,r,1,l,1]);
+   wall(u,.973,.258,1.136,1.726,0x9fb8c0,'west pane');
+   box(u,.87,.165,1.34,.06,.28,0x3a3c39);
    for(let s of [-1,1]){
     box(u+s*.486,2.709,.151,.117,.106,.189,0x454742);
     wall(u+s*.608,1.765,.244,.033,.106,bronze)
    }
   }
-  box(0,3.368,.142,2.336,.404,.104,0xffcf35);
-  mark('pay',0,3.399,.208,2.179,.339,0x2e2d2b)
+  box(0,3.344,.125,2.44,.454,.12,iron);
+  box(0,3.368,.154,2.336,.404,.095,0xffcf35);
+  mark('pay',0,3.399,.212,2.179,.339,0x2e2d2b)
  }
  at()
 }
@@ -281,8 +298,12 @@ function chambersMouth(h){
  mark('pay',-.272,2.359,1.539,2.324,.312,iron);
  for(const s of [-1,1]){
   box(s*1.339,.143,.517,.706,1.789,.826,0x6c6e68);
+  box(s*1.339,1.89,.535,.74,.11,.88,0xf8ce34);
   wall(s*1.339,1.022,.942,.542,.637,iron);
-  wall(s*1.339,1.275,.951,.314,.241,0x95b1a4)
+  wall(s*1.339,1.275,.951,.314,.241,0x95b1a4);
+  box(s*1.339,1.08,.948,.22,.14,.025,0xc2c6c4);
+  box(s*1.339+.16,1.12,.951,.09,.04,.028,0x36443e);
+  box(s*1.339-.14,.92,.948,.16,.07,.025,0x222524)
  }
  shadow(0,.164,1.026,5.42,2.183);
  at();
@@ -295,7 +316,8 @@ function chambersMouth(h){
  at(g,v,-PI/2);
  box(0,3.616,-.756,10.976,2.328,1.661,brick,'redbrick',2.148);
  box(0,5.772,.104,11.204,.231,.39,cream);
- wall(0,.028,-1.074,10.517,3.746,0x302f2e);
+ wall(0,.028,-1.074,10.517,3.746,0x272828);
+ box(0,3.34,-.65,9.6,.07,.24,0xffe8ba);
  box(0,3.485,-.026,10.756,.264,1.739,stone);
  for(const k of [-1,0,1]){
   const u=k*4.941,w=k?1.076:.693;
@@ -306,6 +328,7 @@ function chambersMouth(h){
  for(const s of [-1,1]){
   const u=s*2.367;
   box(u,3.047,-.367,3.711,.154,.19,0xffce47);
+  for(let st=-3;st<=3;st++)wall(u+st*.48,3.05,-.266,.16,.145,iron);
   box(u,.908,-.226,3.671,.116,.093,ivory);
   box(u+s*1.738,.077,-.366,.364,1.108,.481,0x5f6864);
   for(let j=-3;j<=3;j++)wall(u+j*.454,.909,-.158,.214,.112,0xa43f39)

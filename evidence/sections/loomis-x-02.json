@@ -1,0 +1,89 @@
+{
+  "id": "loomis-x-02",
+  "name": "Loomis Court beside the south transformer",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        681.1033169065086,
+        -1408.2681701580211
+      ],
+      [
+        612.31,
+        -1412.52
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    654.2335,
+    -1410.7224,
+    1.5009831567151233,
+    0.03490658503988659
+  ],
+  "marker": [
+    654.2335,
+    -1410.7224
+  ],
+  "offset": [
+    0,
+    53
+  ],
+  "label": "Loomis middle",
+  "scope": "From 168 Loomis in August 2011. The adjacent June 2023 views face this stretch from both ends.",
+  "remaining": "This exact pair is older than the adjacent surveys. Its model pose is 1.04 m closer to the centerline than the projected camera. The private lots, obscured frontages and present position of the goal are uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Driveway goal and transformer from 176 Loomis",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Wjwe7z2P14NCN9gzgVTD5w&heading=254&pitch=2&fov=82"
+    },
+    {
+      "label": "Goal and green edge from 171 Loomis",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7F0EDwqTJ9aev4CQ1p8MXQ&heading=254&pitch=2&fov=82"
+    },
+    {
+      "label": "Straight stretch from the far side of the island",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Qc854Bo4oBpsiD5WcKxwPA&heading=74&pitch=-6&fov=88"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        654.2335,
+        -1410.7224,
+        1.5009831567151233,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WGMsecazCQAyKTTPgDmNBA&heading=254&pitch=2&fov=82",
+      "observation": "Mature trees shelter the turn. The unmarked road runs through grass verges. A low white house and short entrance steps with white rails are at right. A dark car stands on the left near a blurred frontage.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        654.2335,
+        -1410.7224,
+        -1.6406094968746698,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WGMsecazCQAyKTTPgDmNBA&heading=74&pitch=2&fov=82",
+      "observation": "A red hydrant stands back from the grass edge at left. Service wires run along the right side. Two asphalt drives and a narrow front path approach the road, with no parallel concrete walks.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Kept the clear center and extended the grass verges. Added the transformer run, second hydrant, goal near the drive and clipped planting before the circle. Both the earlier view from 176 and the 2023 view from 171 show a basketball goal on this side.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Obtain a newer side-on view between the hydrant and transformer to verify the present setbacks."
+}

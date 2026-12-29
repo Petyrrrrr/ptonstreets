@@ -4,10 +4,12 @@
 import {ivory,slate,anchor,pave} from './east-houses.js';
 import {shutterSlats,stone,tiles} from './east-finishes.js';
 import {palisade} from './east-palisade.js';
+import {harrisonCorners} from './harrison-review.js';
 const {PI}=Math;
 const brick=0xf8d0b6,cladding=0xe9e5dd,iron=0x292b2a;
 
 export function eastHarrisonBlock(h,e,d,insert){
+ harrisonCorners(h,e);
  bungalow(h,e,d,insert);
  // Street number, front center and normal, width, depth, eaves, rise,
  // distance to the walk, change in distance per m and driveway center.
@@ -115,6 +117,8 @@ function home(h,e,d,insert,n,X,Z,a,w,depth,y,rise,gap,slope,drive){
  }
  const leaf=red?0x932f22:n===149?0xf1eee7:n===143?0x26282a:0x424542;
  d.entry(0,.643,{w:1.04,height:2.207,leaf,lights:.211,glass:n!==149});
+ // Porch lantern beside front door & wrought-iron handrail flanking brick steps.
+ e.light(.98,2.24,.12,iron);
  // A shallow porch overhang at 155 shades the entrance and brick steps.
  const width=red?4.204:2.513,over=red?1.646:1.219;
  box(0,2.964,over/2,width,.214,over+.031,ivory);
@@ -127,6 +131,14 @@ function home(h,e,d,insert,n,X,Z,a,w,depth,y,rise,gap,slope,drive){
   box(0,.079,z,2.005,t-.079,.321,brick,'redbrick',2.323);
   box(0,t-.035,z,2.06,.038,.333,0xb16b52);
  }
+ for(const s of [-1,1]){
+  const rx=s*.92;
+  h.pole(rx,.58,over-.08,.024,.86,iron,.024,5);
+  h.pole(rx,.12,over+.86,.024,.86,iron,.024,5);
+  e.face([rx,1.42,over-.08],[rx,.96,over+.86],[rx,1.01,over+.86],[rx,1.47,over-.08],iron);
+ }
+ // Brick end chimney rising above the roof ridge on alternating houses.
+ if(n===143||n===155||n===165)d.chimney(w/2-.42,-depth/2,y-.2,y+rise+.92,.64,.78,brick,'redbrick');
  for(const s of [-1,1]){
   move(s*(w/2+.026),-depth/2,s*PI/2);
   for(const u of [-depth*.241,depth*.241]){

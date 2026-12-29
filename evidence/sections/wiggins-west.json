@@ -60,8 +60,8 @@
     -28
   ],
   "label": "Wiggins gate",
-  "scope": "The June 2026 pair looks along Wiggins from the eastern end of Sylvia Beach Way. The separate north-facing view shows the diagonals on the cemetery gate. Another station across from number 15 shows its brick panel pattern.",
-  "remaining": "The stones are illustrative. Trees hide parts of the drives and the utility yard is scenery. Temporary fencing and line equipment are omitted. The library elevation is only partly visible.",
+  "scope": "The June 2026 pair looks along Wiggins from the east end of Sylvia Beach Way. Other June views show the two closed cemetery gates, the work behind 21 Wiggins from both sides, the panel pattern at 15 and the library windows facing the cemetery.",
+  "remaining": "Monuments are anonymous and the rear rows are illustrative. Trees obscure the drives. The construction footprint behind the house, the wire spacing and the two returns of the library beyond its corner glazing remain approximate. The yard at 15 is scenery.",
   "photos": [],
   "pair": [
     {
@@ -74,7 +74,7 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=4&fov=90&pano=VcyeANzOHPra2hl2GEjU-g",
-      "observation": "The cemetery runs along the left behind a grass buffer and a narrow dark fence. Taller monuments appear between trees. Utility wires lead toward a crossing sign and a one-way side street on the right. A fence obscures part of the gray-blue house.",
+      "observation": "A timber pole and wires lead toward a high-visibility crossing sign. The ivy-covered tree and chain link partly obscure the blue house at 21 on the right. Across the street, a narrow dark cemetery fence follows the grade in front of the stones.",
       "date": "Jun 2026"
     },
     {
@@ -87,17 +87,19 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=4&fov=90&pano=VcyeANzOHPra2hl2GEjU-g",
-      "observation": "The brick utility building and its cream cornice rise on the left. A tall dark fence turns inward along its return. Beyond the wooden pole, white stones and mature trees follow the curve on the opposite side.",
+      "observation": "On the left, a dark fence turns back along the brick utility building. Its upper windows have pale keys and projecting sills below the cream cornice. A wooden pole has two light metal covers. On the right, pale stones and trees follow the curve beyond the dark rail.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Added the low iron enclosure, gate and clustered stones along the verge. Replaced the generic front at 15 Wiggins with a single entrance at the east end and three closed panels. Adjusted the library return toward Wiggins. The masonry panels share one cornice height above the sloping utility yard.",
+  "changes": "Set out both pairs of braced cemetery gates and replaced the solid plot wall with capped stone posts, a rail and slab monuments on a low bank. Added the blue house and temporary fence at 21, including the exposed concrete level in place of the former rear office. Reworked the return and grilles at 15, street signs, wires and the library’s two-story glazed bays and round piers.",
   "files": [
     "nassau-central.js",
     "nassau-side-streets.js",
     "nassau-civic.js",
     "nassau-boundaries.js",
-    "nassau-cemetery.js"
+    "nassau-cemetery.js",
+    "nassau-wiggins.js",
+    "roadside.js"
   ],
   "panoramas": [
     {
@@ -109,7 +111,37 @@
       "label": "The brick panels at 15 Wiggins",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=8&fov=90&pano=87IwjBp3rDp2_esS7VxmWA",
       "date": "Jun 2026"
+    },
+    {
+      "label": "Both cemetery gates and the downhill enclosure",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=298&pitch=-3&fov=88&pano=AzHp5DAiH1DHavy9W-9SPw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Front porch and three upper windows at 21",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=158&pitch=8&fov=87&pano=AzHp5DAiH1DHavy9W-9SPw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Rear concrete wall from Sylvia Beach Way",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=90&pitch=0&fov=90&pano=7NByqJc_uqwg6PEIUsSBdQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Concrete wall from North Tulane",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=295&pitch=0&fov=75&pano=z3dGwNpGxomNbJx4ZooLvQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Library reading-room glazing and brick piers",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=175&pitch=18&fov=84&pano=9aalAoh2zRim2y1nDxE8qw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "East corner of the library on Sylvia Beach Way",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=120&pitch=14&fov=90&pano=9aalAoh2zRim2y1nDxE8qw",
+      "date": "Jun 2026"
     }
   ],
-  "nextReview": "Compare the slope and stone enclosure east of the diagonally braced gate from the north walk at North Tulane."
+  "nextReview": "Use a later view down the east outlet of Sylvia Beach Way to check the height of construction behind 21 Wiggins and whether its fence still reaches the retained front porch."
 }

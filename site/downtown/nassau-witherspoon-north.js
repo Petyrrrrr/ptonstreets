@@ -44,7 +44,11 @@ function robeson(g){
  }
  for(const u of [-4.202,-1.403,1.403,4.202]){
    g.sash(u,5.167,.998,1.712,{rows:2,cols:1,frame:white,blind:u<0?.23:.117});
-   if(u!==1.403)g.sash(u,2.446,1.017,1.789,{rows:2,cols:1,frame:white,blind:.194})
+   box(u,6.9,.05,1.18,.11,.13,cream);
+   if(u!==1.403){
+     g.sash(u,2.446,1.017,1.789,{rows:2,cols:1,frame:white,blind:.194});
+     box(u,4.25,.05,1.18,.11,.13,cream)
+   }
  }
  const step=1.403,width=1.927,d1=2.137;
  wall(step,deck,.052,1.31,2.42,cream);
@@ -52,6 +56,9 @@ function robeson(g){
  for(const s of [-1,1])for(const y of [deck+.169,deck+1.129])
    wall(step+s*.23,y,.078,.367,.817,0xa96e37);
  box(step+.434,2.668,.096,.069,.163,.066,0xc8ae6f);
+ // Brass porch sconce beside the main door.
+ box(step-.84,deck+1.66,.12,.13,.28,.14,iron);
+ wall(step-.84,deck+1.7,.20,.08,.16,0xffe4ab);
  porch(g,{half:5.733,top:4.506,deck,d:d1,step,width,
    posts:[-5.635,-2.356,.345,5.635],postWidth:.2});
  stairs(g,step,deck,d1,width,10,3.094,{landing:2.236});
@@ -103,6 +110,12 @@ function storefront(g){
  wall(0,2.546,.198,2.392,.079,white);
  wall(0,1.612,.213,1.052,.485,0x212421);
  text('OPEN',0,1.634,.23,.974,.412,0xff5242,'500 96px Arial');
+ // Pair of dark gooseneck lamps over the storefront fascia.
+ for(const s of [-1,1]){
+   box(s*1.55,3.44,.34,.045,.045,.42,iron);
+   g.pole(s*1.55,3.29,.52,.12,.1,iron,.035,8);
+   g.pole(s*1.55,3.25,.52,.07,.03,0xffe4ad,.07,6)
+ }
  stairs(g,0,deck,.037,5.397,3,1.065,{landing:0,rails:false});
  g.solid(-2.693,2.693,1.099,.012);
  g.addShop('Conexion Latina Multiservices','114 Witherspoon St',-2.684,2.684,1.139)
@@ -416,7 +429,9 @@ function at145(g){
  for(const u of [-4.63,-1.789,1.789,4.63]){
    box(u,4.617,.051,1.503,1.661,.127,cream);
    light(u,4.733,1.294,1.461,3,.124);
-   box(u,4.527,.105,1.639,.114,.344,white)
+   box(u,4.527,.105,1.639,.114,.344,white);
+   box(u,6.3,.07,1.62,.14,.18,cream);
+   box(u,6.28,.12,.22,.22,.16,white)
  }
  // Two white doors between dark triplets, behind six square porch piers.
  const deck=.465,depth=1.806,top=3.139;
@@ -429,7 +444,10 @@ function at145(g){
    box(u,deck,.07,1.286,2.402,.17,white);
    wall(u,deck+.868,.163,.89,1.232,0x49525a,'lite');
    for(const k of [-1,1])wall(u+.212*k,deck+.131,.166,.352,.58,0xcfcbbf);
-   box(u+s*.434,deck+.999,.186,.046,.169,.051,0xa28b59)
+   box(u+s*.434,deck+.999,.186,.046,.169,.051,0xa28b59);
+   // Carriage lantern sconce flanking the paired white doors.
+   box(s*1.76,deck+1.65,.12,.12,.26,.14,iron);
+   wall(s*1.76,deck+1.69,.20,.07,.16,0xffe6b0)
  }
  box(0,.017,depth/2,w-.331,deck-.017,depth+.065,0xb7a590,'concrete',1.947);
  for(const u of [-5.965,-3.431,-1.927,1.927,3.431,5.965]){
@@ -505,9 +523,18 @@ function chapin(g){
    wall(u,2.111,.164,1.253,.54,0x292a26);
    text('Chapin',u,2.156,.181,1.142,.451,white,'italic 700 94px Georgia');
    box(u,.924,.071,1.614,.179,.291,0xbfb4a0);
+   // Gooseneck sign lamp above each Chapin storefront bay.
+   box(u,3.46,.32,.045,.045,.42,iron);
+   g.pole(u,3.31,.5,.12,.1,iron,.035,8);
+   g.pole(u,3.27,.5,.07,.03,0xffe4ad,.07,6);
    const t=u-s*.754;
    quad(xyz(t,level,.083),xyz(s*.534,level,-.521),
      xyz(s*.534,top,-.521),xyz(t,top,.083),0x716150)
+ }
+ // Entry lantern sconces flanking the splayed Chapin door.
+ for(const s of [-1,1]){
+   box(s*.74,level+1.55,-.36,.1,.22,.12,iron);
+   wall(s*.74,level+1.59,-.29,.06,.13,0xffe5b0)
  }
  light(0,level,1.209,2.309,11,-.49);
  box(0,.067,-.167,1.355,level-.067,.877,0x674738);

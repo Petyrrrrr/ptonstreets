@@ -1,0 +1,84 @@
+{
+  "id": "maple-x-05",
+  "name": "Maple Street at the short east return",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        911.75,
+        -347.25
+      ],
+      [
+        939.1,
+        -345.05
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    917.2741,
+    -347.9254,
+    -1.6406094968746698,
+    0.03490658503988659
+  ],
+  "marker": [
+    917.2741,
+    -347.9254
+  ],
+  "offset": [
+    0,
+    -49
+  ],
+  "label": "Maple court",
+  "scope": "The final 27 m east of the bend, looking both ways from 115 Maple. Review ends at the mapped street terminus.",
+  "remaining": "The 2023 camera and an older 2011 view agree on the shed and parking side. The exact stall count, enclosure width, side path, balcony spacing and house details behind the vegetation are uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Older side view of the same shed and perpendicular parking",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IVsKj1-NOsWQo3Re-JSOPA&heading=159&pitch=2&fov=90"
+    },
+    {
+      "label": "Northern bend and drive position from 71 Maple",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_aUMA8G4svRhBDBODCy6Pg&heading=346&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        917.2741,
+        -347.9254,
+        -1.6406094968746698,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=26zn7UWiW-vu1LlOIgd1Ag&heading=74&pitch=2&fov=82",
+      "observation": "White perpendicular parking lines run across the right side toward trees and a low gray shed. A pale privacy fence with a lattice cap closes the far end. At left, gables, diamond balcony panels and shrubs face the court beneath dark lanterns.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        917.2741,
+        -347.9254,
+        1.5009831567151233,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=26zn7UWiW-vu1LlOIgd1Ag&heading=254&pitch=2&fov=82",
+      "observation": "The lane curves left at a grassy hedge and timber pole. A narrow path leaves the outside of the bend by a black lamp. A small pale enclosure stands to the right, with lawn and a larger building visible farther back.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the striped parking apron, two representative cars, end fence, storage shed, bins, lanterns and clipped planting. Dressed the existing blank rear wall facing the court with light bays and lattice rails. The curve and travel limit are unchanged.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "east-lots.js",
+    "east-residences.js"
+  ],
+  "nextReview": "Look south along the ends of the spaces to count the parking stripes and locate the small shed relative to the nearest lamp."
+}

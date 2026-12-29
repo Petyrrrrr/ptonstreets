@@ -1,0 +1,86 @@
+{
+  "id": "pine-x-02",
+  "name": "Pine Street near the northern stop",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        821.609,
+        -166.067
+      ],
+      [
+        830.5,
+        -259.68
+      ],
+      [
+        830.67,
+        -261.64
+      ],
+      [
+        831.35,
+        -269.06
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    826.664,
+    -221.003,
+    -0.08726646259971647,
+    0.05235987755982988
+  ],
+  "marker": [
+    826.664,
+    -221.003
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Pine taper",
+  "scope": "September 2019 approach to the end crossing and the yellow edge by the garage.",
+  "remaining": "The length of the yellow restriction and the screen returns are estimates from 2019. The double porch is approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The approach from the first position on Pine Street",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=S9jMRe5H5VaKW-QgEFiCog&heading=345&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        826.664,
+        -221.003,
+        -0.08726646259971647,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s1SFWo8vH2uyYizBFfMFRg&heading=345&pitch=3&fov=86",
+      "observation": "Close double white porch and red doors on right, utility pole and wires along walk, red stop at zebra across the far end. Brown horizontal slat fencing on left.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        826.664,
+        -221.003,
+        3.0543261909900763,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s1SFWo8vH2uyYizBFfMFRg&heading=165&pitch=3&fov=86",
+      "observation": "Two yellow lines with diagonal in the curb strip on left beside garage. Tall continuous hedge hard up against the sidewalk at right beyond gate. Open center.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added a short yellow curb taper on the garage side, opposing hedge and wood screens, and continued the east wire run toward the stop.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Confirm where the yellow edge terminates today relative to the garage opening."
+}

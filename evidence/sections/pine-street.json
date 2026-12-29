@@ -41,7 +41,7 @@
   ],
   "label": "Pine St",
   "scope": "The two market returns from Nassau and the first houses beyond the service entrances. The June views distinguish the lower service wing from the retail frontage. A separate sequence farther north records the west side of Pine up to number 40.",
-  "remaining": "The stair angle and equipment positions are estimates. The first houses are partly obscured by parked cars and the edge of the brick building. The two rays toward the gable at 18–20 cross inside the mapped walk. Its wall is placed just behind the pavement. The 2019 view at 40 does not establish subsequent changes.",
+  "remaining": "The two Pine views agree on the sequence of stair, ramp and meters. Their apparent offsets differ from the mapped wall. The flight, tread count, ramp slope and hardware positions are visual estimates fitted to that wall. Traffic obscures the rear face. The first houses are partly obscured by parked cars and the edge of the brick building. The two rays toward the gable at 18–20 cross inside the mapped walk. Its wall is placed just behind the pavement. The 2019 view at 40 does not establish subsequent changes. The east door widths, parapet heights and vent projections are approximate. Parked cars hide portions of the thresholds. The 7 Pine view shows pavement at both openings. The exact driveway widths and curb profiles are estimates.",
   "photos": [],
   "panoramas": [
     {
@@ -68,6 +68,41 @@
       "label": "A five-bay front at 40 Pine before the latest views farther south",
       "date": "Sep 2019",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=V6pfXpQwM5hId5qyLRX3MQ&heading=244&pitch=6&fov=86"
+    },
+    {
+      "label": "5 Pine, stair rising toward Nassau over the end of the dining window",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_A4DO2RMP2IDrfUlzmJFjg&heading=242&pitch=5&fov=90"
+    },
+    {
+      "label": "5 Pine, low door hood, ramp rail and offset drain",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_A4DO2RMP2IDrfUlzmJFjg&heading=294&pitch=3&fov=82"
+    },
+    {
+      "label": "7 Pine, paired yellow posts and meter rack looking back toward the stair",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SH54GWXn9BUYzg1lPkI4-A&heading=218&pitch=4&fov=90"
+    },
+    {
+      "label": "262 Nassau, terrace rail turning onto Pine above the corner",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GYtokgKg1Ns7dMzkO4rHLA&heading=279&pitch=6&fov=37"
+    },
+    {
+      "label": "5 Pine, duct bending over two rows of meters and the separate round fan",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_A4DO2RMP2IDrfUlzmJFjg&heading=72&pitch=7&fov=90"
+    },
+    {
+      "label": "7 Pine, three ground floor doors and six upper openings in the brick return",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SH54GWXn9BUYzg1lPkI4-A&heading=95&pitch=7&fov=87"
+    },
+    {
+      "label": "5 Pine, the dark corner bay ends at the downpipe",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_A4DO2RMP2IDrfUlzmJFjg&heading=101&pitch=6&fov=72"
     }
   ],
   "pair": [
@@ -81,7 +116,7 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SH54GWXn9BUYzg1lPkI4-A&heading=343&pitch=3&fov=90",
-      "observation": "A slate-blue service wall, external steel stair and pale drains precede a cream gable house with dark shutters. On the right a gravel opening leads toward a pink gable. Cars line the east curb.",
+      "observation": "The blue-gray west wall ends beside a drive partly hidden by a truck and bins. The cream gable and dark shutters appear beyond it. On the right a gravel opening leads toward a pink gable. The stair and the kitchen duct are behind this viewpoint.",
       "date": "Jun 2026"
     },
     {
@@ -94,11 +129,11 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SH54GWXn9BUYzg1lPkI4-A&heading=163&pitch=3&fov=90",
-      "observation": "Two rows of lights, meters and vents punctuate the ochre brick return. The blank blue-gray service end leads back toward the restaurant row at Nassau. The narrow road has no center stripe.",
+      "observation": "The stair rises toward Nassau on the right, past a white offset drain and a short ramp to a hooded door. On the left a box duct bends above the meters on the brick wall. A separate round fan precedes a single dark display bay. The road has no center stripe.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Extended the glazing along the turn, added a stair and drainpipes at the rear, and set the houses above the gravel opening to the mapped spacing. Aligned the short paths through the lawns with the corresponding steps, including separate paths at paired entrances. The lengths follow the local sidewalk edge. Distinguished the front porch and second wing at 18–20 Pine, the low pediment between chimneys at 28 and the upper sash line and white stair rails at 40. Adjusted the hip roof and chimney height at 18 Pine, the opening at the gate and the planting beside the steps. The setback of the white screen is approximate.",
+  "changes": "Set the houses above the gravel opening to the mapped spacing. Aligned the short paths through the lawns with the corresponding steps, including separate paths at paired entrances. The lengths follow the local sidewalk edge. Distinguished the front porch and second wing at 18–20 Pine, the low pediment between chimneys at 28 and the upper sash line and white stair rails at 40. Adjusted the hip roof and chimney height at 18 Pine, the opening at the gate and the planting beside the steps. The setback of the white screen is approximate. Added brass door kickplates, cut-stone thresholds and carriage entry lanterns across the Tree Streets house entries. Moved the steel flight from the rear drive to the Pine wall. Its upper landing joins the front terrace over a single dining window. The lower landing meets a sloping concrete ramp. Added the low door hood, offset drain and protected meter rack. Closed the widening break in the pavement behind the sidewalk. Across Pine, replaced the second storefront with a brick wall. The six upper openings include one narrow sash toward the drive. Added three doorways, a paired ground-floor window, stepped coping, the exhaust stack, round fan and two rows of meters. Extended the pavement to the brickwork. Connected the rear driveways across the grass strip with short concrete aprons at the curb.",
   "files": [
     "east-pine.js",
     "east-returns.js",
@@ -110,5 +145,5 @@
     "nassau-east.js",
     "east-porches.js"
   ],
-  "nextReview": "From a point north of the pink gable, check the stair landing, the number of openings on the first two houses and the termination of the dining shelter."
+  "nextReview": "Check the height and shape of the white door threshold beside the gravel drive from the opposite curb with the parked cars clear."
 }

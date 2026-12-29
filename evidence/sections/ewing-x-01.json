@@ -1,0 +1,95 @@
+{
+  "id": "ewing-x-01",
+  "name": "Ewing Street north of Franklin Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1070.14,
+        -665.91
+      ],
+      [
+        1068.71,
+        -673.74
+      ]
+    ],
+    [
+      [
+        1068.71,
+        -673.74
+      ],
+      [
+        1067.94,
+        -677.97
+      ]
+    ],
+    [
+      [
+        1067.94,
+        -677.97
+      ],
+      [
+        1047.5755,
+        -790.5568
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1058.684,
+    -725.918,
+    0.17453292519943295,
+    0.03490658503988659
+  ],
+  "marker": [
+    1058.684,
+    -725.918
+  ],
+  "offset": [
+    111,
+    -6
+  ],
+  "label": "Franklin north",
+  "scope": "From the Franklin Avenue crossing north toward the first fenced rear yards. The camera is near 249 Ewing.",
+  "remaining": "The fence breaks, pole spacing and cable heights are estimates. The detached garage, solar panels and split-level facade remain approximate.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1058.684,
+        -725.918,
+        0.17453292519943295,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mz6V2OthHC8Sg5XrnY6W5Q&heading=330&pitch=2&fov=82",
+      "observation": "A weathered fence, a detached white garage and overhead wires follow the left side. The sidewalk on the right passes a solar roof and a white split-level with red shutters.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1058.684,
+        -725.918,
+        3.3161255787892263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mz6V2OthHC8Sg5XrnY6W5Q&heading=150&pitch=2&fov=82",
+      "observation": "On the way back to Franklin, a white fence follows the walk on the left. Utility poles lead past the garage on the right to the stop and crosswalk bars.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The model used a second sidewalk past the rear yards. Replaced that strip with grass, retained the east walk and added a weathered fence and a line of poles carrying the overhead cables.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the garage setback and the two ends of the white fence from a second position closer to Franklin."
+}

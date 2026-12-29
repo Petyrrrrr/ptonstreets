@@ -1,0 +1,93 @@
+{
+  "id": "john-x-03",
+  "name": "John Street at Lytle",
+  "label": "Lytle St",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -167.2015,
+        -589.743
+      ],
+      [
+        -165.68,
+        -657.6
+      ],
+      [
+        -165.5426,
+        -663.2142
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -167.227,
+    -630.062,
+    -0.017453,
+    0.05236
+  ],
+  "marker": [
+    -166.2979,
+    -630.0413
+  ],
+  "offset": [
+    -23,
+    39
+  ],
+  "scope": "The traffic hump south of the playground and the junction with Lytle. The camera at 207 separates the two crossings.",
+  "remaining": "Hump height and curb offsets are visual estimates. The orange warning looks temporary and is omitted. The porch fronts remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "SLOW and HUMP on the approach",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bUPUyhD6dXuKcxQWoUO0w&heading=341&pitch=-17&fov=64"
+    },
+    {
+      "label": "Two crossings and the paired signs",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QjPStR91UZcW8yuu-zQyPg&heading=341&pitch=0&fov=78"
+    },
+    {
+      "label": "Corner of the park from Lytle",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QjPStR91UZcW8yuu-zQyPg&heading=38&pitch=0&fov=64"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -167.227,
+        -630.062,
+        -0.017453,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bUPUyhD6dXuKcxQWoUO0w&heading=341&pitch=3&fov=86",
+      "observation": "White SLOW and HUMP lettering leads to two chevrons. A yellow speed hump sign with 15 MPH below stands on the left by a brick wall. An orange BUMP panel is on the right. Yellow-green crossing signs flank the road beyond.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -167.227,
+        -630.062,
+        3.124139,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bUPUyhD6dXuKcxQWoUO0w&heading=161&pitch=3&fov=86",
+      "observation": "Wires and a yellow paired porch are on the left. Chain link and a pale house with red trim face them on the right. The asphalt has no center stripe.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the shallow hump, white lettering, speed panel, two inward pointing crossing arrows, five bars across John and a separate ladder across Lytle. Placed the brick wall and hydrant beside the west walk.",
+  "files": [
+    "john-review.js",
+    "road-markings.js",
+    "john-fronts.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the actual ramp length and separation between the hump crest and the two chevrons from the west walk."
+}

@@ -36,6 +36,7 @@ import {eastEwing} from './east-ewing.js';
 import {eastEwingCorners} from './east-ewing-corners.js';
 import {eastFranklin} from './east-franklin.js';
 import {eastParks,wireMesh} from './east-parks.js';
+import {eastShoppingCenter} from './east-shopping-center.js';
 
 // The two frontages east of Moore Street. Streets and public sidewalks
 // are laid out once in nassau-corridor. Lot paving stops at their back edge.
@@ -79,5 +80,6 @@ export function nassauEast(h){
  eastStations(h,e);
  eastParish(h,e);
  eastParks(h,e);
+ eastShoppingCenter(h,e,d,insert);
  e.finish();
 }

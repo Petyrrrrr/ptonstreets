@@ -67,9 +67,10 @@ function vitrine(g,u,z,w,y,top,isBrick){
  g.picture(u,y,front-.043,opening,top-y,0xd5c9b7,isBrick?'home':'office',1,.824);
  for(let i=0;i<=n;i++){
    const t=u+opening*(i/n-.5);
-   wall(t,y,front-.018,i&&i<n?.043:.093,top-y,bronze)
+   box(t,y,front-.014,i&&i<n?.048:.093,top-y,.054,bronze)
  }
- for(const f of [.325,.677])wall(u,y+(top-y)*f,front-.008,opening,.044,bronze);
+ for(const f of [.325,.677])box(u,y+(top-y)*f,front-.006,opening,.046,.048,bronze);
+ for(const s of [-.32,0,.32])box(u+opening*s,top-.045,front-.10,.16,.038,.12,0xfff0cc);
  if(isBrick){
    text('Zoq Designs',u,top+.041,front+.058,w*.889,.493,cream,'italic 96px Georgia')
  }else{
@@ -98,9 +99,13 @@ function brickWing(g){
  stairs(g,u,deck,d0,1.368,4,1.316,{landing:0});
  box(u,deck,.072,1.162,2.627,.166,bronze);
  wall(u,deck+.124,.178,1.002,2.314,0x555c59);
+ box(u,deck+.045,.186,.92,.16,.024,0xc4a064,'brass');
  g.picture(u,deck+.652,.191,.867,1.611,0xd2c6bd,'home',1,.61);
  box(u+.382,deck+.973,.239,.052,.422,.057,cream);
+ box(u-.69,deck+1.82,.12,.14,.28,.12,black);
+ wall(u-.69,deck+1.855,.185,.085,.19,0xffe4b3);
  box(u,3.396,.317,1.434,.121,.892,copper);
+ box(u,3.368,.48,.22,.034,.22,0xfff0cc);
  solid(.872,2.089,d0+1.311,.004);
  g.addShop('Zoq Designs','195 Nassau St, Suite 110',-1.954,.521,.927);
  // The KUMON letters line the lower opening beside the steps. The
@@ -252,14 +257,18 @@ function entrance(g,glass){
      }
    }
    box(s*.108,deck+.957,.223,.048,.389,.092,0xd5ae64);
+   box(u,deck+.055,.168,.84,.16,.024,0xc8a366,'brass');
    wall(s*1.096,deck+.083,.173,.257,2.376,0xfaf4de,glass,1,2);
-   box(s*1.294,deck,.128,.122,2.978,.161,0x815c43)
+   box(s*1.294,deck,.128,.122,2.978,.161,0x815c43);
+   box(s*1.294,deck+1.86,.24,.15,.32,.13,black);
+   wall(s*1.294,deck+1.90,.31,.095,.22,0xffe4b3)
  }
  wall(0,deck+2.529,.171,2.404,.481,0xf7eacb,glass,4,1);
  wall(0,deck+2.546,.182,.683,.44,0xe6d3a5);
  text('195',0,deck+2.58,.201,.564,.372,bronze,'700 96px Georgia');
  g.landmarks.nassau195=xyz(0,deck+2.754,.23);
  box(0,4.233,.352,2.791,.168,1.282,bronze);
+ for(const s of [-1,1])box(s*.62,4.208,.56,.20,.034,.20,0xfff0cc);
  box(0,4.346,.277,2.869,.094,1.517,0x70857b);
  for(const s of [-1,1]){
    g.light(.558*s,4.901,.951,2.171,3,.088);

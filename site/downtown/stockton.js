@@ -72,7 +72,14 @@ function gateway(h){
   const side=i%2?1:-1,z=-3.7-1.68*(x+434)/108.26;
   at();
   box(x,.012,z+side*3.103,2.488,.133,1.449,ash,'concrete',1.671);
-  h.streetAsset('bench',x,z+side*3.103,side>0?PI:0,.761)
+  h.streetAsset('bench',x,z+side*3.103,side>0?PI:0,.761);
+  // April 2017 spheres show chairs on both sides of the central walk.
+  // Keep the gateway clear and limit the return row to the shaded bays.
+  if(i===2||i===3||i===4){
+   at();
+   box(x,.012,z-side*3.103,2.488,.133,1.449,ash,'concrete',1.671);
+   h.streetAsset('bench',x,z-side*3.103,side>0?0:PI,.761)
+  }
  }
  for(const [x,z] of [[-443.653,-6.582],[-471.96,.364],[-488.968,-6.492],
   [-509.845,.768],[-527.91,-5.738]]){
@@ -83,6 +90,7 @@ function gateway(h){
  // The small bronze at the junction reads as a dark silhouette on a
  // stone plinth. This simple unlettered mass has no portrait detail.
  at(-443.843,-8.019,1.865);
+ box(0,0,0,1.22,.07,1.18,0xaba295,'masonry',1.5);
  box(0,.028,0,1.016,.142,.974,ash);
  box(0,.168,0,.712,.981,.712,0xc7bdab,'masonry',1.697);
  box(0,1.142,0,.823,.107,.807,trim);
@@ -142,11 +150,18 @@ function hall(h){
   const u=i*2.613,entry=i===2||i===1;
   const y=entry?.208:1.038;
   box(u,y,.062,2.218,4.061-y,.153,0x463e36);
+  if(!entry)box(u,y-.08,.12,2.34,.09,.18,ash);
   wall(u,y+.088,.147,2.076,3.906-y,0x586262,'lite');
   wall(u,y,.167,.075,3.998-y,iron);
-  wall(u,3.162,.172,2.206,.084,iron)
+  wall(u,3.162,.172,2.206,.084,iron);
+  if(entry)for(const s of [-1,1])box(u+s*.14,1.16,.19,.036,.32,.055,0xc4a46c)
  }
  box(4.068,3.968,1.509,7.685,.318,3.232,slate);
+ for(const u of [1.85,4.068,6.28])box(u,3.93,1.85,.28,.04,.24,0xffe6ad);
+ for(const u of [.92,6.92]){
+  box(u,2.46,.14,.14,.34,.12,iron);
+  wall(u,2.52,.21,.09,.22,0xffe4a8)
+ }
  for(let u of [.62,7.474])box(u,.112,2.903,.186,3.914,.182,iron);
  mark('hall',4.066,3.981,3.138,5.43,.273);
  shell(-557.631,-520.699,-98.731,-77.583,6.448,0xdab194,'brickwork',2.331);

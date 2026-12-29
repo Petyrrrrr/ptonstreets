@@ -1,0 +1,87 @@
+{
+  "id": "sylvia-x-03",
+  "name": "Sylvia Beach Way approaching the cemetery exit",
+  "label": "Wiggins exit",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        102.1822,
+        -223.2898
+      ],
+      [
+        102.66,
+        -224.16
+      ],
+      [
+        101.7253,
+        -262.4424
+      ]
+    ]
+  ],
+  "radius": 2.26,
+  "pose": [
+    102.035,
+    -247.088,
+    -3.124139,
+    0.05236
+  ],
+  "marker": [
+    102.1001,
+    -247.0904
+  ],
+  "offset": [
+    -37,
+    -22
+  ],
+  "scope": "The east branch along the high metal fence, past the works at the rear of 21 Wiggins and up to the stop.",
+  "remaining": "Sign spacing, the top of the utility equipment and foliage are approximate. Scaffolding and building work are dated to June.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Fence and the east turn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nTxzEq1deM6_hQfWKEfbBA&heading=70&pitch=3&fov=86"
+    },
+    {
+      "label": "Wall under construction from the exit",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=90&pitch=0&fov=90&pano=7NByqJc_uqwg6PEIUsSBdQ"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        102.035,
+        -247.088,
+        -3.124139,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UUhSVIfqaQ9ntHEh7EnxdQ&heading=159&pitch=3&fov=86",
+      "observation": "The metal fence on the right curls towards the road at the top. Utility equipment rises behind it. A tree covered with ivy and chain link on the left stand in front of exposed concrete columns and temporary scaffolding. A dark service bay closes the view.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        102.035,
+        -247.088,
+        0.017453,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UUhSVIfqaQ9ntHEh7EnxdQ&heading=339&pitch=3&fov=86",
+      "observation": "Red and white parking restrictions appear on both sides of the strip. A smaller panel below the left sign depicts pedestrians. A stop sign faces the lane at the right of its exit onto Wiggins, opposite the cemetery.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the paired red and white restrictions, the stop facing exiting traffic and the white pole inside the bend. Retained the low construction stage and the one-way controls facing Wiggins.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js",
+    "nassau-civic.js"
+  ],
+  "nextReview": "Check the pedestrian plaque below the west-side parking notice and the height of the iron tips at the outlet."
+}

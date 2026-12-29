@@ -49,6 +49,7 @@ function yellowHouse(h,e,d,insert){
   }
  }
  d.entry(.542,.334,{leaf:0x39231c,w:1.032,height:2.275});
+ e.light(1.36,2.08,.11,0x272525);
  box(.55,.096,.644,1.838,.242,1.264,0xd6c9b6);
  for(const s of [-1,1]){
   const u=.547+s*.83;
@@ -89,6 +90,8 @@ function whiteHouse(h,e,d,insert){
  e.gable(0,0,w,dpt,y,2.779,0xe8e4db,e.lap,slate);
  d.skirt(w,dpt,.741,y,ivory);
  d.entry(.052,.818,{leaf:0x543a30,lights:.143});
+ e.light(1.06,2.52,.12,0x272a28);
+ d.chimney(-3.65,-4.8,y-.2,y+2.55,.68,.84,0xe8c4ad,'redbrick');
  d.porch(-4.267,4.267,.817,2.469,2.147,[-4.061,-1.243,1.218,4.05],[-1.22,1.21]);
  box(0,.057,.918,w-.236,.616,1.889,0x93826e);
  e.stair(0,3.418,.136,4,2.084,.32,.17);
@@ -288,6 +291,7 @@ function ewingDuet(h,e,d,insert){
   for(const x of [-3.358,0,3.358])lights(x,4.113,1.276,1.815,2,green,proj+.066);
   for(const s of [-1,1])e.rearSash(s*3.122,.984,2.444,1.646,ivory,.059,4,3,0x748087);
   d.entry(0,.617,{w:1.056,height:2.157,trim:ivory,leaf:0x313236,lights:.244,cap:.186});
+  e.light(1.08,2.24,.11,0x272b2a);
   box(0,.112,.554,1.976,.508,1.127,0xc2b19c);
   e.stair(0,2.011,.137,3,1.975,.3,.16);
   sides(0,0,w,depth,[1.028,4.257]);
@@ -382,6 +386,7 @@ function harrison152(h,e,d,insert){
  for(const y of [.621,1.106,1.598,2.093])wall(car,y,.541,3.328,.044,0xb9aea1);
  e.rearSash(3.332,.783,3.712,1.571,ivory,.313,6,2,0x64727c);
  d.entry(-.834,.468,{w:1.106,height:2.129,lights:.195,leaf:0x523430});
+ e.light(.16,2.14,.11,0x272a29);
  box(-.837,.098,.586,1.913,.371,1.196,0xc8b7a6);
  e.stair(-.837,1.754,.136,2,1.863,.294,.166);
  for(const s of [-1,1]){

@@ -1,0 +1,125 @@
+{
+  "id": "spruce-x-05",
+  "name": "Spruce Street from Pine to Maple Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        811,
+        -269.4877
+      ],
+      [
+        823.34,
+        -269.23
+      ]
+    ],
+    [
+      [
+        823.34,
+        -269.23
+      ],
+      [
+        831.35,
+        -269.06
+      ]
+    ],
+    [
+      [
+        831.35,
+        -269.06
+      ],
+      [
+        891.9,
+        -267.68
+      ]
+    ],
+    [
+      [
+        891.9,
+        -267.68
+      ],
+      [
+        897.47,
+        -267.54
+      ]
+    ],
+    [
+      [
+        897.47,
+        -267.54
+      ],
+      [
+        903.43,
+        -267.52
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    857.457,
+    -267.883,
+    -1.5882496193148399,
+    0.03490658503988659
+  ],
+  "marker": [
+    857.457,
+    -267.883
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "Pine crossing",
+  "scope": "The Pine T junction, the crossing on its eastern arm and the approach to Maple. The paired views at 102 Spruce are from June 2023.",
+  "remaining": "The pedestrian sign offsets, parking lengths and hedge height are approximate. The elevated stair and porch profiles remain unresolved. The imagery predates the western 2026 survey.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Eastbound pedestrian warning from 76 Spruce",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=BHM1zJiH-ANNSgcuLSwrZg&heading=71&pitch=2&fov=82"
+    },
+    {
+      "label": "Reverse view of Maple from farther east at 124 Spruce",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-CRWqO-GXaRgGOKqdnH8ew&heading=251&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        857.457,
+        -267.883,
+        -1.5882496193148399,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gWNy95SyR_2DxAHp_jV2KQ&heading=71&pitch=2&fov=82",
+      "observation": "Trees shade an enclosed porch on the left. On the right, a tall clipped hedge conceals the lower part of a pale building with an external stair. Parked cars sit in painted bays below utility lines. Separate striped crossings are visible at Maple.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        857.457,
+        -267.883,
+        1.5533430342749535,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gWNy95SyR_2DxAHp_jV2KQ&heading=251&pitch=2&fov=82",
+      "observation": "A fluorescent walking figure and an arrow on the right mark a zebra across Spruce just before Pine. A bicycle and BLVD appear in the other lane. On the left, stonework and a pole frame the entrance to Pine.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added seven white bars across the eastern approach to Pine and pedestrian signs facing both directions. Kept the separate Pine crossing and signed the one-way exit. Added the bicycle stencil, parking, hedge and timber poles east of the junction.",
+  "files": [
+    "spruce-review.js",
+    "road-markings.js",
+    "east-tree-streets.js",
+    "east-maple.js",
+    "approaches.js"
+  ],
+  "nextReview": "Use a side view from Pine to check the setback of the seven bars and the south warning sign against the hedge."
+}

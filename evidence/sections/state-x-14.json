@@ -1,0 +1,101 @@
+{
+  "id": "state-x-14",
+  "name": "State Road at the Mansgrove crossing",
+  "label": "Mansgrove",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        405.379,
+        -2049.638
+      ],
+      [
+        426.03,
+        -2084.75
+      ]
+    ],
+    [
+      [
+        426.03,
+        -2084.75
+      ],
+      [
+        477.425,
+        -2166.147
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    445.616,
+    -2110.73,
+    -0.558505,
+    0.05236
+  ],
+  "marker": [
+    443.341,
+    -2112.166
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "The approach to Mansgrove Road and the pedestrian crossing immediately to its north.",
+  "remaining": "The east warning may have changed since 2018. Bar angle, widths, fence ends and post setbacks are estimates. The sidewalk height and curb profiles remain unchanged.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "West warning and red landing · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hheENU0sWJSeYXfhkOAKZQ&heading=192&pitch=-4&fov=42"
+    },
+    {
+      "label": "Two bounding lines and striped crossing · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FuaNyyopj8jzCxC5uGCMbA&heading=192&pitch=3&fov=86"
+    },
+    {
+      "label": "Opposite warning and bar count · Aug 2018",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Z8UtL1dU7a2fNkP8taqsJw&heading=12&pitch=3&fov=86"
+    },
+    {
+      "label": "Gray pickets and white panels · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4ExbtnSWHrznXZCRx3RRrQ&heading=192&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        445.616,
+        -2110.73,
+        -0.558505,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hheENU0sWJSeYXfhkOAKZQ&heading=12&pitch=3&fov=86",
+      "observation": "Red pointed pickets on the right give way to gray ones. Long pale panels continue along the opposite side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        445.616,
+        -2110.73,
+        2.583087,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hheENU0sWJSeYXfhkOAKZQ&heading=192&pitch=3&fov=86",
+      "observation": "A white striped crossing has a yellow-green pedestrian diamond and a down-left arrow by a red west landing. The red pickets end at the crossing on the left. A tall hedge rises above the worn fence on the right, with a silver rail beyond the side street.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Placed nine bars between narrow white lines and interrupted the yellow pair. The west landing is about 1.5 m farther north. Added the red panel, warnings, silver rail and fence runs. The closer June view establishes the skew and the 2018 return confirms the bar count and opposite warning.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the east warning and both curb cuts from a current view facing north across the stripes."
+}

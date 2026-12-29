@@ -125,8 +125,18 @@ function townhouse(h,e,insert,id,X,Z,a,w,d,front,back,top,ridge,gap,...wings){
     if(open){
      insert(8+((id+j)&3),door,.231,.076,1.224,2.212);
      box(door,-.14,.321,1.476,.372,.628,0xcac2b7);
+     // Entry canopy hood, coach lantern & stoop handrails on street-facing doors.
+     if(!rear){
+      box(door,2.46,.32,1.62,.11,.62,offWhite);
+      box(door,2.56,.32,1.68,.06,.68,roof);
+      e.light(door+s*.82,1.95,.09,0x272c2a);
+      for(const rs of [-1,1])h.pole(door+rs*.66,.22,.56,.022,.84,0x272c2a,.022,5);
+     }
     }
-    if(!blocked(bay))for(const u of [-.627,.627])insert((id+j)%4,bay+u,.651,.079,1.22,1.637);
+    if(!blocked(bay))for(const u of [-.627,.627]){
+     insert((id+j)%4,bay+u,.651,.079,1.22,1.637);
+     wall(bay+u,.59,.096,1.32,.06,offWhite);
+    }
    });
    if(!open)continue;
    if(!rear&&gap>.625)e.paving([door-.583,.13,.581],[door+.583,.13,.581],[door+.583,.13,gap+.036],[door-.583,.13,gap+.036],0xd2c9bb,'concrete',.768,gap/1.697);

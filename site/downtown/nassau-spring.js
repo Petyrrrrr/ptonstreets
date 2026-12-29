@@ -78,7 +78,10 @@ function shop(g,a,b,name,address,frame,{sign=name?.toUpperCase(),shade=0,cap=fra
 
 function wing(g,l,n,r,s,h,color=brick,key='brickwork'){
  g.at((l+r)/2,s);g.body(r-l,s-n,h,color,key);
- g.box(0,h-.044,(n-s)/2,r-l+.057,.145,s-n+.086,0x86847b)
+ g.box(0,h-.044,(n-s)/2,r-l+.057,.145,s-n+.086,0x86847b);
+ // This helper takes world coordinates. Do not leave the wing's
+ // local origin in effect for the next wall or rooftop equipment.
+ g.at()
 }
 
 function witherspoon(g){
@@ -93,6 +96,16 @@ function witherspoon(g){
            roof:11.827,shutter:green,recess:.697,base:3.697});
  shop(g,-7.645,7.645,'Agricola Community Eatery','11 Witherspoon St',green,{glass:'restaurant',
    sign:'AGRICOLA',inset:-.411,rows:2,font:'600 92px Georgia'});
+ // Brass gooseneck sign lamps and flanking entry lanterns at Agricola
+ for(const lx of [-2.4,0,2.4]){
+   box(lx,3.62,.28,.04,.04,.40,ink);
+   g.pole(lx,3.50,.47,.09,.11,ink,.038,7);
+   g.floor(lx,3.495,.47,.10,-.10,0xfff0cc)
+ }
+ for(const s of [-1,1]){
+   box(s*1.25,2.22,.16,.11,.34,.14,ink);
+   wall(s*1.25,2.27,.235,.07,.22,0xffe8ba)
+ }
  for(let i=0;i<4;i++){
    const u=-5.556+3.704*i;
    for(let j=0;j<2;j++){
@@ -113,7 +126,9 @@ function witherspoon(g){
  for(const u of [-4.328,-1.617,1.172,4.31]){
    box(u,.149,.183,.267,3.397,.37,cream);
    box(u,.153,.212,.36,.444,.427,ivory);
-   box(u,3.337,.216,.365,.241,.421,ivory)
+   box(u,3.337,.216,.365,.241,.421,ivory);
+   box(u,2.35,.40,.09,.30,.10,ink);
+   wall(u,2.40,.455,.06,.20,0xffe8ba)
  }
  for(const u of [-3.011,-.226,2.028]){
    box(u,.372,.427,u===2.028?1.473:2.196,.341,.494,0x48423a);
@@ -127,7 +142,14 @@ function witherspoon(g){
  shell(g,4.93,14.765,6.565,0xffdfc5,'redbrick',{levels:2,count:2,edge:limestone});
  shop(g,-2.31,2.31,null,null,ink,{glass:'salon',side:-1});
  const sign=0x191b1d;
+ box(.057,2.51,.242,2.71,1.14,.16,0xbcb8ae);
  box(.057,2.541,.247,2.617,1.074,.171,sign);
+ // Twin gooseneck lamps above Godfrey Fitzgerald Salon plaque
+ for(const lx of [-.75,.85]){
+   box(lx,3.72,.30,.04,.04,.38,ink);
+   g.pole(lx,3.60,.48,.085,.11,ink,.035,7);
+   g.floor(lx,3.595,.48,.09,-.09,0xfff0cc)
+ }
  g.text('GF',.048,2.983,.344,1.012,.622,ivory,'italic 92px Georgia');
  g.text('godfrey fitzgerald',.066,2.761,.346,1.937,.198,ivory,'500 92px Georgia');
  g.text('S A L O N',.045,2.596,.345,.876,.154,ivory);
@@ -138,6 +160,7 @@ function witherspoon(g){
  shell(g,9.368,15.031,10.311,0xfff8ea,g.siding,{levels:3,count:3,edge:ivory,recess:.821});
  for(let j=0;j<2;j++)for(let i=-1;i<=1;i++){
    const u=i*2.836,y=4.271+3.266*j;
+   box(u,y+1.98,.08,1.52,.11,.16,ivory);
    for(const s of [-1,1]){
      const x=u+s*.897;
      box(x,y,.074,.447,1.962,.128,0x777b7e);
@@ -147,14 +170,21 @@ function witherspoon(g){
  g.display(-4.333,-1.069,3.094,teal,{glass:'clothing',bottom:.498,rail:2.459,panes:3,rows:2});
  g.display(1.067,4.333,3.094,teal,{glass:'clothing',bottom:.498,rail:2.459,panes:3,rows:2});
  g.entry(0,2.157,3.117,teal,{glass:'dress',z:-.548,flare:.443});
+ g.floor(0,3.08,-.26,2.12,-.52,0xfff1cc);
  box(0,3.062,.135,9.065,.632,.324,0x1d374c);
  box(0,3.661,.151,9.342,.111,.402,ink);
  box(0,3.754,.182,9.402,.094,.441,ink);
+ // Three classic gooseneck fascia lamps illuminating J.McLaughlin
+ for(const lx of [-2.4,0,2.4]){
+   box(lx,3.88,.34,.04,.04,.44,ink);
+   g.pole(lx,3.75,.55,.095,.12,ink,.038,7);
+   g.floor(lx,3.745,.55,.10,-.10,0xfff0cc)
+ }
  g.text('J.McLaughlin',0,3.139,.311,4.358,.489,0xeac577,'italic 600 92px Georgia');
  for(const s of [-1,1]){
    const x=s*3.98;
    box(x,.149,.094,.28,2.932,.31,teal);
-   g.pot(x,1.024,.417,{tub:0x8d9292,foliage:0x6d8048,square:true})
+   g.pot(x,1.024,.417,{tub:0x8d9292,foliage:0x6d8048,square:true,flowers:true})
  }
  g.addShop('J.McLaughlin','17 Witherspoon St',-4.469,4.469);
  at(19.44,-82.15,PI);
@@ -180,16 +210,29 @@ function witherspoon(g){
  shell(g,6.416,12.771,4.329,0xe9c1ad,'brickwork',{levels:1,edge:marine});
  shop(g,-3.034,3.034,'Public Wine, Beer & Spirits','23 Witherspoon St',marine,{glass:'wine',
     sign:'public   wine | beer | spirits',side:1,font:'500 92px Arial'});
+ for(const lx of [-1.5,1.5]){
+   box(lx,3.64,.28,.04,.04,.38,ink);
+   g.pole(lx,3.52,.46,.085,.11,ink,.035,7);
+   g.floor(lx,3.515,.46,.09,-.09,0xfff0cc)
+ }
  at(12.199,-104.006,-PI/2);
  shell(g,7.234,12.341,9.834,0xd9a58b,'redbrick',{levels:3,count:3});
  shop(g,-3.42,3.42,'La Mezzaluna','25 Witherspoon St',ink,{glass:'restaurant',sign:'La Mezzaluna',shade:red,font:'italic 92px Georgia'});
  box(0,3.588,.139,7.034,.206,.356,ivory);
- for(const u of [-3.366,3.366])box(u,.134,.083,.249,3.523,.277,ivory);
+ for(const u of [-3.366,3.366]){
+   box(u,.134,.083,.249,3.523,.277,ivory);
+   box(u,2.38,.28,.10,.30,.12,ink);
+   wall(u,2.43,.345,.065,.20,0xffe8ba)
+ }
  lowBench(g,-2.337,.821,0x4daba0);
  // A shallow canvas over the outside seating in the parking gap.
  at(15.925,-93.897,0);
  g.awning(0,6.047,2.186,0xd7c6a9,{rise:.743,reach:2.253,valance:.181});
- for(const u of [-2.931,2.931])box(u,.068,2.162,.044,2.286,.052,0x665b4d);
+ for(const u of [-2.931,2.931]){
+   box(u,.068,2.162,.044,2.286,.052,0x665b4d);
+   box(u,.068,2.162,.14,.03,.14,ink)
+ }
+ for(let j=-2;j<=2;j++)g.pole(j*1.12,2.24,1.38,.04,.07,0xfff0c4,.028,6);
  g.streetAsset('cafe',14.519,-92.791,0,.722);
  g.streetAsset('cafe',17.168,-92.791,PI/2,.722);
  at(12.704,-111.625,-PI/2);
@@ -197,6 +240,11 @@ function witherspoon(g){
  for(let j=0;j<60;j++)wall(0,3.763+.103*j,.019,7.962,.011,0xc4bcae);
  shop(g,-3.825,3.825,'Junbi','27 Witherspoon St',0x5c5b52,{glass:'tea',
    sign:'JUNBI',cap:ivory,letter:0xc78a22,inset:-.591,shade:0xe59873});
+ for(const lx of [-1.4,1.4]){
+   box(lx,3.64,.28,.04,.04,.38,ink);
+   g.pole(lx,3.52,.46,.085,.11,ink,.035,7);
+   g.floor(lx,3.515,.46,.09,-.09,0xfff0cc)
+ }
  for(const u of [-3.732,-.817,.817,3.732])box(u,.122,.142,.181,3.04,.293,ivory);
  wing(g,24.568,-106.611,40.461,-94.278,3.904);
  wing(g,24.458,-115.321,40.65,-106.541,6.77);
@@ -295,11 +343,22 @@ function springSouth(g){
    g.landmarks.springDoubleEast=g.xyz(triple+4.103,8.685,.094);
    g.landmarks.springDoubleWest=g.xyz(triple+6.123,10.378,.094)
  });
- for(const x of piers)box(x,.123,.15,.494,.683,.37,limestone);
+ for(const x of piers){
+   box(x,.123,.15,.494,.683,.37,limestone);
+   box(x,3.58,.15,.52,.18,.34,limestone)
+ }
  marketFront(g,m);
  shop(g,-4.153,4.274,null,null,ink,{side:1,sign:'25',cap:0x635d50,flat:true});
  shop(g,4.871,22.071,'Princeton Consignment','21 Spring St',ink,{glass:'dress',
    side:1,sign:'PRINCETON CONSIGNMENT',cap:ivory,letter:ink,flat:true});
+ // Gooseneck fascia lamps above Princeton Consignment & 25 Spring
+ podium(()=>{
+   for(const lx of [1.2,9.2,13.5,17.8]){
+     box(lx,3.62,.30,.04,.04,.42,ink);
+     g.pole(lx,3.49,.49,.095,.12,ink,.04,7);
+     g.floor(lx,3.485,.49,.11,-.11,0xfff0cc)
+   }
+ });
  at();
  // Chamfered corner, a projecting bay above the store and a distinct
  // eastern return. The hand-built polygon leaves the Tulane turn clear.
@@ -322,8 +381,12 @@ function springSouth(g){
  // The recessed display windows and their solids continue to the corner.
  podium(()=>{
    wing(g,87.443,-113.891,108.364,-93.231,17.513,brick,'redbrick');
-   box(110.421,2.319,-114.005,2.268,15.187,20.348,brick,'redbrick',2.189);
-   box(110.421,17.462,-114.005,2.325,.145,20.434,0x86847b);
+   // Keep the street face behind the window layer. Continue the
+   // backing west to the same inner edge as the service bay below,
+   // overlapping the rear wing by 42 mm along the continuous roof.
+   const inner=108.322,face=111.555,center=(inner+face)/2,span=face-inner;
+   box(center,2.319,-114.005,span,15.187,20.364,brick,'redbrick',2.189);
+   box(center,17.462,-114.005,span+.057,.145,20.434,0x86847b);
    // Small raised service volume at the inside of the L.
    box(93.563,17.461,-104.337,5.893,2.644,4.631,0xbdb4a4);
    at(111.639,-114.01,PI/2);
@@ -409,9 +472,16 @@ function marketFront(g,origin){
    box(x,3.936,.596,4.074,1.962,1.491,ivory,'stucco',2.071);
    box(x,3.871,.686,4.243,.186,1.551,limestone);
    box(x,5.897,.653,4.267,.149,1.586,ivory);
-   box(x,4.304,1.344,3.513,1.296,.073,0x312f27);
-   text('D’ANGELO',x,4.73,1.392,3.113,.656,0xdbbe76,'600 92px Georgia');
-   text('ITALIAN MARKET',x,4.441,1.392,2.467,.266,0xe4ce99,'500 92px Georgia')
+   box(x,4.25,1.335,3.66,1.40,.085,0xb89c5d);
+   box(x,4.304,1.348,3.513,1.296,.08,0x312f27);
+   // Three brass-accented gooseneck lamps illuminating the D'Angelo marquee
+   for(const dx of [-1.25,0,1.25]){
+     box(x+dx,5.81,1.55,.04,.04,.38,ink);
+     pole(x+dx,5.69,1.72,.09,.11,ink,.04,7);
+     g.floor(x+dx,5.685,1.72,.10,-.10,0xfff0cc)
+   }
+   text('D’ANGELO',x,4.73,1.396,3.113,.656,0xdbbe76,'600 92px Georgia');
+   text('ITALIAN MARKET',x,4.441,1.396,2.467,.266,0xe4ce99,'500 92px Georgia')
  })
 }
 
@@ -678,11 +748,20 @@ function skillman(g){
       [-1.496,5.338,-1.451,5.052],[.051,5.521,.154,5.11]])
      stroke(x,y,u,v,.148,.089,blue);
    g.display(-4.581,2.033,3.053,0xf0ede3,{glass:'gallery',panes:4,rail:2.421,bottom:.691,toGround:true});
+   // Molded sill & bulkhead cap below the gallery windows plus gooseneck lamps
+   box(-1.27,.64,.12,6.68,.09,.19,0xe2ddd0);
+   box(-1.27,3.06,.11,6.68,.12,.22,white);
+   for(const lx of [-3.35,-.65,1.85]){
+     box(lx,3.42,.22,.04,.04,.38,ink);
+     g.pole(lx,3.31,.40,.085,.11,ink,.035,7);
+     g.floor(lx,3.305,.40,.10,-.10,0xfff0cc)
+   }
    box(3.251,3.025,.102,2.139,.557,.213,white);
    text('38',3.248,3.096,.231,.661,.407,ink);
  });
  const rise=g.grade?g.grade(112.419,end)-g.grade(115.655,end):0;
  g.entry(3.236,2.046,3.039+rise,white,{glass:'gallery',z:.145,panel:.689,flare:.24});
+ g.box(3.236,.12,.24,2.12,.10,.34,0x8b867e);
  g.addShop('Adriana Groza Art Studio & Gallery','38 Spring St',-4.658,4.676);
  at(117.399,-153.811,PI/2);
  g.level(112.419,end,()=>{
@@ -704,10 +783,32 @@ function tulane(g){
  for(let i=0;i<3;i++)light(-12.591+i*3.496,1.117,1.238,1.817,i+1);
  light(-2.093,.158,1.031,2.245,9);
  shop(g,.117,7.828,'Princeton Barber Shop','8 South Tulane St',ink,{glass:'salon',sign:'PRINCETON BARBER SHOP',side:-1});
+ // Classic barber pole beside the 8 South Tulane salon door & fascia lamps
+ pole(1.82,1.28,.16,.075,.72,ivory,.075,8);
+ for(let k=0;k<3;k++)pole(1.82,1.34+k*.22,.16,.078,.09,k%2?0x2e5896:0xb53430,.078,8);
+ for(const y of [1.24,2.00])pole(1.82,y,.16,.09,.06,0xbcbec0,.07,8);
+ for(const lx of [2.4,5.6,9.8,12.4]){
+   box(lx,3.62,.28,.04,.04,.38,ink);
+   pole(lx,3.50,.46,.085,.11,ink,.035,7);
+   g.floor(lx,3.495,.46,.09,-.09,0xfff0cc)
+ }
  shop(g,7.918,14.065,'The Little Chef Pastry Shop','8 South Tulane St',0x465751,{glass:'bakery',
    sign:'THE LITTLE CHEF',side:1,shade:0x5f6e67,font:'600 92px Georgia'});
  at(109.269,-65.073,PI/2);
- g.level(107.408,-65.073,()=>shell(g,7.917,31.537,7.332,0xeed6b6,'stucco',{levels:2,count:3,edge:ivory}));
+ g.level(107.408,-65.073,()=>{
+   shell(g,7.917,31.537,7.332,0xeed6b6,'stucco',{levels:2,count:3,edge:ivory});
+   // Upper window sills/headers & gooseneck fascia lamps at J.S. Foodies Tokyo
+   for(let i=-1;i<=1;i++){
+     const wx=i*2.35;
+     box(wx,4.35,.06,1.18,.11,.18,limestone);
+     box(wx,6.28,.06,1.22,.12,.16,limestone)
+   }
+   for(const lx of [-2.3,0,2.3]){
+     box(lx,3.64,.28,.04,.04,.38,ink);
+     pole(lx,3.52,.46,.085,.11,ink,.035,7);
+     g.floor(lx,3.515,.46,.09,-.09,0xfff0cc)
+   }
+ });
  shop(g,-3.747,3.749,'J.S. Foodies Tokyo','14 South Tulane St',ink,{glass:'diner',
    sign:'J.S. FOODIES TOKYO',letter:ink,cap:ivory,side:-1});
  at(93.508,-61.081);
@@ -829,13 +930,23 @@ function prex(g){
    }
  }
  box(garage,3.453,.095,3.819,.157,.319,white);
+ // Overhead door bottom seal and recessed lift handle
+ box(garage,.16,.18,3.42,.04,.05,trim);
+ box(garage,1.15,.20,.26,.04,.06,0x787b79);
  // White clapboard between a dark display and the shuttered end sash.
  display(-1.326,2.875,3.023,trim,{glass:'records',bottom:.754,rail:2.592,panes:3,rows:1});
  entry(4.404,2.505,2.996,trim,{glass:'records',z:.192,doors:2,flare:.121,panel:.534,transom:2.407});
  box(4.407,2.933,.154,2.686,.166,.388,trim);
+ g.floor(4.404,.312,.68,2.15,.62,0x343634);
  g.sash(7.339,1.108,1.017,1.618,{frame:white,shutters:trim,rows:4,cols:2});
- // Original type and disc motif, sized against the gable and the door.
+ // Original type and disc motif, framed with dark steel border & gooseneck lamps.
+ box(.625,3.17,.215,3.10,2.78,.12,0x141615);
  box(.625,3.204,.225,2.993,2.703,.138,0x202322);
+ for(const lx of [-.42,1.68]){
+   box(lx,5.96,.34,.045,.045,.46,trim);
+   pole(lx,5.82,.56,.10,.13,trim,.04,7);
+   g.floor(lx,5.815,.56,.11,-.11,0xfff0cc)
+ }
  const point=(i,r)=>xyz(.623+r*Math.cos(i*PI/16),4.674+r*Math.sin(i*PI/16),.319);
  for(let j=0;j<32;j++)
    quad(point(j,.024),point(j,1.104),point(j+1,1.104),point(j+1,.024),yellow);
@@ -844,7 +955,11 @@ function prex(g){
  text('PR',.62,4.731,.361,.974,.52,white,'900 92px Arial');
  text('EX',.62,4.221,.361,.974,.52,white,'900 92px Arial');
  text('PRINCETON RECORD EXCHANGE',.625,3.295,.337,2.737,.212,white);
+ box(4.401,3.09,.195,1.50,1.38,.10,0xbcb9af);
  box(4.401,3.11,.203,1.434,1.326,.115,white);
+ box(4.401,4.52,.28,.04,.04,.38,trim);
+ pole(4.401,4.40,.46,.085,.11,trim,.035,7);
+ g.floor(4.401,4.395,.46,.09,-.09,0xfff0cc);
  text('PR',4.401,3.729,.271,1.25,.641,trim,'900 92px Arial');
  text('EX',4.401,3.144,.271,1.25,.641,trim,'900 92px Arial');
  text('20',4.399,2.567,.319,.364,.239,white);

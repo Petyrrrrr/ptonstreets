@@ -48,6 +48,16 @@ export function viewLevel(area,x,z,yaw,pitch=0){
  if(area.level!=='audited')return area.level;
  return area.views.some(([u,v,a,p])=>Math.hypot(x-u,z-v)<1.9&&Math.cos(yaw-a)>.953&&Math.abs(pitch-p)<.22)?'audited':'partial'
 }
+// Older field notes include the capture month in the label. Keep that
+// date with its image, even when a nearby station has newer photography.
+export function panoramaCaption(ref,pairs){
+ const stamp=/ · ((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4})$/.exec(ref.label);
+ const label=stamp?ref.label.slice(0,stamp.index):ref.label;
+ if(ref.date||stamp)return {label,date:ref.date||stamp[1]};
+ const id=new URL(ref.url).searchParams.get('pano');
+ const same=pairs.find(view=>id&&new URL(view.url).searchParams.get('pano')===id);
+ return {label,date:same?.date}
+}
 export function coverage(data,town,visit,ground,review){
  const dialog=$('coverage'),map=$('auditMap'),select=$('auditSelect');
  const {areas,levels}=data;
@@ -57,7 +67,7 @@ export function coverage(data,town,visit,ground,review){
   remaining:'Collect photos in both directions and mark the limits of a new section before starting a review.'};
  const sheets=reviewSheets(areas),order=sheets.flatMap(sheet=>sheet.rows);
  const picker=$('auditRegion'),underlay=$('auditBase');
- let current,selected,camera,sheet,backdrop;
+ let current,selected,camera,sheet,framedCamera,backdrop;
  const marks=new Map();
  for(const [index,group] of sheets.entries()){
   picker.add(new Option(group.name,String(index)));
@@ -74,9 +84,10 @@ export function coverage(data,town,visit,ground,review){
   return areas.reduce((best,a)=>dist(a)<dist(best)?a:best)
  }
  function region(group,includeCamera){
-  if(sheet===group&&!includeCamera)return;
-  sheet=group;picker.value=String(sheets.indexOf(group));
-  $('auditTotal').textContent=group.rows.length+' sections';
+  // Choosing a section from unmarked scenery restores the street's normal scale.
+  if(sheet===group&&framedCamera===includeCamera)return;
+  sheet=group;framedCamera=includeCamera;picker.value=String(sheets.indexOf(group));
+  $('auditTotal').textContent=group.rows.length+(group.rows.length===1?' section':' sections');
   marks.clear();map.replaceChildren();
   const {X,Y,f,cx,cz,labels,meters}=chartLayout(group.rows,includeCamera?[camera]:[],camera);
   const point=([x,z])=>X(x)+','+Y(z);
@@ -163,20 +174,27 @@ export function coverage(data,town,visit,ground,review){
   for(const view of pairs)if(!panoramas.some(ref=>ref.url===view.url)){
    panoramas.push({url:view.url,label:view.dir,date:view.date})
   }
+  // Keep the local image grid separate from the text-only source links.
+  const links=document.createElement('div');
+  links.className='auditViews';
   for(const ref of panoramas){
    const a=document.createElement('a');
    a.href=ref.url;a.target='_blank';a.rel='noopener';
-   const id=new URL(ref.url).searchParams.get('pano');
-   const date=ref.date||pairs.find(view=>id&&new URL(view.url).searchParams.get('pano')===id)?.date;
-   a.title=ref.label+' · Google Street View'+(date?' · '+date:'');
-   a.className='auditPanorama';a.textContent=ref.label+' ↗';
+   const {label,date}=panoramaCaption(ref,pairs);
+   a.title=label+' · Google Street View'+(date?' · '+date:'');
+   a.className='auditPanorama';a.textContent=label;
+   if(label.length>54)a.classList.add('long');
    const note=document.createElement('small');note.textContent=date?'360° · '+date:'Street View';a.append(note);
-   strip.append(a)
+   links.append(a)
   }
+  if(links.childElementCount)strip.append(links);
   strip.hidden=!strip.childElementCount;
   $('auditCredit').hidden=strip.hidden;
   $('auditCredit').textContent=panoramas.length?(area.photos.length?'© Grab and KartaView Contributors · CC BY-SA 4.0 · Google Street View':'Google Street View · Opens a new tab'):area.photos[0]?.credit||'© Grab and KartaView Contributors · CC BY-SA 4.0';
-  $('auditCompare').hidden=area.level!=='audited'
+  $('auditCompare').hidden=area.level!=='audited';
+  // A selection made on the sticky map can replace a long list of
+  // references while the heading is still above the visible panel.
+  if(dialog.open&&select.getBoundingClientRect().top<dialog.getBoundingClientRect().top)dialog.scrollTop=0
  }
  function step(n){
   const index=selected===context&&n<0?0:order.indexOf(selected);
@@ -184,7 +202,7 @@ export function coverage(data,town,visit,ground,review){
  }
  $('auditPrev').onclick=()=>step(-1);
  $('auditNext').onclick=()=>step(1);
- select.onchange=()=>choose(order[select.selectedIndex]||context);
+ select.onchange=()=>choose(order.find(a=>a.id===select.value)||context);
  picker.onchange=()=>choose(sheets[Number(picker.value)].rows[0]);
  $('auditJump').onclick=()=>{dialog.close();if(selected!==context)visit(selected)};
  dialog.addEventListener('click',e=>{

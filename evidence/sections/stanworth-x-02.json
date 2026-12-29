@@ -1,0 +1,93 @@
+{
+  "id": "stanworth-x-02",
+  "name": "Stanworth Lane along the southern fence",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -431.398,
+        -453.399
+      ],
+      [
+        -431.23,
+        -452.86
+      ],
+      [
+        -428.9,
+        -451.6
+      ],
+      [
+        -360.895,
+        -447.333
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -393.484,
+    -446.767,
+    -1.6406094968746698,
+    0.05235987755982988
+  ],
+  "marker": [
+    -393.484,
+    -446.767
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Lattice fence",
+  "scope": "Long southern leg with a planted bank instead of a parallel path. Parking runs on the side with porches.",
+  "remaining": "The fence opening, angle of the bank and parking end marks are estimated. Houses retain generalized footprints and trim.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Grass bank and fence across the first turn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FpevMgd6vHWlVTyqm4b6dw&heading=135&pitch=2&fov=84"
+    },
+    {
+      "label": "Lattice panels and curb drain without a parallel path",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QSGs2zAtmJaWbbQZUkggmQ&heading=105&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -393.484,
+        -446.767,
+        -1.6406094968746698,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rBuGJi12pq1UB2eT1fkU2A&heading=74&pitch=3&fov=86",
+      "observation": "Honey-colored wooden fence with a lattice top and a gap on right. Grass at the foot with small plantings, black walk light. On left, short white parking marks then yellow outlined pavement, narrow path and pale buildings.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -393.484,
+        -446.767,
+        1.5009831567151233,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rBuGJi12pq1UB2eT1fkU2A&heading=254&pitch=3&fov=86",
+      "observation": "Fence to left rises beyond a grassy slope. Right has trees near the path, pale gables and a dark metal roof above the porch.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added timber panels and an open lattice strip. Changed the ground below them to grass and marked spaces by the north walk. Changed the block opposite the fence from red brick to pale siding.",
+  "files": [
+    "stanworth-review.js",
+    "stanworth-fronts.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Check the fence break and path beside the black lamp from the nearest drive."
+}

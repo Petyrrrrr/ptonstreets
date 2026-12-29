@@ -38,13 +38,37 @@
     0.05236,
     0.017453
   ],
-  "scope": "On Bank Street the flush western shops face a raised eastern walk and projecting window band. Two parking entrances separate the Nassau buildings from the first porches.",
-  "remaining": "The lettering on the investment office is partly hidden. The lane straightens over its first 14 m. Rear doors and widths are estimated. The two parking entrances use 2019 details that may have changed since work on the hotel.",
+  "scope": "On Bank Street the flush western shops face the bank bay and a raised eastern walk. A long window band follows the bend. Two parking entrances separate the Nassau buildings from the first porches.",
+  "remaining": "The lane straightens over its first 14 m. The curtain widths, cable positions, bay projection, railing setbacks and office recess are visual estimates. The basement is represented only above pavement. The smaller sign lines and ironwork are simplified. Rear doors and widths are estimated. The two parking entrances use 2019 details that may have changed since work on the hotel.",
   "photos": [],
   "panoramas": [
     {
       "label": "Bank Street from Nassau · Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=6&pitch=13&fov=57&pano=FC7JfPCR9KNQEdpQ0287MA"
+    },
+    {
+      "label": "Three-sided bay at 12 Nassau from 1 Bank · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=104&pitch=18&fov=90&pano=J8PvxW5OZb7hi7fbpVKY5g"
+    },
+    {
+      "label": "Light well and investment office from the south · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=35&pitch=-9&fov=90&pano=J8PvxW5OZb7hi7fbpVKY5g"
+    },
+    {
+      "label": "Office canopy and railing from the north · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=116&pitch=-1&fov=82&pano=inH5BBAZljWPTY_AJNjqnw"
+    },
+    {
+      "label": "Western corner curtains and paired sash from 1 Bank · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=233&pitch=7&fov=90&pano=J8PvxW5OZb7hi7fbpVKY5g"
+    },
+    {
+      "label": "Upper sash and conduits from 1 Bank · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=265&pitch=22&fov=90&pano=J8PvxW5OZb7hi7fbpVKY5g"
+    },
+    {
+      "label": "Low service wires below the two single windows · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=216&pitch=8&fov=88&pano=inH5BBAZljWPTY_AJNjqnw"
     },
     {
       "label": "Rear stair, looking south · Sep 2019",
@@ -69,7 +93,7 @@
         0.017453
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=337&pitch=1&fov=88&pano=inH5BBAZljWPTY_AJNjqnw",
-      "observation": "The left wall sits on the asphalt. The taller painted wall at right has a projecting band of dark framed windows over a narrow walk. A white speed sign and downpipes break up the long return.",
+      "observation": "The left wall sits on the asphalt. The taller painted wall at right has a projecting band of dark framed windows over a narrow walk. A white speed sign and downpipes break up the long return. The bank bay and office entrance are behind this camera.",
       "date": "Jun 2026"
     },
     {
@@ -81,11 +105,11 @@
         0.017453
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=157&pitch=1&fov=88&pano=inH5BBAZljWPTY_AJNjqnw",
-      "observation": "The strip of railing and a hanging investment office sign lead to a clipped corner on the left. Low displays and pale stucco continue toward Nassau on the right.",
+      "observation": "On the left a cream sign hangs beside an arched office canopy. The iron railing continues past painted brick to the angled window bay on the red brick bank. On the right cables sag below two single windows. A close pair and a broad curtained display follow toward Nassau.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Opened the bank corner, modeled its railing and narrowed the collision rectangles along the angled wall. Added the window band, hanging sign, speed plate, rear steel stair, brick piers, pickets, warning board, mirror and two small parking courts.",
+  "changes": "Opened the bank corner, modeled its railing and narrowed the collision rectangles along the angled wall. Added the window band, hanging sign, speed plate, rear steel stair, brick piers, pickets, warning board, mirror and two small parking courts. Upgraded the seven-bay east office window band with 3D bronze mullions, projecting transom bars, varied interior blinds and sill reveal. Added brass door kickplates across 2–16 Nassau and flanking entry lanterns at 10 and 16 Nassau. June 2026 views from Nassau and 1 Bank show one canted timber bay with three transoms over a broad grille. Replaced the repeating flat side windows, carried the light-well railing to the corner, closed the paving seam and set the two-sided Gund board beside the recessed entrance. Opposite the bay, wrapped the two draped panes around 10 Nassau, separated the paired and single sash, removed the side shutters and lowered the wires. Tightened the collision boxes to the western wall at the bend.",
   "files": [
     "bank-street.js",
     "bank-details.js",
@@ -93,5 +117,5 @@
     "west-returns.js",
     "walking.js"
   ],
-  "nextReview": "Check how the white corner bay meets the railing from the opposite side of Nassau, then walk north to the start of the western curb."
+  "nextReview": "Check the western roof step and the height of the first curb where the stucco wall gives way to the parking drive."
 }

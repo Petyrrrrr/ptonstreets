@@ -1,0 +1,88 @@
+{
+  "id": "stanworth-x-04",
+  "name": "Stanworth Lane at the east drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -314.697,
+        -459.085
+      ],
+      [
+        -315.11,
+        -464.8
+      ],
+      [
+        -321.58,
+        -491.23
+      ],
+      [
+        -333.59,
+        -538.765
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -317.871,
+    -486.989,
+    0.24434609527920614,
+    0.05235987755982988
+  ],
+  "marker": [
+    -317.871,
+    -486.989
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Side drive",
+  "scope": "Side approach, planted edge and west parking line on the northbound leg.",
+  "remaining": "The right-hand drive is simplified. The zebra across it needs a mapped centerline and ramp measurements.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Side-road crossing and dark lamp",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hOHidB71fHTotqu5P37akg&heading=327&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -317.871,
+        -486.989,
+        0.24434609527920614,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bmrmBDFhGgP1VR6FrYYKQ&heading=326&pitch=3&fov=86",
+      "observation": "White zebra spanning the side road on right. White three storeys to right with black window frames, dark trimmed hedges, mulched young trees in grass by path. Parked cars on opposite side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -317.871,
+        -486.989,
+        -2.897246558310587,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8bmrmBDFhGgP1VR6FrYYKQ&heading=146&pitch=3&fov=86",
+      "observation": "Two rows of young trees. Parked cars and white separators right, pale gabled building, hedge and red hydrant at the far bend before a long pale fence.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Marked the short parking run and set back the clipped hedge along the east block. Gave the east block its pale clapboard finish.",
+  "files": [
+    "stanworth-review.js",
+    "stanworth-fronts.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Check the width and two ramp ends of the crossing across the side drive."
+}

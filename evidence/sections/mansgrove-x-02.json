@@ -1,0 +1,79 @@
+{
+  "id": "mansgrove-x-02",
+  "name": "Mansgrove Road west of Laurel",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        497.94273654879004,
+        -2038.0251520864379
+      ],
+      [
+        441.34,
+        -2074.5
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    476.58,
+    -2052.5,
+    1.0297442586766543,
+    0.06981317007977318
+  ],
+  "marker": [
+    476.58,
+    -2052.5
+  ],
+  "offset": [
+    -62,
+    -8
+  ],
+  "label": "Laurel west",
+  "scope": "From the Laurel review along the unstriped lane to the western road end.",
+  "remaining": "The hedge bulk and fence openings are estimates. The distant barrier and traffic beyond it are hard to separate at this distance.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Return through Laurel Road",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZogDN7RhwJBqJoGjm1EdmA&heading=282&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        476.58,
+        -2052.5,
+        1.0297442586766543,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k7LzXQD2BpCCnSXW9N7GxA&heading=281&pitch=4&fov=90",
+      "observation": "White pickets stand on both sides of the road with breaks for access. The left side has a low brick house. At right a transformer pole and wires frame heavy planting near the end.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        476.58,
+        -2052.5,
+        4.171336912266447,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=k7LzXQD2BpCCnSXW9N7GxA&heading=101&pitch=4&fov=90",
+      "observation": "The pickets return toward the crossing street. A brown mailbox stands by the left drive. Deep evergreens rise behind the right fence. Both lawns meet the curb.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added pickets, wires and grass verges. Kept the drive and two approach paths open. The fence ends follow the existing yard geometry.",
+  "files": [
+    "road-markings.js",
+    "approaches.js",
+    "network.js",
+    "mansgrove-review.js"
+  ],
+  "nextReview": "Locate the end barrier relative to the drive and the State Road crossing from the last house."
+}

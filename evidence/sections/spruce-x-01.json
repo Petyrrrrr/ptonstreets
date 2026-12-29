@@ -1,0 +1,105 @@
+{
+  "id": "spruce-x-01",
+  "name": "Spruce Street between Moore and the cemetery gate",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        479.96,
+        -213.71
+      ],
+      [
+        485.09,
+        -215.38
+      ]
+    ],
+    [
+      [
+        485.09,
+        -215.38
+      ],
+      [
+        547.65,
+        -235.34
+      ]
+    ],
+    [
+      [
+        547.65,
+        -235.34
+      ],
+      [
+        558,
+        -238.6825
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    520.176,
+    -226.386,
+    -1.2566370614359172,
+    0.03490658503988659
+  ],
+  "marker": [
+    520.176,
+    -226.386
+  ],
+  "offset": [
+    0,
+    -51
+  ],
+  "label": "Moore stop",
+  "scope": "The west end of Spruce, from the Moore crosswalk to the opening in the cemetery fence. Both directions use the June 2026 position near 10 Spruce.",
+  "remaining": "The narrow parking lane and sign offsets are estimated from the fence break. Car locations illustrate curb use. The pickets, shrubs and drive surfaces remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Backlit view of the white fence from 40 Moore",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Hfs_SRoRTQjAuXRKh694lQ&heading=157&pitch=4&fov=90"
+    },
+    {
+      "label": "Cemetery parking from farther east at 32 Spruce",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OA6Pq1gmxIeuHAXi9EaKfA&heading=232&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        520.176,
+        -226.386,
+        -1.2566370614359172,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=29z5Lw7o0fKCCi4iCo-4TA&heading=52&pitch=2&fov=82",
+      "observation": "Wires run over a north lawn beside a timber pole, a large pruned tree and a low white house. On the right, parked cars stand in white T marks along a chain-link fence. A DO NOT BLOCK sign marks the break in the row.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        520.176,
+        -226.386,
+        1.8849555921538759,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=29z5Lw7o0fKCCi4iCo-4TA&heading=232&pitch=2&fov=82",
+      "observation": "Grave markers show through the mesh on the left. A white picket fence, flowers and evergreens meet the right curb. A bicycle and BLVD stencil precedes a white stop line, a zebra and a single red octagon at Moore.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Changed both verges to lawn for the open stretch, kept the cemetery gate clear through the parking row and added its sign and apron. Set out parking marks and representative cars, the picket run, overhead lines and a signed stop at Moore.",
+  "files": [
+    "spruce-review.js",
+    "road-markings.js",
+    "east-parish.js",
+    "network.js",
+    "nassau-furniture.js"
+  ],
+  "nextReview": "Measure the gap beside the gate and the first parking T from a perpendicular view just inside the opening."
+}

@@ -1,0 +1,96 @@
+{
+  "id": "jefferson-x-09",
+  "name": "Jefferson Road at the Valley Road crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        455.895,
+        -1268.062
+      ],
+      [
+        457.65,
+        -1314.73
+      ],
+      [
+        457.96,
+        -1321.84
+      ],
+      [
+        458.28,
+        -1331.16
+      ],
+      [
+        460.207,
+        -1385.983
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    458.534,
+    -1294.585,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    458.534,
+    -1294.585
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Valley stop",
+  "scope": "Both sides of Valley with a second position before each stop. The transverse bars, pavement lettering and paired stop boards are visible separately.",
+  "remaining": "The short transverse paint count, pole positions and yellow plaques under the red signs are estimates. The west wall and taller trees remain schematic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "253 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=356h-vWiqG_LxXmhQ6ZuEw&heading=342&pitch=0&fov=74"
+    },
+    {
+      "label": "280 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ueSteter-MoegwNf5HwQBQ&heading=162&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        458.534,
+        -1294.585,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dAW2yORvoxIbpXUF1e0V9g&heading=342&pitch=2&fov=82",
+      "observation": "White bars span the four arms. Paired red signs with yellow lower plaques frame the near crosswalk. Double yellow runs up to a white stop line. A hydrant is on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        458.534,
+        -1294.585,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dAW2yORvoxIbpXUF1e0V9g&heading=162&pitch=2&fov=82",
+      "observation": "The STOP AHEAD words face approaching traffic. A low stone wall follows the right walk while a pole and heavy groundcover crowd the drive on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The model had the four crossings but lacked the approach controls. Added two yellow runs, stop bars, transverse stripes, warning diamonds, stop boards, a hydrant and road lettering.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Count the thin transverse bars from a higher close oblique and resolve the small yellow plaques below the paired stop signs."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "john-x-02",
+  "name": "John Street at Maclean",
+  "label": "Maclean St",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -168.909,
+        -506.8609
+      ],
+      [
+        -167.53,
+        -572.29
+      ],
+      [
+        -167.48,
+        -577.32
+      ],
+      [
+        -167.2015,
+        -589.743
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -169.824,
+    -548.413,
+    -0.017453,
+    0.05236
+  ],
+  "marker": [
+    -168.034,
+    -548.3754
+  ],
+  "offset": [
+    28,
+    -39
+  ],
+  "scope": "The blocks either side of the Maclean corner and the two red crossings. A second view north at 180 is closer to the junction.",
+  "remaining": "Crossing widths and hedge lengths are estimates from the displaced views. The dark gambrel and neighboring porch shapes are generic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Maclean masonry strips and transformer pole",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HY4p0sj7YDtbjfxAYpxnBA&heading=356&pitch=-2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -169.824,
+        -548.413,
+        -0.017453,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KFkaNjt8Fh9Oxrof_sF5zA&heading=341&pitch=3&fov=86",
+      "observation": "A tall white house has a brick stripe at right. A pale porch with a dark railing and a clipped hedge follow the left walk. There is a hydrant in the grass before a red crossing.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -169.824,
+        -548.413,
+        3.124139,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KFkaNjt8Fh9Oxrof_sF5zA&heading=161&pitch=3&fov=86",
+      "observation": "Green trim outlines a narrow gable on the left. A dark blue gambrel with white edging above two red doors and a short iron fence stand on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Filled the original white crossing outline with a red masonry strip and added its return over Maclean. Added trees, hedge, hydrant, iron fence and the wire span beside the junction.",
+  "files": [
+    "john-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Measure the height of the gambrel break against the two red doors and check its side profile from the drive."
+}

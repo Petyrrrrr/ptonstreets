@@ -1,0 +1,99 @@
+{
+  "id": "moore-x-06",
+  "name": "Moore Street approaching Guyot Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        501.89,
+        -995.117
+      ],
+      [
+        506.21,
+        -1099.7
+      ],
+      [
+        506.36,
+        -1103.28
+      ],
+      [
+        502.791,
+        -1114.469
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    505.42,
+    -1071.557,
+    -0.03490658503988659,
+    0.06981317007977318
+  ],
+  "marker": [
+    505.42,
+    -1071.557
+  ],
+  "offset": [
+    80,
+    -12
+  ],
+  "label": "Guyot bend",
+  "scope": "The straight residential block and the start of the left bend at Guyot, including the two pedestrian crossings.",
+  "remaining": "The chevron spacing and wire crossing are estimated from obliques. The dark road repair, grate and individual gables remain simplified. The orange cones appear temporary.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 253 Moore, the pedestrian warning stands on the right before Guyot. Wires follow the curb across the street.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aifDPO_yxZNSR7Bf9wuNmg&heading=342&pitch=1&fov=90"
+    },
+    {
+      "label": "From 265 Moore, ten bars span Moore before Guyot. Two black chevrons point left beyond the side crossing.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=X2rLqCWJp4D73i-dJQmU_Q&heading=342&pitch=1&fov=90"
+    },
+    {
+      "label": "From 277 Moore, the plain backs of the two narrow panels are on the left. A yellow walking figure faces the camera from the opposite lawn.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TTGsCCMm3NKXAOcIAhGMdA&heading=134&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        505.42,
+        -1071.557,
+        -0.03490658503988659,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VxTgZmHtf-gmOUffPEgcZw&heading=342&pitch=4&fov=90",
+      "observation": "Cables run above the left verge past a yellow house. Ten white bars cross Moore before the right-hand street. Two black chevrons point left beyond the corner.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        505.42,
+        -1071.557,
+        3.106686068549907,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VxTgZmHtf-gmOUffPEgcZw&heading=162&pitch=4&fov=90",
+      "observation": "The back of a diamond sign stands on the left. On the right, a transformer pole rises in front of a long lawn with stone and cream gables behind it.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the eight-bar crossing with the ten visible bars south of Guyot, added pedestrian warning plates and two left chevrons, and corrected the rear of the Guyot stop.",
+  "files": [
+    "moore-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "jefferson-north.js"
+  ],
+  "nextReview": "Check the drain and width of the dark resurfacing patch at the west curb from the driveway opposite."
+}

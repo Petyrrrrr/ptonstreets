@@ -182,7 +182,10 @@ function at254(g){
    frameHouse(g,x,z,a,w,d,h,peak,white,{side:true,key:g.plaster,base:deck});
    for(const s of [-1,1]){
      const u=3.323*s;
-     for(const y of [1.394,4.297])for(const j of [-1,1])light(u+j*.548,y,.986,1.797,3);
+     for(const y of [1.394,4.297])for(const j of [-1,1]){
+       light(u+j*.548,y,.986,1.797,3);
+       box(u+j*.548,y-.06,.06,1.06,.08,.12,white);
+     }
      // The side dormers have shallow sheds over paired sash.
      box(u,h+.264,-1.931,2.289,1.264,2.294,white);
      for(const j of [-1,1])light(u+j*.491,h+.467,.911,1.018,3,-.763);
@@ -192,8 +195,16 @@ function at254(g){
    }
    light(0,deck,1.255,2.331,8);
    light(0,4.432,1.016,1.517,3);
+   wall(.82,2.38,.07,.12,.26,iron);
+   wall(.82,2.44,.085,.08,.13,0xf6e6b8);
    porch(g,{half:5.358,top:3.512,deck,d:1.884,step:0,width:2.208,
      posts:[-5.216,-1.717,1.717,5.216],angle:.397,hip:true});
+   // Foundation garden shrubs flanking the 254 porch steps.
+   for(const s of [-1,1])for(let k=0;k<4;k++){
+     const [pu,,pv]=xyz(s*(1.75+k*1.05),0,2.52);
+     g.plant(pu,pv,.46,.48,k%2?0x5d7a42:0x769150,5);
+     if(k===1)g.plant(pu,pv,.72,.2,0xe8c78a,4);
+   }
  });
  walkup(g,0,deck,1.884,2.208,5,1.488,{rail:white,tread:0xb39a79,landing:4.431});
  g.level(x,z,()=>{
@@ -346,6 +357,12 @@ function afterBirch(g){
    light(door,.688,1.131,2.346,7);
    porch(g,{half:width/2-.071,top:3.193,deck:.688,d:1.533,step:door,width:1.661,
      posts:[-width/2+.212,u*.254,width/2-.212],postWidth:.132,tint:left?white:0xdeccae});
+   wall(door-Math.sign(door)*.82,2.25,.07,.11,.24,iron);
+   for(let k=0;k<3;k++){
+     const px=left?(.65+k*.92):(-.65-k*.92);
+     const [pu,,pv]=xyz(px,0,2.14);
+     g.plant(pu,pv,.44,.44,k%2?0x628048:0x7c9655,5);
+   }
    walkup(g,door,.688,1.533,1.661,4,1.181,{rail:left?trim:white,landing:6.396})
  }
  at()
@@ -425,6 +442,14 @@ function tigerDeli(g){
  box(0,2.959,.069,5.874,.991,.207,green);
  wall(0,3.022,.189,5.723,.847,white);
  text("TIGER'S DELI",0,3.144,.199,4.802,.595,red,'900 98px Arial');
+ // Gooseneck sign lamps and flanking storefront planters at Tiger's Deli.
+ for(const lx of [-1.85,0,1.85]){
+   box(lx,4.06,.12,.09,.09,.16,dark);
+   box(lx,4.08,.34,.04,.04,.44,dark);
+   g.pole(lx,3.96,.52,.12,.11,dark,.04,7);
+ }
+ g.pot(-2.65,.12,.38,{base:.1,tub:0x4a433d,foliage:0x5f7d45,flowers:true});
+ g.pot(2.65,.12,.38,{base:.1,tub:0x4a433d,foliage:0x5f7d45,flowers:true});
  g.addShop("Tiger's Deli",'266 Witherspoon St',-2.862,2.862,.113);
  g.landmarks.tigerDeli=xyz(0,3.444,.198);
  at()

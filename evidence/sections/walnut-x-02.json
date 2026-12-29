@@ -1,0 +1,91 @@
+{
+  "id": "walnut-x-02",
+  "name": "Walnut Lane north of Guyot Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        739.999,
+        -1094.144
+      ],
+      [
+        740.11,
+        -1097.41
+      ],
+      [
+        743.36,
+        -1193.6
+      ],
+      [
+        743.64,
+        -1201.01
+      ],
+      [
+        743.751,
+        -1203.911
+      ]
+    ]
+  ],
+  "radius": 7.12,
+  "pose": [
+    743.409,
+    -1149.845,
+    -0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    743.409,
+    -1149.845
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Guyot north",
+  "scope": "The transition from the fenced school field to the first residential entrances and two roadside warnings.",
+  "remaining": "These views are from 2019. The canopy masks parts of the pole line and a blurred patch obscures the west roofline.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Reverse of warning diamond with the field beyond",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vASA8bPdPZTg8T3guBRWUA&heading=191&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        743.409,
+        -1149.845,
+        -0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hifcdmUIzniVR2BKt-I9mQ&heading=342&pitch=3&fov=86",
+      "observation": "Slim white NO PARKING sign and stop warning with red octagon below right-hand wires. Hedges, blue-gray siding and pale sidewalk. Upper left partially blurred.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        743.409,
+        -1149.845,
+        3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hifcdmUIzniVR2BKt-I9mQ&heading=162&pitch=3&fov=86",
+      "observation": "Fluorescent school pentagon with two people on a yellow post at right. Right sidewalk leads past lawn to field fence, left trimmed shrubs under wires.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added a school crossing pentagon and the stop warning on opposite sides of the road. Added the parking plate and continued the utility line along the east verge.",
+  "files": [
+    "walnut-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Confirm the southbound school warning post color and setback in a current view."
+}

@@ -1,0 +1,102 @@
+{
+  "id": "harrison-x-03",
+  "name": "North Harrison at Hawthorne Avenue and Hornor Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1220.6141,
+        -394
+      ],
+      [
+        1217.18,
+        -416.28
+      ],
+      [
+        1214.22,
+        -433.87
+      ],
+      [
+        1208.91,
+        -466.54
+      ],
+      [
+        1203.28,
+        -502.13
+      ],
+      [
+        1202.05,
+        -510.04
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    1213.48,
+    -455.018,
+    0.15707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1213.48,
+    -455.018
+  ],
+  "offset": [
+    74,
+    -7
+  ],
+  "label": "Hornor",
+  "scope": "The offset side streets north of Hamilton and the approach to Ewing. Hawthorne meets the west side and Hornor the east.",
+  "remaining": "The 2026 angle does not resolve the bus stop post. The modeled center stripe is continuous. The hatch shapes, trellis, garage opening and vegetation behind the walks need closer alignment. Bar count and spacing are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking back past Hornor, timber boards lead to a dark clipped hedge under a white gable. The side crossing remains visible, with a 25 mph sign opposite.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zz357M_aZjXiZOxovMIm4w&heading=125&pitch=4&fov=90"
+    },
+    {
+      "label": "Across North Harrison. Taller rear gable behind the roof terrace at 145 Ewing and an opening in the trees",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CtlgORi466nLSzdyDg3KZQ&heading=249&pitch=6&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1213.48,
+        -455.018,
+        0.15707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MXqJIVJRi3eJahTU3-DCUg&heading=331&pitch=4&fov=90",
+      "observation": "High greenery follows the left edge. On the right a bus stop and white crossing bars mark the side street. A pale split-level house has a dark garage opening. A second light house stands across the side road.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1213.48,
+        -455.018,
+        3.2986722862692828,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MXqJIVJRi3eJahTU3-DCUg&heading=151&pitch=4&fov=90",
+      "observation": "A red gable rises above a trellis-topped timber fence on the left. Two yellow hatched areas break the center of the road. A hydrant and the offset side street appear at right.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the missing bars across Hornor Lane at the east walk. The view from 127 North Harrison confirms the crossing from the far side in June 2026. Kept the existing Hawthorne crossing, angled junctions and mapped bus stop.",
+  "files": [
+    "harrison-review.js",
+    "east-harrison-block.js",
+    "east-ewing-corners.js",
+    "east-tree-streets.js",
+    "roadside.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Locate both ends of the two yellow islands from a second northbound position between Hawthorne and Hamilton."
+}

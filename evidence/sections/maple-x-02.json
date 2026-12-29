@@ -1,0 +1,84 @@
+{
+  "id": "maple-x-02",
+  "name": "Maple Street beside the stone garden walls",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        879.8262,
+        -98
+      ],
+      [
+        889.2389,
+        -188
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    883.8422,
+    -141.8749,
+    -0.10471975511965977,
+    0.03490658503988659
+  ],
+  "marker": [
+    883.8422,
+    -141.8749
+  ],
+  "offset": [
+    87,
+    0
+  ],
+  "label": "Maple parking",
+  "scope": "Marked stalls, stone edging and the speed sign around 34 Maple.",
+  "remaining": "The reference is from 2023. The plate setback, masonry courses, hatch length and spacing of the occupied stalls are visual estimates. Individual steps and handrails need a closer side view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "East parking and the next pole toward 34 Maple",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wrfWq59WkgmCTlJsjspB5w&heading=346&pitch=2&fov=82"
+    },
+    {
+      "label": "Looking south along the tree line from 51 Maple",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CW6whKty1dA0gaQdLzeOnw&heading=166&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        883.8422,
+        -141.8749,
+        -0.10471975511965977,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ukQY6NzzO_rMWflSyj7BLQ&heading=346&pitch=2&fov=82",
+      "observation": "A white hatched gap separates east parking stalls. The wall behind the right sidewalk rises to a garden and pale gabled porches. On the left, trees and a line of wires shade the walk beside a dark porch.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        883.8422,
+        -141.8749,
+        3.036872898470133,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ukQY6NzzO_rMWflSyj7BLQ&heading=166&pitch=2&fov=82",
+      "observation": "Looking south a 25 mph sign stands on the right by the rough stone edging and an iron railing. Parked cars line the opposite curb beside painted corners, narrow steps, brickwork and porch gardens.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Marked the east bays and the exclusion hatch, reinstated the southbound speed plate, added low wall segments and carried the west wires and trees between both concrete walks.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "approaches.js",
+    "nassau-furniture.js"
+  ],
+  "nextReview": "Compare a second view of the 25 mph post with the nearest west driveway and the start of the east hatching."
+}

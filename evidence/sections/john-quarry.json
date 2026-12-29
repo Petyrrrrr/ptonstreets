@@ -34,8 +34,8 @@
     -1.570796,
     0.087266
   ],
-  "scope": "Porches alternate with narrow drives between the lawn on John and the approach to Quarry. At the north end an additional storey separates the taller tan front from its blue neighbor.",
-  "remaining": "The rear wings, stair widths, planting and lot lines are estimates. The plans west of the street merge some structures. The labels in the panorama and the municipal inventory differ on some numbers.",
+  "scope": "Porches alternate with narrow drives on the approach to Quarry. The two-storey pale blue house and the taller tan front beside it share one supplementary outline on the west side of John.",
+  "remaining": "The parcel split, rear wings, planting and widths of the steps and drive are estimates. The roof behind the blue cornice is hidden. The 132 on the jamb and 133 across John are legible in June 2026. Other numbers are provisional. The picture grid, trim depth and hood projection are visual estimates. A tree obscures the middle of the east porch. The glazing on the north door is approximate. A hanging basket partly hides the top panes above 133.",
   "photos": [],
   "panoramas": [
     {
@@ -47,7 +47,7 @@
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=88&pano=e88cAZ7PfgZVwnXN8_n7yw"
     },
     {
-      "label": "Tall bay and brick stair · Jun 2026",
+      "label": "Wide window and brick stair at 132 · Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=88&pano=e88cAZ7PfgZVwnXN8_n7yw"
     },
     {
@@ -57,6 +57,26 @@
     {
       "label": "Yellow return beside the driveway · Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=88&pano=CLbOOtjZ50rb3yp2HeEI2w"
+    },
+    {
+      "label": "Both upper rows above the shingled hood · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=14&fov=89&pano=e88cAZ7PfgZVwnXN8_n7yw"
+    },
+    {
+      "label": "Looking north past 130 to the hood and front wall · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=301&pitch=11&fov=78&pano=QINWkF5UuzarrWEZl7qsGw"
+    },
+    {
+      "label": "Doors at opposite ends of the blue-gray porch · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=36&pitch=5&fov=64&pano=e88cAZ7PfgZVwnXN8_n7yw"
+    },
+    {
+      "label": "Drive and side steps toward Quarry · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=302&pitch=6&fov=80&pano=e88cAZ7PfgZVwnXN8_n7yw"
+    },
+    {
+      "label": "133 below two rows of three panes · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=73&pitch=3&fov=24&pano=e88cAZ7PfgZVwnXN8_n7yw"
     }
   ],
   "pair": [
@@ -69,7 +89,7 @@
         0.087266
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=88&pano=QINWkF5UuzarrWEZl7qsGw",
-      "observation": "The white two-storey house has three dark upper sashes, two flanking the black door, and smaller basement lights. Thin railings rise to a pale gabled portico with a dark metal roof.",
+      "observation": "The white two-storey house has three dark upper sashes, two windows flanking the black door and smaller basement lights. Thin railings rise to a pale gabled portico with a dark metal roof.",
       "date": "Jun 2026"
     },
     {
@@ -81,16 +101,16 @@
         0.087266
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=5&fov=88&pano=QINWkF5UuzarrWEZl7qsGw",
-      "observation": "The light blue upper wall at 130 ends at a flat cornice. Three sashes sit over a covered full-width porch with stone behind it, a door on the left and two windows to its right.",
+      "observation": "Three sashes sit below a flat cornice on the light blue upper wall at 130. Four slim white porch posts on gray bases frame a stone-faced ground floor with a gray door and steps on the left and two large windows to the right.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Fitted the cross-street pair to the center and side openings. Added the taller tan bay, metal awning and brick steps opposite the full white porch, and the low returns behind the gables.",
+  "changes": "At 130 the low roof sits behind a cornice above a four-post porch. Two angles on 132 show a shingled hood above a flat gridded window and black door. Removed the projecting bay and columns, fitted two upper rows of three sashes and capped four brick risers between black rails. The brick apron meets the walk beside a pale drive. Across John, the blue-gray porch retains two entrances. Each door is white and the right one reads 133 below six small panes in two rows, with a black lever to the right and a wall light to the left. Lowered the porch and planter bases to close gaps above the grass.",
   "files": [
     "john-north.js",
     "green-street.js",
     "bayard-lane.js",
     "west-returns.js"
   ],
-  "nextReview": "Walk back from Quarry and check the tall west bay, the canopy over the brick steps and the number of doors shared by the blue-gray frontage."
+  "nextReview": "From Quarry looking south along the west sidewalk, check the opening beside 132 and how the two side steps at the next wraparound porch meet the drive."
 }

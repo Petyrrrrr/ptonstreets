@@ -44,19 +44,30 @@ function offices(h,e,d,insert){
   box(u,1.385,.119,2.323,1.773,.209,cream);
   wall(u,1.498,.234,2.165,1.564,0x788997,'glazing',1,1,.827);
   wall(u,1.489,.267,.097,1.588,trim);
+  // Transom muntin, lower brick sill & stone lintel for close-up legibility.
+  wall(u,2.28,.268,2.16,.048,trim);
+  box(u,1.29,.18,2.46,.11,.28,paving);
+  box(u,3.16,.15,2.42,.12,.22,cream);
  }
  for(const u of [-9.317,-6.195,-3.016,.134,3.832,9.14,12.338]){
   box(u,.881,1.861,.194,2.734,.213,trim);
   box(u,.921,1.861,.275,.354,.274,cream);
+  box(u,3.44,1.861,.29,.18,.29,trim);
  }
  box(.111,3.395,2.263,w+.383,.257,.46,trim);
+ // Recessed eave soffit ceiling spanning between wall and colonnade beam.
+ floor(.111,3.39,1.12,w+.1,2.2,0xd8d1c5);
  box(center,3.382,-.159,5.28,.369,5.557,trim);
  e.gable(center,2.623,5.251,5.583,3.738,1.727,trim,e.lap,slate,ivory,.219);
+ // Decorative louvered oculus vent above the '211' address numerals in the gable.
+ box(center,4.72,2.69,.78,.42,.12,ivory);
+ wall(center,4.76,2.76,.62,.32,0x585c5e);
  e.legend('211',center,3.992,2.697,1.563,.578,null,'#253134','600','Arial');
  wall(center,.987,.099,4.224,2.365,0x343d45,'glazing');
  for(const s of [-1,1]){
   e.door(center+s*.543,1.019,.241,1.015,2.32,0x363a39,'glazing',.833);
   wall(center+s*1.614,1.198,.237,.928,1.885,0x718690,'glazing');
+  e.light(center+s*2.32,2.45,.18,iron);
  }
  e.stair(center,3.76,.133,5,3.575,.341,.169,paving);
  // The ramp parallels the wall. Do not let its near edge cross the
@@ -105,6 +116,8 @@ function offices(h,e,d,insert){
   const x=-12.693+2.816*i;
   floor(x,.141,10.967,.081,4.698,chalk);
   box(x+1.384,.119,12.945,1.833,.124,.163,0xb0aaa1);
+  // Accessible blue stall indicator beside the ramp approach.
+  if(i===0||i===1)floor(x+1.4,.143,10.95,1.05,1.05,0x2b679b);
   if([0,2,7,10].includes(i)){
    const [X,Z]=point(x+1.411,10.36);
    h.models.push([i===7?'estate':'sedan',X,.134,Z,-1.438+(i%2?0:PI),[0x39434b,0xbab9ba,0xddd8cd,0x64727b][i%4]]);
@@ -116,7 +129,10 @@ function offices(h,e,d,insert){
   h.plant(...point(u,14.329),.921,.993,0x97ac70,12);
   h.plant(...point(u,14.249),.434,.978,0x99ac64,7);
  }
+ // Brick base, coping cap and low uplight housing on the UOA monument sign.
+ box(-15.264,.05,12.584,3.02,.32,.76,brick,'redbrick',2.2);
  box(-15.264,.112,12.584,2.777,1.35,.592,0xeae6df);
+ box(-15.264,1.45,12.584,2.94,.12,.72,trim);
  e.legend('UOA',-15.264,.623,12.912,2.397,.633,'#f6f3e9','#245971','700','Arial');
  for(const t of [-1,1])h.plant(...point(-15.264+t*1.916,12.594),.639,.823,0xb3b972,9);
 }
@@ -134,6 +150,11 @@ function adventist(h,e,insert){
  wall(0,.831,.058,w,.148,paving);
  box(0,8.011,-4.734,2.176,1.946,2.165,ivory);
  box(0,9.864,-4.734,2.368,.192,2.374,trim);
+ // Corner pilasters and lower collar molding on the square belfry base.
+ box(0,7.92,-4.734,2.34,.18,2.34,trim);
+ for(const sx of [-1,1])for(const sz of [-1,1]){
+  box(sx*1.04,8.02,-4.734+sz*1.04,.16,1.88,.16,trim);
+ }
  for(let j=0;j<4;j++){
   move(.408,-4.606,j*PI/2);
   wall(0,8.852,1.101,1.164,.932,0x484744);
@@ -142,6 +163,8 @@ function adventist(h,e,insert){
  move(.408,.128);
  pole(0,9.991,-4.734,1.158,1.012,trim,.722,8);
  pole(0,10.928,-4.734,.845,4.329,trim,.083,8);
+ // Brass/gold collar at the spire apex beneath the cross.
+ pole(0,15.05,-4.734,.14,.15,0xc4a45c,.12,8);
  box(0,15.176,-4.734,.099,1.128,.11,trim);
  box(0,15.874,-4.734,.838,.099,.11,trim);
  for(const u of [-3.594,3.594]){
@@ -200,8 +223,20 @@ function adventist(h,e,insert){
  pave(e,6.717,22.228,-26.471,.215,.071);
  pave(e,10.223,22.227,.15,9.591,.074);
  pave(e,9.556,14.336,9.427,13.012,.085,paving,'concrete');
- box(6.531,.064,8.894,.162,1.927,.172,trim);
+ // Striped church parking spaces and concrete wheel stops along the south lot.
+ for(let i=0;i<5;i++){
+  const pz=-22.0+i*3.1;
+  h.floor(19.6,.085,pz,4.8,.08,chalk);
+  box(21.4,.07,pz+1.55,.16,.12,1.75,0xb8b2a8);
+ }
+ // Framed double-post church bulletin sign with brick plinth and decorative caps.
+ box(6.531,.05,8.894,2.45,.34,.44,brick,'redbrick',2.2);
+ for(const s of [-1,1]){
+  box(6.531+s*1.12,.064,8.894,.162,1.98,.172,trim);
+  box(6.531+s*1.12,2.04,8.894,.23,.09,.23,ivory);
+ }
  box(6.531,.757,8.873,2.184,.978,.16,trim);
+ box(6.531,1.74,8.873,2.38,.12,.26,slate);
  e.legend('Princeton|Seventh-day Adventist',6.531,.813,8.986,2.069,.798,'#f5f3e7','#2a453f','600');
  for(const s of [-1,1]){
   for(const u of [2.638,4.093])h.plant(...point(.404+s*u,1.167),.98,.989,0xa1b778,10);
@@ -224,7 +259,7 @@ function adventist(h,e,insert){
 // June 2026 view identifies the current use on a sign in the office wing.
 function pantry(h,e,insert){
  const {wall,box,floor}=h;
- const {move}=anchor(h,1166.947,-898.146,-1.43);
+ const {move,point}=anchor(h,1166.947,-898.146,-1.43);
  const w=18.837,left=-16.001,right=left+w;
  const orange=0xffc397;
  move(left+w/2);
@@ -251,26 +286,53 @@ function pantry(h,e,insert){
    wall(u,y,.107,width,.033,0x968f84);
    wall(u,y+.034,.107,width,.026,0xf3f1ed);
   }
+  // Glazed vision-panel row in the upper-middle leaf of each apparatus bay door.
+  const winY=.161+height*(i===0?4.15:3.15)/count,winH=height/count*.62;
+  for(let k=-1.5;k<=1.5;k++){
+   const wx=u+k*(width*.225);
+   wall(wx,winY,.118,width*.185,winH,0x495c66,'glazing');
+   wall(wx,winY-.015,.124,width*.195,.024,0x6e6961);
+  }
+  // Bottom rubber weatherseal and central lift handle.
+  wall(u,.145,.115,width,.06,iron);
+  box(u,.82,.14,.28,.05,.06,iron);
   for(const s of [-1,1]){
    box(u+s*(width*.5+.064),.091,.108,.137,height+.266,.235,paving);
+   // Yellow steel guard bollards flanking each bay jamb.
+   h.pole(u+s*(width*.5+.26),.12,.52,.072,.96,0xdca62c,.068,8);
+   h.pole(u+s*(width*.5+.26),1.07,.52,.074,.05,0xb88622,.05,8);
   }
   box(u,.102,.097,width,.097,.142,0x655e56);
   box(u,height+.223,.194,width+.435,.181,.347,0xc8baa6);
  }
  for(const x of [-15.872,-10.994,-6.506,-2.065,2.431]){
   box(x,.01,.104,.63,x< -12?4.853:4.153,.318,orange,'redbrick',2.475);
+  // Exterior wall-pack lights mounted on the brick piers between bays.
+  if(x>-15&&x<3)e.light(x,3.35,.28,iron);
  }
+ // Aluminum downspout on the north outer corner pier & rooftop HVAC unit set back.
+ h.pole(-16.12,.12,.16,.045,4.65,0xc7c4bc,.045,6);
+ box(-5.2,4.35,-8.5,2.6,.95,2.1,0x8f9496);
  // Office lights stack four high in each narrow painted surround.
  const red=0x90392b;
  for(const u of [4.012,9.192,12.451]){
   wall(u,.343,-.138,1.305,3.187,red);
-  for(let j=0;j<4;j++)wall(u,.441+j*.771,-.104,1.112,.652,0x6d7e87,'glazing');
+  for(let j=0;j<4;j++){
+   const wy=.441+j*.771;
+   wall(u,wy,-.104,1.112,.652,0x6d7e87,'glazing');
+   wall(u,wy,-.092,.042,.652,red);
+  }
   box(u,.251,-.093,1.441,.179,.334,paving);
+  box(u,3.53,-.093,1.441,.11,.26,paving);
  }
  box(14.923,.095,-.06,1.625,2.795,.275,red);
  wall(14.924,.81,.102,1.208,1.731,0x666e70,'glazing');
  box(14.461,.809,.162,.057,.91,.088,cream);
  box(14.933,2.807,.121,1.846,.195,.566,paving);
+ e.light(13.85,2.35,-.02,iron);
+ // Concrete wheel stops and low shrub bed beside the north end of 237.
+ for(let i=0;i<3;i++)box(5.2+i*2.9,.13,8.9,1.7,.13,.18,0xb4aea4);
+ for(let i=0;i<5;i++)h.plant(...point(-17.6,1.2+i*1.15),.58,.72,0x7d9754,7);
  // An original re-typesetting of the cream and yellow panel. Small print
  // isn't legible enough in the available view to include here.
  box(6.531,1.33,-.134,3.326,1.492,.192,ivory);

@@ -1,0 +1,103 @@
+{
+  "id": "franklin-x-08",
+  "name": "Franklin Avenue on the west side of Linden Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1062.669,
+        -666.426
+      ],
+      [
+        1062.32,
+        -666.45
+      ],
+      [
+        1010.59,
+        -669.99
+      ],
+      [
+        1004.06,
+        -670.43
+      ],
+      [
+        996.92,
+        -671.05
+      ],
+      [
+        957.64,
+        -674.54
+      ],
+      [
+        955.67,
+        -675.17
+      ],
+      [
+        954.8,
+        -675.492
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1004.63,
+    -670.392,
+    -1.6580627893946132,
+    0.05235987755982988
+  ],
+  "marker": [
+    1004.63,
+    -670.392
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Linden",
+  "scope": "The west approach at Linden, the sharp turn back by the school and the first group of dormered homes. The paired model views are 1.0 m nearer the Franklin centerline to keep this crossing distinct from the Linden stop.",
+  "remaining": "The gables and porches are still generalized. The faded bicycle markings and corner ramps are not measured.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Return chevrons, stop signs inside the lot and wood fence at turn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tap6VYMe1s6gt-SJDPvw4w&heading=255&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1004.63,
+        -670.392,
+        -1.6580627893946132,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LQDkgnVQs_RD7gEAFm8lMw&heading=75&pitch=3&fov=86",
+      "observation": "White bike and BLVD paint under overhead cables. Dormers, blue shutters and a raised entry above a close-cut right hedge, narrow lawns on both sides and white stripes in the distance.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1004.63,
+        -670.392,
+        1.4835298641951802,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LQDkgnVQs_RD7gEAFm8lMw&heading=255&pitch=3&fov=86",
+      "observation": "A broad striped crossing underfoot at a corner. Yellow sharp-right warning over a 10 MPH advisory on the right before brick and shrubs. Left hedge has a white picket gate, brick piers and a street blade.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the westbound sharp turn warning and 10 MPH advisory, the low hedge and an eastbound bicycle and BLVD marking. The Linden review covers the intersecting street and its crosswalks.",
+  "files": [
+    "franklin-review.js",
+    "linden-review.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Align the dormers and the raised right entry to a side view from Linden Lane."
+}

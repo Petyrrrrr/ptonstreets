@@ -1,0 +1,102 @@
+{
+  "id": "john-x-04",
+  "name": "John Street at Mary B. Moss Playground",
+  "label": "Moss Playground",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -165.5426,
+        -663.2142
+      ],
+      [
+        -165.53,
+        -663.73
+      ],
+      [
+        -163.11,
+        -744.7
+      ],
+      [
+        -163.0945,
+        -747.5179
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -165.832,
+    -701.642,
+    -0.034907,
+    0.05236
+  ],
+  "marker": [
+    -164.3982,
+    -701.5989
+  ],
+  "offset": [
+    28,
+    -39
+  ],
+  "scope": "The park frontage north of Lytle and the approach to Clay. Views from the opposite curb at 220 establish the open shelter and the next hump.",
+  "remaining": "Canopy cover obscures the back of the playground. Equipment spacing, shelter dimensions and markings are estimated. Garden fences and house façades remain incomplete.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Gate, swing and paired slides",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2YnK_E73DMYwl1utOMOXwg&heading=91&pitch=2&fov=82"
+    },
+    {
+      "label": "Bicycle marking toward Clay",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2YnK_E73DMYwl1utOMOXwg&heading=342&pitch=-4&fov=34"
+    },
+    {
+      "label": "Open shelter at 220",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WZ6mE6pD_8IeFP-HkK3v8g&heading=70&pitch=0&fov=90"
+    },
+    {
+      "label": "Second speed hump by the park",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WZ6mE6pD_8IeFP-HkK3v8g&heading=23&pitch=-2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -165.832,
+        -701.642,
+        -0.034907,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2YnK_E73DMYwl1utOMOXwg&heading=342&pitch=3&fov=86",
+      "observation": "Narrow walks run beside both curbs. A timber pole and two-hour parking sign stand by a pale porch. Worn BLVD lettering and a bicycle marking precede white crossing bars near Clay.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -165.832,
+        -701.642,
+        3.106686,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2YnK_E73DMYwl1utOMOXwg&heading=162&pitch=3&fov=86",
+      "observation": "A dark metal gate and white playground rules panel face the street on the left. Trees partly screen a low shelter and red play surface. A timber fence lines the opposite side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Removed the inferred two-storey house blocking the park. Added the low open picnic shelter, iron fence and gates, tables, red play surface, swing and slides. Added the second hump, 15 mph panel and bicycle boulevard paint.",
+  "files": [
+    "john-review.js",
+    "road-markings.js",
+    "john-fronts.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Measure the gap from the street gate to the swing frame from a second clear side view."
+}

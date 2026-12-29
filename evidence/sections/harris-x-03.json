@@ -1,0 +1,124 @@
+{
+  "id": "harris-x-03",
+  "name": "Harris Road on the north side of Henry Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        267.8827,
+        -895
+      ],
+      [
+        268.66,
+        -915.45
+      ]
+    ],
+    [
+      [
+        268.66,
+        -915.45
+      ],
+      [
+        268.77,
+        -918.09
+      ]
+    ],
+    [
+      [
+        268.77,
+        -918.09
+      ],
+      [
+        268.99,
+        -923.88
+      ]
+    ],
+    [
+      [
+        268.99,
+        -923.88
+      ],
+      [
+        269.33,
+        -932.28
+      ]
+    ],
+    [
+      [
+        269.33,
+        -932.28
+      ],
+      [
+        272.6588,
+        -1013
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    268.9928,
+    -945.413,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    268.9928,
+    -945.413
+  ],
+  "offset": [
+    -88,
+    0
+  ],
+  "label": "Harris at Henry",
+  "scope": "The Henry crossing and the change from concrete walks to grass, seen from 54 Harris.",
+  "remaining": "The camera moves 1.34 m east from the projected panorama to the traveled lane. Trucks obscure the count of far crossing bars and the east corner. Temporary cones, workers and vehicles are omitted.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Reverse at 49 Harris with the no-outlet diamond and the curb grate",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=treoqfaAW1R8_ZWxvUtx8g&heading=342&pitch=2&fov=82"
+    },
+    {
+      "label": "Approach from south of Henry",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=NiAUD8W655liinIar0w7lQ&heading=342&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        268.9928,
+        -945.413,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B2Xg4dOyvNlJrQT4iVxSuQ&heading=342&pitch=2&fov=82",
+      "observation": "Bushes and grasses reach the west curb by a dark driveway. The east side has a timber pole with a transformer, a two-color parking panel and pale houses. Neither concrete walk continues north.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        268.9928,
+        -945.413,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=B2Xg4dOyvNlJrQT4iVxSuQ&heading=162&pitch=2&fov=82",
+      "observation": "Two red stop faces flank the short center pair. One is partly behind a works truck. The right-hand bar meets a grate by the curb. The ladder crossing and two concrete walks are beyond Henry.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Retained the mapped stop positions and stripe on each approach. Added the second southbound sign, yellow pair, no-outlet warning, grass verges and transformer. The original lane continues across Henry.",
+  "files": [
+    "harris-review.js",
+    "road-markings.js",
+    "network.js",
+    "approaches.js"
+  ],
+  "nextReview": "Use a clear view across Henry to check the second stop post against the street blades and the side-road curb."
+}

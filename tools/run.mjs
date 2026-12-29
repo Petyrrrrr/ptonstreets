@@ -34,15 +34,23 @@ const generated=[
   'evidence/README.md','evidence/route.svg','evidence/checks.json',site+'/town.json',site+'/directory.json',
   site+'/coverage.json',site+'/survey/frontages.json',site+'/survey/observations.json',site+'/survey/ground.json'
 ];
+// Keep one small buffer live while verifying the exported town.
+function meshHash() {
+  const file=fs.openSync(join(wd,'workbench/townmesh.bin'),'r');
+  const buffer=Buffer.allocUnsafe(1024*1024),sum=createHash('sha256');
+  try {
+    for(let n;(n=fs.readSync(file,buffer))>0;)sum.update(buffer.subarray(0,n));
+    return sum.digest('hex');
+  } finally { fs.closeSync(file); }
+}
 function checkBake() {
   const objects=read('workbench/objects.json');
   const pairs=objects.map(([name,n])=>[name,n]);
-  const mesh=bytes('workbench/townmesh.bin');
   assert.deepEqual(read(models+'map.json'),pairs,'Outdated mesh catalog. Run npm run bake');
   const ao=bytes(models+'map.ao');
   assert.equal(ao.length,objects.reduce((sum,[,n])=>sum+n,0),'Shading length mismatch');
   // Compare positions and indices as well as counts. A wall may move without adding vertices.
-  const signature={mesh:hash(mesh),occlusion:hash(ao),catalog:hash(bytes(models+'map.json')),baker:hash(bytes('tools/scene/shading.py'))};
+  const signature={mesh:meshHash(),occlusion:hash(ao),catalog:hash(bytes(models+'map.json')),baker:hash(bytes('tools/scene/shading.py'))};
   if(action==='bake')json(stamp,signature);
   else assert.deepEqual(read(stamp),signature,'Stale shading or changed geometry. Run npm run bake');
   summary.bakedLayers=pairs.length;
@@ -57,10 +65,11 @@ function main(){
   for(const dir of [site,'tools','tools/scene','tools/survey']) {
     for(const name of fs.readdirSync(join(wd,dir)))if(/\.m?js$/.test(name))run(process.execPath,['--check',join(wd,dir,name)],'.',true);
   }
+  if(test)run(process.execPath,['--test','tools/review-gaps.test.mjs']);
   script('records');
   script('survey/compile','tools/survey');
   if(action==='props')for(const name of ['streetscape','people'])blender(name);
-  for(const file of ['survey/walking-check','survey/traffic-check','scene/verify','survey/checkshops',
+  for(const file of ['survey/walking-check','survey/rider-check','survey/traffic-check','scene/verify','survey/checkshops',
     'survey/inn-check','survey/surfaces','survey/coverage-check','survey/loop','scene/export']){
     const out=script(file,site);
     if(file==='survey/inn-check'){

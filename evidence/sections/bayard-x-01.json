@@ -1,0 +1,83 @@
+{
+  "id": "bayard-x-01",
+  "name": "Bayard Lane at the rail fence",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -525.791,
+        -688.932
+      ],
+      [
+        -539.707,
+        -762.376
+      ]
+    ]
+  ],
+  "radius": 8.76,
+  "pose": [
+    -530.056,
+    -722.699,
+    0.19198621771937624,
+    0.05235987755982988
+  ],
+  "marker": [
+    -530.056,
+    -722.699
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Stanworth rail",
+  "scope": "Open grass, split rails and the left pocket beyond the Stanworth entrance.",
+  "remaining": "The ends of the rails, turn arrow and pole offsets are visual estimates. Some side elevations are still generic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Split rails and pale gables behind 30 mph sign",
+      "date": "Sep 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O6sxgz_YvGNwddKgW6EzTg&heading=34&pitch=2&fov=84"
+    },
+    {
+      "label": "From North Stanworth Drive to the west bank",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mgoJSkxuew2YlGsjmxT3_A&heading=256&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -530.056,
+        -722.699,
+        0.19198621771937624,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O6sxgz_YvGNwddKgW6EzTg&heading=329&pitch=3&fov=86",
+      "observation": "Turn lane with short white arrow for left, overhead arm from west pole, high trees left, pale gables and timber split rail behind broad walk on right. A side view to 34° confirms the speed 30 and lower no stopping sign.",
+      "date": "Sep 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -530.056,
+        -722.699,
+        -2.949606435870417,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O6sxgz_YvGNwddKgW6EzTg&heading=149&pitch=3&fov=86",
+      "observation": "Rail runs toward open lawn and yellow pedestrian warnings on both sides. Dark ivy bank with narrow path on west side and yellow center markings.",
+      "date": "Sep 2023"
+    }
+  ],
+  "changes": "Extended two sections of timber rail behind the walk, added the observed speed panel and a white turn arrow in the center pocket.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "north-review.js"
+  ],
+  "nextReview": "Measure the break in the rails opposite the speed panel."
+}

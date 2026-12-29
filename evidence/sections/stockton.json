@@ -91,7 +91,7 @@
       "horizontalFov": 90
     }
   ],
-  "changes": "Modeled the corner properties, fence, church tower and bluestone path. Connected the tree-lined drive to a second route past Monument Hall, the flagged court and the Stockton walk. Added an original simplified stone relief and the four entrance bollards.",
+  "changes": "Modeled the corner properties, fence, church tower and bluestone path. Connected the tree-lined drive to a second route past Monument Hall, the flagged court and the Stockton walk. Added an original simplified stone relief and the four entrance bollards. Added Monument Hall canopy downlights, wall sconces, door pulls and window sills, a stepped granite plinth base at the park statue, carriage lanterns and brass kickplates on the Stockton houses, and Gothic lanterns with a cut-stone threshold at Trinity Church.",
   "files": [
     "stockton.js",
     "stockton-houses.js",

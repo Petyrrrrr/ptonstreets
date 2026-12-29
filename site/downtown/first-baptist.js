@@ -126,6 +126,10 @@ function entrance(h,set){
   box(left+x*.339,1.157,1.934,.038,.328,.057,0xc0a36b)
  }
  wall(left,2.469,1.898,1.828,.256,0x5b5a56,'lite');
+ for(const s of [-1,1]){
+  box(left+s*1.26,2.04,1.82,.14,.32,.14,iron);
+  wall(left+s*1.26,2.1,1.9,.09,.2,0xffe4a8)
+ }
  box(left,.021,2.221,2.659,.24,1.041,stone,'concrete',1.773);
  gable(h,set,left,1.78,4.146,2.398,3.023,4.171,true);
  // The main door sits well behind its bracketed hood.
@@ -142,6 +146,10 @@ function entrance(h,set){
   box(u+k*.157,b+.979,2.156,.04,.331,.041,0xb28d5d)
  }
  for(let j=-2;j<=2;j++)wall(u+j*.516,b+2.332,2.097,.471,.266,0x555953,'lite');
+ for(const s of [-1,1]){
+  box(u+s*1.64,b+1.82,2.03,.14,.34,.14,iron);
+  wall(u+s*1.64,b+1.88,2.11,.09,.22,0xffe4a8)
+ }
  box(u,4.781,2.604,4.306,.174,1.779,timber);
  gable(h,set,u,3.14,4.132,1.356,4.951,6.619,true);
  for(let k of [-1,1]){
@@ -157,7 +165,14 @@ function entrance(h,set){
  pole(u,4.75,2.787,.181,.082,iron,.066,6);
  // Notice board at the north corner. Only the church name is inferred.
  at(-167.631,-329.882,-1.74);
+ box(0,0,0,2.64,.16,.44,stone,'masonry',1.6);
  box(0,.417,0,2.426,1.634,.236,0x473d35);
+ box(0,2.05,0,2.58,.09,.36,timber);
+ for(const s of [-1,1]){
+  box(s*.68,1.94,.16,.05,.05,.24,iron);
+  box(s*.68,1.89,.28,.16,.08,.12,iron);
+  wall(s*.68,1.87,.3,.1,.04,0xffe4a8)
+ }
  wall(0,.561,.133,2.139,1.324,0xcecabd);
  wall(0,.632,.146,2.002,1.169,0x2b322f);
  mark('baptist',0,1.468,.16,1.757,.184,snow);

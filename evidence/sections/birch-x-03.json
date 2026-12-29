@@ -1,0 +1,96 @@
+{
+  "id": "birch-x-03",
+  "name": "Birch Avenue east of Race Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -358.372,
+        -895.468
+      ],
+      [
+        -354.18,
+        -895.41
+      ],
+      [
+        -349.24,
+        -895.29
+      ],
+      [
+        -342.59,
+        -895.32
+      ],
+      [
+        -266.504,
+        -894.989
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -311.202,
+    -892.291,
+    -1.5707963267948966,
+    0.05235987755982988
+  ],
+  "marker": [
+    -311.202,
+    -892.291
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Race east",
+  "scope": "Wires, dense hedges, speed plate and the reverse view toward the striped crossing.",
+  "remaining": "The north house is partly blurred. The verge and hedge depths are estimates and the short white approach bars remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Worn white bars by the Race corner",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O8z6_ul1zh7xeSze39FBmA&heading=244&pitch=2&fov=84"
+    },
+    {
+      "label": "Porches, planted strips and overheads",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lMn3p2vbNXFS2oTEEiV5KA&heading=243&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -311.202,
+        -892.291,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i7CCeKkk3Gt8vTVCZmT3ww&heading=70&pitch=3&fov=86",
+      "observation": "Right-side speed 25 plate close to pole by a small white porch. A crossing warning further along under sagging wires. Left frontage partly blurred.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -311.202,
+        -892.291,
+        1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=i7CCeKkk3Gt8vTVCZmT3ww&heading=250&pitch=3&fov=86",
+      "observation": "A close group of short white transverse bars in the right lane before a striped crossing. Tall hedges on both sides. Side approaches have sign backs at the corners.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added paired hedges east of the crossing and a speed plate by the south pole. Carried the overhead line between the curb and path.",
+  "files": [
+    "birch-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the width and count of the white approach bars east of Race."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "ewing-x-07",
+  "name": "Terhune Road at Ewing Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        949.6184,
+        -1402.1034
+      ],
+      [
+        936.09,
+        -1482.98
+      ]
+    ],
+    [
+      [
+        936.09,
+        -1482.98
+      ],
+      [
+        934.14,
+        -1494.49
+      ]
+    ],
+    [
+      [
+        934.14,
+        -1494.49
+      ],
+      [
+        931.49,
+        -1510.04
+      ]
+    ],
+    [
+      [
+        931.49,
+        -1510.04
+      ],
+      [
+        930.9413,
+        -1513.2274
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    939.189,
+    -1460.102,
+    0.15707963267948966,
+    0.03490658503988659
+  ],
+  "marker": [
+    939.189,
+    -1460.102
+  ],
+  "offset": [
+    -111,
+    -6
+  ],
+  "label": "Terhune Road",
+  "scope": "The junction and its residential approaches. The camera is near 436 Ewing.",
+  "remaining": "The sign uses the 436 and 437 bearings. The hydrant position and the ends of the fading lines are estimates. The view from Terhune dates to 2019, four years before the paired views.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "299 Terhune, looking south through the junction toward the west crossing",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lXkzSMCil0q6Pdq5R2oCjA&heading=151&pitch=2&fov=82"
+    },
+    {
+      "label": "437 Ewing, second view of the speed sign behind the sidewalk",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bU0IhtGviyX9DnoY5LmYww&heading=151&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        939.189,
+        -1460.102,
+        0.15707963267948966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xngFF2bZRHXVMMIEhvYHYg&heading=331&pitch=2&fov=82",
+      "observation": "A short pair of yellow lines leads to a white bar. A red stop sign and a hydrant are on the right. Broad stripes cross Terhune to the left.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        939.189,
+        -1460.102,
+        3.2986722862692828,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xngFF2bZRHXVMMIEhvYHYg&heading=151&pitch=2&fov=82",
+      "observation": "A metal roof and a brick split-level are on the left. The 25 mph sign on the right stands behind the sidewalk.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the short yellow approach, hydrant and sign behind the west walk. Kept the mapped stop signs, white bars and side crossing. Returned the extra east walk to lawn between entrances.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Measure the hydrant position relative to the northbound stop and check the southbound centerline in a current view."
+}

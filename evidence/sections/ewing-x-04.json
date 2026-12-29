@@ -1,0 +1,106 @@
+{
+  "id": "ewing-x-04",
+  "name": "The sidewalk crossing at Guyot Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1005.5746,
+        -1040.3873
+      ],
+      [
+        1001.22,
+        -1067.23
+      ]
+    ],
+    [
+      [
+        1001.22,
+        -1067.23
+      ],
+      [
+        1000.33,
+        -1072.62
+      ]
+    ],
+    [
+      [
+        1000.33,
+        -1072.62
+      ],
+      [
+        985.4374,
+        -1165.4491
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    996.108,
+    -1105.962,
+    0.15707963267948966,
+    0.03490658503988659
+  ],
+  "marker": [
+    996.108,
+    -1105.962
+  ],
+  "offset": [
+    -111,
+    -6
+  ],
+  "label": "Guyot crossing",
+  "scope": "The marked crossing just south of Guyot and the change of sidewalk side. The camera is near 339 Ewing.",
+  "remaining": "The exact ramp slope, tactile pattern, clipped hedge and window layout are estimates. The worn bicycle boulevard stencil south of Guyot is not reproduced.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "333 Ewing, west walk and red ramp beside the Guyot street signs",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AjCzAT8s9Db2LKtRbIBT1w&heading=330&pitch=2&fov=82"
+    },
+    {
+      "label": "Six crosswalk bars with a worn bicycle marking beyond them",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AjCzAT8s9Db2LKtRbIBT1w&heading=151&pitch=-5&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        996.108,
+        -1105.962,
+        0.15707963267948966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TIQRBGym3SdwS0bMGImMVw&heading=331&pitch=2&fov=82",
+      "observation": "On the left a clipped hedge runs behind the sidewalk in front of a tan split-level on a brick base. Dense bushes and grass reach the right curb without a sidewalk.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        996.108,
+        -1105.962,
+        3.2986722862692828,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TIQRBGym3SdwS0bMGImMVw&heading=151&pitch=2&fov=82",
+      "observation": "The walk on the right leads past a pale green flat-roofed house with reddish window frames to transverse white bars at Guyot. Tall dark glazing, a cream gable and saplings are on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the six painted bars and street blades, added a reddish tactile panel on the west landing and moved the continuous walk from east to west at the crossing. Garden paths and drives remain connected through the grass.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check a low side view of the Guyot ramp against its curb return and locate the worn bicycle marking."
+}

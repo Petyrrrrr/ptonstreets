@@ -1,0 +1,246 @@
+{
+  "id": "evelyn-x-02",
+  "name": "Evelyn Place around the grassy island",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1189.49,
+        -78.07
+      ],
+      [
+        1192.49,
+        -78.58
+      ]
+    ],
+    [
+      [
+        1192.49,
+        -78.58
+      ],
+      [
+        1195.04,
+        -80.24
+      ]
+    ],
+    [
+      [
+        1195.04,
+        -80.24
+      ],
+      [
+        1196.74,
+        -82.75
+      ]
+    ],
+    [
+      [
+        1196.74,
+        -82.75
+      ],
+      [
+        1197.36,
+        -85.73
+      ]
+    ],
+    [
+      [
+        1197.36,
+        -85.73
+      ],
+      [
+        1196.77,
+        -88.72
+      ]
+    ],
+    [
+      [
+        1196.77,
+        -88.72
+      ],
+      [
+        1195.09,
+        -91.27
+      ]
+    ],
+    [
+      [
+        1195.09,
+        -91.27
+      ],
+      [
+        1192.56,
+        -93
+      ]
+    ],
+    [
+      [
+        1192.56,
+        -93
+      ],
+      [
+        1189.58,
+        -93.68
+      ]
+    ],
+    [
+      [
+        1189.58,
+        -93.68
+      ],
+      [
+        1186.58,
+        -93.19
+      ]
+    ],
+    [
+      [
+        1186.58,
+        -93.19
+      ],
+      [
+        1184.03,
+        -91.59
+      ]
+    ],
+    [
+      [
+        1184.03,
+        -91.59
+      ],
+      [
+        1182.32,
+        -89.13
+      ]
+    ],
+    [
+      [
+        1182.32,
+        -89.13
+      ],
+      [
+        1181.71,
+        -86.17
+      ]
+    ],
+    [
+      [
+        1181.71,
+        -86.17
+      ],
+      [
+        1182.29,
+        -83.16
+      ]
+    ],
+    [
+      [
+        1182.29,
+        -83.16
+      ],
+      [
+        1183.98,
+        -80.56
+      ]
+    ],
+    [
+      [
+        1183.98,
+        -80.56
+      ],
+      [
+        1184.77,
+        -80
+      ]
+    ],
+    [
+      [
+        1184.77,
+        -80
+      ],
+      [
+        1186.5,
+        -78.78
+      ]
+    ],
+    [
+      [
+        1186.5,
+        -78.78
+      ],
+      [
+        1189.49,
+        -78.07
+      ]
+    ]
+  ],
+  "radius": 3.411,
+  "pose": [
+    1189.4658,
+    -94.2427,
+    1.3439035240356338,
+    0.03490658503988659
+  ],
+  "marker": [
+    1189.4658,
+    -94.2427
+  ],
+  "offset": [
+    0,
+    -53
+  ],
+  "label": "Evelyn circle",
+  "scope": "Both arcs of the little turning circle at 7–8 Evelyn. The narrow roadway has a smaller review radius than the stem.",
+  "remaining": "The second angle clarifies the hydrant location but does not establish the paver courses, soil color or exact spread of the ivy on the island.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Island trees, pale tip and red hydrant on the east side",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MFDI9DTMC-wVkR7ZXhyCmQ&heading=168&pitch=-9&fov=90"
+    },
+    {
+      "label": "Earlier approach from 2 Evelyn, partly screened by parked vehicles",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0KoqabfAHx9SM22JSIHIuA&heading=338&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        1189.4658,
+        -94.2427,
+        1.3439035240356338,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MFDI9DTMC-wVkR7ZXhyCmQ&heading=263&pitch=2&fov=82",
+      "observation": "A pale paver threshold meets the dark lane as it curves past the long clipped conifers. The white gable at left faces back toward the loop and the outer lawn opens on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        1189.4658,
+        -94.2427,
+        -1.7976891295541593,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MFDI9DTMC-wVkR7ZXhyCmQ&heading=83&pitch=2&fov=82",
+      "observation": "The tall rectangular screen bends away toward the apron under the pale clapboards and bay. A paver strip marks the edge of the asphalt and the two trunks stand inside the curb.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the earlier northern hedge, flank drives and both island trees. Fitted the pale apron at the point and the red hydrant against the east lawn near the opening, where the single walk approaches from Nassau.",
+  "files": [
+    "network.js",
+    "places-review.js",
+    "road-markings.js",
+    "east-evelyn.js",
+    "east-queenston.js",
+    "nassau-corridor.js"
+  ],
+  "nextReview": "Check the depth of the pale apron at the fork from close to the hydrant and compare the two outer driveway thresholds."
+}

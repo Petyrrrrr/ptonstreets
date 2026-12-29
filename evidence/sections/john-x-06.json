@@ -1,0 +1,109 @@
+{
+  "id": "john-x-06",
+  "name": "John Street from Leigh toward Birch",
+  "label": "Birch approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -165.3909,
+        -830.9508
+      ],
+      [
+        -165.12,
+        -886.15
+      ],
+      [
+        -165.1,
+        -888.22
+      ],
+      [
+        -164.98,
+        -894.52
+      ],
+      [
+        -164.89,
+        -899.94
+      ],
+      [
+        -164.79,
+        -903.16
+      ],
+      [
+        -164.7618,
+        -905.4465
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -164.81,
+    -862.438,
+    0,
+    0.05236
+  ],
+  "marker": [
+    -165.2364,
+    -862.4403
+  ],
+  "offset": [
+    28,
+    -39
+  ],
+  "scope": "The short two-way stretch and its northbound stop. The September 2019 road views are supplemented by a June 2026 shop view from Leigh.",
+  "remaining": "The breaks in the center paint and the fence runs are estimated from the older views. The June shop angle does not establish current paint at Birch.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Shop side in September 2019",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6dUSj21E3IWF-tufWFGR7w&heading=63&pitch=5&fov=89"
+    },
+    {
+      "label": "STOP and stripes at 298",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=lSCHb87L9KdCwYUTzfPGOQ&heading=340&pitch=-4&fov=80"
+    },
+    {
+      "label": "Later color on the Leigh shop",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31km3F_RxVWzVQecA_R2DQ&heading=24&pitch=3&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -164.81,
+        -862.438,
+        0,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7s2V_lLnPCE9P1If2fbeqg&heading=340&pitch=3&fov=86",
+      "observation": "White STOP lettering and paired yellow lines lead to a white bar before the Birch crossing. A clipped hedge on the left faces rail fencing on the right. A red stop sign stands by a pole.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -164.81,
+        -862.438,
+        3.141593,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7s2V_lLnPCE9P1If2fbeqg&heading=160&pitch=3&fov=86",
+      "observation": "A short pair of yellow lines resumes before Leigh. Three pale window frames and a green rear door break up the dark blue shop wall on the left. A timber fence and pale house stand on the right.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added the separated double-yellow runs, STOP lettering, overhead lines, hedge and fence sections. Used the later turquoise shop trim at Leigh.",
+  "files": [
+    "john-review.js",
+    "road-markings.js",
+    "john-fronts.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Verify the Birch stop stencil and the centerline gap against a more recent view from 298."
+}

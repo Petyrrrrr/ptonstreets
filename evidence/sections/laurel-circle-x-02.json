@@ -1,0 +1,167 @@
+{
+  "id": "laurel-circle-x-02",
+  "name": "The planted island at the end of Laurel Circle",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        667.635,
+        -2247.471
+      ],
+      [
+        628.39,
+        -2197.25
+      ],
+      [
+        630.68,
+        -2194.69
+      ],
+      [
+        631.99,
+        -2191.54
+      ],
+      [
+        632.16,
+        -2188.17
+      ],
+      [
+        631.15,
+        -2184.98
+      ],
+      [
+        629.1,
+        -2182.36
+      ],
+      [
+        626.26,
+        -2180.62
+      ],
+      [
+        622.96,
+        -2179.95
+      ],
+      [
+        619.6,
+        -2180.45
+      ],
+      [
+        616.6,
+        -2182.06
+      ],
+      [
+        614.49,
+        -2184.31
+      ],
+      [
+        613.16,
+        -2187.07
+      ],
+      [
+        612.75,
+        -2190.09
+      ],
+      [
+        613.3,
+        -2193.07
+      ],
+      [
+        614.74,
+        -2195.72
+      ],
+      [
+        616.94,
+        -2197.77
+      ],
+      [
+        619.69,
+        -2199.03
+      ],
+      [
+        622.71,
+        -2199.37
+      ],
+      [
+        625.71,
+        -2198.76
+      ],
+      [
+        628.39,
+        -2197.25
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    634.237,
+    -2208.462,
+    2.4958208303518914,
+    0.06981317007977318
+  ],
+  "marker": [
+    634.237,
+    -2208.462
+  ],
+  "offset": [
+    -62,
+    -8
+  ],
+  "label": "Laurel island",
+  "scope": "The lower straight, fork and full turn around the central island. The west return is seen obliquely from the east side.",
+  "remaining": "The heights and spacing of the three trees are visual estimates. Low retaining walls, mailbox positions and the part of the outer lawn hidden by shrubs need further work.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From the east side at 101 the raised island carries low groundcover below a pale forked trunk on the right, a smaller tree with dark red leaves on the left and a green sapling behind.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fPNv8pvQA2TiLLUuv0NWNg&heading=263&pitch=2&fov=85"
+    },
+    {
+      "label": "Turning south at 101 shows the low inner edging and lawns beyond the far curb. A pale driveway leads to twin garage doors by a basketball hoop.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fPNv8pvQA2TiLLUuv0NWNg&heading=194&pitch=0&fov=90"
+    },
+    {
+      "label": "Looking back out from 101 shows a pole and transformer on the right. The wires continue up the bend opposite stepped stone edging.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fPNv8pvQA2TiLLUuv0NWNg&heading=9&pitch=2&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        634.237,
+        -2208.462,
+        2.4958208303518914,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qQ7JS0nvvC6Cx0CVqRrMeQ&heading=197&pitch=4&fov=90",
+      "observation": "A low raised island filled with shrubs separates two curving branches of asphalt. A blue gray house with a porch and two light garage doors is on the left. A gray two-story house stands across the ring.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        634.237,
+        -2208.462,
+        5.6374134839416845,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qQ7JS0nvvC6Cx0CVqRrMeQ&heading=17&pitch=4&fov=90",
+      "observation": "A black driveway and low stepped gray wall flank the road on the left. A reddish wall and two mailboxes are across from the near drain. Wires lead away above the road.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the bare concrete ring with a narrow masonry edge and planted border around the existing tree. Added smaller burgundy and green crowns, a curb drain and an overhead run with a transformer near the fork. Kept openings for all four mapped garden paths.",
+  "files": [
+    "side-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the driveway break on the far side of the island from a camera on the western arc."
+}

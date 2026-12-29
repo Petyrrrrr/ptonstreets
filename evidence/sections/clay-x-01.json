@@ -1,0 +1,94 @@
+{
+  "id": "clay-x-01",
+  "name": "Clay Street at the open court",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        13.772,
+        -709.679
+      ],
+      [
+        11.36,
+        -709.75
+      ],
+      [
+        -26.52,
+        -711
+      ],
+      [
+        -39.55,
+        -712.81
+      ],
+      [
+        -59.74,
+        -720.7
+      ],
+      [
+        -72.253,
+        -725.949
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -34.784,
+    -713.077,
+    1.3788101090755203,
+    0.05235987755982988
+  ],
+  "marker": [
+    -34.784,
+    -713.077
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Clay lawn",
+  "scope": "Low brick rows, the open lawn and rise in the north boundary visible looking east.",
+  "remaining": "The upper siding and door canopies are still generic. The yellow warning plate remains unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The return from the second position on Clay Street",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q9cYImMCY3Y6DgzpzyBr6g&heading=83&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -34.784,
+        -713.077,
+        1.3788101090755203,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=U4lemdmKECs-KG4Be4AiuQ&heading=261&pitch=3&fov=86",
+      "observation": "Low brick row with grey blue upper siding, narrow concrete entrance paths, pole arm and wires on left. Parallel cars at that curb. Open lawn with black bin near walk and bare trees on right.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -34.784,
+        -713.077,
+        -1.7627825445142729,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=U4lemdmKECs-KG4Be4AiuQ&heading=81&pitch=3&fov=86",
+      "observation": "Left short grey retaining wall with mesh fence and an upright red parking restriction sign over yellow SLOW CHILDREN PLAYING panel. Cars on right. Wall ends before traffic lights at junction.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added the short retaining wall and mesh fence, with an overhead run on the opposite side. Preserved the open court at the bend.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Measure the end of the raised boundary relative to the walking route at Witherspoon."
+}

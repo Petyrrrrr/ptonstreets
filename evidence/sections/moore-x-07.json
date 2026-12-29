@@ -1,0 +1,102 @@
+{
+  "id": "moore-x-07",
+  "name": "Moore Street around the bend to Jefferson Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        502.791,
+        -1114.469
+      ],
+      [
+        502.5,
+        -1115.38
+      ],
+      [
+        496.71,
+        -1128.31
+      ],
+      [
+        469.86,
+        -1179.85
+      ],
+      [
+        462.86,
+        -1193.3
+      ],
+      [
+        456.567,
+        -1203.961
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    482.403,
+    -1157.493,
+    0.4886921905584123,
+    0.06981317007977318
+  ],
+  "marker": [
+    482.403,
+    -1157.493
+  ],
+  "offset": [
+    -80,
+    -12
+  ],
+  "label": "Moore fork",
+  "scope": "From the Guyot bend through the unstriped approach to the skewed junction with Jefferson Road.",
+  "remaining": "The photographs do not resolve how the west path continues behind the foliage. The model keeps it clear. Planting depth, verge width and pole offsets are visual estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 297 Moore, the Jefferson blades stand on grass beyond the hedge. On the right, a narrow path leads to a pale ramp beside a leaning pine.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wqT5Ei9Xv5G3kfTEF3LLkQ&heading=312&pitch=1&fov=90"
+    },
+    {
+      "label": "From 277 Moore, the plain backs of the two narrow panels are on the left. A yellow walking figure faces the camera from the opposite lawn.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=TTGsCCMm3NKXAOcIAhGMdA&heading=134&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        482.403,
+        -1157.493,
+        0.4886921905584123,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0lQnMn5EMOG60FzNudIUtw&heading=312&pitch=4&fov=90",
+      "observation": "Dense leaves reach almost to the left curb. The right walk passes small trees, a pale house with red shutters and an overhead cable run before the broad opening at Jefferson.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        482.403,
+        -1157.493,
+        3.6302848441482056,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0lQnMn5EMOG60FzNudIUtw&heading=132&pitch=4&fov=90",
+      "observation": "Poles and small ornamental trees stand by the walk on the left. On the right a slender parking sign rises from a wooded edge. The road bends toward the bars at Guyot.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Carried the wire row around the bend on the east. Added a broken screen of shrubs behind the west walk, ending before Jefferson. The fork and its existing yield control remain in place.",
+  "files": [
+    "moore-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "jefferson-north.js"
+  ],
+  "nextReview": "Check the end of the tree cover and the path edge on the west side from the Jefferson street signs."
+}

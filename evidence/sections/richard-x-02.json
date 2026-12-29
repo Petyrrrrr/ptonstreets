@@ -1,0 +1,99 @@
+{
+  "id": "richard-x-02",
+  "name": "Richard Court along the east garage row",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        605.59,
+        -549.1
+      ],
+      [
+        607.27,
+        -576.77
+      ]
+    ],
+    [
+      [
+        607.27,
+        -576.77
+      ],
+      [
+        607.81,
+        -585.6
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    607.76,
+    -563.8884,
+    3.106686068549907,
+    0.03490658503988659
+  ],
+  "marker": [
+    607.76,
+    -563.8884
+  ],
+  "offset": [
+    0,
+    -53
+  ],
+  "label": "Richard east",
+  "scope": "The return from the turn to the east Houghton opening, viewed at 27 Richard. The closer references date to August 2011.",
+  "remaining": "The later photo looks through the other entrance. The east crossing bar count and the condition of planting and utility wires beyond Houghton need a newer view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking through the timber-edged planting at the opposite doors",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SmHNlNvHOzgnH8f-PvzjmA&heading=250&pitch=-5&fov=90"
+    },
+    {
+      "label": "East garage hoods and upper windows from the turn",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SaXKPENMsHvz-m9J1rGsrA&heading=80&pitch=2&fov=82"
+    },
+    {
+      "label": "Current exterior comparison through the west opening",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZCynaSjTm8rfp0nMQO1ZRA&heading=162&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        607.76,
+        -563.8884,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SmHNlNvHOzgnH8f-PvzjmA&heading=162&pitch=2&fov=82",
+      "observation": "Brick pavers turn around the timber-faced center. Evergreen mounds sit below taller trees and small black lamps. At left the dark asphalt aprons lead to gray garage doors under short hoods.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        607.76,
+        -563.8884,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SmHNlNvHOzgnH8f-PvzjmA&heading=342&pitch=2&fov=82",
+      "observation": "A short brick wall ends at a cream pillar on the right. Brick side paths lead to transverse white bars and the street blade. Wires cross overhead above a parking area and a row of narrow evergreens.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Fitted contrasting garage doors below sloped covers, dark plank walls, pale sash groups and side pavers. Replaced the inner sidewalk with a planted divider and added the low eastern entrance wall. Retained the crossing and street blade. Shifted the two estimated trees growing in front of the east garages to the gaps between the aprons without changing canopy heights.",
+  "files": [
+    "network.js",
+    "places-review.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Compare the eastern exit in a contemporary view from Houghton, including the number of white bars and the row of conifers across the street."
+}

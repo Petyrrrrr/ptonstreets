@@ -1,0 +1,82 @@
+{
+  "id": "hawthorne-x-03",
+  "name": "Hawthorne Avenue approaching Walnut Lane",
+  "label": "Walnut end",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        601.5741,
+        -474.7532
+      ],
+      [
+        709.209,
+        -466.2355
+      ]
+    ]
+  ],
+  "radius": 7.18,
+  "pose": [
+    659.014,
+    -471,
+    -1.658063,
+    0.05236
+  ],
+  "marker": [
+    658.9518,
+    -470.2126
+  ],
+  "offset": [
+    -13,
+    -39
+  ],
+  "scope": "The eastern half of the block between Moore and Walnut. Both bearings look along the same wide grass strips.",
+  "remaining": "The low wall, stair rail and entry steps are unresolved. Tree spacing and pole heights are visual estimates. The orange barriers are excluded.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Verge and poles from 15",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t6u9RuA8Nv8X3QZJbnbJOw&heading=75&pitch=3&fov=86",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "The north approach from Walnut Lane",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KQHULvk4o1IApOApyjLytA&heading=162&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        659.014,
+        -471,
+        -1.658063,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KNqpZvajkKKPgh8vawa4zg&heading=75&pitch=3&fov=86",
+      "observation": "A low stone wall and white stair rail stand on the left in front of a brick house. Timber poles and wires are on the right. A short yellow pair leads to the white crossing and a stop by parked cars. Orange barriers stand beyond.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        659.014,
+        -471,
+        1.48353,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KNqpZvajkKKPgh8vawa4zg&heading=255&pitch=3&fov=86",
+      "observation": "Brick steps, a dark rail and a cream wall with shutters are on the right. Concrete paths cross broad grass verges on both sides. Wires follow the left curb opposite a parking sign.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the short center pair before Walnut, a stop, overhead spans and verge trees. Retained the existing crossing and kept the center clear toward Moore.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the position of the stone wall and its white rail against the driveway immediately west of it."
+}

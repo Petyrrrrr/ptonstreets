@@ -64,6 +64,7 @@ function originalGroup(h,e,d,insert){
      if(j%2===0)dormer(h,e,insert,u,eave-.02,1.26);
     }
     d.entry(0,1.311,{leaf:ivory,w:1.684,height:2.668,lights:.216,cap:.686});
+    for(const q of [-1,1])e.light(q*1.32,3.12,.14,iron);
     const count=s>0?7:4;
     approach(h,0,1.257+count*.302,shift=>d.stoop(0,1.311+shift,3.242,1.257,count,0,pale));
     for(let j=0;j<2;j++)e.arc(0,6.743,.048,.677,.127,ivory,glass,9,j?-1:1);
@@ -123,6 +124,7 @@ function originalGroup(h,e,d,insert){
    box(u,1.421,z+.205,.759,.576,.746,pale);
    pole(u,1.981,z+.24,.313,6.489,ivory,.282,8);
    box(u,8.446,z+.207,.747,.273,.724,ivory);
+   if(Math.abs(u)<2)e.light(u,3.35,z+.32,iron);
   }
   box(0,8.709,z+.124,10.46,.716,1.047,ivory);
   d.pediment(0,9.476,z+.404,10.873,2.455,ivory,0xddcfb4);

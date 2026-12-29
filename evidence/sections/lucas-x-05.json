@@ -1,0 +1,96 @@
+{
+  "id": "lucas-x-05",
+  "name": "Mount Lucas Road past the timber fence toward Jefferson",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        364.8783,
+        -1722.7003
+      ],
+      [
+        365.44,
+        -1723.25
+      ],
+      [
+        386.24,
+        -1745.98
+      ],
+      [
+        459.61,
+        -1830.41
+      ],
+      [
+        461.3115,
+        -1832.3071
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    411.138,
+    -1773.362,
+    5.585053606381854,
+    0.06981317007977318
+  ],
+  "marker": [
+    411.138,
+    -1773.362
+  ],
+  "offset": [
+    66,
+    27
+  ],
+  "label": "Lucas bend",
+  "scope": "The bend past the plank fence and the long straight approach toward Jefferson. The two headings at 151 and the displaced view at 171 show which side carries the dark path.",
+  "remaining": "The board height and ends are approximate. The model retains a wider west path than the photos suggest. The drains, overhead lines and individual shrubs along the straight are unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 171, the northbound stop stands on a red post on the right. The white bar angles back toward a drain. A bicycle arrow is visible in the opposite shoulder.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R50UWEY4N5iABpZMBZ5keg&heading=21&pitch=-5&fov=84"
+    },
+    {
+      "label": "121 looking across the east path at the stone edging south of the plank fence.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rhV13erwvV0bXVA0cn88CQ&heading=115&pitch=2&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        411.138,
+        -1773.362,
+        5.585053606381854,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wg-kZ3DjH5S8xur6xxsgEg&heading=20&pitch=4&fov=90",
+      "observation": "The two white shoulder lines pass opposite drains. Dense shrubs and a timber fence come close to the left curb. Wires rise above the dark walk on the east side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        411.138,
+        -1773.362,
+        2.443460952792061,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wg-kZ3DjH5S8xur6xxsgEg&heading=200&pitch=4&fov=90",
+      "observation": "The plank fence follows the right side toward the bend. High growth shades the east walk on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Restored the paired white shoulder stripes, the dark east walk and the timber screen visible in both directions. The screen sits behind the existing path so the model retains the pedestrian route.",
+  "files": [
+    "lucas-middle.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js"
+  ],
+  "nextReview": "Locate both ends of the timber fence against the drains at 151 and check how far the west pavement actually continues."
+}

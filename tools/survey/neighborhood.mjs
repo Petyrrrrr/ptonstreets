@@ -118,6 +118,8 @@ export function neighborhood(){
              [688.5,-785.5],[704.5,-785.5], // lobby walk
              [680.5,-722.5],[704.5,-707.5], // school rain garden
              [-2.5,-236.5],[-3.5,-221.5], // terrace and shop displays
+             [24.5,-201.5],[36.5,-200.5],[45.5,-200.5], // clear library aisle in 2024 and June 2026
+             [42.5,-188.5],[42.5,-179.5], // restaurant trees now have trunks and pavement openings
              [1.5,-314.5],[1.5,-304.5], // trees on the raised Arts Council beds
              [19.5,-849.5], // timber utility pole at the loading drive in June 2026
              [46.5,-894.5], // bridge between 277 and 281 Witherspoon
@@ -137,10 +139,21 @@ export function neighborhood(){
  ];
  const landscape=data('landscape');
  const paint=data('paint');
+ // Hand-authored Princeton Shopping Center, Walgreens, Nomad Pizza & 275 N Harrison Avalon zone.
+ const inShoppingCenter=(x,z)=>z>=-1408&&z<=-918&&x<=1366&&x>1143.75+.16264*(z+975);
+ landscape.bays=landscape.bays.filter(([x,z])=>!inShoppingCenter(x,z));
+ for(const key of ['lot','drive','path']){
+  if(!landscape.patches[key])continue;
+  landscape.patches[key]=landscape.patches[key].filter(([outer])=>{
+   const cx=outer.reduce((s,p)=>s+p[0],0)/outer.length;
+   const cz=outer.reduce((s,p)=>s+p[1],0)/outer.length;
+   return !inShoppingCenter(cx,cz)
+  })
+ }
  const excluded=new Set([...omit,...landscape.omit].map(([x,z])=>x*65536+z));
  delete landscape.omit;
  const trees=clearEntrances(buildings,data('canopy').filter(([x,z])=>
-  !clearings.some(([a,b,c,d])=>x>=a&&x<=c&&z>=b&&z<=d)&&!excluded.has(x*65536+z)));
+  !inShoppingCenter(x,z)&&!clearings.some(([a,b,c,d])=>x>=a&&x<=c&&z>=b&&z<=d)&&!excluded.has(x*65536+z)));
  const relief=data('heights');
  console.log('Surroundings:',buildings.length,'automatic outlines,',detailed.length,'custom lots,',trees.length,'canopy peaks.');
  return {buildings,detailed,trees,relief,landscape,paint}

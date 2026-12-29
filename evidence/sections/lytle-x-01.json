@@ -1,0 +1,78 @@
+{
+  "id": "lytle-x-01",
+  "name": "Lytle Street by the raised parking court",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        11.392,
+        -649.959
+      ],
+      [
+        -72.711,
+        -653.529
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -29.414,
+    -651.64,
+    1.53588974175501,
+    0.05235987755982988
+  ],
+  "marker": [
+    -29.414,
+    -651.64
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Lytle wall",
+  "scope": "The raised entrance to the lot and shaded approach to Witherspoon.",
+  "remaining": "The wall finish and length are estimates. The parking court is scenery. Tree pits remain general.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The return from the second position on Lytle Street",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PFz9AcVXBAw9Mr_idsbmGw&heading=72&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -29.414,
+        -651.64,
+        1.53588974175501,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rpWI_bPB4jrohfHNf-w9zQ&heading=252&pitch=3&fov=86",
+      "observation": "Unstriped shaded street. Mature trees close to curbs. Dark and cream porch fronts and low rails on left, parallel parking on right past low grey gables.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -29.414,
+        -651.64,
+        -1.605702911834783,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rpWI_bPB4jrohfHNf-w9zQ&heading=72&pitch=3&fov=86",
+      "observation": "Yellow porch house on left and low dark stone retaining wall below parking lot at right. Tree trunks cut through concrete path at the edge of the lot. Wire crossing near pole right.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Placed a short low retaining wall beside the entrance and added south-verge poles and wires.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the wall return relative to the nearest trunk at the drive."
+}

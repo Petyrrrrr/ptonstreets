@@ -87,7 +87,7 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Modeled the gabled sanctuary, tracery above the red double doors, angled buttresses, narrow courses of pink stone and lower south wing. Added the projecting entrance, left-facing stairs and paired windows of Douglass Hall and the alternating gabled wings at 173, 177 and 181. The path through the fence at Douglass Hall now bends around the mapped trunk.",
+  "changes": "Modeled the gabled sanctuary, tracery above the red double doors, angled buttresses, narrow courses of pink stone and lower south wing. Added the projecting entrance, left-facing stairs and paired windows of Douglass Hall and the alternating gabled wings at 173, 177 and 181. The path through the fence at Douglass Hall now bends around the mapped trunk. Added paired Gothic iron lanterns and brass kickplates at Mt. Pisgah AME Church, an entry lantern at Douglass Hall, and canopy downlight with flanking sconces at 164 Witherspoon.",
   "files": [
     "nassau-central.js",
     "nassau-side-streets.js",

@@ -113,7 +113,7 @@
       "date": "Jun 2026"
     }
   ],
-  "changes": "Lowered the arcade wing by a storey and modeled the cross gable, fan vents, roof seams and drainpipes. Added planting and planters, adjusted awnings and terraces and opened the sightline east past the crossing.",
+  "changes": "Lowered the arcade wing by a storey and modeled the cross gable, fan vents, roof seams and drainpipes. Added planting and planters, adjusted awnings and terraces and opened the sightline east past the crossing. Added yellow gate guard bollards, circular iron tree-grate trunk collars and the south-side inverted-U bike hoop from July 2024 frames B1688, B1691 and F1637.",
   "files": [
     "hulfish.js",
     "district.js",

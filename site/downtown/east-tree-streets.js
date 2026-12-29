@@ -41,12 +41,14 @@ function sprucePair(h,e,d,insert){
  box(4.236,.889,.057,2.923,.157,.396,cream);
  box(4.236,2.849,.063,2.946,.127,.313,cream);
  d.entry(1.164,.763,{z:-.647,leaf:0x424340,w:1.171,lights:.203,glass:true});
+ e.light(2.04,2.42,-.56);
  d.stoop(1.164,.76,1.884,.372,4,-.019,0xc4b7a4,.281);
  box(1.164,.113,-.407,1.971,.653,.881,0xcbbea6);
  strip(1.164,1.589,1.398);
  // The second entrance is sheltered by the return of the shallow porch.
  for(const u of [-5.493,-1.061])lights(u,1.243,1.23,1.656,0);
  d.entry(-3.238,.766,{w:1.056,leaf:leaf,glass:true});
+ e.light(-2.42,2.42,.11);
  box(-3.994,.047,.863,7.598,.669,1.846,0xc9bea7,stone,2.04);
  d.porch(-7.88,-.236,.764,2.684,1.807,[-7.697,-5.857,-4.337,-2.16,-.413],[-4.31,-2.153],cream);
  d.hip(-4.059,1.811,7.51,3.719,3.581,.637);
@@ -85,6 +87,7 @@ function spruce106(h,e,d,insert){
  lights(-2.086,1.106,1.089,1.694,5);
  lights(.048,1.106,1.089,1.694,5);
  d.entry(2.131,.698,{w:.998,leaf:0x48524c,glass:true});
+ e.light(1.36,2.38,.11);
  d.stoop(2.131,.696,1.639,.758,3,0,0xd0c4b1,.284);
  strip(2.131,1.283,1.554);
  for(const s of [-1,1]){
@@ -111,6 +114,7 @@ function linden15(h,e,d,insert){
  lights(.664,1.592,1.153,1.871,6,black);
  lights(.013,7.806,.977,1.27,2);
  d.entry(-3.282,.978,{leaf:0x485048,glass:true,w:1.086,lights:.138});
+ e.light(-2.36,2.62,.11);
  sides(-2.093,0,8.423,12.223,[1.536,5.058],3);
  move(4.031,-.374);
  mass(3.913,11.795,3.798,paint,lap);
@@ -233,6 +237,7 @@ function hawthornePair(h,e,d,insert){
    }
   }
   d.entry(0,.919,{w:1.101,leaf:wood,glass:true,lights:.271});
+  for(const s of [-1,1])e.light(s*1.04,2.58,.11);
   box(0,.014,1.117,8.484,.831,2.273,0xc7bba5,stone,1.897);
   d.porch(-4.26,4.26,.914,2.577,2.254,[-4.113,-1.166,1.166,4.113],[-1.144,1.144],ivory,true);
   d.hip(0,2.318,8.484,4.484,3.608,.697,roof);

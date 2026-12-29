@@ -149,31 +149,130 @@ function engineHouse(h,e,d){
  }
 }
 
-// Looking south from the parking lot, the dark green porch fascia and
-// white lattice appear just ahead of the buff corner. The lot is private.
+// The narrow side entrance is in front of the pale gable. The steps
+// rise northward along the wall, entirely behind the public footway.
+function gablePorch(h,e){
+ const {at,box,wall,pole}=h;
+ const green=0x26483e,deck=1.382;
+ at(678.26,-17.61,PI/2);
+ h.level(677.393,-10.844,()=>{
+  box(5.496,-.093,.853,2.925,1.43,1.085,0x5e5e51);
+  wall(5.486,.239,1.405,2.888,.988,ivory,'Chestnut lattice',2.532,1);
+  box(5.496,1.22,.854,3.033,deck-1.22,1.192,green);
+  e.face([3.847,4.353,.282],[7.128,4.353,.282],[7.128,3.965,1.614],[3.847,3.965,1.614],0x383a35,tiles,1.083,.677);
+  box(5.487,3.737,1.539,3.274,.234,.144,green);
+  box(5.487,3.955,1.537,3.351,.069,.221,ivory);
+  for(const x of [3.85,7.125]){
+   e.face([x,3.899,.28],[x,4.353,.28],[x,3.965,1.614],[x,3.899,1.614],green);
+  }
+  box(5.487,3.871,.908,3.262,.053,1.201,ivory);
+  for(const x of [4.099,6.884]){
+   box(x,3.727,.873,.152,.166,1.223,green);
+   e.post(x,deck,1.358,2.384,ivory,.149,false);
+  }
+  e.balusters(4.099,6.884,deck,1.358,ivory,.806);
+  // Six risers fit the observed flight. The end post has a round finial.
+  for(let i=0;i<6;i++){
+   const x=2.689+i*.235;
+   box(x,-.098,.862,.236,deck+.098-(5-i)*.171,1.059,green);
+  }
+  // Keep the diagonal mesh spacing constant beneath the stringer.
+  const skirt=[[2.571,.239],[3.982,.239],[3.982,1.18],[2.571,.239]];
+  h.quad(...skirt.map(([x,y])=>h.xyz(x,y,1.399)),ivory,'Chestnut lattice',
+   1,1,1,[0,0,1.24,0,1.24,.953,0,0]);
+  e.face([2.571,.235,1.403],[3.982,1.171,1.403],[3.982,1.263,1.403],[2.571,.327,1.403],green);
+  box(2.677,.378,1.353,.123,1.138,.123,ivory);
+  for(const [y,r,R] of [[1.515,.057,.094],[1.571,.094,.094],[1.627,.094,.033]])pole(2.677,y,1.353,r,.056,ivory,R,8);
+  for(const low of [.632,1.381]){
+   e.face([2.677,low,1.365],[4.097,low+.99,1.365],[4.097,low+1.059,1.365],[2.677,low+.069,1.365],ivory);
+  }
+  for(let i=1;i<11;i++)box(2.677+i*.129,.638+i*.09,1.355,.038,.779,.041,ivory);
+  at(678.26,-24.566,PI);
+  wall(-.852,.237,.007,1.071,.993,ivory,'Chestnut lattice',1,1);
+  e.balusters(-1.368,-.32,deck,-.08,ivory,.804);
+ });
+}
+
+// Four white posts stand in front of the two green doors. Keep the
+// lattice under the rail and the hedge opening opposite the south door.
 function salonPorch(h,e){
- const {at,box,wall,floor}=h;
- const {rearSash,face}=e;
- const pale=0xffedb6,green=0x315348;
+ gablePorch(h,e);
+ const {at,box,wall,level}=h;
+ const {face,sash,door,post,balusters}=e;
+ const green=0x254b40,deck=.818;
  at(675.119,-30.093,PI/2);
- wall(0,.062,.007,9.664,6.457,pale,e.lap,3.761,2.538);
- for(const x of [-3.136,2.911])rearSash(x,1.053,1.081,1.739,ivory,.031,2,3);
  face([-4.886,.117,6.887],[4.886,.117,6.887],[4.886,.117,0],[-4.886,.117,0],0xc5b7a7,'concrete',4.131,3.459);
- box(.3,.107,1.09,7.867,.228,2.19,0xb4aaa0,'concrete',1.587);
- face([-3.727,3.894,.03],[4.321,3.894,.03],[4.321,3.426,2.339],[-3.727,3.426,2.339],0x495347,tiles,2.481,1.231);
- box(.293,3.143,2.269,8.061,.288,.142,green);
- box(.293,3.077,2.244,8.033,.071,.197,ivory);
- for(const x of [-3.591,-1.209,1.214,4.134]){
-  box(x,.338,2.067,.131,2.779,.149,ivory);
-  box(x,2.984,2.067,.209,.123,.21,ivory);
+ level(675.125,-30.033,()=>{
+  for(const x of [-2.99,-1.438,.943,2.814])sash(x,3.857,.895,1.547,ivory);
+  for(const x of [-1.438,2.814]){
+   door(x,deck,.042,.978,2.105,green,'lite',.722);
+   for(const s of [-1,1])wall(x+.118*s,deck+.289,.071,.032,1.619,green);
+   for(let j=1;j<5;j++)wall(x,deck+.278+.32*j,.073,.718,.026,green);
+  }
+  sash(.331,1.245,1.084,1.481,ivory);
+  box(.665,-.251,1.013,5.956,1.037,2.051,0x62584e);
+  box(.665,.713,1.071,6.109,deck-.713,2.182,green);
+  wall(.665,.121,2.057,5.945,.586,ivory,'Chestnut lattice',6.884,.695);
+  face([-2.477,3.601,.01],[3.812,3.601,.01],[3.812,3.211,2.382],[-2.477,3.211,2.382],0x353f37,tiles,2.394,1.115);
+  box(.665,3.017,2.303,6.303,.198,.157,green);
+  box(.665,2.949,2.273,6.282,.072,.207,ivory);
+  for(const x of [-2.473,3.807]){
+   face([x,3.157,.01],[x,3.601,.01],[x,3.211,2.382],[x,3.157,2.382],green);
+  }
+  box(.665,3.148,1.143,6.281,.046,2.274,ivory);
+  for(const x of [-2.218,-.373,1.583,3.481])post(x,deck,2.015,2.338,ivory,.126,false);
+  for(const [l,r] of [[-.372,1.584],[1.58,3.477]])balusters(l,r,deck,2.015,ivory,.827);
+  for(const k of [-1,1]){
+   at(676.139,k<0?-27.875:-33.575,k*PI/2+PI/2);
+   balusters(-.994,.994,deck,0,ivory,.827);
+   wall(0,.121,.171,1.977,.584,ivory,'Chestnut lattice',2.337,.695);
+   box(0,3.008,0,2.257,.164,.124,green);
+  }
+  at(675.119,-30.093,PI/2);
+  for(let j=0;j<3;j++){
+   const y=deck-j*.164;
+   box(-1.376,-.176,2.313+j*.313,1.388,y+.176,.317,ivory,'concrete',1.416);
+  }
+  // The two wide lower risers reach through the hedge. Allow for
+  // the drop in the local ground from the wing to the sidewalk.
+  box(-1.376,-.251,3.888,1.377,.577,1.593,0xcec4b4,'concrete',1.187);
+  box(-1.376,-.266,4.961,1.403,.402,.573,0xccc3b6,'concrete',1.349);
+  escapeStair(h,e);
+ });
+ h.at();
+}
+
+// Switchback visible beside the south window. The landing position,
+// flight widths and rail spacing are estimates from the two bearings.
+function escapeStair({box},e){
+ const metal=0x2e3030;
+ for(const x of [-4.666,-4.051])for(const z of [1.748,3.361])box(x,-.208,z,.063,2.11,.063,metal);
+ box(-4.351,1.787,2.536,.838,.094,1.785,metal);
+ box(-1.583,3.563,1.218,1.915,.093,2.538,metal);
+ for(const s of [-1,1]){
+  const z=2.557-s*.457,x=s>0?-3.975:-2.076,y=s>0?1.881:.008;
+  const rise=(s>0?1.775:1.873)/9;
+  for(let i=0;i<9;i++){
+   const u=x+s*(i+.5)*.219,t=y+(i+1)*rise;
+   box(u,t-.045,z,.224,.045,.822,metal);
+   for(const k of [-1,1])box(u,t-.087,z+k*.392,.029,.98,.03,metal);
+  }
+  for(const k of [-1,1])for(const d of [-.142,.875]){
+   const p=(i,v)=>[x+s*(i+.5)*.219,y+(i+1)*rise+d+v,z+k*.391];
+   e.face(p(-.53,0),p(8.06,0),p(8.06,.068),p(-.53,.068),metal);
+  }
  }
- for(const [a,b] of [[-3.586,-1.211],[1.217,4.141]]){
-  wall((a+b)/2,.348,2.104,b-a,1.329,ivory,'Chestnut lattice',(b-a)/1.337,1);
-  box((a+b)/2,1.658,2.083,b-a,.061,.159,ivory);
+ for(const z of [2.622,3.406])box(-2.089,-.193,z,.041,.407,.045,metal);
+ for(const [x,y,z,w] of [[-1.572,3.654,2.49,1.886],[-4.35,1.879,3.397,.816]]){
+  box(x,y+.882,z,w,.056,.054,metal);
+  for(let i=0;i<=10;i++)box(x+w*(i/10-.5),y,z,.03,.891,.035,metal);
  }
- box(.006,.059,2.351,2.196,.146,.39,0xa89e97);
- at(677.213,-26.011,PI);
- wall(1.012,.347,.012,2.012,2.749,ivory,'Chestnut lattice',1.537,2);
+ box(-4.709,2.747,2.536,.057,.063,1.769,metal);
+ box(-.648,4.535,1.247,.056,.054,2.541,metal);
+ for(let i=0;i<=10;i++){
+  box(-4.709,1.867,1.681+.173*i,.036,.903,.036,metal);
+  box(-.648,3.653,.247*i,.041,.887,.041,metal);
+ }
 }
 
 // The two edges visible looking into Chestnut. The pale porch rail
@@ -197,11 +296,12 @@ function chestnutGardens(h,e){
  }
  // The path through the hedge leads to the opening in the lattice.
  // The light drive beyond it is distinct from the dark parking aisle.
- strip(679.624,-26.773,679.966,-30.094,1.057,false);
- strip(680.152,-31.227,681.004,-39.638,1.087,false);
+ strip(679.624,-26.773,679.761,-28.059,1.057,false);
+ strip(679.962,-29.511,681.004,-39.638,1.087,false);
  h.at();
  e.face([679.744,.102,-34.884],[681.529,.102,-34.884],[681.995,.102,-39.48],[680.431,.102,-39.48],0xc7bcae,'concrete',1,2.49);
  e.face([668.183,.109,-43.081],[682.409,.109,-42.159],[682.077,.109,-39.235],[668.117,.109,-40.187],0xdac7b0,'concrete',7.157,1.642);
+ e.paving([667.84,.113,-35.071],[679.782,.113,-35.071],[680.483,.113,-39.472],[667.849,.113,-40.245],0x9f9b97,'asphalt',1.4,.6);
  // Keep the tree on the garden side of the narrow clear walk.
  h.at(679.458,-25.613,1.439);
  box(0,.128,0,1.467,.057,1.317,0x664c33,'concrete',1.327);
@@ -322,45 +422,17 @@ function moranApproach(h,e){
  for(let i=0;i<4;i++)floor(639.241+2.706*i,.114,-36.719,.084,4.682,0xd6d5c8);
 }
 
-// The framed dining shelter ends before the service stair. The west wall
-// has a drainpipe and a lean steel stair, the opposite brick has utility boxes.
+// The exterior stair faces Pine (east-pine.js). The rear drive stays clear.
 function pineApproach(h,e){
- const {at,box,wall,pole,floor}=h;
- const {face}=e;
- const gray=0x78868c,steel=0x474f52;
- at(801.257,-9.829,PI/2-Math.atan(.083));
- wall(22.568,.08,-1.662,4.081,4.884,gray);
- for(const x of [20.568,24.515]){
-  pole(x,.161,-1.522,.062,4.833,ivory,.062,6);
-  for(const y of [1.025,3.735])box(x,y,-1.525,.191,.044,.214,steel);
+ h.at(801.637,-34.544,PI);
+ h.wall(4.59,.076,.003,9.221,4.884,0x78878b);
+ h.at();
+ e.paving([814.056,.113,-31.389],[824.988,.113,-31.389],[825.239,.113,-39.173],[814.779,.113,-39.173],0xc5bbab,'concrete',5.388,3.901);
+ e.paving([803.968,.109,-34.539],[785.911,.109,-34.539],[785.911,.109,-38.744],[804.371,.109,-38.744],0xa5a19e,'asphalt',1.928,.413);
+ // The residential grass strip is .154 m high. Bridge only the two
+ // driveway mouths along the bearing of Pine's first straight reach.
+ for(const [a,b,near,far] of [[-4.19,-3.563,-34.618,-38.694],[3.563,4.19,-31.715,-39.093]]){
+  const pt=(offset,z)=>[806.94-(z+11.6)*5.88/61.943+offset,.16,z];
+  e.paving(pt(a,near),pt(b,near),pt(b,far),pt(a,far),0xeee7d9,'concrete',.36,(near-far)/1.75);
  }
- at(801.637,-34.552,PI);
- wall(4.59,.076,.038,9.21,4.884,gray);
- const start=.332,end=5.543;
- for(let i=0;i<19;i++){
-  const u=start+(end-start)*(i+.5)/19;
-  floor(u,.269+i*.229,.646,.284,1.095,steel);
- }
- box(6.264,4.336,.661,1.588,.138,1.213,steel);
- for(const z of [.15,1.174]){
-  for(const y of [0,.574,1.014])face([start,.142+y,z],[start,.239+y,z],[end,4.497+y,z],[end,4.396+y,z],steel);
-  for(let j=0;j<=5;j++)box(start+(end-start)*j/5,.178+.848*j,z,.054,1.074,.043,steel);
-  box(6.958,.129,z,.071,5.266,.069,steel);
-  box(6.269,5.332,z,1.511,.069,.054,steel);
- }
- at(817.259,-12.394,-.099);
- const p=h.xyz(-4.186,0,-9.395);
- at(p[0],p[2],-.099-PI/2);
- for(const x of [-8.726,-4.773,.327]){
-  box(x,.137,.161,.079,2.794,.08,0x9faaa8);
-  box(x,1.187,.193,.463,.562,.284,0x8c9090);
-  wall(x,1.393,.354,.232,.224,0x465450,'lite');
- }
- for(const x of [-7.676,-5.792]){
-  box(x,3.011,.162,1.009,.731,.329,0xb1ada4);
-  wall(x,3.127,.335,.876,.521,0x66625b,shutterSlats);
- }
- at();
- face([814.154,.113,-31.671],[824.988,.113,-31.671],[825.239,.113,-39.173],[814.892,.113,-39.173],0xc5bbab,'concrete',5.388,3.901);
- face([802.828,.109,-35.221],[785.911,.109,-35.221],[785.911,.109,-38.744],[803.476,.109,-38.744],0xa5a19e,'asphalt',1.928,.413);
 }

@@ -1,6 +1,9 @@
 // Public equipment outside the Nassau frontage. Keep the visual estimates
 // (sign size, mast type and wire spacing) separate from OSM positions.
 import {overhead} from './approaches.js';
+import {valleySignals} from './valley-signals.js';
+import {jeffersonApproaches} from './jefferson-review.js';
+import {jeffersonNorth} from './jefferson-north.js';
 import {meter,parked} from './nassau-furniture.js';
 const {PI,sin,cos,hypot,min,max,atan2,ceil,floor,abs}=Math;
 const grey=0x8f948e,black=0x303439,cream=0xfaf8ed;
@@ -63,11 +66,22 @@ function intersections(g,p,{blades,signals,stops}){
   trunks.push([x,z,.065])
  }
  for(const [,,t,r,a,b,posts,id] of blades){
-  const [[x,z]]=posts;
+  // The two Sylvia Beach Way blades had landed on the sidewalk.
+  // Use the curb edge at the library and the metal post visible
+  // beyond the timber pole by 21 Wiggins.
+  if(id===1612274161){
+   blade(115.029,-272.986,t,a,2.517,.717);
+   blade(115.029,-272.986,r,b,2.841,.682);
+   continue
+  }
+  // Hilltop and State, west shoulder on the north side of the opening.
+  const [x,z]=id===104127612?[52.748,-266.651]:id===440197300?[575.985,-2339.719]:posts[0];
   if(!clear(g,x,z,.13))continue;
   at(x,z);
   pole(0,.134,0,.038,3.16,grey,.035,6);
-  if(id===104082455){
+  if(id===104127612){
+   blade(x,z,t,a,2.681,.708);blade(x,z,r,b,2.973,.683)
+  }else if(id===104082455){
    blade(x,z,r,b,2.302,.721);blade(x,z,t,a,2.657,.79)
   }else if(id===104082456){
    blade(x,z,t,a,2.521,.55);blade(x,z,r+.397,b,2.931,.56)
@@ -84,6 +98,14 @@ function intersections(g,p,{blades,signals,stops}){
  // The skew of each crossing controls the position of the mast arms.
  // At split junctions label the two continuations independently.
  for(const [cx,cz,t,r,a,b,posts,id] of signals){
+  // Valley crosses both carriageways at one junction. Use its four
+  // outside corners once, with short posts on the two median noses.
+  if(id===5604208786)continue;
+  if(id===104094277){
+   const west=signals.find(row=>row[7]===5604208786);
+   valleySignals(g,p,blade,west[6],posts);
+   continue
+  }
   const tint=cz> -387&&cx>-420&&cx<270?black:grey;
   for(const [x,z,s,k] of posts){
    if(!clear(g,x,z,.118))continue;
@@ -117,7 +139,7 @@ function intersections(g,p,{blades,signals,stops}){
  at()
 }
 
-function crossingSigns(g,p){
+function crossingSigns(g,p,mark){
  // Fluorescent advance markers at Stanworth and the Bayard crossing.
  const silhouette=p.plate('walking symbol',280,280,c=>{
   c.fillStyle='#def242';c.strokeStyle='#162729';c.lineWidth=5;c.lineJoin='round';
@@ -130,11 +152,29 @@ function crossingSigns(g,p){
    c.beginPath();for(const [x,y] of chain)c.lineTo(x,y);c.stroke()
   }
  },true);
+ // The advance sign at the high Stanworth steps faces northbound
+ // traffic. Fit its post to the modeled grass verge, clear of the walk.
+ const advance=p.plate('pedestrian ahead',256,127,c=>{
+  c.fillStyle='#def242';c.fillRect(0,0,256,127);c.strokeStyle='#162729';c.lineWidth=6;
+  c.strokeRect(5,5,246,117);p.print(c,'AHEAD',128,68,216,56,'#162729')
+ });
+ const ax=-509.531,az=-637.414,angle=.191;
+ g.at(ax,az,angle);
+ g.pole(0,.121,0,.034,3.171,grey,.032);
+ p.face(advance,0,2.007,.052,.641,.318,.035,grey);
+ g.wall(0,2.363,.062,1.079,1.079,cream,silhouette);
+ // A plain galvanized back. The walking figure belongs on one face.
+ g.at(ax,az,angle+PI);
+ const diamond=(x,y)=>g.xyz(x,2.902+y,.052);
+ g.quad(diamond(-.527,0),diamond(0,-.527),diamond(.527,0),diamond(0,.527),0x989e9d);
+ g.trunks.push([ax,az,.052]);
+ g.at()
  const arrow=p.plate('crossing direction',256,127,c=>{
   c.fillStyle='#def242';c.fillRect(0,0,256,127);c.strokeStyle='#162729';c.lineWidth=6;
   c.strokeRect(5,5,246,117);p.print(c,'↙',128,68,216,102,'#162729')
  });
- for(const [x,z,a,solar] of [[-453.132,-526.785,-1.433,false],[-487.79,-517.479,.149,true]]){
+ for(const [x,z,a,solar] of [[-453.132,-526.785,-1.433,false],[-487.79,-517.479,.149,true],
+                             [130.831,-274.683,-1.463,false],[132.854,-284.931,1.683,false]]){
   if(!clear(g,x,z,.201))continue;
   g.at(x,z,a);
   g.pole(0,.124,0,.036,solar?3.819:3.02,grey,.033);
@@ -166,13 +206,15 @@ function crossingSigns(g,p){
  p.standard(17.92,-780.287,PI-.114,twenty,.549,.718,2.332);
  // Looking west at Community Park South, June 2026. The school
  // warning precedes the path, the state law reminder is by the steps.
- const school=(key,text)=>p.plate(key,240,352,c=>{
+ const school=(key,text)=>p.plate(key,240,text?352:240,c=>{
   c.lineJoin='round';c.lineCap='round';c.lineWidth=6;
   c.strokeStyle='#242927';c.fillStyle='#e1f332';
   c.beginPath();c.moveTo(120,5);c.lineTo(232,103);c.lineTo(232,237);
   c.lineTo(8,237);c.lineTo(8,103);c.closePath();c.fill();c.stroke();
-  c.fillRect(28,256,184,88);c.strokeRect(28,256,184,88);
-  p.print(c,text,120,301,155,text==='AHEAD'?42:72,'#242927');
+  if(text){
+   c.fillRect(28,256,184,88);c.strokeRect(28,256,184,88);
+   p.print(c,text,120,301,155,text==='AHEAD'?42:72,'#242927')
+  }
   for(const [x,y,t] of [[92,113,.73],[151,89,1]]){
    c.fillStyle='#242927';
    c.beginPath();c.arc(x,y,15*t,0,PI*2);c.fill();
@@ -184,6 +226,8 @@ function crossingSigns(g,p){
   }
  },true);
  const ahead=school('school crossing','AHEAD'),turn=school('school arrow','↙');
+ jeffersonApproaches(g,p,school);
+ g.withSeed(801233,()=>jeffersonNorth(g,p,mark,school,silhouette,arrow));
  for(const [x,z,angle,key] of [[33.313,-1212.979,2.023,ahead],
                               [982.68,-6.799,1.091,ahead],[903.92,-6.72,1.341,turn],
                               [644.573,6.886,-1.96,turn]]){
@@ -343,7 +387,8 @@ function parking(g,p,{curbside},mark){
   if([-1.54,0,1.54].every(s=>clear(g,...local(a,b,t,s),.96))){
    // The approach to the paired church doors at Maclean is clear in
    // June 2026. Preserve the parking choices farther up the street.
-   if(a< -170&&a> -177&&b< -300&&b> -306 || // Walk to First Baptist
+   if(a>1155&&a<1212&&b> -373&&b< -362 || // Hamilton turn lanes at Harrison
+      a< -170&&a> -177&&b< -300&&b> -306 || // Walk to First Baptist
       a>11&&a<15&&abs(b+553.67)<3 ||
       a>15&&a<21&&abs(b+663.745)<3 || // Camera beside Lytle
       a>16&&a<23&&b< -777&&b> -797 || // Open forecourt at 248
@@ -401,6 +446,51 @@ function southTulane(g,p){
  g.at()
 }
 
+// Wiggins at the east outlet of Sylvia Beach Way. The two poles
+// nearest the camera are visible looking in opposite directions.
+// Continue the span toward the crossing. Wire heights are estimates.
+function wigginsStreet(g,p){
+ const {at,pole,trunks}=g;
+ overhead(g,p,[[84.21,-269.755,10.864],[107.709,-272.224,10.596],[133.842,-275.012,10.21]]);
+ at(84.21,-269.755,-.108);
+ for(const s of [-1,1])pole(-.116,.077,s*.211,.063,3.643,0x999c96,.059,6);
+ // The advisory marker sits on the opposite curb on the approach
+ // to Witherspoon. The exact bends in its arrow are approximate.
+ const bend=p.plate('Wiggins advisory',256,368,c=>{
+   c.fillStyle='#ecbd39';c.lineJoin='round';c.strokeStyle='#232727';c.lineWidth=5;
+   c.beginPath();c.moveTo(128,5);c.lineTo(251,128);c.lineTo(128,251);
+   c.lineTo(5,128);c.closePath();c.fill();c.stroke();
+   c.fillRect(51,254,154,108);c.strokeRect(51,254,154,108);
+   c.lineWidth=19;c.beginPath();c.moveTo(101,192);c.lineTo(101,141);
+   c.lineTo(151,108);c.lineTo(151,81);c.stroke();
+   c.fillStyle='#232727';c.beginPath();c.moveTo(123,91);
+   c.lineTo(151,55);c.lineTo(179,91);c.closePath();c.fill();
+   p.print(c,'15',128,293,115,61,'#232727');
+   p.print(c,'M.P.H.',128,341,115,26,'#232727')
+ },true);
+ at(83.612,-279.734,1.673);
+ pole(0,.136,0,.036,3.145,grey,.034,6);
+ g.wall(0,1.873,.062,.944,1.357,cream,bend);
+ at(83.612,-279.734,1.673+PI);
+ g.wall(0,1.873,.052,.944,1.357,0x959993,bend);
+ trunks.push([83.612,-279.734,.066]);
+ const x=104.53,z=-268.258;
+ at(x,z,-2.544);
+ pole(0,.091,0,.043,3.213,grey,.034,6);
+ p.face(p.doNotEnter,0,2.113,.063,.704,.704,.027);
+ // Sylvia Beach Way carries vehicles north out to Wiggins here.
+ at(x,z,-1.51);
+ p.face(p.oneWay,0,2.941,.059,.816,.291,.026);
+ at(x,z,PI-1.51);
+ p.face(p.alleyArrow,0,2.941,.059,.816,.291,.026);
+ trunks.push([x,z,.064]);
+ at(115.029,-272.986);
+ pole(0,.114,0,.043,3.044,grey,.034,6);
+ trunks.push([115.029,-272.986,.067]);
+ p.standard(147.47,-276.642,-1.428,p.speed,.558,.728,2.013);
+ at()
+}
+
 export function roadside(g,p,paint,mark){
  intersections(g,p,paint);
  // The exit across from Franklin Avenue is one way toward Moore.
@@ -420,7 +510,8 @@ export function roadside(g,p,paint,mark){
  g.pole(499.189,.127,-709.974,.138,10.61,0x705740,.104,8);
  g.pole(499.052,.128,-709.907,.055,4.282,grey,.056,6);
  g.trunks.push([499.189,-709.974,.174]);
- crossingSigns(g,p);
+ crossingSigns(g,p,mark);
+ wigginsStreet(g,p);
  southTulane(g,p);
  transit(g,p,paint);
  utilities(g,p,paint);

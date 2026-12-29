@@ -1,0 +1,107 @@
+{
+  "id": "cuyler-x-03",
+  "name": "Cuyler Road from Walnut Lane to Ewing Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        747.908,
+        -1708.7
+      ],
+      [
+        762.74,
+        -1707.81
+      ],
+      [
+        873.51,
+        -1701.87
+      ],
+      [
+        892.49,
+        -1700.79
+      ],
+      [
+        895.35,
+        -1700.63
+      ],
+      [
+        900.26,
+        -1700.35
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    805.006,
+    -1705.62,
+    4.677482395344803,
+    0.06981317007977318
+  ],
+  "marker": [
+    805.006,
+    -1705.62
+  ],
+  "offset": [
+    -8,
+    -54
+  ],
+  "label": "Ewing approach",
+  "scope": "The unmarked crossing at Walnut and the straight east to the zebra at Ewing.",
+  "remaining": "The northern frontage at 84 is blurred. The street bends slightly at the junction, and foliage hides the far left of the crossing from 100. The angle and spacing of the eleven visible bars are estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 100 the short double yellow leads to the east stop. A gray house stands across Ewing behind a white fence.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zVFKgPOrrtpxx7tcQveuQQ&heading=72&pitch=-2&fov=82"
+    },
+    {
+      "label": "The closer view at 100 resolves eleven visible bars in a skewed row, the white stop bar and the two gutter drains.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zVFKgPOrrtpxx7tcQveuQQ&heading=72&pitch=-4&fov=47"
+    },
+    {
+      "label": "At 76 both stop lines are on Walnut. A pair of street blades stands at the near right corner while Cuyler continues unmarked.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=laJsllk5BhafDE7hGL-eww&heading=72&pitch=-1&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        805.006,
+        -1705.62,
+        4.677482395344803,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DI-NCn-OsDDPWygtVrNQLA&heading=72&pitch=4&fov=90",
+      "observation": "Open lawn and a small tree separate two drives on the right. A hedge and tall trees narrow the view to the left, where the nearest frontage is blurred. A stop sign is visible by a white fence ahead.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        805.006,
+        -1705.62,
+        1.53588974175501,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DI-NCn-OsDDPWygtVrNQLA&heading=252&pitch=4&fov=90",
+      "observation": "Two dense tree canopies and a trimmed hedge mark the far end of the block. Cuyler continues through Walnut without visible bars. A dark drive and pale low house stand to the right.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Replaced six parallel bars at Ewing with eleven in an angled row. Added the short yellow pair, plain stop back and drains. Continued lawn between the mapped garden entrances.",
+  "files": [
+    "cuyler-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "ewing-street.js"
+  ],
+  "nextReview": "Check the white fence and hedge return facing the mouth of Cuyler from the north approach on Ewing."
+}

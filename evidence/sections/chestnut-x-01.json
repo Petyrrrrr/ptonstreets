@@ -1,0 +1,79 @@
+{
+  "id": "chestnut-x-01",
+  "name": "Chestnut Street north of the porch row",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        691.979,
+        -91.774
+      ],
+      [
+        699.916,
+        -179.466
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    694.385,
+    -128.845,
+    -0.08726646259971647,
+    0.05235987755982988
+  ],
+  "marker": [
+    694.385,
+    -128.845
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "East bays",
+  "scope": "East curb parking, poles and narrow lawns opposite the raised stoops. Both directions show the white bay corners.",
+  "remaining": "Lengths are estimated from the perspective views. Some drives and the hydrant cap are generalized. Parked vehicles are illustrative.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "White bay corners, power lines and the 20 mph plate",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3mm0sztq1Y6lgeSdf6NLXA&heading=168&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        694.385,
+        -128.845,
+        -0.08726646259971647,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0-A88CTka-n7-xYVjAgoXg&heading=345&pitch=3&fov=86",
+      "observation": "Red hydrant with silver top by a pale trunk on the left. White L and T parking lines at right under overhead cables and a utility pole. Raised stoops close to a narrow walk.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        694.385,
+        -128.845,
+        3.0543261909900763,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0-A88CTka-n7-xYVjAgoXg&heading=165&pitch=3&fov=86",
+      "observation": "East-side white bays continue toward Nassau past a dark wood pole. Dark shutters above a white porch on left, pale yellow porch and big tree on right. No center line.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Marked the parking run with L and T corners. Added east-side wiring and the hydrant on the west verge. Added the 20 mph plate by the west walk.",
+  "files": [
+    "chestnut-review.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "roadside.js"
+  ],
+  "nextReview": "Check the exact bay break beside the fire hydrant."
+}

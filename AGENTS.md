@@ -1,12 +1,12 @@
 # Working on Princeton Walk
 
-This expanded checkout contains the original 396 m Palmer Square route, both directions of Nassau Street and the neighborhood to the north. Improve how recognizable the street is from a moving pedestrian’s viewpoint. Preserve the original 17 sections, real shop order, and clear distinctions between measured features, visual estimates and background scenery. Work within the 100 sections unless asked to expand them. See [the field guide](evidence/nassau-network.md) for the street and terrain pipeline.
+This expanded checkout contains the original 396 m Palmer Square route, both directions of Nassau Street and the neighborhood to the north. Improve how recognizable the street is from a moving pedestrian’s viewpoint. Preserve the original 17 sections, real shop order, and clear distinctions between measured features, visual estimates and background scenery. Preserve the first 100 stations and their camera pairs. Work within the current sections unless asked to expand them. See [the field guide](evidence/nassau-network.md) for the street and terrain pipeline.
 
 ## Start here
 
 For a multi-area [detail pass](DETAILS.md), keep the existing walking boundary and repeat the workflow below for each block. If asked simply to contribute, take one small, evidence-backed task through verification. Do not wait for a project briefing.
 
-1. Check `git status --short --branch`. Keep unrelated edits intact. Work on a separate branch or in an isolated checkout per agent. For detail work, branch from the expanded walk on `nassau/walk-network` while `main` still contains only the original 17 sections.
+1. Check `git status --short --branch`. Keep unrelated edits intact. Work on a separate branch or in an isolated checkout per agent. For detail work, branch from the latest expanded walk. Check `evidence/checks.json` for the station count.
 2. Use Node 24 and npm. No install, API keys, Blender, prior chat or external cache is needed to run the walk or tests. From the root run
 
    ```sh

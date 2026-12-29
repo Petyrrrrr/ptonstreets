@@ -1,0 +1,103 @@
+{
+  "id": "albert-x-02",
+  "name": "Albert Way court and the Franklin approach",
+  "label": "Albert court",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        99.1013,
+        -832.3589
+      ],
+      [
+        98.56,
+        -817.46
+      ],
+      [
+        96.68,
+        -765.57
+      ],
+      [
+        96.56,
+        -762.47
+      ],
+      [
+        96.47,
+        -759.48
+      ],
+      [
+        95.81,
+        -739.23
+      ],
+      [
+        95.7104,
+        -737.5326
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    96.4,
+    -785.972,
+    3.106686,
+    0.05236
+  ],
+  "marker": [
+    97.4178,
+    -785.9346
+  ],
+  "offset": [
+    37,
+    22
+  ],
+  "scope": "The shared court, the two short brick walk bands farther south and the connection toward the Franklin Avenue crossing.",
+  "remaining": "Paving widths and the panel sequence are estimates. Benches, bicycles, planted islands and door details are incomplete. The Franklin crossing remains a separate feature.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Planter beds beside the passage from 201",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mRT0t99pyszvSblp6nO1_g&heading=342&pitch=3&fov=75"
+    },
+    {
+      "label": "The passage from the garage side",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Sc-lHjqo8c4bJtviI_OjJQ&heading=162&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        96.4,
+        -785.972,
+        3.106686,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jTuhxXzwUMbcbi7IiYEgQw&heading=162&pitch=3&fov=86",
+      "observation": "Blue accessible parking paint is on the left and a striped yellow strip on the right. An arrow leads toward brick crossings and a low speed limit sign showing 10, then a second arrow toward Franklin.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        96.4,
+        -785.972,
+        -0.034907,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jTuhxXzwUMbcbi7IiYEgQw&heading=342&pitch=3&fov=86",
+      "observation": "Pale paving alternates with red brick bands under the windows. Black posts, planted strips and a yellow curb line the right. A furnished plaza and bike racks sit on the left. A bridge with two window tiers spans the street beyond.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Laid pale court paving with transverse brick bands, bollards and yellow curb edges. Added the blue accessible space, opposite yellow hatching, forward arrows and the 10 sign. Replaced two sets of zebra bars with bordered brick walks.",
+  "files": [
+    "carnahan-albert.js",
+    "road-markings.js",
+    "nassau-avalon.js"
+  ],
+  "nextReview": "Measure the alignment of the two paved islands against the south-facing accessible bay and the nearest brick walk."
+}

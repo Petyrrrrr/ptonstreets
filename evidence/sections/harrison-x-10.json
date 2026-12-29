@@ -1,0 +1,203 @@
+{
+  "id": "harrison-x-10",
+  "name": "North Harrison at the Terhune Road signals",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1046.7877,
+        -1460
+      ],
+      [
+        1041.92,
+        -1489.65
+      ],
+      [
+        1041.4926,
+        -1492.37
+      ],
+      [
+        1040.33,
+        -1499.77
+      ],
+      [
+        1040.0868,
+        -1501.32
+      ],
+      [
+        1038.61,
+        -1510.73
+      ],
+      [
+        1038.574,
+        -1510.96
+      ],
+      [
+        1034.0387,
+        -1539.95
+      ],
+      [
+        1033.28,
+        -1544.8
+      ],
+      [
+        1024.3815,
+        -1599.51
+      ],
+      [
+        1024.24,
+        -1600.38
+      ],
+      [
+        1025.59,
+        -1615.88
+      ]
+    ],
+    [
+      [
+        1060.7605,
+        -1460
+      ],
+      [
+        1056.171,
+        -1489.65
+      ],
+      [
+        1055.75,
+        -1492.37
+      ],
+      [
+        1054.2535,
+        -1499.77
+      ],
+      [
+        1053.94,
+        -1501.32
+      ],
+      [
+        1052.2708,
+        -1510.73
+      ],
+      [
+        1052.23,
+        -1510.96
+      ],
+      [
+        1045.61,
+        -1539.95
+      ],
+      [
+        1044.575,
+        -1544.8
+      ],
+      [
+        1032.9,
+        -1599.51
+      ],
+      [
+        1032.5115,
+        -1600.38
+      ],
+      [
+        1025.59,
+        -1615.88
+      ]
+    ]
+  ],
+  "radius": 4.85,
+  "pose": [
+    1038.324,
+    -1523.634,
+    0.15707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1038.324,
+    -1523.634
+  ],
+  "offset": [
+    -75,
+    1
+  ],
+  "label": "Terhune",
+  "scope": "Both carriageways at the Terhune Road signal and their merge beyond the last houses. The west side has June 2026 views in both directions. The east side pair predates the apartment building.",
+  "remaining": "A 6.4 m carriageway cannot fit all three observed inbound lanes. The patio rise is estimated at about 0.75 m above the lawn. The stone edging length, turn lanes, signs, fence and office frontage are approximate. The 2021 views do not establish current northbound markings.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The east approach in winter shows a solid edge stripe, short diagonal marks along the median and a dark path by a low brown office.",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9Z3dzdv5-7FFXy-3bpBiGw&heading=328&pitch=4&fov=90"
+    },
+    {
+      "label": "Looking south along the east side, zebra crossings and signal arms face a wooded corner before the apartments were built.",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9Z3dzdv5-7FFXy-3bpBiGw&heading=148&pitch=4&fov=90"
+    },
+    {
+      "label": "South from 392, hatching reaches the broken drive lines. Across the median a left arrow and ONLY serve the open turn pocket.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3YAreCjH6ep7IcVTG31CfQ&heading=151&pitch=1&fov=82"
+    },
+    {
+      "label": "North from 392, the western buffer reaches a green strip and two posts before the zebra. The median sign separates left turns from through and right traffic.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3YAreCjH6ep7IcVTG31CfQ&heading=331&pitch=1&fov=82"
+    },
+    {
+      "label": "The four-storey short face turns along Terhune Road with alternating dark and ochre bays at the corner.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=341df1iTnNphK8v1pvmBaA&heading=104&pitch=9&fov=85"
+    },
+    {
+      "label": "A low stone edge returns along Terhune beside the raised patio. The larger tree stands near that corner.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=341df1iTnNphK8v1pvmBaA&heading=104&pitch=0&fov=80"
+    },
+    {
+      "label": "Across the intersection from 398 the inbound side has three motor lanes.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=341df1iTnNphK8v1pvmBaA&heading=331&pitch=-3&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1038.324,
+        -1523.634,
+        0.15707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=odWdfniL1-dlWNlBLYDhfQ&heading=331&pitch=4&fov=90",
+      "observation": "Short white dashes and a bicycle symbol lead toward the divided road’s end. A board fence follows the houses on the left and a footpath borders the office lawn across the median.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1038.324,
+        -1523.634,
+        3.2986722862692828,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=odWdfniL1-dlWNlBLYDhfQ&heading=151&pitch=4&fov=90",
+      "observation": "The apartments stand across the junction on the left. Broad zebra crossings surround the signals. A three-arrow sign on the right assigns left, through and right movements to separate lanes.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Compared the crossing bars, signal arms and break in the median from both sides. Carried the western cycle markings, two posts and the short green strip to the south side of the signal. Kept the present apartment footprint. The December 2021 view still shows woods here, so the older 2015 height grid cannot establish the new roof. The June 2026 views from 377 and 398 guide the four-storey shell, stacked bays and low stone edge returning east along Terhune.",
+  "files": [
+    "harrison-review.js",
+    "harrison-terhune.js",
+    "gardens.js",
+    "east-harrison-lane.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "From the eastern sidewalk north of Terhune, measure the width between the west curb and the median at the three inbound arrows."
+}

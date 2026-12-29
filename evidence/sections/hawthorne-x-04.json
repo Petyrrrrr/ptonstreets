@@ -1,0 +1,86 @@
+{
+  "id": "hawthorne-x-04",
+  "name": "Hawthorne Avenue above Linden Lane",
+  "label": "Linden end",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1002.2471,
+        -447.4505
+      ],
+      [
+        1002.97,
+        -447.4
+      ],
+      [
+        1105.0284,
+        -440.7425
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1045.393,
+    -446.961,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    1045.2416,
+    -444.6425
+  ],
+  "offset": [
+    16,
+    39
+  ],
+  "scope": "The west end of the detached eastern block. This August 2011 pair predates the September 2019 crossing view from Linden and the June 2026 east end.",
+  "remaining": "The available west view is partly blurred. The age of the pair limits confidence in the trim, planting and pole positions. The awnings could have changed.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Later view of the mouth from Linden",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4BWOK4JEMWJaX1954mRosg&heading=162&pitch=4&fov=90"
+    },
+    {
+      "label": "Same stretch from the east end",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LcIRNaKKIA4l-YUUrD9WRw&heading=254&pitch=3&fov=86",
+      "date": "Jun 2026"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        1045.393,
+        -446.961,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-dm1owYgxYa32H1k2q5AjA&heading=74&pitch=3&fov=86",
+      "observation": "A white upper floor with dark shutters, brick steps and retaining wall line the left. The street is unmarked. A clipped hedge and timber utility poles follow the walk to the right.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        1045.393,
+        -446.961,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-dm1owYgxYa32H1k2q5AjA&heading=254&pitch=3&fov=86",
+      "observation": "The white crossing follows a short pair of yellow lines and a stop by a tree at Linden. The right lawn rises to a brick base with a light upper floor. A large area at left is blurred.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Added a short yellow pair and stop before the existing Linden crossing. Added utility spans, curbside trees and a clipped hedge. Retained the earlier reconstruction at 246 and 248.",
+  "files": [
+    "school-avenues.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Find a recent eastbound view from the corner of Linden to compare the upper porches with the earlier pair."
+}

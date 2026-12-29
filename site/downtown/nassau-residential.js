@@ -1,9 +1,10 @@
+import {tulaneLot} from './nassau-tulane.js';
 import {vandeventerLot} from './nassau-vandeventer.js';
 
 import {walkup} from './nassau-porches.js';
 
-// Specific cues from the Park Place (2019), Madison (2011), Wiggins
-// (2023) and North Tulane (2026) camera pairs. Street-facing colors
+// Specific cues from the Park Place (2019), Madison (2011) and Wiggins
+// (2023) camera pairs. Street-facing colors
 // and the assignment of individual features to nearby lots are estimates.
 const {sin,cos,PI,min,max}=Math;
 const white=0xf2ecdd,iron=0x2b302e,clay=0xa4513f,green=0x335040;
@@ -26,9 +27,6 @@ export const houseDetails={
  491157301:{tone:0xdedcc9,shutter:white,balustrade:true},
  491157304:{tone:0xeddbc0,enclosed:true},
  491157305:{tone:0xe5e1d4,balustrade:true},
- // North Tulane
- 491157341:{tone:0xeec6ad,brick:true,dormer:true,balustrade:true},
- 491157336:{tone:0xf5e4a4,shutter:green,balustrade:true},
  // Wiggins
  491157295:{tone:0x859fa9,balustrade:true,dormer:true},
  491157294:{tone:0x9d7c66,balustrade:true},
@@ -38,15 +36,8 @@ export const houseDetails={
 };
 
 export function specialLot(g,row){
- if(vandeventerLot(g,row))return true;
+ if(vandeventerLot(g,row)||tulaneLot(g,row))return true;
  const [id,,x,z,angle,w,d,h,peak]=row;
- if(id===491157339){
-   // The mapped duplex had been demolished by February 2024.
-   vacantLot(g);return true
- }
- if(id===491157334){
-   garages(g,x,z,angle,w,d,h,peak);return true
- }
  if(id===491157346){
    g.level(125.97,-118.136,()=>springMansard(g,x,z,angle,w,d,h));
    return true
@@ -56,86 +47,6 @@ export function specialLot(g,row){
    return true
  }
  return false
-}
-
-function vacantLot(g){
- const {at,body,floor,box,wall,pole,canvas}=g;
- const mesh=canvas('North Tulane chain link',256,256,c=>{
-   c.strokeStyle='#bcc3bd';c.lineWidth=1.87;
-   for(let j=-8;j<=8;j++)for(const s of [-1,1]){
-     c.beginPath();c.moveTo(j*32,0);c.lineTo(j*32+s*256,256);c.stroke()
-   }
- },'leaf');
- const x=134.89,z=-174.423;
- at(x,z,PI/2+.019);
- floor(0,.056,-15.54,40.277,31.104,0xbfb8a3,'concrete',8.417,7.054);
- floor(2.77,.071,-18.19,32.746,27.311,0x85877d,'asphalt',6.113,4.584);
- for(let i=0;i<12;i++)floor(1.044+3.109*i-18.165,.078,-24.167,.086,5.694,0xa8aaa0);
- function fence(w){
-   const n=Math.ceil(w/2.589);
-   wall(0,.115,.041,w,1.791,0xfdfbe5,mesh,w/1.272,1.395);
-   for(let j=0;j<=n;j++)pole(w*(j/n-.5),.063,.011,.037,1.894,0x737b79,.042,6);
-   for(const y of [.155,1.887])box(0,y,.04,w,.044,.044,0x8b948e)
- }
- fence(38.741);
- for(const side of [-1,1]){
-   const [a,,b]=g.xyz(side*19.37,0,-7.745);
-   at(a,b,side<0?0:PI);
-   fence(15.384);
-   at(x,z,PI/2+.019)
- }
- for(const u of [-12.338,.177,13.817]){
-   box(u,.989,.081,.718,.486,.043,white);
-   wall(u,1.306,.114,.719,.131,0xae583f);
-   for(let i=0;i<3;i++)wall(u,1.089+.061*i,.116,.416,.026,0x353d3c)
- }
- at()
-}
-
-function garages(g,x,z,a,w,d,h,peak){
- const {at,box,wall,body,light,windowsInRow,arch,cornice}=g;
- at(x,z,a);
- const half=w/2;
- g.level(x,z,()=>{
-   body(w,d,3.149,0xf1d5ae,'brickwork');
-   body(w,d,h,0xdac9a8,g.siding,{y:3.149});
-   box(0,3.019,.082,w+.082,.231,.276,white);
-   cornice(-half,half,h-.108,white,.287);
-   g.pitched(-half,half,h,peak,d,0x746d62,{over:.166,end:0xd8c7a9,key:'masonry'});
- });
- for(const side of [-1,1]){
-   const u=side*w*.258;
-   g.floor(u,.096,2.872,3.129,5.921,0xb7b0a2,'concrete',1.766,3.462);
-   box(u,.138,.044,3.261,2.504,.227,white);
-   for(let i=0;i<5;i++)for(let j=0;j<4;j++){
-     const v=u+.751*(j-1.5),y=.223+.477*i;
-     wall(v,y,.183,.704,.423,0xb4b0a4);
-     wall(v,y+.024,.199,.631,.364,i===4?0x475655:white)
-   }
-   g.level(x,z,()=>{
-     for(const y of [3.641,6.412])
-       windowsInRow(u,4.997,y,1.788,2,y<4?1:3,{shutter:iron,inset:.173});
-     box(u,h-.039,-1.166,2.986,1.086,2.615,0xd9cbb7,g.siding,1.296);
-     arch(u,h+1.022,.182,1.481,white,{rise:.878,width:.122,fill:0xe2d8bf,steps:13,depth:.066});
-     light(u,h+.039,1.016,.991,2,.174);
-     arch(u,h+1.036,.217,.511,white,{rise:.423,width:.082,rays:4,steps:10});
-     for(let j=0;j<13;j++){
-       const p=(k,z)=>g.xyz(u+1.611*cos(k*PI/13),h+1.028+1.033*sin(k*PI/13),z);
-       g.quad(p(j,.307),p(j+1,.307),p(j+1,-3.703),p(j,-3.703),0x6e695d)
-     }
-   });
- }
- light(0,.182,1.082,2.291,10);
- box(0,2.475,.274,1.622,.193,.692,white);
- for(const side of [-1,1]){
-   const [u,,v]=g.xyz(side*half,0,-d/2);
-   at(u,v,a+side*PI/2);
-   g.level(x,z,()=>{
-     for(let i=0;i<3;i++)windowsInRow(0,d,.987+2.662*i,1.672,4,i+2)
-   });
-   at(x,z,a)
- }
- at()
 }
 
 // The low row opposite the market has two concrete flights. The left

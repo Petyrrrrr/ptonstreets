@@ -41,16 +41,30 @@ function lowTerrace(g){
      body(w,d,eave,0xd29d7b,'redbrick');
      pitched(-w/2,w/2,eave,peak,d,slate,{end:white,endKey:g.siding,key:'masonry',over:.272});
      box(0,eave-.147,.158,w+.392,.169,.316,white);
+     box(0,0,-d/2,w+.068,.46,d+.068,stone,'concrete',2.2);
+     for(let c=0;c<Math.max(1,n/2);c++){
+       const cx=(c+.5-Math.max(1,n/2)/2)*(w/Math.max(1,n/2));
+       box(cx,peak-.28,-d*.52,.52,1.18,.52,0xbe8668,'redbrick',1.9);
+       box(cx,peak+.86,-d*.52,.61,.1,.61,stone);
+     }
    });
    const span=w/n;
    for(let i=0;i<n;i++){
      const mid=span*(i+.5-n/2),s=i%2?1:-1,door=mid-s*2.276;
      light(door,.434,1.201,2.284,10);
+     wall(door+s*.78,2.08,.062,.11,.24,metal);
+     wall(door+s*.78,2.14,.076,.08,.12,0xf6e6b8);
      wall(mid+.219*s,1.141,.029,2.596,1.431,white);
+     box(mid+.219*s,1.03,.085,2.68,.11,.2,stone);
+     box(mid+.219*s,2.62,.075,2.66,.12,.16,stone);
      for(let j=-1;j<=1;j++)light(mid+.219*s+j*.813,1.112,.841,1.512,4);
      light(mid+s*2.852,1.094,1.031,1.568,3);
+     box(mid+s*2.852,.99,.08,1.16,.1,.18,stone);
      box(door,2.819,.516,1.834,.126,1.181,white);
+     box(door,2.93,.516,1.92,.07,1.24,slate);
+     for(const b of [-1,1])box(door+b*.76,2.46,.42,.08,.38,.92,white);
      box(door,.006,.683,1.587,.428,1.381,stone);
+     box(door,.006,1.44,1.587,.22,.34,stone);
      const [u,,v]=xyz(door,0,1.329);
      g.path([[u,v],[u-.211,-727.73+(u-35)*.019]],1.083,{height:.043,color:0xd4cbb9});
      for(const step of [-1,1]){
@@ -62,7 +76,15 @@ function lowTerrace(g){
      at(x,z,a);
      const [u,,v]=xyz(s*w/2,0,-d/2);
      at(u,v,a+s*PI/2);
-     for(const j of [-1,1])light(j*2.131,1.086,1.113,1.551,3);
+     for(const j of [-1,1]){
+       light(j*2.131,1.086,1.113,1.551,3);
+       box(j*2.131,.98,.078,1.24,.11,.18,stone);
+       box(j*2.131,2.65,.065,1.26,.12,.14,stone);
+     }
+     for(let k=-2;k<=2;k++){
+       const [px,,pz]=xyz(k*1.45,0,.72);
+       g.plant(px,pz,.44,.52,k%2?0x6d844b:0x7e9255,5);
+     }
      g.level(x,z,()=>wall(0,4.041,.045,.638,.417,metal))
    }
    at(x,z,a);
@@ -129,7 +151,7 @@ function block(g,w,d,y,h,{tone=brick,key='redbrick',hip=0,solar=false,cut=0}={})
 }
 
 function bays(g,win,w,n,{high=4,base=3.706,lap=false,door=-1,tower=false}={}){
- const {wall,floor,light}=g,step=w/n;
+ const {wall,floor,light,box}=g,step=w/n;
  const top=base+3.136*(high-1);
  // A wing has level upper sills. Doors and the short stone base meet
  // the local grade separately in each ground-floor bay.
@@ -137,11 +159,15 @@ function bays(g,win,w,n,{high=4,base=3.706,lap=false,door=-1,tower=false}={}){
  if(lap){
    const h=top-base-3.117;
    wall(0,base+3.106,.024,w,h,blue,g.siding,w/1.287,h/1.287);
-   wall(0,base+3.036,.052,w,.177,white)
+   wall(0,base+3.036,.052,w,.177,white);
+   box(0,base+2.98,.08,w+.04,.07,.12,cream);
  }
+ // Horizontal rustication joints across the cast-stone base and cornice trim.
+ for(const ry of [1.18,2.36])wall(0,ry,.032,w,.036,0xc9bea7);
  for(const y of [base-.143,top-.182]){
    wall(0,y,.138,w,.222,white);
-   floor(0,y,.058,w,.165,cream)
+   floor(0,y,.058,w,.165,cream);
+   box(0,y-.055,.075,w+.04,.065,.14,stone);
  }
  const origin=g.levelAt?.();
  for(let i=0;i<n;i++){
@@ -151,19 +177,39 @@ function bays(g,win,w,n,{high=4,base=3.706,lap=false,door=-1,tower=false}={}){
    const head=base+rise-.221;
    g.level(u,v,()=>{
      wall(x,0,.041,step,.539,stone);
+     box(x,.539,.056,step,.075,.09,cream);
      if(i===door){
        const h=Math.max(1.934,Math.min(2.675,head-.476));
        light(x,.193,1.352,h,8,.062);
-       wall(x,h+.204,.079,1.688,.163,white)
+       wall(x,h+.204,.079,1.688,.163,white);
+       box(x,h+.34,.11,1.82,.1,.22,cream);
+       for(const s of [-1,1])wall(x+s*.92,h-.38,.08,.11,.22,metal);
      }else{
        const sill=Math.max(.546,Math.min(1.317,.877+rise*.506));
-       win(x,sill,i,.072,1.556,Math.max(1.346,Math.min(2.188,head-sill-.099)))
+       const wh=Math.max(1.346,Math.min(2.188,head-sill-.099));
+       win(x,sill,i,.072,1.556,wh);
+       box(x,sill-.09,.09,1.68,.1,.14,stone);
+       box(x,sill+wh+.01,.085,1.66,.13,.11,cream);
      }
    });
-   for(let j=1;j<high;j++)win(x,base+.547+3.136*(j-1),i*3+j);
+   for(let j=1;j<high;j++){
+     const wy=base+.547+3.136*(j-1);
+     win(x,wy,i*3+j);
+     box(x,wy-.085,.082,1.62,.09,.12,stone);
+     box(x,wy+2.04,.078,1.64,.12,.1,white);
+     // Subtle Juliet balcony iron railing on alternating upper center bays.
+     if(j===1&&!tower&&n>=7&&(i===Math.floor(n/2)||i===1||i===n-2)){
+       box(x,wy-.03,.17,1.58,.04,.04,metal);
+       box(x,wy+.62,.17,1.62,.045,.055,metal);
+       for(let r=-4;r<=4;r++)wall(x+r*.18,wy-.01,.17,.025,.64,metal);
+     }
+   }
    if(i%2===1)wall(x-step/2,0,.058,.074,base-.226,stone)
  }
- if(tower)for(const s of [-1,1])wall(s*(w/2-.144),base,.064,.227,top-base,white)
+ if(tower)for(const s of [-1,1]){
+   wall(s*(w/2-.144),base,.064,.227,top-base,white);
+   box(s*(w/2-.144),top-.24,.09,.32,.14,.18,white);
+ }
 }
 
 function dormers(g,win,u,v,a,atY,centers,style=0){
@@ -200,11 +246,16 @@ function front(g,win){
  for(const s of [-1,1]){
    wall(s*2.513,.096,.223,.514,2.564,white);
    g.box(s*2.517,2.584,.183,.672,.159,.286,stone);
+   g.box(s*2.517,1.86,.29,.16,.34,.14,metal);
+   wall(s*2.517,1.92,.365,.1,.2,0xf6e6b8);
+   g.pot(s*3.15,.15,.65,{base:.12,tub:0x4b4a46,foliage:0x607a44,flowers:true});
    for(const i of [1.283,2.173])wall(s*i,2.599,.232,.066,i===1.283?.762:.286,white)
  }
  g.picture(0,.372,.172,4.394,2.195,0xb1bbb3,'office',3,.753,0,1);
  for(const x of [-2.161,-1.066,0,1.066,2.161])wall(x,.244,.249,.103,2.347,white);
  wall(0,2.533,.244,4.771,.127,white);
+ g.box(0,3.62,.24,3.1,.34,.08,metal);
+ g.text('AVALON PRINCETON',0,3.68,.29,2.72,.21,white,'600 84px Arial');
  g.addShop('Avalon Princeton','100 Albert Way',-5.862,5.862,.288);
  g.landmarks.avalonArch=xyz(0,3.512,.219);
  // White paired surrounds, two gabled dormers over the central part.
@@ -302,16 +353,67 @@ function eastBuilding(g,win){
      bays(g,win,34.684,10,{door:4})
    });
  }
- g.level(...position(56.174,-71.797),()=>{
-   station(g,56.174,-71.797);
-   g.box(0,4.859,0,15.817,5.367,4.281,blue,g.siding,1.287);
-   g.box(0,10.216,0,15.852,.254,4.45,slate);
-   for(const s of [-1,1]){
-     station(g,56.174,-71.797+s*2.141,s===1?south:north);
-     for(let j=-2;j<=2;j++)win(j*2.771,6.743,j+3);
-     g.wall(0,5.201,.069,15.633,.181,white)
+ albertBridge(g)
+}
+
+// June 2026 from 100 and 201 Albert Way. Retain the mapped reach across
+// the street. Two rows of paired lights sit between white panel strips.
+// The tree crowns hide some outer bays. Heights and rail spacing are
+// estimates, with the underside kept level on the rising street.
+function albertBridge(g){
+ const {xyz,quad,wall,box}=g;
+ const u=56.174,v=-71.797,bottom=5.531,w=15.817,half=2.141;
+ const trim=0xf5f4eb,base=0xdfdfd7,cap=12.146;
+ const joints=[-7.779,-3.132,-.699,1.733,4.166,7.779];
+ g.level(...position(u,v),()=>{
+   station(g,u,v);
+   box(0,bottom,0,w,cap-bottom,half*2,base);
+   box(0,bottom,0,w+.025,.216,half*2+.205,trim);
+   box(0,cap-.09,0,w+.052,.202,half*2+.453,trim);
+   box(0,cap+.102,0,w+.075,.084,half*2+.589,0xbbbbb2);
+   // The road center is about half a metre east of the bridge center.
+   // Seat the four supports on the narrow planted strips on either
+   // side of the lane. Only the feet take up walking space.
+   for(const x of [joints[1],joints[4]])for(const side of [-1,1]){
+     const z=side*1.706;
+     box(x,-.494,z,.921,1.212,.921,pale,g.plaster,1.419);
+     box(x,.681,z,.978,.094,.978,cream);
+     box(x,.768,z,.781,bottom-.756,.781,brick,'redbrick',1.972);
+     for(const y of [1.12,4.164,4.417])box(x,y,z,.862,.142,.862,brick,'redbrick',1.972);
+     box(x,bottom-.146,z,.896,.149,.896,brick,'redbrick',1.972);
+     g.solid(x-.485,x+.485,z+.485,z-.485);
+     for(const hand of [-1,1]){
+       const q=(d,y,s)=>xyz(x+hand*d,y,z+s*.113);
+       for(const s of [-1,1])quad(q(.329,4.611,s),q(1.113,bottom,s),
+         q(1.283,bottom,s),q(.329,4.412,s),trim);
+       quad(q(.329,4.412,1),q(1.283,bottom,1),q(1.283,bottom,-1),q(.329,4.412,-1),trim);
+       box(x+hand*.869,bottom-.143,z,1.107,.142,.258,trim)
+     }
    }
- });
+   for(const s of [-1,1]){
+     station(g,u,v+s*half,s===1?south:north);
+     for(const x of joints.slice(1,-1)){
+       const width=(x===joints[1]||x===joints[4]) ? .35 : .197;
+       box(s*x,bottom+.034,.095,width,cap-bottom-.078,.214,trim);
+       wall(s*x,bottom+.351,.206,width*.63,cap-bottom-.771,0xe7e6df)
+     }
+     for(let j=0;j<5;j++){
+       const x=s*(joints[j]+joints[j+1])/2;
+       const opening=Math.min(2.358,joints[j+1]-joints[j]-.444);
+       for(const y of [6.531,9.613]){
+         box(x,y-.094,.054,opening+.17,1.951,.123,trim);
+         wall(x,y,.126,opening,1.766,0x788d91,'lite');
+         for(let i=-2;i<=2;i++){
+           wall(x+opening*i/6,y,.142,i===0?.071:.018,1.766,trim)
+         }
+         for(const t of [1,2,3])wall(x,y+t*.441,.146,opening,.021,trim);
+         wall(x,y-.686,.025,opening,.484,0xc8c9c2);
+         wall(x,y-.658,.033,opening-.104,.413,0xeeeee8)
+       }
+     }
+     for(const y of [6.347,8.457,9.439,11.517])box(0,y,.055,w,.082,.192,trim)
+   }
+ })
 }
 
 // A shallow fork in the front walk frames the freestanding steel work.
@@ -330,6 +432,24 @@ function mainPath(g){
      [39.291,z+side*8.47],[33.503,z+side*11.761],[side===1?29.163:31.327,z+side*13.96]]),
      1.693,{height:.056,color:path});
    for(let i=0;i<5;i++)g.plant(47.835,i*1.618*side-813.438+side*5.713,.57,.981,0x98a475,6)
+ }
+ // Foundation planting beds and ornamental shrubs along the street-facing wings.
+ for(const [z0,z1] of [[-793.5,-773.5],[-853.0,-833.5]]){
+   at();
+   g.floor(38.15,.035,(z0+z1)/2,2.15,z1-z0,0x5f5140);
+   const steps=Math.round((z1-z0)/1.35);
+   for(let i=0;i<=steps;i++){
+     const pz=z0+(z1-z0)*i/steps;
+     g.plant(38.25+.18*sin(i*2.1),pz,.54+.12*cos(i*1.7),.66,i%3?0x5d7a42:0x7c9253,6);
+     if(i%3===1)g.plant(37.42,pz,.34,.32,i%2?0x8ea263:0xd8c89e,4);
+   }
+ }
+ // Low architectural walkway bollards flanking the sculpture forecourt.
+ for(const [bx,bz] of [[33.4,-807.5],[33.4,-818.4],[43.8,-807.6],[43.8,-818.3]]){
+   at(bx,bz);
+   box(0,.02,0,.18,.84,.18,0x313638);
+   box(0,.78,0,.19,.1,.19,0xf4e4ba);
+   box(0,.88,0,.21,.05,.21,0x313638);
  }
  at(x,z,west-.014);
  box(0,.012,0,2.892,.233,1.364,stone);
@@ -420,7 +540,19 @@ function corner(g){
    box(0,.462,s*.719,2.197,.087,.347,0xac7952)
  }
  box(0,.798,0,2.276,.077,.812,0xb78562);
+ // Low stone-edged garden beds framing the pergola brick patio.
+ for(const s of [-1,1]){
+   box(s*4.35,.04,0,.95,.28,5.15,stone);
+   g.floor(s*4.35,.325,0,.74,4.9,0x594a3b);
+   for(let k=-2;k<=2;k++){
+     const [px,,pz]=xyz(s*4.35,0,k*1.02);
+     g.plant(px,pz,.54,.44,k%2?0x668247:0x829958,5);
+     if(k%2===0)g.plant(px,pz,.76,.22,0xe8c77b,4);
+   }
+ }
  at();
+ // Park litter bin and bench along the edge of the Franklin corner lawn.
+ g.streetAsset('litter',34.8,-744.9,0,.32);
  // Bend south of the measured trunk at 30.5,−747.5, meeting the
  // continuous footway at the west edge of the grass.
  g.path(bends([[28.719,-745.593],[31.441,-745.584],[34.142,-747.22],[35.337,-747.206]]),

@@ -8,6 +8,7 @@ import {groundCuts,resolution,gradeAt} from './relief.js';
 import {nassauCentral} from './nassau-central.js';
 import {nassauEast} from './nassau-east.js';
 import {nassauGround,backOfWalk} from './nassau-corridor.js';
+import {arhausFront} from './arhaus.js';
 import {greenSouth,greenShops,arhausRoof} from './green-south.js';
 import {innTrees} from './inn-trees.js';
 import {innStreet} from './inn-street.js';
@@ -24,6 +25,12 @@ import * as T from '../streets/three.js';
 const PI=Math.PI, tau=2*PI,{cos,sin}=Math;
 let seed=3872;
 function rnd(){seed=seed*16807%2147483647;return seed/2147483647;}
+// Local planting must not move a parked car into a shop finder sightline.
+function withSeed(value,draw){
+ const previous=seed;
+ seed=value;
+ try{return draw()}finally{seed=previous}
+}
 const pick=a=>a[Math.floor(rnd()*a.length)];
 export function build(scene,town) {
 seed=3872;
@@ -259,8 +266,9 @@ function greenWalk(west,east,north,south){curb((west+east)/2,(north+south)/2,eas
 greenWalk(-129.4,-125.2,-62.45,-21.5);
 greenWalk(-116.8,-99.375,-53.212,-21.5);
 greenWalk(-92.47,-90.5,-58.58,-21.5);
-greenWalk(-92.47,-59.652,-62.45,-58.58);
-greenWalk(-59.652,-55.89,-95.2,-58.58);
+// The two curb lips at the delivery crossing meet the ramp in arhaus.js.
+greenWalk(-92.47,-62.95,-62.45,-58.58);
+greenWalk(-59.652,-55.89,-95.2,-65.64);
 curb(-57.78,(-116.5-175.375)/2,3.78,175.375-116.5);
 greenWalk(-135,-72.945,-75,-70.55);
 greenWalk(-72.945,-71.048,-73.25,-70.55);
@@ -512,7 +520,6 @@ seed=964731159;
 // Palmer Square East and the covered passage
 at(-56.7,-101.47,-PI/2);box(0,4.41,.06,74.94,10.13,.18,0xfff2dd,'stucco',2.34);
 box(0,4.32,.14,74.94,.18,.39,0xa88f70);
-at(-48.8,-64);cornice(15.8,3.813);for(let j=0;j<3;j++)windows(5,5.21+j*3.18,15.31,1.74,j===1);
 // Set back the garden stair between the old post office and hotel.
 block(-82.52,-84.925,21.23,19.95,7.69,0xe0cebc);
 block(-87.2,-100.95,11.875,12.12,7.69,0xe0cebc);
@@ -825,65 +832,13 @@ function arhaus(){
  at(-56.857,-117.3,-PI/2);
  for(let j=0;j<3;j++)for(let i=0;i<35;i++){const u=((i+.5)/35-.5)*106.3;if(i<18&&!j||i>=28||(i<6&&j===2))continue;bay(u,(i<13?5.35:5.21)+j*3.18,1.165,1.7,j===1&&i>=13)}
  box(-1.276,14.41,.17,67.768,.24,.57,0x554e42);
- at(-56.7,-75.1,-PI/2);directory.push({name:'ARHAUS',x:-56.7,z:-72.3,nx:-1,nz:0,width:22});
- // F1482 / R1508. The three western-facing hotel windows over the
- // entrance have paired sashes and narrow ivory shutters on a brick riser.
- box(6.518,4.42,.12,9.153,9.972,.168,0xf2dfc4,'brickwork',2.16);
- for(let j=0;j<3;j++){
-  let y=5.335+j*3.191;
-  box(6.65,y+.016,.227,2.22,1.85,.135,0xeee4d5);
-  wall(6.65,y+.097,.303,2.104,1.697,0x5c5b55,'lite',1,1,.67);
-  box(6.65,y+.147,.318,.064,1.661,.063,cream);
-  box(6.65,y+.994,.318,2.141,.028,.063,cream);
-  for(let side of [-1,1]){
-   let u=6.65+side*1.325;
-   box(u,y+.039,.244,.405,1.815,.112,0xece0c9);
-   box(u,y+.104,.312,.325,1.685,.037,0xc7bdab);
-   for(let i=0;i<18;i++)box(u,y+.139+i*.093,.339,.311,.031,.023,0xe5daca)
-  }
-  box(6.65,y-.672,.231,.961,.438,.131,0x4c4639);
-  for(let i=0;i<6;i++)box(6.65,y-.608+i*.06,.302,.901,.022,.021,0x736956)
- }
- // A continuous shell of brick and one sign per frontage.
- for(let u of [-10.61,-7.31,-4.01,-.71]){
-  displayBay(u,3.18,0x312d29,false,Math.round(u));
- }
- displayBay(4.81,3.23,0x322d29,true);
- displayBay(8.34,3.62,0x322d29);
- canopy(6.66,7.08,0x252221,2.562);
- canopy(-8.17,8.266,0x262424,2.567);
- canopy(-1.498,4.87,0x262424,2.567);
- for(let i of [-1,1])box(i<0?-12.53:10.45,.16,.12,.27,4.27,.254,0xcdb491,'brickwork',2.15);
- // Sign uses individual letter silhouettes on the brick.
- const textKey=canvas('arhaus-script',1152,160,(ctx,w,h)=>{
-  ctx.font='600 111px Helvetica, Arial';ctx.fillStyle='#241f19';ctx.textAlign='center';ctx.textBaseline='middle';
-  ctx.fillText('A R H A U S',w/2,85)
- },'leaf');
- pic(textKey,6.74,3.57,4.04,.684,.137);
- title('A R H A U S    S T U D I O',-8.17,2.581,1.085,3.91,.208,'#262424','#ece5da',500);
- box(2.016,.15,.088,1.612,3.13,.172,0x3d4038);
- box(2.016,.169,.18,1.27,2.75,.034,0x292b25);
- wall(2.016,.54,.207,.974,1.81,0x8f9282,'glazing');
- for(let u of [-1,1])box(2.016+.76*u,.15,.216,.128,3.02,.132,0x414239);
- for(let i=0;i<10;i++){
-  const a=i*PI/10,b=a+PI/10;
-  const pt=(t,r)=>xyz(2.016+cos(t)*r,2.54+sin(t)*r,.23);
-  quad(pt(a,0),pt(a,.487),pt(b,.487),pt(b,0),0x4b5353,'lite');
-  quad(pt(a,.49),pt(a,.57),pt(b,.57),pt(b,.49),0x514f42);
-  if(i%2===0)quad(pt(a,0),pt(a,.49),pt(a+.048,.49),pt(a,0),0xad9d82);
- }
- for(let i of [-1,1])quad(xyz(2.016+i*.99,3.194,.27),xyz(2.016,3.822,.27),xyz(2.016,3.645,.27),xyz(2.016+i*.99,3.078,.27),0x292923);
- box(2.36,1.05,.251,.031,.33,.051,0xbd9e5c,'brass');
- lantern(1.004,3.25);lantern(10.47,3.26);
- box(6.603,4.28,.26,7.144,.281,.194,cream);
-
- streetPot(-57.49,-65.13);streetPot(-57.54,-72.01);
+ arhausFront({at,xyz,box,wall,quad,pole,floor,pic,canvas,lantern,streetPot,title,displayBay,canopy,directory,pick,shadow,windowBay});
  tree(-58.92,-77.91,9.85,.84);
  lamp(-59.25,-82.58,true);
 }
 
 westWing();arhaus();
-arhausRoof({at,xyz,box,wall,quad,pole,canvas,shadow,windowBay,models,solids,tree,plant,floor});
+arhausRoof({at,xyz,box,wall,quad});
 district(town.survey,{landmarks,mats,T,at,xyz,quad,wall,floor,box,pole,block,roof,pic,title,canvas,shadow,curb,road,line,sign,tree,plant,lamp,streetAsset,lantern,shop,canopy,displayBay,facade,bay,cornice,counter,interior,solids,trunks,directory,models});
 
 directory.push({name:'Winberie’s',x:-74.35,z:-58.9,nx:0,nz:-1,width:24});
@@ -895,7 +850,7 @@ innTrees({T,at,xyz,quad,box,wall,floor,canvas,shadow,trunks,plant});
 greenSouth({at,xyz,quad,wall,floor,box,pole,bay,canvas,shadow,roof,tree,plant,lamp,models,solids,trunks});
 const h={town,landmarks,mats,T,walks,steps,level,levelAt,grade:gradeAt(town.neighborhood.relief),at,xyz,quad,wall,floor,box,pole,block,roof,pic,title,canvas,shadow,
  curb,road,line,sign,tree,plant,lamp,streetAsset,lantern,shop,canopy,displayBay,facade,bay,cornice,
- counter,interior,solids,trunks,directory,models,windowBay,awning,windows,retail,label,backOfWalk,rnd};
+ counter,interior,solids,trunks,directory,models,windowBay,awning,windows,retail,label,backOfWalk,rnd,withSeed};
 nassauGround(h);
 networkGround({...h,row,col});
 seed=4602251;
@@ -914,7 +869,8 @@ for(let [key,l]of layers){
  if(l.levels)g.userData.levels=l.levels;
  m.castShadow=key!=='shade'&&!['asphalt','concrete','grass'].includes(key);m.receiveShadow=true;
  if(key==='shade')m.renderOrder=4;
- if(key.startsWith('Nassau ')){
+ const nonSignNassau=new Set(['Nassau sash glass','Nassau school sash','Nassau bank lobby','Nassau lattice','Nassau fishscale slate','Nassau spectacle shelves']);
+ if(key.startsWith('Nassau ')&&!nonSignNassau.has(key)){
   // Keep lettering readable at glancing angles and ahead of the metal backing.
   m.material.polygonOffset=true;m.material.polygonOffsetFactor=-1;
   m.material.polygonOffsetUnits=-1;m.castShadow=false;

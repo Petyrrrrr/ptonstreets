@@ -1,0 +1,91 @@
+{
+  "id": "evelyn-x-01",
+  "name": "Evelyn Place from Nassau to the circle",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1191.87,
+        -9.5
+      ],
+      [
+        1191.87,
+        -11.6
+      ]
+    ],
+    [
+      [
+        1191.87,
+        -11.6
+      ],
+      [
+        1189.49,
+        -78.07
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    1192.3451,
+    -35.8897,
+    0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    1192.3451,
+    -35.8897
+  ],
+  "offset": [
+    0,
+    53
+  ],
+  "label": "Evelyn stem",
+  "scope": "The approach at 2 Evelyn and the reach of the single west sidewalk. The circle view also looks down this stem.",
+  "remaining": "The widths of private cuts and hedge heights are visual estimates. The lamp, parked row and exact red maple have not been reconstructed.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Sightline back along the stem from the far edge of the circle",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MFDI9DTMC-wVkR7ZXhyCmQ&heading=168&pitch=-9&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1192.3451,
+        -35.8897,
+        0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0KoqabfAHx9SM22JSIHIuA&heading=338&pitch=2&fov=82",
+      "observation": "A concrete walk and grass strip run up the left behind parked cars and a black lamp. Across the lane a drive cuts through a clipped hedge. A red maple rises over the grass. A truck partly hides the island.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1192.3451,
+        -35.8897,
+        -3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0KoqabfAHx9SM22JSIHIuA&heading=158&pitch=2&fov=82",
+      "observation": "The sidewalk stays on the right all the way to Nassau. A red stop sign and short double yellow approach lead to a white bar behind the zebra. A brick house with a pale entrance and a light gable with dark shutters stand opposite.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Restored grass in place of the second sidewalk. Added the clipped hedge runs and apron gaps, two short yellow center stripes, white stop bar and a single front-facing stop. Kept the mapped crossing.",
+  "files": [
+    "network.js",
+    "places-review.js",
+    "road-markings.js",
+    "east-evelyn.js",
+    "east-queenston.js",
+    "nassau-corridor.js"
+  ],
+  "nextReview": "Check the black lamp against the drive opposite it and measure the offset between the curb ramp and the last yellow stripe."
+}

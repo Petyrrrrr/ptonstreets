@@ -1,0 +1,99 @@
+{
+  "id": "laurel-x-01",
+  "name": "Laurel Road at the Mount Lucas bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        304.262,
+        -1675.13
+      ],
+      [
+        303.59,
+        -1676.3
+      ],
+      [
+        300.78,
+        -1686.69
+      ],
+      [
+        309.9,
+        -1729.24
+      ],
+      [
+        313.69,
+        -1742.42
+      ],
+      [
+        319.19,
+        -1755
+      ],
+      [
+        324.625,
+        -1764.394
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    307.106,
+    -1717.566,
+    -0.20943951023931953,
+    0.05235987755982988
+  ],
+  "marker": [
+    307.106,
+    -1717.566
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Lucas bend",
+  "scope": "The curve north from Mount Lucas, the two paths across the verge, existing stop and two-rail fence.",
+  "remaining": "Drive widths, house trim and the length of yellow paint are estimates. The residence beyond the wedge is simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Speed 25 at the triangular grass verge",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZV_5lSiH6TcNuhd-TKaBnQ&heading=7&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        307.106,
+        -1717.566,
+        -0.20943951023931953,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7zmjl-0B-26FYzfZZHHfug&heading=352&pitch=3&fov=86",
+      "observation": "Pale paths behind grass on both sides of the bend. Upright wooden pole at the right with overhead lines, a low white house with dormers and wide lawn rising behind it. Curb openings on both sides.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        307.106,
+        -1717.566,
+        2.9321531433504737,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7zmjl-0B-26FYzfZZHHfug&heading=172&pitch=3&fov=86",
+      "observation": "Short double yellow curving left toward the stop. Left grass has a short timber two-rail fence, poles and wires. Right sidewalk follows two mature trees past a low porch and hedge.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the 25 mph plate, east-verge timber poles and wire spans through the bend. Kept the existing corner rail and stop.",
+  "files": [
+    "laurel-review.js",
+    "road-markings.js",
+    "lucas-middle.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check how far the short yellow pair reaches around the curve from the stop."
+}

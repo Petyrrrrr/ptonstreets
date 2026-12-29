@@ -1,0 +1,77 @@
+{
+  "id": "terhune-x-08",
+  "name": "Terhune Road at the tree row near 228",
+  "label": "Tree row",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        808.2442,
+        -1502.791
+      ],
+      [
+        907.0393,
+        -1496.4253
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    859.851,
+    -1501.952,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    859.6911,
+    -1499.4761
+  ],
+  "offset": [
+    -18,
+    -44
+  ],
+  "scope": "The block between Walnut and Ewing. The September 2019 pair shows the older curb and drive arrangement. The June 2026 view from 201 checks the western end only.",
+  "remaining": "The pair is from 2019. Recent changes to the planting, trees and driveway widths at 228 have not been checked. The brick bungalow remains a generic house.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Western approach at 201",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OZyelcR6H_iEA8FuYEQpDQ&heading=74&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        859.851,
+        -1501.952,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=n_UIVgUWTQE2s3CGt1ikdg&heading=74&pitch=3&fov=86",
+      "observation": "A pole stands next to a broad mottled trunk on the left. The opposite lawn runs to the curb in front of a low brick house and chimney.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        859.851,
+        -1501.952,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=n_UIVgUWTQE2s3CGt1ikdg&heading=254&pitch=3&fov=86",
+      "observation": "A tall mass of evergreen foliage follows the right curb. Pale fencing is visible farther along the opposite side behind a row of mature trees.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Changed the continuous sidewalks to grass between the mapped garden paths and asphalt driveways. Added the north utility line and a short evergreen screen near 228. Kept the existing canopy and house plans.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Obtain newer views from 228 in both directions to check for sidewalk construction since 2019."
+}

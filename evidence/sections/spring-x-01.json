@@ -1,0 +1,82 @@
+{
+  "id": "spring-x-01",
+  "name": "Spring Street at the Vandeventer stop",
+  "label": "Spring stop",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        173.9387,
+        -142.496
+      ],
+      [
+        223.2694,
+        -143.4198
+      ]
+    ]
+  ],
+  "radius": 4.525,
+  "pose": [
+    202.545,
+    -143.886,
+    -1.553343,
+    0.05236
+  ],
+  "marker": [
+    202.5637,
+    -143.032
+  ],
+  "offset": [
+    38,
+    -16
+  ],
+  "scope": "The east approach along Spring to the striped crossing at Vandeventer, including the parking edge and narrow sidewalks.",
+  "remaining": "Parked cars obscure the exact bay spacing. The hedge height and stop setback are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Back of the cinema and the dormer across the drive",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=90&pano=7nmgB_EbO0qrhg7maFJ0Hg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "South Tulane · awning rhythm and Market return",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=230&pitch=6&fov=81&pano=rZdE1P8VvxZp6-VSN2_GIw",
+      "date": "Jun 2026"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        202.545,
+        -143.886,
+        -1.553343,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AMXN3a8vvdw6AXdlzBjo0Q&heading=69&pitch=3&fov=86",
+      "observation": "A white house with a flag on its porch stands on the left opposite a tall hedge. A meter and parking notices precede the stop sign, thick white stop line and zebra crossing at Vandeventer.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        202.545,
+        -143.886,
+        1.58825,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AMXN3a8vvdw6AXdlzBjo0Q&heading=249&pitch=3&fov=86",
+      "observation": "The road has no painted center line. Parallel bays with short white corners and a clipped hedge are on the left. On the right, short shrubs flank a drive. A taller brick building rises beyond the gable roofs.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Checked the stop approach and unstriped center from both directions. Added the stop line, stop sign, parking corners, notice and hedge. The crossing retains its approximate bar spacing.",
+  "files": [
+    "short-turns.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Confirm the last metered bay and the break in the hedge without parked vehicles."
+}

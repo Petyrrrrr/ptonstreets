@@ -112,6 +112,7 @@ function storefronts(h){
   const gw=w-dw;
   if(side){
    box(u,.172,-.171,dw,2.458,.081,0x454440);
+   box(u,.21,-.12,dw-.10,.16,.035,brass,'brass');
    wall(u,.431,-.117,dw-.158,2.04,0xc9c2b4,'glazing');
    box(u-side*.316,.974,-.056,.03,.442,.052,brass,'brass');
    box(u,.147,-.078,dw,.067,.445,cap);
@@ -174,6 +175,8 @@ function storefronts(h){
  // Light stone surround and the deep portal on the old Nassau axis.
  at(-263.415,front);
  box(0,.147,-.497,2.153,3.415,.092,0x45403b);
+ box(0,.20,-.445,2.04,.16,.035,brass,'brass');
+ box(0,3.16,-.18,.34,.04,.34,0xffe6b3);
  wall(0,.311,-.425,1.975,2.553,0x746a5c,'glazing');
  box(0,.241,-.383,.073,2.682,.067,brass,'brass');
  box(0,.142,-.106,2.364,.061,.906,cap);
@@ -255,7 +258,8 @@ function chambers(h){
    const x=width*((i+.5)/n-.5);
    wall(x,y-.077,.014,1.224,1.937,cream);
    wall(x,y,.029,1.106,1.788,0x595a5a,'lite');
-   wall(x,y+.828,.042,1.106,.058,cream)
+   wall(x,y+.828,.042,1.106,.058,cream);
+   wall(x,y,.042,.038,1.788,cream)
   }
  }
  at(side,(north+back)/2,-PI/2);
@@ -263,7 +267,8 @@ function chambers(h){
   const x=length*((i+.5)/16-.5);
   wall(x,y-.077,.014,1.224,1.937,cream);
   wall(x,y,.036,1.106,1.788,0x62605c,'lite');
-  wall(x,y+.841,.052,1.106,.059,cream)
+  wall(x,y+.841,.052,1.106,.059,cream);
+  wall(x,y,.052,.038,1.788,cream)
  }
  // Three high, cream-surrounded casements either side of the marquee.
  // The 2026 view from 11 Chambers shows rolled shades and curtains.
@@ -325,10 +330,16 @@ function chambers(h){
   }
  }
  box(0,.14,.226,3.117,.044,.563,0x96897a);
+ box(0,.22,.235,1.72,.17,.035,brass,'brass');
+ for(const k of [-1,1]){
+  box(k*(b+.13),2.56,.34,.18,.44,.22,steel);
+  box(k*(b+.13),2.63,.38,.11,.26,.13,0xffe4ad)
+ }
  // The marquee is glazed above a lattice of steel beams. The local
  // lettering evokes the wordmark without importing a logo or image.
  const y=4.817;
  box(0,y+.195,1.077,8.849,.045,2.211,glass,'lite',1.67);
+ for(let dl=-2;dl<=2;dl++)box(dl*1.65,y-.01,1.15,.22,.025,.22,0xffe8ba);
  for(let i=-4;i<=4;i++)box(i*1.103,y,1.153,i%2?.099:.152,.247,2.237,steel);
  for(const f of [.548,1.081,1.619,2.196])box(0,y,f,8.941,.226,.091,steel);
  box(0,y-.071,2.233,9.042,.451,.166,steel);

@@ -1,0 +1,89 @@
+{
+  "id": "laurel-circle-x-01",
+  "name": "Laurel Circle from Ewing Street to the bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        738.57,
+        -2322.5
+      ],
+      [
+        713.84,
+        -2304.01
+      ],
+      [
+        706.19,
+        -2296.81
+      ],
+      [
+        667.635,
+        -2247.471
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    698.503,
+    -2286.716,
+    2.478367537831948,
+    0.06981317007977318
+  ],
+  "marker": [
+    698.503,
+    -2286.716
+  ],
+  "offset": [
+    62,
+    -8
+  ],
+  "label": "Laurel gate",
+  "scope": "The unmarked entrance from Ewing Street and the first half of the residential approach.",
+  "remaining": "The mailbox pairs, mature trunk and individual garage bays are approximate or omitted. The stop line is hard to see in the shade. The work van and cone were transient.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "At 207 the stop is in deep shade on the right at Ewing. A red hydrant with a white cap stands on the left. The approach has no visible stripe.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xRt0Z8_mcNYiihtEp_eyFQ&heading=32&pitch=1&fov=85"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        698.503,
+        -2286.716,
+        2.478367537831948,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nqAhPzu7wvx2HbGcGas8mA&heading=198&pitch=4&fov=90",
+      "observation": "The road bends past dark mailboxes and a low white gabled house with garage doors on the left. Wires hang along that edge. A large trunk frames the deep lawn on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        698.503,
+        -2286.716,
+        5.6199601914217405,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nqAhPzu7wvx2HbGcGas8mA&heading=18&pitch=4&fov=90",
+      "observation": "The uphill curve leads toward Ewing between open lawns. The red house on the left has two pale garage doors. The border on the right has flowers beneath the wire.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Carried grass to the curb between mapped entrance paths and drives. Added the east wire run, a stop facing the exit and the low red hydrant across the street.",
+  "files": [
+    "side-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "ewing-street.js"
+  ],
+  "nextReview": "Check whether the pavement at the stop carries a white bar from a closer view in diffuse light."
+}

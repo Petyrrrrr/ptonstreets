@@ -1,0 +1,84 @@
+{
+  "id": "birch-x-02",
+  "name": "Birch Avenue approaching Race from the west",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -460.27,
+        -896.865
+      ],
+      [
+        -358.372,
+        -895.468
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -405.581,
+    -894.038,
+    -1.5882496193148399,
+    0.05235987755982988
+  ],
+  "marker": [
+    -405.581,
+    -894.038
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Race west",
+  "scope": "Grass strips and overhead lines between the speed sign and the corner hedge. The side view includes both crossings.",
+  "remaining": "Trim, porch fronts and hedge depth remain estimates. White lane bars are clearer in the oblique view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Hedge, utility poles and crosswalk from the west",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h5-MPmlxV6JZg8w-x7tO1w&heading=77&pitch=2&fov=84"
+    },
+    {
+      "label": "Worn white bars by the Race corner",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=O8z6_ul1zh7xeSze39FBmA&heading=244&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -405.581,
+        -894.038,
+        -1.5882496193148399,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=egpa95UWDbnA9VHzr_-ZXA&heading=71&pitch=3&fov=86",
+      "observation": "Two-storey porches facing each other over narrow paths and mown verges. Right side pole and tree then hedge before crossing. White bands on lane ahead.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -405.581,
+        -894.038,
+        1.5533430342749535,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=egpa95UWDbnA9VHzr_-ZXA&heading=251&pitch=3&fov=86",
+      "observation": "Overhead wires on left past pale siding with dark trim. Broad porch, dark red shutters and drive on the right. Unmarked asphalt between pale curbs.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added a low hedge and south-side poles before the Race crossing. Kept the existing zebra and the unmarked middle of the street.",
+  "files": [
+    "birch-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the spacing of the paired white bars west of the striped crossing."
+}

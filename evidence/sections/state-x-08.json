@@ -1,0 +1,124 @@
+{
+  "id": "state-x-08",
+  "name": "State Road on the Cherry Hill approach",
+  "label": "Cherry Hill S",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        25.617,
+        -1410.05
+      ],
+      [
+        37.44,
+        -1427.02
+      ]
+    ],
+    [
+      [
+        37.44,
+        -1427.02
+      ],
+      [
+        51.37,
+        -1449.07
+      ]
+    ],
+    [
+      [
+        51.37,
+        -1449.07
+      ],
+      [
+        71.85,
+        -1480.88
+      ]
+    ],
+    [
+      [
+        71.85,
+        -1480.88
+      ],
+      [
+        82.95,
+        -1501.11
+      ]
+    ],
+    [
+      [
+        82.95,
+        -1501.11
+      ],
+      [
+        87.77,
+        -1509.96
+      ]
+    ],
+    [
+      [
+        87.77,
+        -1509.96
+      ],
+      [
+        90.002,
+        -1513.578
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    64.517,
+    -1463.902,
+    -0.575959,
+    0.05236
+  ],
+  "marker": [
+    61.974,
+    -1465.54
+  ],
+  "offset": [
+    -38,
+    -18
+  ],
+  "scope": "Northbound approach through the grass and parking lots to the Cherry Hill Road crossing.",
+  "remaining": "The mapped crossing and signal poles establish the junction. Lane widths, hatch spacing, road sign locations and the bank profile remain approximate.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        64.517,
+        -1463.902,
+        -0.575959,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j5TGwQSsAqvvO6DnJc0Y8Q&heading=13&pitch=3&fov=86",
+      "observation": "A left-turn ONLY pocket leads up to the traffic signals and white crossing bars. A slippery road diamond rises in front of grass and trees by the lot on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        64.517,
+        -1463.902,
+        2.565634,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=j5TGwQSsAqvvO6DnJc0Y8Q&heading=193&pitch=3&fov=86",
+      "observation": "Double yellow edges flare around diagonal hatching. A 35 sign sits by the path on the right. A pale stripe runs along two floors of brick at left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Opened a left-turn pocket and added the white arrow, ONLY marking and tapered yellow island behind the existing crossing. Added the yellow warning diamond and opposite 35 sign.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Compare the stop line setback and the diamond sign location with a view from the parking lot entrance."
+}

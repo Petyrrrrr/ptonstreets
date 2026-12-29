@@ -1,0 +1,118 @@
+{
+  "id": "dempsey-x-04",
+  "name": "Dempsey Avenue at the bend into Walnut Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        634.028,
+        -1860.515
+      ],
+      [
+        634.51,
+        -1873.42
+      ],
+      [
+        637.18,
+        -1883.41
+      ],
+      [
+        641.21,
+        -1891.11
+      ],
+      [
+        646.83,
+        -1897.68
+      ],
+      [
+        653.25,
+        -1902.22
+      ],
+      [
+        661.21,
+        -1904.99
+      ],
+      [
+        669.67,
+        -1906.57
+      ],
+      [
+        677.55,
+        -1905.78
+      ],
+      [
+        709.85,
+        -1899.13
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    648.38,
+    -1901,
+    5.410520681182422,
+    0.06981317007977318
+  ],
+  "marker": [
+    648.38,
+    -1901
+  ],
+  "offset": [
+    -63,
+    -8
+  ],
+  "label": "Walnut bend",
+  "scope": "The unmarked curve beyond 102 Dempsey to the shared endpoint with Walnut Lane.",
+  "remaining": "The play frame, minor shrub beds and drive at 102 are approximate. The diamond back seen in 2019 is unclear in the 2026 view from 114. Its position remains unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 114 a pole rises above the hedge on the outside of the curve, above a dark mailbox and opposite a short wooden fence.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=wrR8f6p2dx3nOLpXNULm3g&heading=250&pitch=0&fov=82"
+    },
+    {
+      "label": "Looking north at 72 gives the near approach to the curve. A right bend warning stands by the pole on the right.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=JHnQT46gbyOd0yqvaPaiVw&heading=342&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        648.38,
+        -1901,
+        5.410520681182422,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z9MvBtqxtUjY1d4zdonCKg&heading=30&pitch=4&fov=90",
+      "observation": "The road bends right behind the near lawn. A dark mailbox stands by a drive on the left. Beyond it a pole carries a transformer and light arm. The back of a diamond appears on the straight ahead.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        648.38,
+        -1901,
+        2.2689280275926285,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=z9MvBtqxtUjY1d4zdonCKg&heading=210&pitch=4&fov=90",
+      "observation": "The reverse follows the bend left past a lawn, fence and play frame. A light-edged drive and red gable stand on the right beneath overhead wires. Part of the near frontage at 102 is blurred.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Replaced the continuous sidewalks around the bend with grass and separate path and drive aprons. Continued the wires on the outer side of the curve and added the arm and transformer seen at 102.",
+  "files": [
+    "cuyler-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Use a newer view from the Walnut approach to check the position of the diamond and the property line at 102."
+}

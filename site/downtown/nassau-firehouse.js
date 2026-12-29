@@ -63,6 +63,7 @@ function station(g){
  at(x,z,a);
  body(w,d,7.889,brick,'redbrick');
  box(0,7.793,-d/2,w+.162,.177,d+.287,0x615955);
+ box(0,7.62,.08,w+.24,.15,.26,cream);
  box(0,6.399,.078,w+.173,.159,.255,cream);
  box(0,4.395,.062,w+.148,.134,.247,0xbd957d);
  // The open second bay and engine are a June scene detail.
@@ -72,10 +73,19 @@ function station(g){
      box(u+s*(span/2+.114),0,.103,.23,4.313,.254,0xbdb2a1);
      wall(u+s*(span/2+.142),4.004,.236,.187,.177,0x72463b)
    }
+   // Apparatus bay overhead downlight and red warning beacon above each bay.
+   box(u,4.28,.36,.06,.05,.38,dark);
+   g.pole(u,4.16,.52,.13,.09,dark,.04,8);
+   g.pole(u,4.13,.52,.08,.03,0xffe6b2,.08,6);
    if(j===1)engine(g,u,span);
    else apparatusDoor(g,u,span,4.123);
    g.landmarks['fireDoor'+j+'Left']=xyz(u-span/2,4.123,.139);
    g.landmarks['fireDoor'+j+'Right']=xyz(u+span/2,.115,.139)
+ }
+ // Illuminated safety beacons between bays.
+ for(const px of [-3.67,1.77,7.18]){
+   box(px,3.62,.16,.14,.24,.14,dark);
+   wall(px,3.67,.24,.09,.12,0xd83428)
  }
  text('P R I N C E T O N   F I R E   D E P A R T M E N T',1.593,5.024,.142,20.866,.927,white,'500 96px Arial');
  for(const [j,t] of ['PRINCETON ENGINE CO. NO. 1','PRINCETON HOOK AND LADDER CO.','MERCER ENGINE CO. NO. 3'].entries())

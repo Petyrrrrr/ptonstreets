@@ -75,6 +75,12 @@ export function trinityChurch(h){
  block(-14.87,-6.003,5.323,3.211,4.253);
  gable(-14.87,-6.003,5.323,3.211,4.258,2.263);
  frame(-14.87,-7.622,PI);lancet(0,.242,.297,2.964,4.728,0x654631,'door');
+ box(0,0,.48,3.45,.24,.68,pale,'concrete',1.6);
+ for(const s of [-1,1]){
+  box(s*1.92,2.4,.22,.16,.4,.16,iron);
+  box(s*1.92,2.8,.22,.22,.08,.22,iron);
+  wall(s*1.92,2.48,.31,.1,.24,0xffe4a8)
+ }
  // East chancel, short projections and the chapel toward Stockton.
  block(10.874,-.189,13.378,8.158,9.934);
  gable(10.874,-.189,8.158,13.378,9.956,2.693,PI/2);

@@ -38,8 +38,8 @@
     -4
   ],
   "label": "N Tulane",
-  "scope": "The two June views show the contrasting upper roofs around 50 North Tulane and the fenced parcel toward Spring. A municipal staff report independently dates demolition at 40–42 to February 2024.",
-  "remaining": "The permit drawing for a replacement building does not establish what has been built since the capture. Lot boundaries, window sizes and the positions of the white porch and garage entries are approximate.",
+  "scope": "The June 2026 views show the brick houses toward Wiggins and a screened lot toward Spring. A second position north of 53 clarifies the two garage doors and shared drive. Town staff date the demolition at 40–42 to February 2024.",
+  "remaining": "The garage spans are estimates from an oblique view. Plantings and porch heights are approximate. The side entrances are partly hidden. The state of work at 40–42 after June 2026 remains unverified.",
   "photos": [],
   "pair": [
     {
@@ -52,7 +52,7 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=90&pano=xYabfhUbqwTgWEgoXt8ddw",
-      "observation": "On the left, a small porch and two brick levels sit below a broad white shed dormer. The tan building on the right has two white garage doors and dark shutters below a pair of rounded gables.",
+      "observation": "On the left are the red brick house, a white shed dormer with paired windows and two short sets of rails. On the right a pole partly obscures the garage front. The rounded lights sit within triangular gables.",
       "date": "Jun 2026"
     },
     {
@@ -65,16 +65,36 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=xYabfhUbqwTgWEgoXt8ddw",
-      "observation": "Looking toward Spring, a pale yellow gable with green shutters stands on the left. Chain-link fencing surrounds an open site on the right, toward the municipal garage. A mapped house at 40–42 is absent.",
+      "observation": "Toward Spring, the pale yellow gable on the left has green shutters, a three-part attic window and a clipped hedge. A timber picket fence on the right ends beside green screening on chain link. The old duplex at 40–42 is absent.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Kept the former house in the footprint index to prevent its return as scenery. Replaced the building with a fenced site. Modeled the two garage doors below paired round gables, a brick facade with a shed dormer and a pale gable toward Spring. The upper window rows, cornices and dormers now use the height at each street entrance.",
+  "changes": "At 53, two white panel doors flank a brick pier. One paved drive meets the curb between two side paths. The three brick levels now face the street below triangular gables. Added paired dormer windows, two stair runs and a garden wall at 54. The yellow house at 47 has an arched attic light and a raised porch. At 40–42, shortened the fence to the parcel frontage and removed the old parking stalls. The former house stays in the footprint exclusion index.",
   "files": [
     "nassau-central.js",
     "nassau-side-streets.js",
     "nassau-lots.js",
-    "nassau-residential.js"
+    "nassau-residential.js",
+    "nassau-tulane.js",
+    "nassau-porches.js",
+    "nassau-central-buildings.js"
   ],
-  "nextReview": "Check whether construction has begun at 40–42 in a newer dated view. Use a second position opposite the two garage doors to refine their widths and ramp depth."
+  "panoramas": [
+    {
+      "label": "Door spacing and continuous drive at 53 North Tulane",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=90&pitch=13&fov=82&pano=ZQ4odINUGOQMSVBxWytzBw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Brick front, attic lights and north path at 53",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=115&pitch=14&fov=85&pano=ZQ4odINUGOQMSVBxWytzBw",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Side canopy and south return at 53 from the original station",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=51&pitch=17&fov=90&pano=xYabfhUbqwTgWEgoXt8ddw",
+      "date": "Jun 2026"
+    }
+  ],
+  "nextReview": "Use a view later than June 2026 opposite 40–42 to verify whether the green fence still spans the old duplex lot and whether work on the replacement has begun."
 }

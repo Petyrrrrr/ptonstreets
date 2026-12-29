@@ -1,0 +1,88 @@
+{
+  "id": "linden-x-05",
+  "name": "Linden Lane past Hawthorne Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        994.739,
+        -427.332
+      ],
+      [
+        996.96,
+        -447.82
+      ],
+      [
+        1000.82,
+        -542.33
+      ],
+      [
+        1001.118,
+        -554.13
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    998.741,
+    -470.582,
+    -0.03490658503988659,
+    0.06981317007977318
+  ],
+  "marker": [
+    998.741,
+    -470.582
+  ],
+  "offset": [
+    -80,
+    -12
+  ],
+  "label": "Hawthorne",
+  "scope": "The east opening at Hawthorne and the rising residential block beyond the short yellow pair from Hamilton.",
+  "remaining": "The September 2019 view is partly obscured beside Hawthorne. Work cones and a stopped van hide the far edge of the side crossing. The two-story porch and steps are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "80 Linden. The short yellow pair ends before the rise toward Hawthorne. Wires and a leaning pole continue on the right.",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xde3l83V6Qw_UK4ETBLU8Q&heading=346&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        998.741,
+        -470.582,
+        -0.03490658503988659,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4BWOK4JEMWJaX1954mRosg&heading=342&pitch=4&fov=90",
+      "observation": "On the left, steps with narrow rails climb to a brick porch below a white upper floor. On the right a utility pole and a parking sign stand beside a driveway.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        998.741,
+        -470.582,
+        3.106686068549907,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4BWOK4JEMWJaX1954mRosg&heading=162&pitch=4&fov=90",
+      "observation": "A side road joins on the left with a striped crossing and curb drain. The road drops toward Hamilton, with a timber enclosure set back on the right.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Extended the east poles and wires through the bend. Kept the existing stripes across the Hawthorne opening and left the through street unmarked here.",
+  "files": [
+    "linden-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js"
+  ],
+  "nextReview": "Check the south side of Hawthorne from its own approach for the curb ramp and any stop line behind the bars."
+}

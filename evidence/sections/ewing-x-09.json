@@ -1,0 +1,95 @@
+{
+  "id": "ewing-x-09",
+  "name": "Cuyler Road at Ewing Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        912.1802,
+        -1624.3352
+      ],
+      [
+        900.26,
+        -1700.35
+      ]
+    ],
+    [
+      [
+        900.26,
+        -1700.35
+      ],
+      [
+        894.83,
+        -1731.56
+      ]
+    ],
+    [
+      [
+        894.83,
+        -1731.56
+      ],
+      [
+        894.1828,
+        -1735.5682
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    903.565,
+    -1678.358,
+    0.15707963267948966,
+    0.03490658503988659
+  ],
+  "marker": [
+    903.565,
+    -1678.358
+  ],
+  "offset": [
+    -111,
+    -6
+  ],
+  "label": "Cuyler Road",
+  "scope": "The west junction with Cuyler and the facing gardens. The camera is near 491 Ewing.",
+  "remaining": "The hedge profile, roof panels, chimney and individual porches are not calibrated. The generated entrance positions set the breaks in the grass.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        903.565,
+        -1678.358,
+        0.15707963267948966,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vDDx4erYpva3swZtUp7sOQ&heading=331&pitch=2&fov=82",
+      "observation": "A striped crossing and white stop bar mark the opening on the left. A large tan house with two storeys, a porch and roof panels stands to the right.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        903.565,
+        -1678.358,
+        3.2986722862692828,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vDDx4erYpva3swZtUp7sOQ&heading=151&pitch=2&fov=82",
+      "observation": "A squared hedge fronts a white house with a red chimney on the left. Across the street a single sidewalk follows the trees.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Left the existing crossing at Cuyler clear, continued the west pole run and replaced the continuous east sidewalk with grass and separate garden connections.",
+  "files": [
+    "ewing-street.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js",
+    "approaches.js"
+  ],
+  "nextReview": "Compare the large east porch with a second oblique view from the Cuyler corner to constrain its depth."
+}

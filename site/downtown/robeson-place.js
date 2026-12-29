@@ -92,7 +92,13 @@ function details(h){
    wall(u+k*(w-.545)*.253,y+1.017,f+.253,(w-.651)*.5,1.118,0x8b806a,'glazing')
   }
   wall(u,y+2.364,f+.239,w-.395,.227,0x766f5c,'glazing');
+  wall(u,y+.04,f+.255,w-.54,.14,brass);
   box(u+.352,y+.978,f+.276,.046,.331,.051,brass);
+  for(const s of [-1,1]){
+   const lx=u+s*(w*.5+.11);
+   box(lx,y+1.92,f+.12,.11,.28,.11,iron);
+   wall(lx,y+1.98,f+.185,.07,.16,0xffe4a8)
+  }
   const t=y+2.717;
   box(u,t,f+.18,w+.26,.144,.394,ivory);
   if(flat)return;

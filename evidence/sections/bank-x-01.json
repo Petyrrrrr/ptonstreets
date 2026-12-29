@@ -1,0 +1,81 @@
+{
+  "id": "bank-x-01",
+  "name": "Bank Street return toward Chambers",
+  "label": "Bank return",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -307.2172,
+        -180.3644
+      ],
+      [
+        -241.08,
+        -179.91
+      ],
+      [
+        -239.7698,
+        -179.8626
+      ]
+    ]
+  ],
+  "radius": 3.57,
+  "pose": [
+    -271.678,
+    -179.547,
+    -1.570796,
+    0.05236
+  ],
+  "marker": [
+    -271.673,
+    -180.1202
+  ],
+  "offset": [
+    31,
+    24
+  ],
+  "scope": "The east-west arm from the residential bend toward Chambers. The street atlas groups it with Bank Street. The September 2019 source labels it 6 Hulfish Street.",
+  "remaining": "The fence colour change and post spacing are estimates from 2019. The south building still has generic brick and large panes in place of the pale wall, basement lights and columned entrance.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Houses beside the western bend",
+      "date": "Jul 2018",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=334&pitch=5&fov=90&pano=6HQKpldKqQtOzyio2Hs_hA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -271.678,
+        -179.547,
+        -1.570796,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=y08Ec1yJJ-RwH4djX-OsYA&heading=70&pitch=3&fov=86",
+      "observation": "A wooden fence and tree trunks stand just behind the left curb. A dark hipped canopy on white columns projects from the white and red brick wall on the right. A raised walk runs past a bench to a stop at Chambers.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -271.678,
+        -179.547,
+        1.570796,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=y08Ec1yJJ-RwH4djX-OsYA&heading=250&pitch=3&fov=86",
+      "observation": "Low basement windows sit below the narrow south walk on the left. The other side has a long red timber fence, a black gate and short steel posts at the road edge. Overhead cables follow the lane to the shaded bend.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added the red and weathered timber runs on the north edge with a black gate and low metal posts. Retained the established trees behind the fence.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Verify the south entrance position and porch depth from the Chambers end before replacing the generic frontage."
+}

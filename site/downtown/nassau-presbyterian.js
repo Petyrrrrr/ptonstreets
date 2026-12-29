@@ -47,7 +47,8 @@ function paneledDoor(g,width,height){
    wall(u,y,.18,width*.5-.175,(height-.524)/3,edge);
    wall(u,y+.037,.195,width*.5-.265,(height-.759)/3,white)
   }
-  box(k*.117,deck+1.029,.229,.032,.275,.081,bronze)
+  box(k*.117,deck+1.029,.229,.032,.275,.081,bronze);
+  box(u,deck+.07,.175,width*.46,.15,.025,0xc5a675,'brass')
  }
  box(0,deck+height+.085,.178,width+.529,.178,.304,white);
  box(0,deck+height+.24,.233,width+.642,.123,.374,ivory)
@@ -80,6 +81,12 @@ function temple(g){
  at(center,27.646,PI);
  paneledDoor(g,2.596,3.339);
  box(0,5.042,.142,3.579,.128,.371,ivory);
+ // Hanging bronze portico lanterns suspended inside the recessed temple porch.
+ for(const lx of [-2.45,2.45]){
+  g.pole(lx,7.62,1.65,.022,1.38,bronze,.022,6);
+  box(lx,7.22,1.65,.34,.44,.34,bronze);
+  box(lx,7.28,1.65,.24,.30,.24,0xffe4ad)
+ }
  // The tall divided windows wrap down the flanks, largely behind trees.
  for(let k of [-1,1]){
   at(center+k*10.299,(front+back)/2,k*PI/2);

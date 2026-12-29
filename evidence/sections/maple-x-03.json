@@ -1,0 +1,95 @@
+{
+  "id": "maple-x-03",
+  "name": "Maple Street on the south approach to Spruce Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        889.2389,
+        -188
+      ],
+      [
+        896.79,
+        -260.2
+      ]
+    ],
+    [
+      [
+        896.79,
+        -260.2
+      ],
+      [
+        897.47,
+        -267.54
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    892.42,
+    -230.4814,
+    -0.10471975511965977,
+    0.03490658503988659
+  ],
+  "marker": [
+    892.42,
+    -230.4814
+  ],
+  "offset": [
+    -88,
+    0
+  ],
+  "label": "Maple at Spruce",
+  "scope": "The turret, hedge, northbound stop and southern crossing, seen near 51 Maple in 2019. A 2026 reverse from 71 Maple checks the corner.",
+  "remaining": "The fence with a work sign and the parked vehicles in the older view are transient. The turret, entrance trim and vegetation have not been calibrated from the curb.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Seven-bar crossings and the southbound stop from 71 Maple",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_aUMA8G4svRhBDBODCy6Pg&heading=166&pitch=2&fov=82"
+    },
+    {
+      "label": "View across Maple from 102 Spruce",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gWNy95SyR_2DxAHp_jV2KQ&heading=71&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        892.42,
+        -230.4814,
+        -0.10471975511965977,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CW6whKty1dA0gaQdLzeOnw&heading=346&pitch=2&fov=82",
+      "observation": "A pale turret rises behind the left hedge. The final car on the right sits short of a red stop sign. A short yellow pair and white bar precede the ladder crossing. A yellow diamond is visible beyond Spruce.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        892.42,
+        -230.4814,
+        3.036872898470133,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CW6whKty1dA0gaQdLzeOnw&heading=166&pitch=2&fov=82",
+      "observation": "A row of parked cars continues behind a small tree at left. Both walks cross driveways. A pole, a temporary fence and work sign partly obscure the right verge. Pitched roofs and porch steps line the opposite side.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Preserved the modeled corner houses and Spruce through lane. Added the northbound stop and white line, short yellow pair, parking, hedge, poles and trees. The 2026 reverse shows seven bars on each crossing over Maple.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "east-maple.js",
+    "approaches.js",
+    "nassau-furniture.js"
+  ],
+  "nextReview": "Find a closer view from Spruce looking southwest to compare the turret base and the hedge corner against the stop line."
+}

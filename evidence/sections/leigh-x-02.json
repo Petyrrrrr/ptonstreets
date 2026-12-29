@@ -1,0 +1,113 @@
+{
+  "id": "leigh-x-02",
+  "name": "Leigh Avenue at John Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -95.273,
+        -820.684
+      ],
+      [
+        -158.13,
+        -819.71
+      ],
+      [
+        -164.13,
+        -819.8
+      ],
+      [
+        -169.51,
+        -819.88
+      ],
+      [
+        -202.264,
+        -819.849
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -173.1,
+    -818.929,
+    1.5882496193148399,
+    0.06981317007977318
+  ],
+  "marker": [
+    -173.1,
+    -818.929
+  ],
+  "offset": [
+    -8,
+    64
+  ],
+  "label": "John crossing",
+  "scope": "Both Leigh crosswalks at John Street and the approach from the east, seen from just west of the shops.",
+  "remaining": "The later southwest mural and restaurant umbrellas differ from the 2018 pair. Shop trim, the far transformer and the positions of the bins remain unresolved. The approach bar spacing is estimated.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "32 Leigh looks west past the pole and temporary bins toward the umbrellas and both white crossings.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qccml9PaFHAUgb_v5M2ZJw&heading=249&pitch=1&fov=90"
+    },
+    {
+      "label": "A tighter view from 32 Leigh resolves five short bars across the moving lane, ending before the parked cars.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qccml9PaFHAUgb_v5M2ZJw&heading=249&pitch=-4&fov=46"
+    },
+    {
+      "label": "From 280 John the two no-entry plates stand opposite each other just east of the crossing.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31km3F_RxVWzVQecA_R2DQ&heading=70&pitch=1&fov=89"
+    },
+    {
+      "label": "The tighter reverse confirms the five white bars stop short of the north parking strip.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31km3F_RxVWzVQecA_R2DQ&heading=70&pitch=-3&fov=36"
+    },
+    {
+      "label": "The southwest shop has a blue mural in this later view. A hydrant and pole stand near the curb.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=31km3F_RxVWzVQecA_R2DQ&heading=206&pitch=5&fov=89"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -173.1,
+        -818.929,
+        1.5882496193148399,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W2adryn76KUEMxeaH2-Flg&heading=249&pitch=4&fov=90",
+      "observation": "The 2018 west view looks past an ochre storefront with red-edged windows. A pole and hydrant stand on the left. Parked cars shade the porches on the right.",
+      "date": "Jul 2018"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -173.1,
+        -818.929,
+        4.729842272904633,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W2adryn76KUEMxeaH2-Flg&heading=69&pitch=4&fov=90",
+      "observation": "Looking back, white bars cross each arm of the junction. Several no-entry signs stand between the blue corner shop on the left and the pale restaurant with benches on the right.",
+      "date": "Jul 2018"
+    }
+  ],
+  "changes": "Added five white approach bars ending before the north parking strip, the north no-entry sign, a south hydrant and wires across John. Kept the four mapped crossings.",
+  "files": [
+    "leigh-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau.js"
+  ],
+  "nextReview": "Use a current view from the east end of the first crossing to check the setback of the two restaurant entrances."
+}

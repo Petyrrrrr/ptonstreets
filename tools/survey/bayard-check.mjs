@@ -1,6 +1,8 @@
 // Called by surfaces.mjs on the same scene as the general walk audit.
 // These are model regressions. Field measurements are documented separately.
 import assert from 'node:assert/strict';
+import {Raycaster,Vector3} from '../../site/streets/three.js';
+import {checkGreenStreet} from './green-street-check.mjs';
 
 export function checkBayard({heightAt,allowed,directory,scene,town}){
  function ground(x,z,name,expected){
@@ -51,6 +53,20 @@ export function checkBayard({heightAt,allowed,directory,scene,town}){
   ground(x,z+1.063,name+' walk');
   assert(!allowed(x,z+.394),'Missing frontage collision at '+name)
  }
+ // A second, generic pass once ran a downpipe through both the glass
+ // and lettering on Madewell's return and put a door in the blank wall.
+ function alleyView(y,z){
+  const ray=new Raycaster(new Vector3(-177.49,y,z),new Vector3(-1,0,0),0,3);
+  const hit=ray.intersectObjects(scene.children,false)[0];
+  assert(hit,'Missing Madewell return at '+z);
+  return hit
+ }
+ assert.equal(alleyView(1.65,-14.375).object.name,'Central shop windows','Madewell side display obstructed');
+ assert.match(alleyView(2.9,-14.375).object.name,/^west Madewell/,'Madewell side lettering obstructed');
+ assert(alleyView(1.65,-20.7).distance>2.2,'Unexpected door in the cream alley wall');
+ const entryRay=new Raycaster(new Vector3(-184.52,1.65,-10.6),new Vector3(0,0,-1),0,3);
+ const entry=entryRay.intersectObjects(scene.children,false)[0];
+ assert(entry?.object.name==='Central shop windows'&&entry.distance>2.1,'Madewell entry no longer recessed');
  // Keep the aisle in front of the square planters clear. Walking into
  // the planters themselves used to be possible at both shops.
  for(const [x,z] of [[-186.698,-11.497],[-182.342,-11.497],[-173,-13.859],[-160,-13.263],
@@ -78,14 +94,19 @@ export function checkBayard({heightAt,allowed,directory,scene,town}){
    }
   }
  }
+ follow('John Street Alley',[[-177.49,-8.7],[-177.49,-28]],[-1.18,0,1.18]);
  // Bank's angled office wall used to pinch the eastern walk near each
  // change of direction. Follow the railing around the light well, then
  // test both narrow walks and the unparked center of this one-way lane.
  follow('Bank east walk',[[-296.926,-13.47],[-296.926,-26.76],
   [-296.843,-27.47],[-299.699,-45.26],[-314.488,-174]],[0]);
  follow('Bank west walk',[[-306.074,-49.83],[-320.338,-174]],[-.131,0,.131]);
+ // The western shop sits directly on the asphalt. A coarse collision
+ // rectangle at each change of direction pinched the line past its sash.
+ follow('Bank west wall',[[-301.25,-13.5],[-301.25,-27],[-303.87,-43.38]],[0]);
  follow('Bank center',[[-299.67,-13.4],[-299.67,-27],
   [-302.59,-45.26],[-317.65,-176.36],[-316.49,-178.87],[-313.86,-180.41]],[0]);
+ checkBankReturn(scene,allowed,heightAt);
  // The two arches are offset. Walk from the Palmer Square portico through
  // the bollards, diagonally across the service lane, then out to Chambers.
  follow('Chambers Walk',[[-154.53,-116.55],[-171.019,-116.55],[-175.52,-113.55],
@@ -130,6 +151,7 @@ export function checkBayard({heightAt,allowed,directory,scene,town}){
  const baptist=directory.find(d=>d.address==='119 John St');
  assert(baptist?.view&&baptist.name.includes('First Baptist'),'Church on John Street');
  ground(baptist.view[0],baptist.view[1],'First Baptist view');
+ checkGreenStreet(scene,follow,allowed);
  // When the verges on Oak Lane grew wider, the last rail of the
  // private fence across from the crossing still projected nearly a
  // metre into the north sidewalk. Its visual mesh has no collision.
@@ -149,12 +171,15 @@ export function checkBayard({heightAt,allowed,directory,scene,town}){
  follow('Stockton park path',[[-542.261,-2.019],[-542.418,5.465],[-543.744,12.737],
   [-545.841,15.544],[-554.128,19.916],[-556.808,20.726],[-558.568,28.195],
   [-559.829,46.565],[-559.833,54.17]]);
+ checkPeacock(ground,follow,directory,scene,town.network);
  // The original storefront backing had no collision rectangle. A floor
  // test cannot see that visual obstruction. Intersect an eye-height ray
  // with the actual infill and casing triangles at both openings instead.
  checkArcade(scene);
  checkPyne(scene);
  checkPalmerCourt(ground,follow,allowed,directory);
+ checkToyShop(scene,follow);
+ checkInnReturn(scene,follow);
  checkWestCampus(ground,allowed,directory,scene,town);
  // plant() expects x,z,height. Exchanging z and height can put foliage
  // above the roadway while leaving the collision and surface tests green.
@@ -174,6 +199,30 @@ export function checkBayard({heightAt,allowed,directory,scene,town}){
  }
  assert(vines>0&&ivy>0,'Missing foliage on the pavilion or estate wall');
  console.log('Bayard approach, steps, western shops, Bank Street, Chambers Walk, Hulfish and Stockton paths checked.')
+}
+
+// The former short rail left the front half of the well open. Check the
+// barrier separately from the public walk and the narrow seam at Nassau.
+function checkBankReturn(scene,allowed,heightAt){
+ for(let z=-15.52;z> -27.72;z-=.085)assert(!allowed(-296.487,z),'Bank railing gap at '+z);
+ for(let z=-13.53;z> -15.45;z-=.137)assert(heightAt(-296.08,z)>.14,'Bank sidewalk seam at '+z);
+ // At eye level the middle light must project farther than both angled
+ // ones. A repeated flat sash or a pipe through the glass fails the test.
+ function glass(z){
+  const ray=new Raycaster(new Vector3(-297.25,1.81,z),new Vector3(1,0,0),0,2);
+  const hit=ray.intersectObjects(scene.children,false)[0];
+  assert.equal(hit?.object.name,'lite','Bank bay glass obscured at '+z);
+  return hit.distance
+ }
+ const center=glass(-19.092);
+ for(const side of [-17.1,-21.103])assert(glass(side)-center>.13,'Flat bank bay at '+side);
+ // The original side jamb clipped the south face of the office sign.
+ for(const [x,z] of [[-299.9,-23.14],[-300.492,-33.378]]){
+  const direction=new Vector3(-296.355-x,0,-27.652-z);
+  const ray=new Raycaster(new Vector3(x,1.96,z),direction.normalize(),0,8);
+  const hit=ray.intersectObjects(scene.children,false)[0];
+  assert.equal(hit?.object.name,'Nassau western lettering','Gund sign obscured from '+z)
+ }
 }
 
 // The Witherspoon wing of Lower Pyne once had an unsupported flat
@@ -199,6 +248,55 @@ function checkPyne(scene){
   }
  }
  assert.fail('Open roof above Agricola at '+probes[0])
+}
+
+function checkToyShop(scene,follow){
+ // Follow the inside of the street furniture to the primary door.
+ follow('jaZams sidewalk',[[-57.935,-119.07],[-57.935,-158.17]],[-.08,0,.08]);
+ // The former third arch erased the brick pier and an unrelated belt
+ // course crossed it at 4.4 m. Look into both display cases and up.
+ const ray=new Raycaster(new Vector3(),new Vector3(1,0,0),0,2);
+ function face(y,z){
+  ray.ray.origin.set(-58.5,y,z);
+  return ray.intersectObjects(scene.children,false)[0]?.object.name
+ }
+ for(const z of [-134.41,-125.77]){
+  assert.equal(face(1.72,z),'Inn glass','jaZams display obstructed at '+z)
+ }
+ for(const y of [2.1,4.4])assert.equal(face(y,-130.09),'Inn buff brick','Missing pier between toy displays');
+ for(const z of [-140.56,-119.62]){
+  assert.equal(face(4.7,z),'Inn buff brick','End display should have a square head')
+ }
+ assert.match(face(5.78,-119.62),/1985$/,'Date stone above the southern case')
+}
+
+function checkInnReturn(scene,follow){
+ follow('Inn gallery to the Tap Room case',[[-70.83,-100.3],[-70.83,-131.32]],[-.24,0,.24]);
+ const ray=new Raycaster(new Vector3(),new Vector3(-1,0,0),0,3);
+ function look(z,y=1.95){
+  ray.ray.origin.set(-70.9,y,z);
+  return ray.intersectObjects(scene.children,false)
+ }
+ // The low white door used to be missing. Each bay stands proud of the
+ // case, and the door beneath the hood sits well back from its posts.
+ assert.equal(look(-115.171,1.848)[0]?.object.name,'Inn glass','Missing service door');
+ const entry=look(-120.709)[0],post=look(-119.8)[0];
+ assert(entry?.object.name==='Inn glass'&&post&&entry.distance-post.distance>.48,'Inn porch lost its recess');
+ for(const z of [-117.58,-123.13]){
+  const window=look(z,1.848)[0];
+  assert(window?.object.name==='Inn glass'&&entry.distance-window.distance>.18,'Missing bowed bay at '+z)
+ }
+ for(const z of [-126.02,-128.4]){
+  const [glass,board]=look(z);
+  assert(glass?.object.name==='Inn glass'&&board?.object.name==='Inn courtyard directory',
+   'Check both panels of the Tap Room case at '+z)
+ }
+ ray.ray.direction.set(0,-1,0);
+ for(const [x,y] of [[-71.78,.299],[-72.001,.451],[-72.438,.603]]){
+  ray.ray.origin.set(x,1.355,-120.615);
+  const tread=ray.intersectObjects(scene.children,false)[0];
+  assert(tread&&Math.abs(tread.point.y-y)<.006,'Inn porch tread at '+x)
+ }
 }
 
 // The plaza used to be a solid 1.28 m lip facing Nassau. Check each
@@ -291,6 +389,32 @@ function checkArcade(scene){
    }
   }
  }
+}
+
+// Bayard's western footway runs behind the grass verge. Its route
+// stayed technically walkable even with the garden walls, shrubs and
+// banner in the middle. Check emitted geometry as well as collisions.
+function checkPeacock(ground,follow,directory,scene,network){
+ const inn=directory.find(d=>d.name==='The Peacock Inn');
+ assert(inn?.view&&inn.address==='20 Bayard Ln','Peacock Inn finder');
+ ground(inn.view[0],inn.view[1],'Inn approach');
+ const {path,width}=network.footways.find(d=>d.name==='Bayard Lane');
+ const i=path.findIndex(([,z])=>z< -122.5);
+ const [a,b]=path[i-1],[u,v]=path[i],dx=u-a,dz=v-b,d=Math.hypot(dx,dz);
+ follow('Peacock Inn to drive',path.slice(i-1,i+2),[-.45,0,.45]);
+ let sign=false;
+ for(const {name,geometry} of scene.children){
+  if(!['base','masonry','concrete','Bayard Lane signs'].includes(name)&&!name.startsWith('leaves'))continue;
+  const p=geometry.attributes.position.array;
+  for(let j=0;j<p.length;j+=3){
+   const x=p[j],y=p[j+1],z=p[j+2];
+   if(x< -459||x> -449||z< -141||z> -110.1||y<.191||y>2.17)continue;
+   const across=((z-b)*dx-(x-a)*dz)/d;
+   assert(Math.abs(across)>width/2,name+' in Bayard footway at '+[x,z]);
+   if(name==='Bayard Lane signs'&&z< -124&&across>width/2&&across<2.96)sign=true
+  }
+ }
+ assert(sign,'Peacock Inn banner belongs on the road side of the walk')
 }
 
 // A duplicate brick hall can hide all the entrance geometry while the

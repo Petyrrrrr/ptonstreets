@@ -1,0 +1,81 @@
+{
+  "id": "leigh-x-03",
+  "name": "Leigh Avenue between John and Race streets",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -202.264,
+        -819.849
+      ],
+      [
+        -306.264,
+        -819.749
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -260.631,
+    -819.409,
+    1.5882496193148399,
+    0.06981317007977318
+  ],
+  "marker": [
+    -260.631,
+    -819.409
+  ],
+  "offset": [
+    -8,
+    -64
+  ],
+  "label": "Leigh porches",
+  "scope": "The residential stretch beyond the John shops and the house fronts around 65 and 75 Leigh.",
+  "remaining": "The south utility run is approximate. Porch stairs, older tree canopies and the recessed entrance at 75 are represented only by broad house shapes.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "71 Leigh shows the recessed door at 75, timber garden edging and a south-side concrete border broken by stairs.",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=clZJ11xtD13Wjq5hlDpTiw&heading=249&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -260.631,
+        -819.409,
+        1.5882496193148399,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=U9w2a73hhBPbJKG85r3dKQ&heading=249&pitch=4&fov=90",
+      "observation": "A low concrete edge breaks at the steps on the left below a blue gable and dark porch. A crossarm and transformer rise above the curb. A mature tree shelters a pale porch across the street.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -260.631,
+        -819.409,
+        4.729842272904633,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=U9w2a73hhBPbJKG85r3dKQ&heading=69&pitch=4&fov=90",
+      "observation": "The reverse shows yellow siding and white porch lattice, timber edging under a hedge and a curbside pole on the right. The cars under the trees leave an unmarked lane beside them.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Continued the south wire run past the porches, including a transformer near the western end. Kept the lane center unmarked.",
+  "files": [
+    "leigh-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate the two breaks in the low concrete border from opposite the entrance of 75 and measure their distance from the utility post."
+}

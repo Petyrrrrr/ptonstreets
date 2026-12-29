@@ -1,0 +1,100 @@
+{
+  "id": "jefferson-x-14",
+  "name": "Jefferson Road between Mount Lucas and Red Hill Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        476.576,
+        -1830.681
+      ],
+      [
+        477.01,
+        -1841.75
+      ],
+      [
+        477.35,
+        -1850.19
+      ],
+      [
+        477.63,
+        -1859.7
+      ],
+      [
+        479.28,
+        -1916.35
+      ],
+      [
+        459.515,
+        -1926.649
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    479.26,
+    -1880.498,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    479.26,
+    -1880.498
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Red Hill bend",
+  "scope": "The curved yellow pair and grass triangle, from the opposing June 2023 views and a second position near the bend. The 2026 view from 476 is south of the crossing.",
+  "remaining": "The two young trees and the centerline curve are visual estimates. The model retains concrete margins where the older photographs show grass to the curb. The far yield post is not located precisely.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Jefferson Rd",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0R3QI6GwndEtKvfKuLYOKQ&heading=283&pitch=0&fov=74"
+    },
+    {
+      "label": "476 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fFMPDquZnM3TFIg9fV65wQ&heading=340&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        479.26,
+        -1880.498,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KSnlt5xn1HNJWSSjE4Dq6A&heading=342&pitch=2&fov=82",
+      "observation": "A double yellow line turns left around a triangle of grass with slender trees. Dense greenery comes close to the left curb. A yield sign and hydrant stand beyond the turn.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        479.26,
+        -1880.498,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KSnlt5xn1HNJWSSjE4Dq6A&heading=162&pitch=2&fov=82",
+      "observation": "The yellow lines end before the skewed Mount Lucas intersection. A zebra spans the narrower unpainted continuation. A hedge, power poles and a hydrant flank the corner.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Replaced the abrupt painted elbow with a curved pair and short gaps for the Red Hill opening. Stopped the line short of the crossing and added the two young trees and low growth along the west side.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the yield sign location and the current width of the concrete or grass strip at Red Hill from a newer reverse view."
+}

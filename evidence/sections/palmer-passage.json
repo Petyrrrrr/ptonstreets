@@ -83,7 +83,7 @@
       "horizontalFov": 90
     }
   ],
-  "changes": "Opened the opaque rear of the old vault and built a second entrance through the garage. The new walk has continuous flags, low lighting, poster cases, planters, capped bollards and a paved connection to Chambers Street.",
+  "changes": "Opened the opaque rear of the old vault and built a second entrance through the garage. The new walk has continuous flags, low lighting, poster cases, planters, capped bollards and a paved connection to Chambers Street. Added stone arch springblocks and keystones to both portals, detailed the east white service door (stone lintel, recessed lower panel, divided lite glazing, kickplate and lever hardware), framed the PAY STATION sign and poster glazing, and detailed the Chambers pay machines and garage lane clearance bars.",
   "files": [
     "west-garden.js",
     "palmer-passage.js",

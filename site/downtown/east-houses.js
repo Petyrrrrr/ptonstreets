@@ -136,6 +136,8 @@ export function houseDetails(h,e){
    wall(x,y+height*.651,z+.102,w*.819,.037,leaf);
   }
   box(x+.369*w,y+1.022,z+.148,.073,.071,.072,0xc7ad79,'brass');
+  wall(x,y+.03,z+.095,w-.08,.12,0xc1a366);
+  box(x,y-.03,z+.11,w+.16,.05,.18,0xb8ae9c);
   wall(x,y+.739,z+.104,w*.274,.061,0xc1a366);
   if(fan>0)arc(x,top+.051,z+.08,u+.032,.083,trim,0x617078,12,fan/(u+.032));
   const lintel=top+fan+.146;

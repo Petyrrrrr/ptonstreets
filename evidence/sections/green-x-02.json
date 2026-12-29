@@ -1,0 +1,77 @@
+{
+  "id": "green-x-02",
+  "name": "Green Street at the shaded porches",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -61.307,
+        -343.425
+      ],
+      [
+        -120.454,
+        -347.565
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -91.513,
+    -345.769,
+    1.5009831567151233,
+    0.05235987755982988
+  ],
+  "marker": [
+    -91.513,
+    -345.769
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Green porches",
+  "scope": "Sidewalk and lawn changes beneath trees between the two rows.",
+  "remaining": "The verge breaks, tree sizes and step widths are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Western sightline through the canopy",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kbNc0t-brNmK9vM3DGGgPQ&heading=254&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -91.513,
+        -345.769,
+        1.5009831567151233,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DbWj6IEfOgDwoGQ_4ZIS5w&heading=254&pitch=3&fov=86",
+      "observation": "Long porch row on left with white columns and a yellow door. Lawn breaks between walk and curb on right. Hedges below deep porches. Unstriped roadway.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -91.513,
+        -345.769,
+        -1.6406094968746698,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DbWj6IEfOgDwoGQ_4ZIS5w&heading=74&pitch=3&fov=86",
+      "observation": "No parking sign at left by a short pale wall. Parallel spaces beneath wires on right by white railings and porch steps. Street trees on both verges.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a short low hedge, a restriction panel opposite the porches and overhead wires. Left parking bays unstriped.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the distance between the porch return and first clipped hedge."
+}

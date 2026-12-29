@@ -1,0 +1,90 @@
+{
+  "id": "carnahan-x-01",
+  "name": "Carnahan Place above Henry Avenue",
+  "label": "14 Carnahan",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        153.2196,
+        -934.6363
+      ],
+      [
+        153.32,
+        -937.3
+      ],
+      [
+        153.4,
+        -939.56
+      ],
+      [
+        156.8527,
+        -1032.569
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    153.087,
+    -978.289,
+    3.106686,
+    0.05236
+  ],
+  "marker": [
+    154.8353,
+    -978.2244
+  ],
+  "offset": [
+    -37,
+    -22
+  ],
+  "scope": "The lower reach from Henry past the gabled houses at 14. The garage across Henry and the stop at the end of Carnahan locate the southward view.",
+  "remaining": "The pole spacing, rail length and drive edges are estimates. The houses retain their approximate outlines. The parking restrictions are too small to read.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Carnahan stop and short yellow pair",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xcQRVG6BnmkGundJTd85Qw&heading=162&pitch=1&fov=42"
+    },
+    {
+      "label": "The open lawn at number 38",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q9qEMsj-bp1CeejktPEK4g&heading=162&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        153.087,
+        -978.289,
+        3.106686,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xcQRVG6BnmkGundJTd85Qw&heading=162&pitch=3&fov=86",
+      "observation": "A grass verge and two sign backs stand under wires on the left. The right has pale concrete across a wide drive beneath a white gable. A short double yellow leads to the stop in front of the long parking garage.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        153.087,
+        -978.289,
+        -0.034907,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xcQRVG6BnmkGundJTd85Qw&heading=342&pitch=3&fov=86",
+      "observation": "The left walk sits back behind grass, concrete driveway aprons and a metal signpost. On the right a timber rail and a small tree stand on the lawn by a path to the curb. Cables continue on the right over the open road.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Replaced the continuous east walk with lawn interrupted by individual paths and drives. Added the short yellow pair before the stop, the timber rail by a path, street trees, signposts and the east pole line.",
+  "files": [
+    "carnahan-albert.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the west driveway width at the white gable and where the west walk draws closer to the curb approaching Henry."
+}

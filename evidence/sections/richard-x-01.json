@@ -1,0 +1,134 @@
+{
+  "id": "richard-x-01",
+  "name": "Richard Court from the west entrance around the turn",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        591.77,
+        -586.68
+      ],
+      [
+        591.53,
+        -577.78
+      ]
+    ],
+    [
+      [
+        591.53,
+        -577.78
+      ],
+      [
+        590.77,
+        -550.44
+      ]
+    ],
+    [
+      [
+        590.77,
+        -550.44
+      ],
+      [
+        592.77,
+        -545.24
+      ]
+    ],
+    [
+      [
+        592.77,
+        -545.24
+      ],
+      [
+        598.4,
+        -542.85
+      ]
+    ],
+    [
+      [
+        598.4,
+        -542.85
+      ],
+      [
+        603.48,
+        -544.35
+      ]
+    ],
+    [
+      [
+        603.48,
+        -544.35
+      ],
+      [
+        605.59,
+        -549.1
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    601.4544,
+    -543.5823,
+    -1.7453292519943295,
+    0.03490658503988659
+  ],
+  "marker": [
+    601.4544,
+    -543.5823
+  ],
+  "offset": [
+    0,
+    53
+  ],
+  "label": "Richard turn",
+  "scope": "The western entrance on Houghton and the long bend at 33 Richard. The newer street view checks which elements remain visible through the opening.",
+  "remaining": "The 2026 Houghton view confirms the gray fronts, walls, planting and drain. The 2011 turn is the only close view here. Garage widths, light spacing and roof depth are estimates and the red gate remains unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Full view along the planted spine from the turn",
+      "date": "Aug 2011",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SaXKPENMsHvz-m9J1rGsrA&heading=342&pitch=12&fov=90"
+    },
+    {
+      "label": "West entrance on Houghton showing the drain, stone caps and rail",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZCynaSjTm8rfp0nMQO1ZRA&heading=162&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        601.4544,
+        -543.5823,
+        -1.7453292519943295,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SaXKPENMsHvz-m9J1rGsrA&heading=80&pitch=2&fov=82",
+      "observation": "Gray garages face the turn below dark sloping hoods. Broad pale-framed windows sit in deep shadow bands on the next floor. Black bollard lights with translucent rings mark the planted edge and brick pavers.",
+      "date": "Aug 2011"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        601.4544,
+        -543.5823,
+        1.3962634015954636,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=SaXKPENMsHvz-m9J1rGsrA&heading=260&pitch=2&fov=82",
+      "observation": "The facing row has the same low awnings and garage doors. A red gate meets the brick return beyond the end bay. The island planting and a small light interrupt the view across the drive.",
+      "date": "Aug 2011"
+    }
+  ],
+  "changes": "Replaced the estimated porches and individual gables with garage fronts and grouped upper windows on both mapped rows. Added the planted timber divider, approach walls, short rail, west drain and paver turn.",
+  "files": [
+    "network.js",
+    "places-review.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Obtain a current view inside the west entrance to check garage bays and the gate near the far end of the turn."
+}

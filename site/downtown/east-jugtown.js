@@ -202,8 +202,10 @@ function nassau342(h,e,d){
   cornice(0,6.857,.005,7.497,ivory);
   for(const x of [-2.41,0,2.41]){
    sash(x,4.773,1.084,1.619,ivory,.016,3,4,0x767f7e,black);
+   box(x,4.68,.07,1.22,.09,.15,ivory);
    if(!x)continue;
    sash(x,1.553,1.141,1.923,ivory,.022,3,4,0x697c81);
+   box(x,1.46,.07,1.28,.09,.15,ivory);
    for(const s of [-1,1]){
     const u=x+s*.843;
     box(u,1.498,.061,.388,2.038,.083,black);
@@ -216,7 +218,7 @@ function nassau342(h,e,d){
   box(0,3.383,.187,1.48,.421,.121,ivory);
   wall(0,3.431,.267,1.292,.297,0x6b7a7c,'lite');
   cornice(0,3.738,.153,1.621);
-  e.light(-1.095,2.739,.191,black);
+  for(const s of [-1,1])e.light(s*1.095,2.739,.191,black);
   stoop(0,1.105,2.024,.747,6,.072,0xc8bfac,.283);
   at(1285.76,-17.6825,PI/2);
   for(const x of [-3.414,-.088,3.347])for(const y of [1.635,4.814])sash(x,y,1.074,1.562,ivory,.039,3,4,0x758381,black);
@@ -280,11 +282,13 @@ function harrison(h,e,d){
     for(const y of [1.033,4.044]){
      if(!u&&y<3)continue;
      sash(u,y,1.204,1.862,ivory,.015,3,4);
+     box(u,y-.08,.07,1.34,.09,.15,ivory);
      wall(u,y+1.952,.027,1.411,.203,0xf0cab6,'redbrick',.647,.118);
     }
    }
   }
   entry(0,.702,{leaf:0x454344,lights:.409,cap:.586,glass:true});
+  for(const s of [-1,1])e.light(s*1.28,2.48,.14,0x303334);
   stoop(0,.702,2.661,1.131,4);
  });
  path(east[0],east[2],1276.739,-63.555,1.884,0xd9b298,'masonry');

@@ -53,7 +53,7 @@
   ],
   "label": "Griggs lot",
   "scope": "The camera is on Hulfish by the west side of the Witherspoon crossing. The view across the lot establishes the relation of the restaurants to the library. The return view picks up the salon’s Hulfish elevation.",
-  "remaining": "The count of occupied spaces changes from view to view. Bay spacing, the pay station and the depth of the western service buildings are approximate. Vehicles hide much of the base of the fence and windows.",
+  "remaining": "The count of occupied spaces changes from view to view. Bay spacing, the pay station and the depth of the western service buildings are approximate. Vehicles hide much of the base of the fence and windows. Spot heights on the salon steps and the planter well, curb furniture offsets and the depth of the upper courts at 38–42 remain estimates.",
   "photos": [],
   "pair": [
     {
@@ -79,11 +79,11 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=159&pitch=7&fov=90&pano=ZvVExAGBfX78-Pwd5gLTmQ",
-      "observation": "Four large window bays turn around the salon under a continuous dark steel edge. Brick piers separate the bays. A flag hangs at the near end by the steps. The glazed bank corner stands across Witherspoon.",
+      "observation": "The corner lamp and bin stand in front of the salon steps and curved guard. The first window on Hulfish carries a flag. Brick piers separate the large bays under one dark steel edge. The view cuts off before the far end. The glazed bank corner stands across Witherspoon.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Opened the Hulfish driveway between the parked cars and put a second opening in the iron fence at the pay station. Built the side benches, wood-framed restaurant bays, six shuttered windows and the short stone wing. The return has a separate apron and four large windows.",
+  "changes": "Opened the Hulfish driveway between the parked cars and put a second opening in the iron fence at the pay station. Built the side benches, wood-framed restaurant bays, six shuttered windows and the short stone wing. The return has a separate apron. Added fence base curbs and post finials, pay-station screen and keypad detail, Mistral bay gooseneck lamps, entry sconces and planters, 70 Witherspoon sign lamps, and upper window headers on 72–74. A westward check confirmed five Hulfish bays including the flag. Separated the pale basement panes from the salon windows, rebuilt the glazed stair canopy, moved both inscriptions to the brick and curved the rail around the planters. Opened the three thresholds at 38–42 Witherspoon and restored the pediment, paired loggias and inset upper side walls.",
   "files": [
     "griggs.js",
     "hulfish.js",
@@ -101,7 +101,27 @@
       "label": "The salon and corner porch",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=6&fov=88&pano=epFBv_EI2xFHBsK_JMGnzQ",
       "date": "Jun 2026"
+    },
+    {
+      "label": "Full salon frontage toward Lan Ramen",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=212&pitch=5&fov=84&pano=ZvVExAGBfX78-Pwd5gLTmQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Corner guard and upper side court",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=152&pitch=10&fov=97&pano=ZvVExAGBfX78-Pwd5gLTmQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "The three entrances at 38–42 Witherspoon",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=206&pitch=5&fov=90&pano=epFBv_EI2xFHBsK_JMGnzQ",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "Paper Source from the south",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=287&pitch=14&fov=94&pano=URx-_oeOayyEx3H6X4AGMg",
+      "date": "Jun 2026"
     }
   ],
-  "nextReview": "From the western end of the lot, check the stone gable, its relation to Mistral’s entrance and the width of the public opening between the two parking rows."
+  "nextReview": "From the south sidewalk on Hulfish facing east, check the curved well and the landing depth behind the eight salon treads against the nearest brick pier."
 }

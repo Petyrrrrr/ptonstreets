@@ -94,6 +94,7 @@ function westHouse(h,e,d,insert){
  d.cornice(0,7.921,0,w);
  for(let j=-14;j<=14;j++)wall(j*.551,7.782,.166,.119,.173,ivory);
  d.entry(0,.817,{w:1.349,lights:.344,fan:.561,height:2.464,leaf:0xc1574e});
+ for(const s of [-1,1])e.light(s*1.26,2.54,.12,0x2c3230);
  d.stoop(0,.812,4.913,2.331,4);
  for(const x of [-2.188,-1.636,1.636,2.188]){
   pole(x,.83,2.073,.163,3.117,ivory,.132,8);

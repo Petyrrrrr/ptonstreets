@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {resolve,dirname,sep} from 'node:path';
 import {briefs} from './brief.mjs';
+import {baselineSize,checkReviewIndex} from './review-index.mjs';
 const read=path=>JSON.parse(fs.readFileSync(path));
 const town=read('site/downtown/town.json'), areas=read('site/downtown/coverage.json').areas;
 const shops=read('site/downtown/directory.json');
@@ -12,10 +13,13 @@ const local=file=>{
 };
 const refs=new Set();
 const tasks=briefs(8790);
+checkReviewIndex(areas);
 assert.deepEqual(tasks.map(a=>a.id),areas.map(a=>a.id),'Review briefs must match the map order');
 for(const [i,task] of tasks.entries()){
   const area=areas[i];
-  assert.equal(read(task.record).nextReview,task.nextReview);
+  const {nextReview,...record}=read(task.record);
+  assert.equal(nextReview,task.nextReview);
+  assert.deepEqual(record,area,'Stale runtime section '+area.id);
   for(const file of task.scene)local(file);
   for(const photo of task.photos)local(photo.path);
   assert.deepEqual(task.overlaps,areas.filter(a=>a.id!==area.id&&a.files.some(f=>area.files.includes(f))).map(a=>a.id));
@@ -24,6 +28,10 @@ for(const [i,task] of tasks.entries()){
     assert.equal(view.model,'http://127.0.0.1:8790/downtown/?review='+area.id+(index?'&reverse=1':''));
     assert.equal(view.reference,area.pair[index].url);
     assert.equal(view.direction,area.pair[index].dir);
+    assert.deepEqual(view.pose,area.pair[index].pose);
+    assert.equal(view.horizontalFov,area.pair[index].horizontalFov??88);
+    assert.equal(view.date,area.pair[index].date);
+    assert.equal(view.observation,area.pair[index].observation);
   }
 }
 console.log('Checked section briefs, shared files, local photos and paired review URLs.');
@@ -94,7 +102,7 @@ for(const family of ['street','pedestrians']){
   }
   assert.equal(data.length,end);
 }
-assert(shops.length>=57 && areas.length>=17 && refs.size>=362,'Baseline coverage lost');
+assert(shops.length>=57 && areas.length>=baselineSize && refs.size>=362,'Baseline coverage lost');
 const originalShops=read('evidence/network/original-shops.json');
 assert.equal(originalShops.length,57);
 for(const name of originalShops){

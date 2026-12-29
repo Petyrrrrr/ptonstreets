@@ -34,8 +34,8 @@
     -3.141593,
     0.069813
   ],
-  "scope": "The two sides of Green have distinctive porch openings and different roof profiles. The corner at John frames the white and gray houses on the north. The pyramid roof on the south belongs to the same parcel as First Baptist.",
-  "remaining": "The survey predates these views. Dormer dimensions, porch depths, rear additions and some window divisions are estimated. Mature trees distort the roof returns over number 30 and the next house to the east.",
+  "scope": "The street faces and east porch return of 30, the glazed porch next door and the opposite houses near John. The hipped house shares a parcel with First Baptist, whose entrance faces John.",
+  "remaining": "The 2015 roof returns include foliage. Dormer depth, eaves, porch dimensions, garden edges and rear additions are estimates. The west return uses the east spacing. At 30 the concrete approach continues farther than it appears in the June views to meet the existing model sidewalk. The private steps remain outside the walk.",
   "photos": [],
   "panoramas": [
     {
@@ -49,6 +49,22 @@
     {
       "label": "Facing the glazed porch · Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=6&fov=82&pano=HP3cHyLK4_lEKGUwP_koLA"
+    },
+    {
+      "label": "Four posts and steps at 30 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=164&pitch=-5&fov=55&pano=fVCl5KMSeAcxdVA70jEmPQ"
+    },
+    {
+      "label": "Looking back at 30 from the east · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=207&pitch=5&fov=78&pano=HP3cHyLK4_lEKGUwP_koLA"
+    },
+    {
+      "label": "Sash and dark dormer cheek at 30 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=205&pitch=20&fov=32&pano=HP3cHyLK4_lEKGUwP_koLA"
+    },
+    {
+      "label": "Lattice and rail return at 30 · Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=213&pitch=-10&fov=39&pano=HP3cHyLK4_lEKGUwP_koLA"
     }
   ],
   "pair": [
@@ -61,7 +77,7 @@
         0.069813
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=4&fov=90&pano=fVCl5KMSeAcxdVA70jEmPQ",
-      "observation": "A hipped roof with a broad central dormer rises over a full white porch. Paired columns and a railing frame the steps up to the centered glazed door. At left the next house has brown porch frames with white fanlights.",
+      "observation": "The gray house has three upper windows below a narrow single dormer. Four white columns frame the centered glazed door. A dark rail rises on each side of four concrete steps. A pair of shrubs partly hides the lattice on each side. The glazed porch at left has burgundy frames and white fanlights.",
       "date": "Jun 2026",
       "horizontalFov": 90
     },
@@ -74,16 +90,16 @@
         0.069813
       ],
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=4&fov=90&pano=fVCl5KMSeAcxdVA70jEmPQ",
-      "observation": "A gray house at left has an enclosed porch with white radial glazing. A large tree partly hides the white gable behind it, with a small roof over the dark door to the left. Dark shutters and a light porch are visible across a drive on the right.",
+      "observation": "The gray house at left has an enclosed porch with white radial glazing. A mature tree partly covers the white gable next door. A small dark hip shelters the black door left of center at 31. A long darker house and white porch appear across the drive at right.",
       "date": "Jun 2026",
       "horizontalFov": 90
     }
   ],
-  "changes": "Built the opposite groups to their individual plans, including the hipped roof and dormer, paired columns, two glazed porches, cross gables, the small hood at 31 and a tree between the street and the white gable. A closer view shows a full porch, three upper sashes and a second large tree at number 29.",
+  "changes": "The initial pass separated the opposite porch and gable profiles and added the hood at 31 and the trees near 29 and 31. The June 2026 east view resolves four single columns at 30, downpipes at the ends, white rails and lattice returning to the wall, and a single sash beneath a shallow cap. Rebuilt that porch, steps and dormer, narrowed the front window spacing and reduced the side elevations to two windows per floor. The door at 30 is centered. The existing door at 31 is slightly left of its upper window. A side view of the model exposed gaps below each neighboring tread. Filled those step ends on Green and John and joined the rails to the posts without changing stair heights.",
   "files": [
     "green-street.js",
     "bayard-lane.js",
     "west-returns.js"
   ],
-  "nextReview": "Check the porch returns from the east, including the exact position of the left door and the depth of the dormer above 30."
+  "nextReview": "Check the west side of 30 from the John Street end to locate the windows and determine how far back the porch rail and lattice continue."
 }

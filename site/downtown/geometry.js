@@ -73,15 +73,20 @@ export function compactAttributes(T,g){
 // A typed texture has no dependency on the canvas compositor at upload.
 export function paintedTexture(T,width,height,draw){
  const canvas=document.createElement('canvas');
- canvas.width=width;canvas.height=height;
+ // Keep drawing coordinates and UVs unchanged. Supersized canvases are
+ // retained on both CPU and GPU, plus mipmaps. Spare small labels and
+ // thin strips so their narrowest strokes still get a full pixel.
+ const scale=width*height>65536&&Math.min(width,height)>=128 ? .75 : 1;
+ const w=canvas.width=Math.round(width*scale),h=canvas.height=Math.round(height*scale);
  const context=canvas.getContext('2d',{willReadFrequently:true});
+ context.scale(w/width,h/height);
  draw(context,width,height);
  // Scene audits have no DOM rasterizer. They exercise the drawing and
  // mesh code but never attempt a framebuffer upload.
  if(context.canvas!==canvas)return new T.CanvasTexture(canvas);
- const {data}=context.getImageData(0,0,width,height);
+ const {data}=context.getImageData(0,0,w,h);
  canvas.width=canvas.height=1;
- const map=new T.DataTexture(new Uint8Array(data.buffer,data.byteOffset,data.byteLength),width,height);
+ const map=new T.DataTexture(new Uint8Array(data.buffer,data.byteOffset,data.byteLength),w,h);
  map.flipY=true;map.generateMipmaps=true;
  map.minFilter=T.LinearMipmapLinearFilter;map.magFilter=T.LinearFilter;
  map.needsUpdate=true;

@@ -1,0 +1,94 @@
+{
+  "id": "moore-x-05",
+  "name": "Moore Street at Henry Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        497.166,
+        -859.205
+      ],
+      [
+        498.1,
+        -903.3
+      ],
+      [
+        498.39,
+        -910.38
+      ],
+      [
+        501.89,
+        -995.117
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    499.135,
+    -921.19,
+    -0.03490658503988659,
+    0.06981317007977318
+  ],
+  "marker": [
+    499.135,
+    -921.19
+  ],
+  "offset": [
+    -80,
+    -12
+  ],
+  "label": "Henry corner",
+  "scope": "Both approaches to the west turn into Henry Avenue and the houses north of the crossing.",
+  "remaining": "The west hedges and gray porch are still represented by general residential scenery. The sign offsets, verge widths and overhead spans are visual estimates.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking north from 213 Moore, a fluorescent walking figure stands on the right. The Henry blades and hydrant share the far left corner.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8WDyVBRybRAKd8bjhr55KQ&heading=341&pitch=1&fov=90"
+    },
+    {
+      "label": "From 233 Moore, the pedestrian diamond stands on the right before the crossing. Across the road a low wall follows the walk.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Gs9sgOVVQ5dKta4x-nSbyA&heading=162&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        499.135,
+        -921.19,
+        -0.03490658503988659,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7mLN5WzQVOuyrOqSWtY55A&heading=342&pitch=4&fov=90",
+      "observation": "A yellow dormered house sits behind a hedge on the left, beside the line of cables. Across the unstriped street, scattered mature trees stand between lawn and curb.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        499.135,
+        -921.19,
+        3.106686068549907,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=7mLN5WzQVOuyrOqSWtY55A&heading=162&pitch=4&fov=90",
+      "observation": "Eight bars span Moore just before Henry on the right. A pale-topped hydrant and the two green street blades stand together near the curb. A gray gabled porch rises behind a clipped hedge.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Moved the street blades to the northwest corner, added the adjacent hydrant and pedestrian diamonds, and gave the side-road stop a plain back. The existing eight-bar crossing remains.",
+  "files": [
+    "moore-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Use a closer view out of Henry to trace the stone edge under the hedge at the gray porch."
+}

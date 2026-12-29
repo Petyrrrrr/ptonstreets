@@ -1,0 +1,95 @@
+{
+  "id": "franklin-x-03",
+  "name": "Franklin Avenue west of Jefferson Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        374.292,
+        -715.125
+      ],
+      [
+        372.23,
+        -715.31
+      ],
+      [
+        315.44,
+        -720.5
+      ],
+      [
+        268.63,
+        -725.11
+      ],
+      [
+        261.44,
+        -725.82
+      ],
+      [
+        255.983,
+        -726.118
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    310.169,
+    -722.556,
+    -1.6580627893946132,
+    0.05235987755982988
+  ],
+  "marker": [
+    310.169,
+    -722.556
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Lot exit",
+  "scope": "The end of the parking lot, hedge and fence runs and approach to the stop from the west.",
+  "remaining": "The return view is partly blurred and the older parking aisles are illustrative. Neither fence height nor the garage setback is measured.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "End of wood fence and opening into south lot",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iQd6qwIKDDaA1UkkeIdNbA&heading=238&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        310.169,
+        -722.556,
+        -1.6580627893946132,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-_JFQdh8DDWsUQzFoIU3ww&heading=75&pitch=3&fov=86",
+      "observation": "Dense hedge and driveway on the left. A yellow STOP AHEAD diamond and a white plate on separate posts before a red stop ahead. Tall wood boards, low gable and curved-arm streetlight to the right.",
+      "date": "Oct 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        310.169,
+        -722.556,
+        1.4835298641951802,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-_JFQdh8DDWsUQzFoIU3ww&heading=255&pitch=3&fov=86",
+      "observation": "Open car park on the left beyond the narrow path, wires and angled shadows from poles. Short white parking ticks. Brick house above right hedge. A privacy blur obscures the far side.",
+      "date": "Oct 2019"
+    }
+  ],
+  "changes": "Added the worded STOP AHEAD diamond and the smaller white plate on separate posts at the south curb. Kept the wires and the existing Jefferson crossing.",
+  "files": [
+    "franklin-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check where the south fence ends at the lot drive in a recent leaf-off view."
+}

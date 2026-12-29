@@ -144,12 +144,15 @@ function entry(g){
   box(x+d*1.888,high+.127,.183,1.522,.171,.111,white);
   box(x+d*1.888,3.563,.178,1.506,.072,.119,white);
   box(x+d*1.109,high+.025,.202,.135,2.749,.169,white);
+  box(x+d*1.109,high+1.94,.31,.13,.28,.12,iron);
+  wall(x+d*1.109,high+1.975,.375,.08,.19,0xffe4b3);
   const u=x+d*.52;
   wall(u,high+.097,.109,1.013,2.431,0x777a6c,'glazing');
   wall(u,high+.097,.124,1.013,2.431,0x84a6a7,'west pane');
   for(const a of [-.487,0,.487])box(u+a,high+.09,.168,a?.069:.035,2.036,.114,white);
   for(const y of [1.732,2.345,2.961,3.563])box(u,y,.169,1.026,.039,.105,white);
   box(u,high+.058,.18,1.022,.284,.124,white);
+  box(u,high+.065,.248,.92,.17,.022,0xc5a268,'brass');
   box(x+d*.176,high+.797,.289,.033,.519,.036,iron);
   for(const y of [2.281,2.706])box(x+d*.176,y,.249,.037,.035,.099,iron)
  }

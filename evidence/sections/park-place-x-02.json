@@ -1,0 +1,98 @@
+{
+  "id": "park-place-x-02",
+  "name": "Park Place from Madison to Moore Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        346.3037830304245,
+        -114.11504420102911
+      ],
+      [
+        347.06,
+        -114.08
+      ],
+      [
+        348.56,
+        -114.02
+      ],
+      [
+        390.85,
+        -112.27
+      ],
+      [
+        477.83,
+        -109.82
+      ],
+      [
+        479.5316735105703,
+        -109.7734946369782
+      ]
+    ]
+  ],
+  "radius": 5.2,
+  "pose": [
+    412.9,
+    -110.723,
+    4.729842272904633,
+    0.06981317007977318
+  ],
+  "marker": [
+    412.9,
+    -110.723
+  ],
+  "offset": [
+    -8,
+    53
+  ],
+  "label": "Park east",
+  "scope": "The residential stretch past Branch Avenue to the Moore Street stop.",
+  "remaining": "The porch geometry, pale fence openings and exact extent of paid parking are approximate. The outer wall across Moore belongs to the neighboring review.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The view from 98 ends on a low retaining wall and metal fence beside the Moore crossing.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GFhOEqiuRljmVwLsdMPVvg&heading=69&pitch=1&fov=81"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        412.9,
+        -110.723,
+        4.729842272904633,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oFCOC-wXF5ESEwycZL2zoA&heading=69&pitch=4&fov=90",
+      "observation": "Porch steps rise close to the left sidewalk. A low scalloped white fence stands in front of 45 and 47 across from them. A stop sign is visible at the far end.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        412.9,
+        -110.723,
+        1.5882496193148399,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oFCOC-wXF5ESEwycZL2zoA&heading=249&pitch=4&fov=90",
+      "observation": "A dark board fence sits behind a white parking notice on the right. A pair of meter heads and white bay marks stand under wires on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a split picket run, shorter weathered board fence, meters, painted bay limits and the overhead line. The Moore stop now faces the approach.",
+  "files": [
+    "wiggins-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau-furniture.js",
+    "moore-review.js"
+  ],
+  "nextReview": "Measure the fence break between the two visible entries at 45 and 47."
+}

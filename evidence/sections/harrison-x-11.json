@@ -1,0 +1,95 @@
+{
+  "id": "harrison-x-11",
+  "name": "North Harrison past the end of the median",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1025.59,
+        -1615.88
+      ],
+      [
+        1020.33,
+        -1644.78
+      ],
+      [
+        1017.61,
+        -1662.48
+      ],
+      [
+        1011.39,
+        -1701.44
+      ],
+      [
+        1009.92,
+        -1709.44
+      ],
+      [
+        1004.32,
+        -1736.99
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    1011.112,
+    -1676.975,
+    0.15707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    1011.112,
+    -1676.975
+  ],
+  "offset": [
+    86,
+    3
+  ],
+  "label": "Office drives",
+  "scope": "The undivided road between the median nose and the opening of the Bunn Drive approach. The main pair is near the west edge line.",
+  "remaining": "The exact driveway and gap in the double yellow stripe are unresolved. The ivy, hedge, fence, hydrant and sign positions are not established by the street plan.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "South from 458. Chain link and a yellow diamond stand near a bicycle sign beneath the wires.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KH_zcKwQExDVSTuntV60jA&heading=153&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1011.112,
+        -1676.975,
+        0.15707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D-VPLcbEri6dDm_uE6Q-dw&heading=331&pitch=4&fov=90",
+      "observation": "Ivy climbs a chain-link fence beside timber poles on the left. The double yellow line breaks at the drive near a red hydrant with a white cap on the right. A shared bicycle marking lies on the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1011.112,
+        -1676.975,
+        3.2986722862692828,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D-VPLcbEri6dDm_uE6Q-dw&heading=151&pitch=4&fov=90",
+      "observation": "The white edge line runs beside a dense hedge to the right. A striped driveway enters the office grounds at left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Checked the shift to one roadway, the office setback, pole line, bicycle markings and bends in the double yellow stripe. The road follows the mapped curve. The modeled front lawns are more open than in the street views.",
+  "files": [
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js",
+    "network.js"
+  ],
+  "nextReview": "Use an east curb view to place the hydrant and both edges of the striped office entrance before interrupting the center marking."
+}

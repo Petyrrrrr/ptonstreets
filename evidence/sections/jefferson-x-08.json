@@ -1,0 +1,87 @@
+{
+  "id": "jefferson-x-08",
+  "name": "Jefferson Road through the Moore Street fork",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        421.358,
+        -1159.864
+      ],
+      [
+        444.38,
+        -1197
+      ],
+      [
+        453.67,
+        -1208.87
+      ],
+      [
+        455.895,
+        -1268.062
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    448.355,
+    -1202.611,
+    -0.5235987755982988,
+    0.03490658503988659
+  ],
+  "marker": [
+    448.355,
+    -1202.611
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Moore fork",
+  "scope": "Two approaches to the skewed fork with an oblique from 236 looking toward the triangular sign. The left walk wraps the outside of the corner.",
+  "remaining": "The right side is more wooded in the photo. The curved shoulder, hedge height and private garden steps lack surveyed depths.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "236 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W_TFMTcNoh0dKpVh-wuy2A&heading=18&pitch=0&fov=85"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        448.355,
+        -1202.611,
+        -0.5235987755982988,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=e_DH0kIkWFVb-GtKSNzW7A&heading=10&pitch=2&fov=82",
+      "observation": "The west sidewalk bends away to the left. Beyond the wide opening overhead wires cross above shrubs and a yellow warning with a red octagon appears near the right edge of the road.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        448.355,
+        -1202.611,
+        2.6179938779914944,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=e_DH0kIkWFVb-GtKSNzW7A&heading=190&pitch=2&fov=82",
+      "observation": "The rear of a triangular plate stands on the left at the fork. Shrubs screen that corner and planting borders the sidewalk on the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The isolated opening had no triangular panel. Added the yield facing the approach from 236 and continued the utility run along the east edge.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check how far the Moore-side hedge overhangs the walk and locate the far ramp at the fork."
+}

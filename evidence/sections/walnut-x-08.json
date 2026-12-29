@@ -1,0 +1,79 @@
+{
+  "id": "walnut-x-08",
+  "name": "Walnut Lane before the turn to Dempsey",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        764.689,
+        -1764.084
+      ],
+      [
+        767.189,
+        -1841.993
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    768.102,
+    -1800.862,
+    -0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    768.102,
+    -1800.862
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Curve ahead",
+  "scope": "The straight stretch with overhead wires on the east side and a warning before the bend.",
+  "remaining": "The advisory digits are unclear. Hedge density and the dark entrances near the pole vary between 2019 and 2026.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Wood pole, curb inlets and black mailbox closer to bend",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=iEZaHbUTe-KmrXibcZ8a0g&heading=356&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        768.102,
+        -1800.862,
+        -0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R6vafNHA8h8mTxPp-XLD3w&heading=342&pitch=3&fov=86",
+      "observation": "Shaded west drive with light stones along the edge. Brown post, utility pole, overhead wires and yellow left bend warning on the right. Advisory digits uncertain.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        768.102,
+        -1800.862,
+        3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R6vafNHA8h8mTxPp-XLD3w&heading=162&pitch=3&fov=86",
+      "observation": "Low roofs on left with broad mown lawn, hedge, pole line and drive. Dense foliage and pale curb on the right. No center marking or continuous path.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added the yellow curve warning without guessed advisory text, a grass verge and overhead wires along the east side. Left the carriageway unmarked.",
+  "files": [
+    "walnut-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Get a front-facing view close enough to read the lower plate below the bend warning."
+}

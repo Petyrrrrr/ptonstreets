@@ -1,0 +1,88 @@
+{
+  "id": "stanworth-x-07",
+  "name": "Stanworth Lane near the courts",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -371.999,
+        -691.59
+      ],
+      [
+        -374.2,
+        -696.6
+      ],
+      [
+        -382.13,
+        -763.5
+      ],
+      [
+        -382.421,
+        -765.941
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -378.805,
+    -726.667,
+    0.12217304763960307,
+    0.05235987755982988
+  ],
+  "marker": [
+    -378.805,
+    -726.667
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "North Drive",
+  "scope": "The last straight and parking rows between the shelter bend and the existing North Stanworth station.",
+  "remaining": "Steps, hydrant detail and individual railings are simplified. The supporting southward view is three years older than the paired views.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Red hydrant and porch rails at the north end",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kX4tVRtwDzbftqfc5SGxVg&heading=150&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -378.805,
+        -726.667,
+        0.12217304763960307,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EKHAJlwWoIOq0kajpzjDKQ&heading=333&pitch=3&fov=86",
+      "observation": "Near red hydrant on right by a curved walk. Black railings to both sides, zebra and stop at far end. White gables, clipped shrubs and mulched trees.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -378.805,
+        -726.667,
+        -3.01941960595019,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EKHAJlwWoIOq0kajpzjDKQ&heading=153&pitch=3&fov=86",
+      "observation": "Two white striped perpendicular parking rows facing the road, parallel concrete walkways rejoin after curb drains. Parking signs, short square shrubs, pale fronts and dark gable trim.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the existing crossing and the approach geometry. Reviewed the new southward view through the parking rows to the utility cabinets.",
+  "files": [
+    "stanworth-review.js",
+    "stanworth-fronts.js",
+    "road-markings.js",
+    "neighborhood.js",
+    "north-stanworth.js"
+  ],
+  "nextReview": "Measure the parking apron and check the hydrant setback near the curving east walk."
+}

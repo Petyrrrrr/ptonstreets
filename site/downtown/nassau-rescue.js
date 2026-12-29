@@ -61,6 +61,8 @@ function mainHall(g){
    wall(u-1.991,3.756,.187,.156,.286,black);
    box(u-1.99,3.901,.343,.073,.067,.344,black);
    pole(u-1.991,3.722,.474,.166,.181,black,.062,6);
+   box(u+width/2+.18,3.62,.11,.11,.22,.11,black);
+   pole(u+width/2+.18,3.84,.11,.055,.11,0xd82820,.042,6);
    g.landmarks['rescueLeft'+i]=xyz(u-width/2,4.062,.137);
    g.landmarks['rescueRight'+i]=xyz(u+width/2,.072,.137)
  }
@@ -163,6 +165,7 @@ function forecourt(g){
  }
  g.path([[24.112,-1373.172],[18.914,-1360.247],[16.328,-1354.464]],2.417,{height:.072,color:0xd8d0bf});
  at(19.791,-1374.622,a);
+ g.box(0,0,0,.64,.16,.64,sandstone,'masonry',1.4);
  g.pole(0,0,0,.078,10.042,0xd8d1bc,.038,6);
  flag(g,[0,.031,0],[0,10.083,0],[1.436,-.521,1.287],.119);
  g.landmarks.rescueFlag=xyz(0,10.06,0);

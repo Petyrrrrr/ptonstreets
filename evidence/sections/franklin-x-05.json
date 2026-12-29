@@ -1,0 +1,98 @@
+{
+  "id": "franklin-x-05",
+  "name": "Franklin Avenue beside the ball diamond",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        857.7,
+        -801.933
+      ],
+      [
+        739.7,
+        -810.25
+      ],
+      [
+        737.794,
+        -810.426
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    802.243,
+    -805.842,
+    -1.6406094968746698,
+    0.05235987755982988
+  ],
+  "marker": [
+    802.243,
+    -805.842
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Ball field",
+  "scope": "The curb walk, field gate and road-edge stripe east of Walnut. Four offset views separate the dark perimeter fence, inner bench and taller curved screen. The model camera is 1.1 m nearer the centerline than the transformed panorama position to clear a parked vehicle.",
+  "remaining": "The two wire screens, frame curvature and seat spacing are visual estimates. Goal frames can move and remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Backstop, bench and two depths of field fence",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_uK631tqxaPk1tNyfyN14g&heading=291&pitch=2&fov=84"
+    },
+    {
+      "label": "Goal frames, grass and school beyond perimeter wire",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=L676mm4rGTlETzRr86aYCQ&heading=341&pitch=2&fov=84"
+    },
+    {
+      "label": "Bench and silver fence inside the low dark boundary",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=q8shl_S8YPxA3GgKG-Vncw&heading=340&pitch=2&fov=84"
+    },
+    {
+      "label": "Curved backstop and stepped seats from the east",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jLl47EeeTJ5NwMmBPvKCfg&heading=298&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        802.243,
+        -805.842,
+        -1.6406094968746698,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vwbd7SolbpCqZ-uEj6MrVQ&heading=74&pitch=3&fov=86",
+      "observation": "Left curb walk beside a low dark chain fence and tall curved backstop. Tan diamond, two white goal frames. Worn white line off center to the right near grass, regulation post and setback walk.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        802.243,
+        -805.842,
+        1.5009831567151233,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Vwbd7SolbpCqZ-uEj6MrVQ&heading=254&pitch=3&fov=86",
+      "observation": "Right fence gate and small pale notices facing the street. Long field to the right. Opposite grass verge has larger trees. White line to the left approaching stop with pale flat school walls beyond.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a dark gate and low fence, a curved screen west of the team bench, a lower inner fence and stepped seats beside the mapped tan infield. Kept the worn edge stripe and the walk clear of posts.",
+  "files": [
+    "franklin-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Measure the setback from the perimeter gate to the first backstop upright."
+}

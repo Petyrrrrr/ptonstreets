@@ -1,0 +1,91 @@
+{
+  "id": "walnut-x-05",
+  "name": "Walnut Lane at Terhune Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        752.297,
+        -1438.694
+      ],
+      [
+        754.54,
+        -1497.45
+      ],
+      [
+        754.87,
+        -1506.23
+      ],
+      [
+        755.26,
+        -1516.02
+      ],
+      [
+        756.662,
+        -1551.94
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    756.321,
+    -1495.526,
+    -0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    756.321,
+    -1495.526
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Terhune",
+  "scope": "Both Walnut approaches, where the west sidewalk ends and the double yellow stops short of the through road.",
+  "remaining": "Street blade sizes, pole offsets and the edge of the corner turf are visual estimates. The two crossing streets have independent reviews.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "North stop, red hydrant and twin yellow ends across Terhune",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3KrrfXx_rN1hC9afHlX7BA&heading=163&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        756.321,
+        -1495.526,
+        -0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Pvj_YVaSO44ZRfB9VuJDCQ&heading=342&pitch=3&fov=86",
+      "observation": "WALNUT and TERHUNE blades over a green bike plaque on right. Beyond crossing a short double yellow and stop bar on west half. Right pole with lamp. Wide lawns both sides and no visible continuous walk.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        756.321,
+        -1495.526,
+        3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Pvj_YVaSO44ZRfB9VuJDCQ&heading=162&pitch=3&fov=86",
+      "observation": "Double yellow ends within the approach. Black post and SPEED LIMIT 25 beside narrow west walk, tall weathered boards, conifers. East side has grass, a brick pillar at a driveway and poles.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Restored short double yellow lines at the Walnut stops, a 25 plate and weathered fence beside the west walk. Continued the pole row, keeping the through road and its hydrant clear.",
+  "files": [
+    "walnut-review.js",
+    "terhune-review.js",
+    "road-markings.js",
+    "roadside.js"
+  ],
+  "nextReview": "Check the corner lamp arm and the bike plaque against a perpendicular view along Terhune."
+}

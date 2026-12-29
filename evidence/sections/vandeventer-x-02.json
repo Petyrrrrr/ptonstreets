@@ -1,0 +1,91 @@
+{
+  "id": "vandeventer-x-02",
+  "name": "Vandeventer Avenue at Wiggins Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        229.37277307474147,
+        -189.36865478295536
+      ],
+      [
+        227.52,
+        -284.17
+      ],
+      [
+        227.06,
+        -291.22
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    229.813,
+    -230.791,
+    0.017453292519943295,
+    0.06981317007977318
+  ],
+  "marker": [
+    229.813,
+    -230.791
+  ],
+  "offset": [
+    -62,
+    -8
+  ],
+  "label": "Vandeventer N",
+  "scope": "The upper residential block from the bend to the Wiggins stop.",
+  "remaining": "Meter intervals, hours and the changing lengths of driveway breaks remain uncertain. The 2026 approach confirms the stop beyond the 2023 pair.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking back from 99, parking lines and a low meter stand on the right beside the yellow pair. The opposite curb is clear.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mEll4teOdAZFNW3Xz7Ox7A&heading=159&pitch=-5&fov=85"
+    },
+    {
+      "label": "At 45 a short yellow pair ends at a white stop line under the right stop sign, before the zebra. A red hydrant stands on Wiggins.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jXqwvazN1A8ApPqWgPrHSA&heading=337&pitch=0&fov=83"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        229.813,
+        -230.791,
+        0.017453292519943295,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jrUrdrwyMWc-Bdohjs9fCg&heading=339&pitch=4&fov=90",
+      "observation": "Paired meters and wires follow the left curb below pale porches. A white no parking sign stands opposite. A light house closes the view at Wiggins.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        229.813,
+        -230.791,
+        3.159045946109736,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jrUrdrwyMWc-Bdohjs9fCg&heading=159&pitch=4&fov=90",
+      "observation": "A transformer leans over the parked side on the right. White tees stop at a dark driveway. Steps lead to the porch behind clipped shrubs.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Moved the existing parking row to the west curb. Added parking marks and meters facing the unparked east side. Placed the yellow pair, stop line and stop before the Wiggins crossing.",
+  "files": [
+    "wiggins-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau-furniture.js",
+    "nassau-vandeventer.js"
+  ],
+  "nextReview": "Measure the last marked west bay before the yellow pair starts."
+}

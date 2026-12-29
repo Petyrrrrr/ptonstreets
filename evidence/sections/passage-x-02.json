@@ -1,0 +1,106 @@
+{
+  "id": "passage-x-02",
+  "name": "Palmer Square passage beside the hotel arcade",
+  "label": "Arcade walk",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -63.41,
+        -115.25
+      ],
+      [
+        -57.576,
+        -114.399
+      ],
+      [
+        -40.954,
+        -114.399
+      ]
+    ]
+  ],
+  "radius": 1.335,
+  "pose": [
+    -63.41,
+    -115.25,
+    -1.675516,
+    0.191986
+  ],
+  "marker": [
+    -48.605,
+    -114.399
+  ],
+  "offset": [
+    -41,
+    23
+  ],
+  "scope": "The covered arm beside the hotel arcade, from the edge of Palmer Square East to daylight at the court. This checks sightlines from both ends of the modeled link.",
+  "remaining": "The vehicle camera was aligned visually to the two brick corners and the facing bays on the original Palmer Square grid. The far opening shows a service court. The red container obscures the continuation. Neither the exact alignment of the bend nor current access through the court is established.",
+  "photos": [
+    {
+      "label": "R1566",
+      "src": "../streets/img/R1566.jpg",
+      "source": "https://kartaview.org/details/9194665/1566",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1568",
+      "src": "../streets/img/R1568.jpg",
+      "source": "https://kartaview.org/details/9194665/1568",
+      "date": "2024-07"
+    },
+    {
+      "label": "R1572",
+      "src": "../streets/img/R1572.jpg",
+      "source": "https://kartaview.org/details/9194665/1572",
+      "date": "2024-07"
+    }
+  ],
+  "panoramas": [
+    {
+      "label": "View along the arcade",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=v4-DfsIcOoc3BoY8neCGDw&heading=76&pitch=11&fov=88"
+    },
+    {
+      "label": "The far arch from Witherspoon",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xgp0TiO8McRUmcM7CdKUxg&heading=260&pitch=6&fov=61"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -63.41,
+        -115.25,
+        -1.675516,
+        0.191986
+      ],
+      "horizontalFov": 75,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mRovQcGD8GonjP7Pwv1X0Q&heading=76&pitch=11&fov=75",
+      "observation": "The small display below the 1985 stone stands beside a planter and a dark covered opening. A ceiling light, brick wall and a dark inset are visible on the right. A red container stands in daylight beyond the low ceiling.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -63.41,
+        -115.25,
+        1.466077,
+        0.191986
+      ],
+      "horizontalFov": 75,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mRovQcGD8GonjP7Pwv1X0Q&heading=256&pitch=11&fov=75",
+      "observation": "Across the street a stone wall carries two white projecting windows flanking a recessed fanlight door. A smaller white door and parking post stand to the left near the brick pier. Holiday greenery partly covers the trim.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Compared the curb cut, downspout, pier guard and opening with the local photographs and the covered route. The model has a longer, brighter through view and warm pavers where the surface appears dark. Kept the existing route and omitted the temporary coach and containers.",
+  "files": [
+    "witherspoon-west.js",
+    "witherspoon-pub.js",
+    "inn-ground.js"
+  ],
+  "nextReview": "Photograph the bend from inside the covered part to locate the service door and establish how the open court joins the arch."
+}

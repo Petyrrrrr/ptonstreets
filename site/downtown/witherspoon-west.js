@@ -1,3 +1,5 @@
+import {witherspoonPub} from './witherspoon-pub.js';
+
 // Looking west, façade x increases northward. Stations are distances
 // from Nassau along negative Z. The mixed material, bay counts and
 // storefront names are tied to the dated views in evidence/witherspoon.md.
@@ -21,7 +23,7 @@ function shell(g,a,b,x,height,tint,key='brickwork',back=-40.9,y=3.64){
 function store(g,name,n,l,r,entry,frame,what,opts={}){
  const {display,entry:door,addShop,box}=g;
  const {w=1.52,h=3.086,bottom=.53,rail=2.41,plinth=frame,flare=.18,trim=0}=opts;
- const glass={bottom,rail,glass:what,plinth};
+ const glass={bottom,rail,glass:what,plinth,panes:opts.panes};
  if(entry-w/2>l+.23)display(l,entry-w/2,h,frame,glass);
  if(entry+w/2<r-.23)display(entry+w/2,r,h,frame,glass);
  door(entry,w,h,frame,{flare,doors:w>2.05?2:1,glass:what,transom:rail});
@@ -47,7 +49,13 @@ function lower(g){
   const x=61.448+d*2.687;
   awning(x,5.28,2.711,0x332f32,{reach:1.354,rise:.611,valance:.253});
   text('small world coffee.',x,2.719,1.393,3.882,.234,white,plain);
-  box(x,3.58,.143,5.402,.079,.314,scarlet)
+  box(x,3.58,.143,5.402,.079,.314,scarlet);
+  // Gooseneck awning lamps above Small World Coffee
+  for(const o of [-1.45,1.45]){
+   box(x+o,3.72,.30,.04,.04,.44,iron);
+   pole(x+o,3.59,.50,.09,.12,iron,.038,7);
+   g.floor(x+o,3.585,.50,.10,-.10,0xfff0cc)
+  }
  }
  // A narrow older brick bay. The top three windows have rounded heads.
  shell(g,66.908,72.535,-8.616,9.84,0xdeb398,'brickwork');
@@ -69,7 +77,14 @@ function lower(g){
  store(g,'Chez Alice','14–16 Witherspoon St',72.764,80.819,74.01,iron,'bakery',{plinth:0x865344});
  awning(76.783,8.142,2.616,0xd5cfc0,{rise:.543,valance:.438,reach:.444});
  box(76.79,3.208,.118,8.443,.219,.56,iron);
+ box(76.79,3.41,.198,4.04,.75,.08,0xbcb8ad);
  box(76.79,3.441,.206,3.936,.694,.088,0x333131);
+ // Twin gooseneck lamps above Chez Alice plaque
+ for(const lx of [75.65,77.93]){
+  box(lx,4.22,.28,.04,.04,.38,iron);
+  pole(lx,4.10,.46,.085,.11,iron,.035,7);
+  g.floor(lx,4.095,.46,.09,-.09,0xfff0cc)
+ }
  text('CHEZ   ALICE',76.79,3.656,.266,3.629,.381,white,serif);
  for(let i=0;i<4;i++)for(const y of [4.392,7.194])sash(73.579+i*2.172,y,1.013,1.695,{rows:2,cols:1});
  g.pitched(72.58,81,9.64,12.079,12.26,0x59654b,{ridge:-3.827});
@@ -123,8 +138,12 @@ function shops(g){
   awning(x,4.118,2.714,0x323138,{reach:.657,valance:.319,rise:.443});
   text('olives',x,2.74,.702,1.21,.294,0xc9b9ee,plain)
  }
- store(g,'Mandalay Trading Co.',26,105.406,110.727,107.221,cream,'clothing',{bottom:.421});
- text('MANDALAY',108.909,2.561,.161,2.68,.239,cream,serif);
+ store(g,'Mandalay Trading Co.',26,105.406,110.727,107.221,cream,'clothing',{bottom:.421,plinth:0xb7c9ac,panes:1});
+ // Keep one broad, unbroken corner display. The pale green board sits
+ // above it on the fascia, clear of both the door and glazing bars.
+ box(109.026,3.054,.252,3.361,.716,.592,0xb39254);
+ wall(109.026,3.091,.555,3.271,.636,0xc4cfb2);
+ text('MANDALAY',109.026,3.239,.569,2.826,.338,0x65512f,serif);
  for(const d of both){
   const a=108.996+d*.794;
   box(a,.157,.924,.037,1.476,.051,iron);
@@ -134,7 +153,16 @@ function shops(g){
  for(let i=0;i<10;i++){
   const x=108.334+.145*i;
   stroke(x-.049,1.403,x+.048,1.592,.925,.025,iron);
-  box(x,.511+.026*(i%3),.931,.145,.898+.034*sin(i),.512,[0xc56458,0xe4d8bc,0x879c84,0x6995a1][i%4])
+  const y=.514+.077*(i%3),color=[0xc56458,0xe4d8bc,0x879c84,0x6995a1][i%4];
+  // Shoulders, sleeves and flared hems on the temporary rail.
+  const edge=[[.034,1.436],[.215,1.369],[.354,1.125],[.246,1.064],[.187,1.18],[.258,y]];
+  const p=(s,d,j)=>g.xyz(x+.047*s+.031*(1.4-edge[j][1])*sin(i),edge[j][1],.931+d*edge[j][0]);
+  for(const d of both){
+   for(let j=0;j<5;j++)g.quad(p(-1,d,j),p(1,d,j),p(1,d,j+1),p(-1,d,j+1),color);
+   for(const s of both)g.quad(p(s,d,1),p(s,d,2),p(s,d,3),p(s,d,4),color);
+   for(const [a,b] of [[0,1],[1,4],[4,5]])g.quad(p(d,-1,a),p(d,1,a),p(d,1,b),p(d,-1,b),color)
+  }
+  for(const j of [0,5])g.quad(p(-1,-1,j),p(1,-1,j),p(1,1,j),p(-1,1,j),color)
  }
  g.solids.push([-7.53,-109.91,-6.936,-108.123]);
  at()
@@ -144,7 +172,7 @@ function shops(g){
 // storeys at Palmer Square East. OSM ways 966570594 and 1328149124 give the
 // alignment, adjusted to pass between the two surveyed Inn jambs.
 function passage(g){
- const {at,box,pole,wall,floor,solids,walks,sash,quad,xyz}=g;
+ const {at,box,pole,wall,floor,solids,walks,sash,quad}=g;
  at();
  const route=[[-57.576,-114.399,4.018],[-40.954,-114.399,4.018],
               [-37.16,-112.481,2.709],[-25.882,-112.471,2.727],
@@ -153,8 +181,12 @@ function passage(g){
   const [x,z,w]=route[i-1],[u,v,b]=route[i];
   const a=Math.min(z-w/2,v-b/2),c=Math.max(z+w/2,v+b/2);
   walks.push([x,a+.151,u,c-.151]);
+  // Gray sidewalk setts cross the mouth. Start the warmer paving level
+  // with the shop corners, leaving the existing walk and curb intact.
+  if(i===route.length-1)continue;
   box((x+u)/2,0,(a+c)/2,u-x+.026,.142,c-a,ash);
-  floor((x+u)/2,.151+i*.0009,(a+c)/2,u-x+.025,c-a+.465,0xb7a19b,'masonry',(u-x)/2.619,(c-a+.465)/2.167)
+  const depth=c-a+.579;
+  floor((x+u)/2,.151+i*.0009,(a+c)/2,u-x+.025,depth,0xc6b7a6,'masonry',(u-x)/2.782,depth/2.524)
  }
  // The masonry across the short covered section remains above the walk.
  box(-48.8,3.614,-114.425,15.80,1.132,4.05,0xf5daba,'brickwork',2.61);
@@ -162,12 +194,7 @@ function passage(g){
   box(x,3.536,-114.394,.207,.106,1.012,0x61594b);
   floor(x,3.532,-114.394,.15,-.91,0xfff3ca)
  }
- at(-40.941,-114.416,PI/2);
- for(const d of both){
-  box(d*1.823,.131,-.13,.418,3.673,.363,0xf0ceaa,'brickwork',2.57);
-  box(1.807*d,2.627,-.142,.508,.121,.503,cream)
- }
- g.arch(0,2.784,.076,1.641,0xbe937e,{rise:.526,width:.191,fill:0});
+ eastArch(g);
  // Temper the monotony of the long shop returns. The patio itself is
  // outside the path. No passable door is inferred for rear shops.
  // Leave the turn through the east arch clear on both diagonals.
@@ -189,13 +216,12 @@ function passage(g){
   box(u,.154,.162,1.13,2.293,.149,slate);
   wall(u,.956,.241,.929,1.151,0x485448,'glazing')
  }
- at(-26.041,-113.472);
- for(let j=0;j<7;j++){
-  const x=1.473+j*2.494;
-  sash(x,4.36,1.076,1.493,{cols:2,rows:2});
-  if(j===4||j===6)sash(x,.925,1.241,1.879,{cols:3,rows:3})
- }
+ // The low bench sits against the painted portion of the south return.
  at(-8.21,-110.903,PI);
+ wall(16.493,.127,.026,32.408,3.467,white,'Pale painted brick',17.453,1.864);
+ box(11.992,.535,.182,2.375,.062,.321,0x695c4a);
+ for(const d of both)box(11.992+d*.941,.15,.194,.071,.396,.253,iron);
+ solids.push([-21.389,-111.249,-19.018,-110.935]);
  for(let i=0;i<8;i++){
   const x=2.19+i*4.017;
   for(const y of [4.433,7.724])sash(x,y,1.195,1.668,{cols:2,rows:2,blind:.43});
@@ -207,49 +233,63 @@ function passage(g){
  // Strings supported on the facing masonry above head level.
  at();
  for(let i=0;i<5;i++){
-  const u=-9.362-i*5.883;
+  // The last runs meet a lower wall, then its diagonal by the arch.
+  const u=-9.362-i*5.883,x=i===2?-25.72:u-4.906;
+  const end=i<3?-114.106:b-.009+Math.max(0,(right-x)/(right-left))*(a-b);
+  const pos=(k,dy=0,dz=0)=>[u+(x-u)*k/11,3.927-(i<3?0:.578)*k/11-.0066*k*(11-k)+dy,
+    -110.899+(end+110.899)*k/11+dz];
   for(let j=0;j<11;j++){
-   const pos=(k,dy=0,dz=0)=>[u-k*.446,3.927-.0066*k*(11-k)+dy,-110.899-.275*k+dz];
    quad(pos(j),pos(j+1),pos(j+1,.023),pos(j,.023),iron);
    quad(pos(j),pos(j+1),pos(j+1,0,.024),pos(j,0,.024),iron);
    if(!(j%2))pole(...pos(j+.5,-.121),.043,.134,0xffeaba,.032,5)
   }
  }
- g.at()
+ passagePlanters(g)
+}
+
+// The brick arch frames the turn into the covered part of the passage.
+// Close the daylight gap between the bent lintel and the flat ceiling,
+// including the underside seen on the return walk.
+function eastArch({at,box,wall,quad,xyz,arch}){
+ at(-40.941,-114.416,PI/2);
+ const plaster=0xeee5cf,finish='Limewashed stucco';
+ wall(-.741,3.607,.059,5.545,10.889,plaster,finish,2.611,5.01);
+ wall(-2.548,.103,.057,1.931,3.512,plaster,finish,.924,1.58);
+ for(const d of both){
+  box(d*1.823,.131,-.128,.418,3.493,.377,plaster,finish,2.57);
+  box(1.807*d,2.627,-.142,.508,.155,.503,cream)
+ }
+ const r=1.641,steps=36;
+ arch(0,2.782,.104,r,0xb67256,{rise:.526,width:.191,fill:0,depth:.423,steps});
+ for(let i=0;i<steps;i++){
+  const point=(j,z,top,t=0)=>xyz((r+t)*cos(j*PI/steps),top?3.623:2.782+(.526+t)*sin(j*PI/steps),z);
+  const joint=(d,t)=>point(i+d,.108,false,t);
+  if(i)quad(joint(-.061,0),joint(.061,0),joint(.061,.191),joint(-.061,.191),ash);
+  for(const z of [.063,-.318])
+   quad(point(i,z),point(i+1,z),point(i+1,z,true),point(i,z,true),plaster,finish,.168,.328)
+ }
+}
+
+// Tapered potted evergreens beside the shop returns. Keep the walk
+// between them clear and avoid shifting the planting on other blocks.
+function passagePlanters({at,pole,trunks,quad}){
+ at();
+ for(const [x,z,h] of [[-8.011,-111.154,1.76],[-7.789,-113.846,1.93],[-17.579,-113.728,1.237]]){
+  pole(x,.151,z,.157,.449,iron,.214,10);
+  pole(x,.551,z,.223,.075,slate,.223,10);
+  pole(x,.618,z,.132,h-.676,0x344931,.021,7);
+  for(let i=0;i<16;i++){
+   const a=i*2.4,t=(i%5)*.155,r=.254-t*.148;
+   const pt=(s,y)=>[x+s*r*cos(a),.541+y*(h-.541),z+s*r*sin(a)];
+   quad(pt(-1,t),pt(1,t),pt(.69,t+.37),pt(-.69,t+.37),i%2?0x627649:0x4f6c43,'leaves'+(i%4))
+  }
+  trunks.push([x,z,.222])
+ }
 }
 
 function spring(g){
- const {at,xyz,box,wall,pole,quad,cornice,awning,text,sash,entry,display}=g;
- const blue=0x5d7585,red=0x653634;
- // Two shallow four-light oriels on the upper floor of the pub.
- shell(g,113.482,124.764,-7.619,7.156,blue,'stucco',-25.973,3.619);
- for(let j=0;j<38;j++)wall(119.13,.224+.177*j,j<20?-.841:.008,11.205,.012,0x415361);
- for(const u of [113.789,117.983,120.287,124.458])box(u,.143,-.127,.531,3.476,.284,blue,'stucco',2.25);
- for(const x of [115.802,122.457]){
-  display(x-1.74,x+1.74,3.082,white,{bottom:.783,panes:3,rows:2,glass:'restaurant',plinth:white});
-  for(const y of [.362,3.123])box(x,y,.135,3.484,.146,.158,white);
-  for(let j=0;j<4;j++){
-   const a=j===0?.581:j===3?-.581:0;
-   const u=x+(j-1.5)*(a?.914:.963);
-   const [s,,z]=xyz(u,0,a?.279:.571);
-   at(s,z,PI/2+a);
-   box(0,4.213,-.48,1.068,2.417,.962,cream);
-   sash(0,4.384,.87,2.002,{rows:2,cols:1,frame:white,blind:j?.115:.572});
-   box(0,6.576,0,1.148,.131,.336,red);
-   at(-7.619,0,PI/2)
-  }
-  box(x,4.073,.204,4.086,.168,.806,white)
- }
- sash(119.103,4.344,.945,1.974,{rows:3});
- box(119.091,.142,.056,1.766,2.993,.164,white);
- box(119.091,.182,.188,1.415,2.497,.133,0xb88a52);
- for(const y of [.337,1.583])box(119.091,y,.262,1.28,1.014,.021,0xd49d62);
- box(119.091,1.419,.301,1.381,.103,.111,0x775033);
- box(119.091,3.178,.208,3.234,.444,.287,red);
- text('Alchemist & Barrister',119.091,3.211,.361,3,.292,cream,serif);
- box(119.103,3.624,.322,11.456,.139,.973,white);
- cornice(113.45,124.798,6.982,cream);
- g.addShop('The Alchemist & Barrister','28 Witherspoon St',113.53,124.652);
+ const {at,box,wall,cornice,awning,text,sash,entry}=g;
+ witherspoonPub(g);
 
  // The short storefront with a recessed side door separates the pub
  // from the pair of attic boxes and black steel fire escape at Spring.
@@ -298,110 +338,284 @@ function spring(g){
 }
 
 
-// The cast-stone lintels, tiled spandrels and long buff brick parapet
-// belong to one façade even though the two display bays differ.
+// The existing floor plans show three single doors grouped at the center.
+// Use the plan proportions within the established lot line, local +X north.
 function paper(g){
- const {at,box,xyz,wall,quad,text,sash,display,entry,arch,stroke,cornice,addShop}=g;
- const buff=0xffefd1,brass=0xb59863,stone=0xe8d5b4,umber=0x514236;
- shell(g,146.419,161.65,-6.64,10.98,buff,'brickwork',-26.58,3.72);
- const mid=154.034;
+ const {at,box,wall,quad,xyz,entry,display,text,stroke,arch,solids}=g;
+ const stone=0xe4d7bf,brass=0xbf9b60,umber=0x493c2e;
+ at(-6.64,-154.034,PI/2);
+ box(0,0,-10.195,15.231,4.126,19.49,stone);
+ box(0,3.175,-.298,15.231,.952,.589,stone);
+ box(0,4.109,.103,15.253,.107,.396,cream);
+ solids.push([-26.58,-161.65,-6.64,-146.419]);
  for(const d of both){
-  const x=mid+d*4.352;
-  box(x,.151,.006,6.322,.639,.332,iron);
-  for(let i=0;i<3;i++)box(x,.263+i*.156,.175,6.324,.011,.016,0x61605c);
-  if(d<0){
-   display(x-2.946,x+2.946,3.457,iron,{bottom:.746,glass:'vacant',panes:3});
-   wall(x,1.67,.195,5.797,1.704,0x87877d,'lite');
-   box(x,3.31,.184,5.88,.165,.184,iron)
-  }else{
-   store(g,'Paper Source',42,x-2.925,x+2.933,x-1.854,iron,'gallery',{h:3.453,bottom:.74,rail:2.743});
-   wall(x+.907,2.794,.143,3.965,.523,0x566956,'lite');
-   text('PAPER SOURCE',x+1.092,2.216,.193,2.513,.253,white,plain)
+  const x=d*4.739,u=d*2.113;
+  for(const [a,w] of [[1.121,.887],[7.198,.834]]){
+   box(d*a,.143,-.186,w,3.052,.593,stone);
+   for(let i=1;i<6;i++)wall(d*a,.152+.509*i,.114,w,.012,0xb8a892)
   }
-  for(let j=-1.5;j<2;j++){
-   const u=x+1.375*j;
-   for(const y of [4.068,7.063])sash(u,y,1.023,1.898,{rows:2,cols:1,frame:umber,blind:.096+.252*(.5+.5*sin(u+3.36*y)),sill:stone});
-   const h=6.521;
-   const p=(du,dy,z)=>xyz(u+du,h+dy,z);
-   for(const [r,t,z] of [[.345,stone,.046],[.268,0xa87648,.054],[.19,cream,.061]]){
-    quad(p(-r,0,z),p(0,-r,z),p(r,0,z),p(0,r,z),t)
+  // Black marble ends at the storefront jamb, clear of all three doors.
+  display(x-2.07,x+2.07,3.194,brass,{bottom:.679,rail:2.519,panes:3,
+    glass:d<0?'vacant':'gallery',plinth:iron});
+  box(x,.15,.131,4.115,.48,.128,0x252728);
+  for(let j=-2;j<=2;j++){
+   const a=x+j*.743+.164*sin(x*j+1.6);
+   let u=a;
+   for(let i=0;i<6;i++){
+    const v=u+.053*cos(i*4.31+a)+.092*sin(4.37*a),y=.154+i*.078;
+    stroke(u,y,v,y+.078,.199,.006+.005*cos(a+i*1.634)**2,i%3?grey:ash);
+    if(i===2)stroke(u,y,u-.175,y+.127,.199,.004,grey);
+    u=v
    }
   }
-  for(const y of [3.721,6.88,9.136])box(x,y,.133,5.975,.126,.246,stone);
-  for(const u of [-2.918,2.918])box(x+u,3.58,.08,.243,5.683,.248,buff,'brickwork',2.052)
+  if(d<0)for(let j=-1;j<=1;j++)wall(x+j*1.317,.696,.124,1.267,1.81,0xbcb7a9,'lite');
+  entry(u,1.121,3.192,d<0?cream:brass,{z:-.084,flare:.039,transom:2.517,panel:.317});
+  if(d<0){
+   wall(u,.256,.023,.923,2.22,0xcac2b4);
+   box(u,2.581,.136,.866,.431,.334,ash);
+   for(let i=0;i<6;i++)wall(u,2.641+i*.051,.306,.731,.022,grey)
+  }else{
+   wall(u,2.609,.108,.994,.472,0x999995);
+   // Rolled fabric and a small pink mark between the two lines of lettering.
+   box(4.179,3.107,.19,5.461,.172,.296,0x304e3d);
+   box(4.177,3.086,.28,5.463,.044,.178,green);
+   text('PAPER',x,1.978,.123,1.117,.193,white,serif);
+   text('SOURCE',x,1.567,.123,1.166,.19,white,serif);
+   for(let j=0;j<7;j++){
+    const a=j*PI*2/7;
+    stroke(x,1.87,x+.084*cos(a),1.87+.084*sin(a),.125,.049,0xe48b9a)
+   }
+  }
  }
- box(mid,.151,.025,2.762,3.597,.412,stone);
- // Door leaves stand proud of a dark inset and under a rounded fanlight.
- wall(mid,.187,.242,1.98,2.519,umber);
+ // A separate passage to the upper floors, recessed behind a stone arch.
+ entry(0,1.368,2.682,umber,{z:-.331,flare:.142,transom:0,panel:.47,tint:0x766357});
+ box(0,2.639,-.201,1.755,.926,.456,stone);
+ arch(0,2.661,.209,.603,stone,{rise:.695,width:.14,depth:.173,fill:0x36322a,rays:7});
+ box(0,2.589,.193,1.339,.092,.152,brass);
  for(const d of both){
-  const x=mid+d*.469;
-  box(x,.195,.279,.921,2.361,.071,brass);
-  wall(x,.536,.321,.789,1.923,0x645a48,'glazing');
-  box(mid+d*.091,1.076,.374,.043,.429,.106,brass);
-  box(mid+d*1.161,.157,.309,.273,2.593,.354,stone);
-  box(mid+d*1.162,2.636,.328,.462,.165,.439,cream);
-  for(const y of [4.117,7.057])sash(mid+d*.575,y,.846,1.885,{rows:2,cols:1,frame:umber,blind:.379});
-  box(mid+d*1.147,3.785,.115,.237,5.464,.35,stone)
+  box(d*.748,.147,.148,.236,2.488,.25,stone);
+  box(d*.754,2.586,.184,.352,.128,.358,cream)
  }
- box(mid,3.762,.148,.232,5.545,.381,stone);
- arch(mid,2.646,.361,1.02,stone,{rays:7,fill:0x584d3f,rise:.784,width:.174});
- box(mid,2.563,.356,2.167,.101,.108,brass);
- box(mid,3.537,.165,3.16,.188,.534,cream);
- box(mid,6.199,.126,2.352,.613,.173,stone);
- for(const d of both)for(const i of both)for(const j of both)
-  stroke(mid+d*.537+i*.301,6.477,mid+d*.537,6.477+j*.247,.232,.082,brass);
- box(mid,9.412,.106,15.188,.092,.24,stone);
- for(let j=0;j<41;j++)for(let k=0;k<2;k++){
-  const x=mid+(j-20)*.361;
-  wall(x,9.802+k*.274,.019,.345,.254,(j+k)%2?0xae8664:0xf2d9ab)
+ box(0,3.488,.129,2.685,.162,.516,cream);
+ const apex=xyz(0,4.185,.289);
+ quad(xyz(-1.305,3.643,.289),xyz(1.305,3.643,.289),apex,apex,stone);
+ for(const d of both){
+  const x=d*1.377;
+  quad(xyz(x,3.621,.405),xyz(0,4.208,.405),xyz(0,4.208,.05),xyz(x,3.621,.05),cream);
+  stroke(x,3.621,0,4.208,.409,.096,cream);
+  stroke(d*1.061,3.651,0,4.113,.307,.033,0xb5a381)
  }
- cornice(146.404,161.62,10.612,cream,.391,41);
+ g.addShop('Paper Source','42 Witherspoon St',1.548,6.809);
+ // Look back along the same sidewalk, clear of the tree and parking post.
+ g.directory.at(-1).view=[-2.055,-160.876,2.089,.168];
+ paperUpper(g,stone,umber)
+}
 
- // The corner of Hulfish steps back for the raised salon entrance. Its
- // shallow street-level windows turn the corner at the top of the stairs.
+// The two upper floors have light courts above both party walls. A1.02
+// shows two single sashes each side of a paired opening with three columns.
+function paperUpper(g,stone,umber){
+ const {at,box,wall,quad,xyz,arch,sash,pole,cornice}=g;
+ const buff=0xffefd1;
+ function wing(x,z,w,d,over=0){
+  box(x,4.126,z,w,7.635,d,buff,'brickwork',2.3);
+  box(x,11.757,z+over/2,w+.037,.081,d+.036+over,grey)
+ }
+ wing(0,-2.294,15.231,3.992,.309);
+ wing(0,-9.942,11.394,11.304);
+ wing(0,-17.767,15.231,4.346);
+ for(const d of both){
+  box(d*4.374,4.125,-.155,6.483,7.637,.315,buff,'brickwork',2.3)
+ }
+ box(0,9.984,-.142,2.28,1.779,.352,buff,'brickwork',2.3);
+ function diamond(x,z,r){
+  const p=(a,b,f)=>xyz(x+a,7.125+b,z+f);
+  for(const [w,t,c] of [[r,0,0xb09166],[r*.81,.006,cream],[r*.56,.012,0xac8054]])
+   quad(p(-w,0,t),p(0,-w,t),p(w,0,t),p(0,w,t),c)
+ }
+ for(const d of both){
+  const band=d*5.932;
+  box(band,4.199,.04,1.646,6.042,.132,stone);
+  diamond(band,.121,.331);
+  for(const y of [4.539,7.697]){
+   for(const u of [d*2.862,band]){
+    sash(u,y,1.012,2.047,{z:u===band?.104:0,rows:2,cols:1,
+      frame:white,blind:.096+.252*(.5+.5*sin(u+3.36*y)),sill:stone})
+   }
+   sash(d*.418,y-.085,.664,2.127,{rows:2,cols:1,z:-.292,frame:cream,sill:stone})
+  }
+  box(d*1.029,4.198,-.037,.214,6.055,.617,stone);
+  diamond(d*.416,.271,.207)
+ }
+ for(const y of [4.242,7.433]){
+  box(0,y-.116,.018,2.336,.186,.667,cream);
+  box(0,y+2.421,.019,2.338,.166,.648,stone);
+  for(const u of [-.611,0,.611]){
+   pole(u,y+.161,.187,.116,2.173,cream,.094,10);
+   for(const b of [y+.053,y+2.302]){
+    box(u,b,.185,.308,.077,.302,stone);
+    pole(u,b+.074,.185,.159,.077,cream,.134)
+   }
+  }
+ }
+ box(0,6.814,-.015,2.069,.62,.563,stone);
+ box(0,10.323,.096,15.242,.113,.267,stone);
+ function checker(x,n){
+  for(let j=-n;j<=n;j++)for(let k=0;k<3;k++)
+   wall(x+j*.185,10.646+k*.194,.051,.181,.189,(j+k)%2?0xc79b6e:0xf2ddbb)
+ }
+ function panel(x,n){
+  box(x,9.995,.119,n*.397+.09,.321,.219,stone);
+  for(let i=0;i<n;i++)arch(x+(i-(n-1)/2)*.397,10.087,x?.287:.396,.151,cream,
+   {rise:.154,width:.032,fill:0x947553,depth:.042,steps:7});
+  checker(x,n)
+ }
+ for(const x of [-5.932,0,5.932])panel(x,x?4:5);
+ cornice(-7.616,7.605,11.444,cream,.391,41);
+ // The two blind panels above the salon are on the projecting ends,
+ // clear of the pale inset wall and its window groups.
+ at(-6.64,-161.651,PI);
+ for(const x of [2.143,17.762]){
+  box(x,4.231,.043,1.688,6.012,.114,stone);
+  box(x,10.323,.096,4.336,.113,.267,stone);
+  box(x,11.566,.066,4.341,.147,.256,cream);
+  panel(x,4)
+ }
+ at(-10.93,-159.731,PI);
+ wall(5.652,4.132,.012,11.303,7.612,stone);
+ box(5.652,10.323,.096,11.302,.113,.267,stone);
+ box(5.652,11.566,.066,11.302,.147,.256,cream);
+ checker(5.652,5);
+ for(const d of both){
+  at(-10.93,-154.034-d*5.697,d>0?PI:0);
+  const groups=[1.492,2.608,8.716,9.817];
+  if(d>0)groups.push(5.652);
+  for(const x of groups)for(const y of [4.539,7.697])
+   sash(d*x,y,.902,2.047,{rows:2,cols:1,frame:umber,sill:stone})
+ }
+ at()
+}
+
+// One raised window on Witherspoon, five on Hulfish. The low frosted
+// panes belong to the basement, below the heavy projecting stone sill.
+function salon(g){
+ const {at,box,wall,display,solids}=g;
  const clay=0xc89680,steel=0x424141;
+ function windowBay(x,frosted){
+  display(x-1.512,x+1.512,3.956,iron,{glass:'salon',panes:2,bottom:1.403,rail:3.427,plinth:steel});
+  wall(x,.342,.146,2.844,.857,0xced5d1,'lite');
+  if(frosted)for(const d of both)wall(x+d*.729,1.436,.113,1.398,.651,0xe7e8dd,'lite');
+  box(x,1.273,.163,3.185,.19,.307,grey)
+ }
  at(-6.35,0,PI/2);
- box(163.54,0,-10.117,3.781,5.457,20.234,clay,'redbrick',2.61);
- box(167.941,0,-11.289,5.037,5.452,17.908,clay,'redbrick',2.61);
- box(163.55,4.903,.038,3.928,.706,.297,steel);
- box(163.538,5.552,-9.902,4.099,.097,20.512,iron);
- display(162.025,165.018,4.277,iron,{panes:2,glass:'salon',bottom:1.451,rail:3.762,plinth:0x777972});
- wall(163.509,.36,.181,2.875,.835,0x778587,'glazing');
- box(163.523,1.296,.14,3.363,.16,.36,grey);
- g.solids.push([-26.57,-165.42,-6.35,-161.65],[-26.58,-170.45,-8.68,-165.42]);
- at(-8.68,0,PI/2);
- const door=167.106;
- wall(door,1.29,.022,2.789,2.44,iron);
- for(const d of both){
-  g.picture(door+d*.624,1.41,.043,1.056,2.215,0xcac5bd,'salon',d,.69,0,1);
-  box(door+d*.126,2.19,.104,.047,.324,.13,steel)
- }
- for(let j=0;j<8;j++)box(door,.135,2.038-.259*j,2.897,.143*(j+1),.294,ash);
- for(const a of [door-1.473,door+1.473]){
-  for(let i=0;i<8;i++)box(a,.158,2.086-.271*i,.048,1.014+.142*i,.048,iron);
-  depthRail(g,a,1.163,2.12,2.241,.04,.064,steel)
- }
- g.solids.push([-8.715,-168.617,-6.452,-165.584]);
- box(167.871,4.935,1.18,5.372,.674,2.689,steel);
- text('CASA AZIZ',door,4.286,.179,2.651,.388,cream,plain);
- box(167.631,3.079,1.762,4.460,.141,3.61,iron);
- box(167.632,3.195,3.469,4.481,.387,.196,iron);
- text('THE HULFISH BUILDING',167.635,3.253,3.581,4.114,.273,white,serif);
- for(const x of [165.633,169.529])depthRail(g,x,3.31,3.38,5.03,.078,.036,iron);
- addShop('Casa Aziz Salon','4 Hulfish St',165.61,169.423,2.18);
-
+ box(163.54,0,-10.117,3.781,4.843,20.234,clay,'redbrick',2.61);
+ box(167.941,0,-11.289,5.037,4.841,17.908,clay,'redbrick',2.61);
+ box(163.55,4.109,.038,3.928,.761,.297,steel);
+ box(163.538,4.831,-9.902,4.099,.097,20.512,iron);
+ windowBay(163.53,true);
+ solids.push([-26.57,-165.42,-6.35,-161.65],[-26.58,-170.45,-8.68,-165.42]);
  at(-8.679,-170.464,PI);
  for(let j=0;j<5;j++){
   const x=1.836+3.479*j;
-  display(x-1.517,x+1.517,4.45,iron,{glass:'salon',panes:2,bottom:1.403,rail:3.721,plinth:steel});
-  wall(x,.351,.139,2.811,.865,0x9baba9,'glazing');
-  box(x,1.273,.163,3.185,.19,.307,grey);
-  box(x-1.702,.056,.108,.362,4.887,.353,clay,'redbrick',2.63)
+  windowBay(x,j===0||j===4);
+  box(x-1.702,.056,.108,.362,4.071,.353,clay,'redbrick',2.63)
  }
- box(9.063,4.913,.095,18.427,.683,.346,steel);
- box(9.032,5.544,.028,18.434,.096,.519,iron);
+ box(9.063,4.108,.095,18.427,.764,.346,steel);
+ box(9.032,4.833,-2.403,18.434,.096,5.381,iron);
+ // The flag hangs inside the first bay, above the privacy band.
  for(const [j,c] of [0x9f4689,0x4f5995,0x398b65,0xf4c349,0xda682e,0xb03233].entries())
-  wall(1.26,2.003+j*.111,.133,1.103,.111,c);
+  wall(1.836,2.402+j*.134,.116,1.352,.134,c);
+ g.quad(g.xyz(1.183,2.724,.117),g.xyz(1.338,2.804,.117),
+        g.xyz(1.183,2.884,.117),g.xyz(1.183,2.884,.117),white);
+ for(const [j,c] of [0x262629,0x805237,0x82c1d5,0xf1afc3,white].entries())
+  for(const d of both)g.stroke(1.185,2.804+d*(.388-j*.063),1.598-j*.069,2.804,.118+j*.002,.057,c);
+ salonEntry(g)
+}
+
+// Stair and canopy are on the Witherspoon face. CASA AZIZ is read
+// across the steps, while the building name faces the road.
+function salonEntry(g){
+ const {at,box,wall,text,picture,stroke,floor,solids}=g;
+ at(-8.68,-166.922,PI/2);
+ box(.994,4.107,1.198,5.154,.765,2.641,0x424141);
+ box(.994,4.831,1.225,5.176,.095,2.736,iron);
+ wall(0,1.307,.028,2.607,2.416,white);
+ for(const d of both){
+  picture(d*.899,1.481,.061,.689,2.144,0xd5ded8,'glazing',0,.819,d<0?0:.713,d<0?.287:1);
+  box(d*.515,1.317,.092,.067,2.376,.091,cream)
+ }
+ picture(0,1.486,.062,.914,2.148,0xf1f2e4,'glazing',0,.824,.287,.713);
+ box(.384,2.013,.174,.035,.402,.076,iron);
+ for(let j=0;j<11;j++){
+  const a=j*.16-.88,b=a+.16;
+  stroke(.14+.31*sin(a),2.317+.45*cos(a),.14+.31*sin(b),2.317+.45*cos(b),.082,.019,white)
+ }
+ for(let i=0;i<8;i++){
+  const y=.152+(i+1)*.145,z=2.187-.235*i;
+  box(0,.143,z,2.656,y-.159,.237,0x726c65,'concrete',1.42);
+  box(0,y-.043,z+.012,2.693,.043,.268,0x595650)
+ }
+ box(0,.152,.225,2.682,1.16,.458,0x6e6860,'concrete',1.37);
+ for(const x of [-1.276,1.276]){
+  for(let i=0;i<8;i++)box(x,.254+.145*i,2.156-.235*i,.041,.974,.041,iron);
+  depthRail(g,x,1.177,2.233,2.249,.489,.06,iron);
+  box(x,2.22,.289,.06,.061,.453,iron)
+ }
+ solids.push([-8.715,-168.284,-6.357,-165.549]);
+ // Shared transparent material from the Nassau shelters leaves the
+ // canopy rafters visible both from the walk and through the top.
+ floor(.337,3.897,1.475,3.531,2.945,white,'shelter glass');
+ for(const z of [.092,2.936])box(.339,3.769,z,3.612,.153,.091,iron);
+ for(let j=0;j<6;j++)box(-1.412+j*.699,3.751,1.493,.059,.141,2.854,iron);
+ for(const x of [-1.329,1.984])depthRail(g,x,3.912,2.847,4.138,.058,.036,iron);
+ for(const [i,str] of ['THE','HULFISH','BUILDING'].entries())
+  text(str,2.247,3.228-i*.285,.045,i?1.367:.607,.208,cream,serif);
+ box(2.172,1.226,.084,.281,.344,.172,0x923f34);
+ for(const d of both)box(2.174+d*.084,1.314,.194,.093,.132,.076,0xc55740);
+ g.addShop('Casa Aziz Salon','4 Hulfish St',-1.301,1.331,2.271);
+ g.directory.at(-1).view=[-3.74,-170.423,2.188,.123];
+ salonWell(g);
+ at(-7.491,-165.444,PI);
+ for(const [i,str] of ['CASA','AZIZ','SALON'].entries())
+  text(str,0,3.201-i*.398,.042,1.23,i===2?.235:.349,cream,plain);
+ at()
+}
+
+// Curve the iron guard around the corner well, terminating at the
+// brick pier beside the first Hulfish bay. Its depth is hidden.
+function salonWell(g){
+ const {box,quad,xyz,solids}=g;
+ const p=(i,r,y)=>xyz(1.356+(2.096+r)*sin(i*PI/28),y,(2.138+r)*cos(i*PI/28));
+ for(let i=0;i<14;i++){
+  const [a,b]=[p(i,0,.173),p(i+1,0,.173)],o=xyz(1.356,.173,0);
+  quad(o,a,b,o,0x3c3936);
+  for(const y of [.193,1.061]){
+   quad(p(i,.029,y),p(i+1,.029,y),p(i+1,.029,y+.061),p(i,.029,y+.061),iron);
+   quad(p(i,.029,y+.061),p(i+1,.029,y+.061),p(i+1,-.029,y+.061),p(i,-.029,y+.061),iron)
+  }
+ }
+ for(let j=0;j<=14;j++){
+  const u=1.356+2.096*sin(j*PI/28),v=2.138*cos(j*PI/28);
+  box(u,.159,v,.035,.936,.035,iron)
+ }
+ solids.push([-8.68,-170.387,-7.403,-168.244],[-7.417,-169.822,-6.523,-168.244])
+}
+
+// Plant after pavement() so the earlier Witherspoon trees keep their
+// established crowns. These pots use the same random sequence as the
+// former tree and planting strip outside Paper Source.
+function salonPlants({at,pole,plant,trunks}){
+ at();
+ for(const [x,z,y,r] of [[-6.317,-168.651,.157,.312],[-8.401,-167.891,1.312,.175],
+     [-8.262,-169.782,.18,.228],[-7.922,-169.032,.18,.286],[-7.328,-168.599,.18,.232]]){
+  pole(x,y,z,r*.698,1.819*r,0x544b40,r,10);
+  pole(x,y+1.73*r,z,1.05*r,.184*r,0x332c23,1.029*r,10);
+  plant(x,z,y+2.641*r,r*1.066,0x9caa70,r>.3?21:19);
+  trunks.push([x,z,r])
+ }
+}
+
+function lanRamen(g){
+ const {at,box,wall,text,addShop,sash}=g;
  // The restaurant is below grade. Only its entrance canopy and railings
  // meet the walk. The player cannot enter this stairwell.
  at(-26.58,-171.43,PI);
@@ -411,7 +625,12 @@ function paper(g){
  for(let j=0;j<3;j++)sash(6.392+2.919*j,.838,2.013,2.18,{rows:3,cols:3});
  wall(2.254,.149,.078,3.455,2.652,0x403b39,'glazing');
  g.awning(2.232,4.183,2.511,iron,{rise:.616,reach:1.551,valance:.396});
- text('LAN RAMEN',2.224,2.534,1.604,2.716,.331,cream,plain);
+ // Keep LAN RAMEN centered cleanly inside the valance band and add flanking wall lanterns
+ text('LAN RAMEN',2.224,2.578,1.585,2.45,.26,cream,plain);
+ for(const lx of [.22,4.24]){
+  box(lx,2.08,.12,.11,.34,.13,iron);
+  wall(lx,2.14,.19,.07,.22,0xffe8ba)
+ }
  for(const x of [.564,3.872]){
   box(x,1.035,.759,.052,.066,1.703,iron);
   for(let j=0;j<8;j++)box(x,.157,.171+j*.187,.037,.907,.04,iron)
@@ -479,15 +698,17 @@ function pavement(g){
   trunks.push([-8.149+z,-x,.434])
  }
  for(const [x,z,h] of [[-5.096,-76.88,6.172],[-5.188,-89.373,6.613],[-4.783,-108.307,6.918],
-    [-2.968,-126.767,5.811],[-1.877,-142.335,6.754],[-1.472,-156.114,6.539]]){
+    [-2.968,-126.767,5.811],[-1.877,-142.335,6.754]]){
   tree(x,z,h,.657);at();
-  floor(x,.158,z,1.343,2.405,0x635143,'concrete',.71,1.262);
+  floor(x,.155,z,1.52,2.58,0xd5cec0,'concrete',.8,1.35);
+  floor(x,.159,z,1.343,2.405,0x635143,'concrete',.71,1.262);
   for(let j=0;j<11;j++)g.plant(x+.501*cos(j*2.43),z+.994*sin(j*2.43),.241,.214,0x98a864,5)
  }
- for(const [x,z] of [[-4.76,-95.051],[-3.355,-121.517],[-1.328,-148.728],[-.943,-161.381]])lamp(x,z);
+ for(const [x,z] of [[-4.76,-95.051],[-3.355,-120.537],[-1.328,-148.728],[-2.21,-165.11],
+     [-7.771,-172.649],[-19.65,-171.29]])lamp(x,z);
  for(const [k,x,z,r] of [['litter',-4.899,-72.971,.311],['litter',-4.446,-105.376,.322],
-     ['litter',-3.424,-119.711,.311],['bench',-4.941,-84.133,.631],['bench',-1.614,-151.887,.631],
-     ['litter',-1.015,-165.307,.322]])streetAsset(k,x,z,PI/2,r);
+     ['litter',-3.424,-119.711,.311],['bench',-4.941,-84.133,.631],
+     ['litter',-6.532,-172.693,.322]])streetAsset(k,x,z,PI/2,r);
  for(const [x,z] of [[-4.835,-58.408],[-2.972,-124.539]]){
   at(x,z,-PI/2);
   box(0,.159,0,.387,1.624,.323,iron);
@@ -500,12 +721,47 @@ function pavement(g){
  at()
 }
 
+// The meter pair stands south of the numbered post. Keep the cluster
+// at the Hulfish crossing curbside, out of the walk to the steps.
+function cornerPosts({at,pole,wall,box,text,xyz,quad,trunks}){
+ at(-2.671,-151.812,PI/2);
+ pole(0,.142,0,.04,1.082,slate);
+ box(0,1.073,0,.394,.087,.106,iron);
+ for(const d of both){
+  box(d*.135,1.112,0,.21,.307,.176,slate);
+  pole(d*.135,1.409,0,.122,.113,0x96968b,.057,8);
+  box(d*.135,1.253,.094,.143,.077,.026,iron)
+ }
+ trunks.push([-2.671,-151.812,.216]);
+ at(-2.499,-158.799,PI/2);
+ pole(0,.147,0,.031,2.993,grey);
+ box(0,2.172,.056,.434,.925,.036,white);
+ wall(0,2.211,.078,.39,.463,0x306545);
+ text('P',0,2.423,.082,.176,.211,white);
+ text('6098',0,2.239,.082,.331,.148,white);
+ wall(0,2.778,.078,.376,.256,0xb64237);
+ wall(0,2.889,.081,.197,.038,white);
+ trunks.push([-2.499,-158.799,.063]);
+ at(-6.906,-173.041,-PI/2);
+ pole(0,.154,0,.034,2.552,grey);
+ const rim=(i,r,f)=>xyz(r*cos(i*PI/4+PI/8),2.473+r*sin(i*PI/4+PI/8),f);
+ for(const [r,f,c] of [[.413,.048,grey],[.409,.053,white],[.378,.056,0xa63028]])
+  for(let i=1;i<7;i++)quad(rim(0,r,f),rim(i,r,f),rim(i+1,r,f),rim(0,r,f),c);
+ text('STOP',0,2.387,.065,.617,.188,white);
+ trunks.push([-6.906,-173.041,.066]);
+ at()
+}
+
 export function witherspoonWest(g){
  lower(g);
  shops(g);
  passage(g);
  spring(g);
  paper(g);
+ salon(g);
+ lanRamen(g);
  pavement(g);
+ cornerPosts(g);
+ salonPlants(g);
  g.at()
 }

@@ -1,0 +1,79 @@
+{
+  "id": "jefferson-x-05",
+  "name": "Jefferson Road south of Henry Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        382.039,
+        -782.015
+      ],
+      [
+        386.63,
+        -907.931
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    383.97,
+    -846.847,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    383.97,
+    -846.847
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Stone porches",
+  "scope": "Residential lawns and the sidewalk between the Franklin and Henry crossings. A side view to the west locates the speed sign by the stone building with two porches.",
+  "remaining": "The model has a more open canopy and repeated pale fronts. The porch depths, west wall materials and clipped hedges are background estimates. The panel offset follows the narrow model verge.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "West verge at 138 and the twin porch house",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nk3NWP_MCaVPtrvoMQF07w&heading=252&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        383.97,
+        -846.847,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yiqQRDyF57_VPAm7rbAyBw&heading=342&pitch=2&fov=82",
+      "observation": "The canopy closes above the road. A dormer stands above a porch and hedge at left. Rounded shrubs and brick edging frame a drive at right. The Henry bars appear ahead.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        383.97,
+        -846.847,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yiqQRDyF57_VPAm7rbAyBw&heading=162&pitch=2&fov=82",
+      "observation": "A light upper floor and ochre porch front show through pale trunks on the right, opposite a white enclosed porch. The narrow sidewalk follows the straight unpainted road.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The model had the two walks but lacked the southbound 25 sign seen at 138. Added that west-verge panel from the oblique bearing and retained driveway access. The twin stone porch front remains for a separate building pass.",
+  "files": [
+    "jefferson-review.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Measure the two porch roof projections on the stone house from a second position south of the driveway."
+}

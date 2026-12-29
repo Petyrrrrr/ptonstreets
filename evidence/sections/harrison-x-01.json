@@ -1,0 +1,106 @@
+{
+  "id": "harrison-x-01",
+  "name": "North Harrison at Mershon Drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1270.31,
+        -126.68
+      ],
+      [
+        1265.83,
+        -148.16
+      ],
+      [
+        1263.19,
+        -159.83
+      ],
+      [
+        1255.97,
+        -194.85
+      ],
+      [
+        1254.71,
+        -201.07
+      ],
+      [
+        1242.5738,
+        -261
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    1256.415,
+    -199.568,
+    0.20943951023931953,
+    0.06981317007977318
+  ],
+  "marker": [
+    1256.415,
+    -199.568
+  ],
+  "offset": [
+    76,
+    -10
+  ],
+  "label": "Mershon",
+  "scope": "From the houses above Hook & Ladder to the approach to Spruce Circle. The west side has the low roofs and lawn of Lloyd Terrace. Mershon Drive enters Queenston Common on the east.",
+  "remaining": "The bar spacing is approximate. The east frontage is partly blurred and the modeled fence is more exposed than in June 2023. The bicycle marking and transformer placement need a closer view.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking across Harrison toward the low cream roof and taller wing of Lloyd Terrace",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qDJmLNNrvhEn99-6wcBDHQ&heading=249&pitch=5&fov=90"
+    },
+    {
+      "label": "Clipped hedge on the rise south of the shelter",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yVGkJmuoEBb1c7kZYXR4iA&heading=249&pitch=5&fov=90"
+    },
+    {
+      "label": "The setback and garden fence farther north at Queenston Common",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=chY3uf1HPRqnAonSNgaYtw&heading=60&pitch=4&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        1256.415,
+        -199.568,
+        0.20943951023931953,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yLNqKoC1w2VaIvym9ct5Gw&heading=328&pitch=4&fov=90",
+      "observation": "Beyond the crossing, the long pale building to the left sits low behind an open lawn. Two glass shelters face one another farther up the road. Wires follow the west side. Dense evergreens screen the right and a bicycle marking is visible on the road.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        1256.415,
+        -199.568,
+        3.3510321638291125,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=yLNqKoC1w2VaIvym9ct5Gw&heading=148&pitch=4&fov=90",
+      "observation": "The white bars on the left cross Mershon Drive. Pale upper walls and garage roofs appear between trees. A transformer pole and wires stand above the bank on the right.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added the missing crossing at the mouth of Mershon Drive, separate from the existing crossing of Harrison. Kept the two shelters, low cream wing and staggered brick fence line. The camera uses the projected position at 49 North Harrison.",
+  "files": [
+    "harrison-review.js",
+    "east-harrison-block.js",
+    "east-common.js",
+    "east-lloyd.js",
+    "roadside.js"
+  ],
+  "nextReview": "Check the gap between the eastern shelter and the end of the evergreen screen from the opposite sidewalk."
+}

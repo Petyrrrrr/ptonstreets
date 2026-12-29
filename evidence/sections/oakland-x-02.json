@@ -1,0 +1,82 @@
+{
+  "id": "oakland-x-02",
+  "name": "Oakland Street toward Ewing Street",
+  "label": "43 Oakland",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        864.2519,
+        -1186.1465
+      ],
+      [
+        977.8946,
+        -1179.0738
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    911.179,
+    -1183.365,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    911.1699,
+    -1183.2265
+  ],
+  "offset": [
+    16,
+    39
+  ],
+  "scope": "East half of Oakland, the north sidewalk and the Ewing stop. The approach from 35 distinguishes the house drives from the continuous footpath across the street.",
+  "remaining": "The tan modern house at 35 with an orange entry and black rails is still represented by a generic house. The offset to its steps, the hydrant setback and the exact driveway spacing are uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "35 Oakland, orange porch behind two trunks",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8geruAdKKYWvmvhQ6KWOWg&heading=184&pitch=7&fov=86"
+    },
+    {
+      "label": "99 Oakland, clipped hedge, crossing and stop at Ewing",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KmlaXUfENP_IGM-au5RlLw&heading=74&pitch=-4&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        911.179,
+        -1183.365,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6J8n8kVvZGjcj_gvzg6n4g&heading=74&pitch=3&fov=86",
+      "observation": "There is a red hydrant behind the left sidewalk just past a drive. A white dipping picket fence and taller conifers run along the right. Short yellow lines, a zebra and a stop sign lead to a yellow house across Ewing.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        911.179,
+        -1183.365,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6J8n8kVvZGjcj_gvzg6n4g&heading=254&pitch=3&fov=86",
+      "observation": "From the near timber pole, cables run down the right side above a bending sidewalk and hedges. Across the road is a tan and charcoal modern house behind a hedge, bare grass verge and drive.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the south drive openings, added pickets and the line of conifers and low hedge by Ewing. Placed the hydrant beyond the north walk, a stop sign, short double yellow, stop bar and nine white bars on the crossing.",
+  "files": [
+    "oakland-hamilton.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Compare the offset of the entry and side deck at 35 with its footprint before replacing the existing pitched roof."
+}

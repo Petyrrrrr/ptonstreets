@@ -1,0 +1,82 @@
+{
+  "id": "lytle-x-02",
+  "name": "Lytle Street approaching John Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -72.711,
+        -653.529
+      ],
+      [
+        -158.5,
+        -657.17
+      ],
+      [
+        -160.384,
+        -657.267
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -116.092,
+    -653.42,
+    1.53588974175501,
+    0.05235987755982988
+  ],
+  "marker": [
+    -116.092,
+    -653.42
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Lytle fence",
+  "scope": "Porch fronts and the long dark fence as seen in September 2019.",
+  "remaining": "The fence ends, span count and sign position are visual estimates. Stoop widths remain uncertain.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The approach from the first position on Lytle Street",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rpWI_bPB4jrohfHNf-w9zQ&heading=252&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -116.092,
+        -653.42,
+        1.53588974175501,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PFz9AcVXBAw9Mr_idsbmGw&heading=252&pitch=3&fov=86",
+      "observation": "Red door on white porch, trunks and pole with white restriction on left. Long dark vertical fence and mature trees on right beside parallel parking before T.",
+      "date": "Sep 2019"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -116.092,
+        -653.42,
+        -1.605702911834783,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PFz9AcVXBAw9Mr_idsbmGw&heading=72&pitch=3&fov=86",
+      "observation": "Yellow gable with arched entry on left, parked cars under large trees. White horizontal porch on right raised above dark base, pole and loose wires at verge beyond.",
+      "date": "Sep 2019"
+    }
+  ],
+  "changes": "Added the fence at the edge of the garden, utility wires and a parking restriction by the opposite walk. Kept the street center unmarked.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Find the break between the fence and the path around the western corner."
+}

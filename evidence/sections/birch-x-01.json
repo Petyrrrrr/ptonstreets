@@ -1,0 +1,87 @@
+{
+  "id": "birch-x-01",
+  "name": "Birch Avenue by the Bayard approach",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -563.97,
+        -896.69
+      ],
+      [
+        -558.05,
+        -896.85
+      ],
+      [
+        -525.49,
+        -897.76
+      ],
+      [
+        -460.27,
+        -896.865
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -514.997,
+    -896.851,
+    -1.5707963267948966,
+    0.05235987755982988
+  ],
+  "marker": [
+    -514.997,
+    -896.851
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Birch west",
+  "scope": "The garage forecourt, narrow paths, speed sign and short yellow pair at the end of the street.",
+  "remaining": "The canopy and building fronts are background shapes. The length of the yellow pair and the stop setback are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Garage apron and end of double yellow",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=8cGQ7vLCTHKc6Mk6s7dgIQ&heading=84&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -514.997,
+        -896.851,
+        -1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KVlgwDZW-SORs3M-wBVXsA&heading=70&pitch=3&fov=86",
+      "observation": "White two-storey porch and raised stairs at left. Right side has a white speed 25 plate, poles and bundled overhead lines, narrow lawn strips and concrete walks.",
+      "date": "Jun 2023"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -514.997,
+        -896.851,
+        1.5707963267948966,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KVlgwDZW-SORs3M-wBVXsA&heading=250&pitch=3&fov=86",
+      "observation": "Short pair of yellow lines to striped Bayard stop. Left tan panel fence screens service garage and yellow canopy with red-orange trim. Right parking entrance beside a low flower strip.",
+      "date": "Jun 2023"
+    }
+  ],
+  "changes": "Added a short yellow pair by Bayard, a stop and a 25 mph plate on the opposite approach. Started the south-side utility run.",
+  "files": [
+    "birch-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate the western limit of the parking apron relative to the speed sign."
+}

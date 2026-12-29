@@ -1,0 +1,98 @@
+{
+  "id": "paul-x-04",
+  "name": "Paul Robeson Place at the library signal",
+  "label": "Library turn",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -37.0628,
+        -278.3548
+      ],
+      [
+        -32.64,
+        -276.98
+      ],
+      [
+        -23.11,
+        -274.01
+      ],
+      [
+        -9.1,
+        -271.14
+      ],
+      [
+        -2.08,
+        -269.14
+      ],
+      [
+        -0.0247,
+        -269.1563
+      ]
+    ]
+  ],
+  "radius": 5.84,
+  "pose": [
+    -14.763,
+    -274.084,
+    -1.815142,
+    0.05236
+  ],
+  "marker": [
+    -15.1146,
+    -272.3721
+  ],
+  "offset": [
+    27,
+    24
+  ],
+  "scope": "The short approach from Michelle Mews to the Witherspoon Street crossing.",
+  "remaining": "The start of the divider and the arrow size are estimated. The blade positions and exact extent of the planting remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Arts Council approach from Witherspoon",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=249&pitch=8&fov=90&pano=5QkGtxqtMRPWFqdn17tPwA"
+    },
+    {
+      "label": "West approach from the residences",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=7&fov=90&pano=_R13NMnuRK5bzBPVAXcpJA"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -14.763,
+        -274.084,
+        -1.815142,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g_AEpJ5T_IH3ylmDHb5_zg&heading=84&pitch=3&fov=86",
+      "observation": "A white left-turn arrow and stop line lead to a long zebra crossing under a green Witherspoon Street blade. A traffic light stands in the gray paving to the left. Across the intersection the glazed library and round brick piers are on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -14.763,
+        -274.084,
+        1.32645,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g_AEpJ5T_IH3ylmDHb5_zg&heading=264&pitch=3&fov=86",
+      "observation": "Double yellow lines curve between the residences and street trees. A timber pole and low brick flower border frame the right foreground. A 25 sign stands by a broad trunk farther ahead. Globe lights follow the opposite walk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the stop bar, short lane divider and curved arrow in the left-turn pocket. Kept the existing crossings and signal heads.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the shared through and right arrow beside the left-turn pocket once vehicles no longer obscure that lane."
+}

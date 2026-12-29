@@ -1,0 +1,101 @@
+{
+  "id": "leigh-x-04",
+  "name": "Leigh Avenue at Race Street and the white fence",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -306.264,
+        -819.749
+      ],
+      [
+        -347.33,
+        -819.71
+      ],
+      [
+        -436.241,
+        -821.716
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -383.18,
+    -820.059,
+    1.5707963267948966,
+    0.06981317007977318
+  ],
+  "marker": [
+    -383.18,
+    -820.059
+  ],
+  "offset": [
+    -8,
+    64
+  ],
+  "label": "Race Street",
+  "scope": "The Race Street junction and the north-side fence and speed panel west of it.",
+  "remaining": "The fence opening follows the mapped house path. Its height and the speed panel position rely on the August 2017 views. The clipped corner hedge, porch enclosure and tree are simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The reverse from 96 locates the white fence and gate between the sidewalk and glass porch, and shows the back of the speed panel.",
+      "date": "Aug 2017",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YqoPYfA00MDUZKf6T1Ol5Q&heading=69&pitch=1&fov=90"
+    },
+    {
+      "label": "From Race the two no-entry signs flank Leigh beyond the crossing. A clipped hedge fills the northeast corner.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xdMn_DdsD9WPAuuIJ8IHEQ&heading=75&pitch=-4&fov=90"
+    },
+    {
+      "label": "Looking across from 2 Race, a separate arrow points right in front of the porch opposite.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xdMn_DdsD9WPAuuIJ8IHEQ&heading=143&pitch=0&fov=90"
+    },
+    {
+      "label": "The closer downward view separates the southern no-entry post from the right arrow across the side street.",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xdMn_DdsD9WPAuuIJ8IHEQ&heading=133&pitch=-14&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -383.18,
+        -820.059,
+        1.5707963267948966,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=avMzp9AwYwC11JSiMZs72w&heading=250&pitch=4&fov=90",
+      "observation": "On the right a 25 mph panel stands beside white pickets in front of a glass room on a brick base. The left side has an ivy-covered verge, tall porch steps and utility cables.",
+      "date": "Aug 2017"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -383.18,
+        -820.059,
+        4.71238898038469,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=avMzp9AwYwC11JSiMZs72w&heading=70&pitch=4&fov=90",
+      "observation": "Two no-entry signs are visible looking back toward Race. A tree rises above a low retaining wall and high outdoor steps on the right, opposite a pale house behind a trimmed hedge.",
+      "date": "Aug 2017"
+    }
+  ],
+  "changes": "Placed the paired no-entry signs, a separate right arrow opposite Race, a 25 mph sign, two lengths of north-side pickets and the south utility line.",
+  "files": [
+    "leigh-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the gate and western driveway against a newer north-facing view from the green gable."
+}

@@ -71,6 +71,8 @@ function performingArts(g,p){
   const join=[672.18,-777.62],cut=[671.58,-762.46];
   mass(g,[cut,p[65],p[66],p[67],p[68]],5.317,brick);
   const w=windows(g,p[67],p[66],7,[.907],2.476,2.58,{rows:2,accent:true});
+  box(0,.78,.045,w+.06,.12,.14,pale);
+  box(0,3.55,.045,w+.06,.11,.13,pale);
   box(0,5.212,0,w+.123,.149,.193,pale);
   windows(g,[679.496,-724.632],p[67],7,[.955],2.91,2.618,{rows:2,accent:true});
   const returnWidth=face(g,p[66],p[65]);
@@ -85,6 +87,11 @@ function performingArts(g,p){
   }
   text('PRINCETON HIGH SCHOOL',3.91,9.201,.105,6.982,.546,white);
   text('PERFORMING ARTS CENTER',3.91,8.685,.105,6.982,.483,white);
+  for(const x of [1.2,3.91,6.62]){
+   box(x,9.94,.24,.06,.06,.44,deep);
+   box(x,9.86,.46,.22,.1,.18,deep);
+   wall(x,9.84,.48,.16,.06,0xffe4a8)
+  }
   g.landmarks.artsCenterFace=g.xyz(3.91,9.203,.069);
   g.addShop('Princeton High School Performing Arts Center','Walnut Ln',-7,7);
   g.directory.at(-1).view=[728.022,-762.825,.987,.12217];
@@ -106,6 +113,11 @@ function performingArts(g,p){
   face(g,p[60],p[59]);
   glazing(g,.443,.123,5.965,6.85,{panes:5,rows:5});
   box(.44,6.803,.351,7.871,.254,1.497,pale);
+  for(const x of [-2.1,.44,2.98])box(x,6.77,.72,.26,.04,.22,0xffe6ad);
+  for(const x of [-2.88,3.76]){
+   box(x,2.34,.08,.12,.34,.11,deep);
+   wall(x,2.4,.145,.08,.22,0xffe4a8)
+  }
   windows(g,p[58],p[57],4,[6.36],4.214,.744,{panes:3,rows:1});
   g.at(676.96,-723.82,-.039);
   box(0,0,-8.06,9.192,10.213,16.275,pale,g.plaster,2.605);
@@ -276,12 +288,27 @@ function olderWing(g,[a,b,c,d],h=7.84,named=false){
   }
   box(0,h-.754,.572,6.367,.361,1.438,0x718881);
   box(0,3.073,.451,6.176,.297,1.117,pale);
+  for(const x of [-1.95,0,1.95])box(x,3.04,.68,.24,.04,.2,0xffe6ad);
   wall(0,0,.052,2.718,3.062,deep);
   for(const x of [-.603,.603])glazing(g,x,.058,1.076,2.34,{panes:1,rows:1,edge:trim,z:.119});
+  for(const x of [-.14,.14])box(x,1.02,.16,.036,.28,.055,silver);
   for(const x of [-1.48,0,1.48])box(x,.014,.482,.218,3.273,.592,pale);
-  for(const x of [-5,6.678])wall(x,1.379,.052,.918,1.142,ink);
+  for(const x of [-1.72,1.72]){
+   box(x,2.24,.54,.12,.32,.11,deep);
+   wall(x,2.3,.605,.08,.2,0xffe4a8)
+  }
+  for(const x of [-5,6.678]){
+   wall(x,1.379,.052,.918,1.142,ink);
+   box(x,1.31,.075,1.04,.09,.12,pale);
+   box(x,2.53,.075,1.04,.09,.12,pale)
+  }
   if(named){
    g.text('PRINCETON MIDDLE SCHOOL',7.213,5.866,.091,7.291,.547,white);
+   for(const x of [4.4,7.213,10.02]){
+    box(x,6.58,.2,.05,.05,.38,deep);
+    box(x,6.51,.39,.2,.09,.16,deep);
+    wall(x,6.49,.41,.14,.05,0xffe4a8)
+   }
    g.landmarks.middleSchoolName=xyz(7.213,6.146,.091);
    g.addShop('Princeton Middle School','217 Walnut Ln',-4.76,4.76);
    g.directory.at(-1).view=[838.447,-1086.32,2.415,.08727]
@@ -345,7 +372,13 @@ function middleSchool(g,get){
   wall(-1.873,.112,.537,6.44,2.682,deep);
   for(const x of [-3.679,-2.501]){
    wall(x,.15,.588,1.126,2.119,rust);
-   wall(x,.996,.599,.88,1.104,0x454f50,'lite')
+   wall(x,.996,.599,.88,1.104,0x454f50,'lite');
+   box(x+(x<-3?.41:-.41),.96,.625,.038,.24,.052,silver)
+  }
+  box(-3.09,2.78,.82,3.42,.11,.62,deep);
+  for(const x of [-4.52,-1.66]){
+   box(x,2.16,.58,.12,.3,.1,deep);
+   wall(x,2.22,.64,.08,.18,0xffe4a8)
   }
   glazing(g,5.166,4.201,8.817,3.438,{panes:7,rows:6,z:.557,edge:pale});
   box(5.078,0,.337,8.965,9.304,.319,0xdfded0);

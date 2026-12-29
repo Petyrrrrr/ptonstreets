@@ -1,0 +1,94 @@
+{
+  "id": "clay-x-02",
+  "name": "Clay Street at the western curve",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -72.253,
+        -725.949
+      ],
+      [
+        -97.93,
+        -736.72
+      ],
+      [
+        -111.21,
+        -741.22
+      ],
+      [
+        -123.68,
+        -743.39
+      ],
+      [
+        -157.96,
+        -744.53
+      ],
+      [
+        -163.11,
+        -744.7
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -109.367,
+    -740.622,
+    1.3439035240356338,
+    0.05235987755982988
+  ],
+  "marker": [
+    -109.367,
+    -740.622
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Clay bend",
+  "scope": "Parking restrictions, homes behind grass and the speed panel on the approach from the west.",
+  "remaining": "Post positions and the edge of the parking court are estimates. The access stair is unmeasured.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The approach from the first position on Clay Street",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=U4lemdmKECs-KG4Be4AiuQ&heading=261&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -109.367,
+        -740.622,
+        1.3439035240356338,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q9cYImMCY3Y6DgzpzyBr6g&heading=263&pitch=3&fov=86",
+      "observation": "Pale siding behind large tree and parked car at left, low wood palings to right by open lot and a concrete step with dark rails. House fronts face the far end.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -109.367,
+        -740.622,
+        -1.7976891295541593,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Q9cYImMCY3Y6DgzpzyBr6g&heading=83&pitch=3&fov=86",
+      "observation": "White 20 mph sign on left by forked walks. Black bin on grass and paired parking restrictions. Pitched roof rows with brick lower and blue-grey upper floors, wood poles on right.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added the observed 20 mph panel, restriction sign, wires and a timber fence at the parking edge.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Verify the wood fence return from the entry to the lot next to the steps."
+}

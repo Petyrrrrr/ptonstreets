@@ -1,5 +1,21 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+import {compassHeading,compassLabel} from '../../site/downtown/bearings.js';
+// Survey grid axes, all eight points, sector boundaries and turns through north.
+for(const [yaw,degrees,point] of [
+ [0,340,'N'],[-90,70,'E'],[180,160,'S'],[90,250,'W'],
+ [-65,45,'NE'],[-155,135,'SE'],[115,225,'SW'],[25,315,'NW'],
+ [-42,22,'N'],[-43,23,'NE'],[3,337,'NW'],[2,338,'N'],
+ [-19,359,'N'],[-19.6,0,'N'],[-21,1,'N'],[700,0,'N'],[-740,0,'N']
+])assert.deepEqual(compassHeading(yaw*Math.PI/180),{degrees,point});
+// Screen readers announce the full direction as well as the dial's bearing.
+for(const [i,name] of ['north','northeast','east','southeast','south','southwest','west','northwest'].entries()){
+ const {point,degrees}=compassHeading((340-45*i)*Math.PI/180);
+ assert.equal(compassLabel(point,degrees),'Facing '+name+', '+(45*i)+' degrees')
+}
+assert.equal(compassLabel('N',1),'Facing north, 1 degree');
+console.log('Walking compass bearings, direction changes and spoken labels checked.');
+
 const src=fs.readFileSync('main.js','utf8');
 const logic=src.slice(src.indexOf('const held='),src.indexOf('let last=performance.now()'));
 const simulate=new Function('keys','dt','frames','edge',`

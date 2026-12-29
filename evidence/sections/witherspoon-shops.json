@@ -38,8 +38,8 @@
     -26
   ],
   "label": "Shops",
-  "scope": "The June pair follows the east row and parking break between Nassau and Spring. Two views toward 15 and 17 show the narrow salon and J.McLaughlin. A second station near 27 shows the peach awning, dark parapet and the Hamilton Home return.",
-  "remaining": "The west sidewalk is visible in the paired photographs but its farther shop divisions remain approximate. The service wing depths, exact footprint of the tent and lettering sizes cannot be measured from these views. The private loading aisle is scenery.",
+  "scope": "The June pair follows the east row and parking break between Nassau and Spring. Two views toward 15 and 17 show the narrow salon and J.McLaughlin. A second station near 27 shows the peach awning, dark parapet and the Hamilton Home return. Across the street three closer June views locate the Palmer Square passage between Mandalay and The Alchemist & Barrister.",
+  "remaining": "The west sidewalk is visible in the paired photographs but its farther shop divisions remain approximate. The service wing depths, exact footprint of the tent and lettering sizes cannot be measured from these views. The private loading aisle is scenery. The pub gable depth, temporary seating and the kiosk relative to the curb remain estimates.",
   "photos": [],
   "pair": [
     {
@@ -52,7 +52,7 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=90&pano=VwGJKQcQeub3ahHfiAuA9w",
-      "observation": "The east side has a white three-story clapboard front with gray shutters, gold script, deep teal mullions and a recessed central door. Beyond the planters the building line breaks for parking, followed by a tent or low tan canopy.",
+      "observation": "The east side has a white three-story clapboard front with gray shutters, gold script, deep teal mullions and a recessed central door. Beyond the planters the building line breaks for parking, followed by a tent or low tan canopy. On the left, Chez Alice, a short white gate and the red canopy at Jules lead to the bike racks. The pub lies farther along the row.",
       "date": "Jun 2026"
     },
     {
@@ -65,11 +65,11 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=VwGJKQcQeub3ahHfiAuA9w",
-      "observation": "Looking back toward Nassau, young trees sit in planting cutouts along the east side. A dark shopfront gives way to red brick and pale sash trim toward the Hamilton corner. The road and parking bay continue beneath the tree cover.",
+      "observation": "Looking back toward Nassau, young trees sit in planting cutouts along the east side. A dark shopfront gives way to red brick and pale sash trim toward the Hamilton corner. The road and parking bay continue beneath the tree cover. A long pale wall and a bench are on the right, with the campus gates ahead. This heading looks away from the passage.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Separated the east row into individual setbacks with a shuttered restaurant, flower boxes, salon plaque, white bench and a recessed J.McLaughlin front. Added upper sash pairs at Hamilton Home, the Junbi canopy and the blue Public Wine storefront. Modeled the break in the row with a private drive and parking bays. Across the street, added the café awning, planted sidewalk, clipped shop recesses, opening into the alley and the return of the Hulfish Building.",
+  "changes": "Separated the east row into individual setbacks with a shuttered restaurant, flower boxes, salon plaque, white bench and a recessed J.McLaughlin front. Added upper sash pairs at Hamilton Home, the Junbi canopy and the blue Public Wine storefront. Modeled the break in the row with a private drive and parking bays. Across the street, added the café awning, planted sidewalk, clipped shop recesses, opening into the alley and the return of the Hulfish Building. Added gooseneck sign lamps, pier sconces and granite-bordered tree pits along both Witherspoon sidewalks (Agricola, 13–27 Witherspoon, Small World Coffee, Chez Alice, Alchemist & Barrister, Lan Ramen), framed the Godfrey Fitzgerald and Chez Alice plaques, added entry soffit lighting, window headers and floral planter accents at J.McLaughlin, and recentered the Lan Ramen valance lettering. Moved the pub wall back at the alley, restored the side gable, French doors and tables, joined the canted bays and closed the gap above the east arch. Gray sidewalk pavers now cross the alley mouth.",
   "files": [
     "nassau-central.js",
     "nassau-window-atlas.js",
@@ -79,6 +79,7 @@
     "nassau-spring.js",
     "nassau-yards.js",
     "witherspoon-west.js",
+    "witherspoon-pub.js",
     "inn-ground.js",
     "inn-street.js"
   ],
@@ -122,7 +123,27 @@
       "label": "Fire escape at the northern end",
       "date": "Jun 2026",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=250&pitch=7&fov=90&pano=3jC1B61oT8EuZhhF5DLEwA"
+    },
+    {
+      "label": "Alley mouth and east arch",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=260&pitch=6&fov=61&pano=Xgp0TiO8McRUmcM7CdKUxg"
+    },
+    {
+      "label": "South end of the pub from the Olives approach",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=291&pitch=5&fov=74&pano=YTTpHpdg-ClkDy8QeGq3Ag"
+    },
+    {
+      "label": "Lamp and kiosk by the pub",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=273&pitch=-10&fov=84&pano=yJU5bfwhrz4x4WpaPgxsaA"
+    },
+    {
+      "label": "Mandalay display and green fascia",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=235&pitch=-3&fov=53&pano=Xgp0TiO8McRUmcM7CdKUxg"
     }
   ],
-  "nextReview": "Compare the depth of the J.McLaughlin recess and width of the parking entrance from a second point near 23 Witherspoon. Verify the placement of the tan covering relative to Public Wine and La Mezzaluna."
+  "nextReview": "From a second unobstructed view at 26–30 Witherspoon, check where the curb widens relative to the tree by the rack and the payment kiosk before moving either."
 }

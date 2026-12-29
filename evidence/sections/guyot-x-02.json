@@ -1,0 +1,110 @@
+{
+  "id": "guyot-x-02",
+  "name": "Guyot Avenue from Moore Street toward the playing field",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        506.36,
+        -1103.28
+      ],
+      [
+        513.66,
+        -1102.77
+      ]
+    ],
+    [
+      [
+        513.66,
+        -1102.77
+      ],
+      [
+        517.91,
+        -1102.47
+      ]
+    ],
+    [
+      [
+        517.91,
+        -1102.47
+      ],
+      [
+        590.85,
+        -1097.49
+      ]
+    ],
+    [
+      [
+        590.85,
+        -1097.49
+      ],
+      [
+        623,
+        -1095.5499
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    569.0319,
+    -1099.7735,
+    -1.6406094968746698,
+    0.03490658503988659
+  ],
+  "marker": [
+    569.0319,
+    -1099.7735
+  ],
+  "offset": [
+    0,
+    54
+  ],
+  "label": "Guyot at Moore",
+  "scope": "The western approach to the school track, seen from 153 Guyot. The separate arm near Witherspoon has its own review.",
+  "remaining": "The camera sits 2.03 m south of the projected panorama to keep it on the moving lane. Fence endpoints and tree spacing are estimates. Fine parking restrictions and the end of the grass verge remain unclear.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking west past the field gate from 168 Guyot",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EvgxTknRxA8OsS2D-Juthg&heading=253&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        569.0319,
+        -1099.7735,
+        -1.6406094968746698,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=J5_Eq48c3-3fWjpUG_V5IA&heading=74&pitch=2&fov=82",
+      "observation": "The south sidewalk runs behind a grass strip with thin trees, wires and a signpost. Beyond the dark mesh are yellow uprights and blue track equipment. Young trees and drive openings interrupt lawns on the north side.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        569.0319,
+        -1099.7735,
+        1.5009831567151233,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=J5_Eq48c3-3fWjpUG_V5IA&heading=254&pitch=2&fov=82",
+      "observation": "The single walk on the left leads past a pale house and pole to the crossing at Moore. On the right are a tall board fence and a red restriction sign. The road edge is grassy. A short yellow pair and bicycle stencil are visible near the junction.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Preserved the playing field, track, perimeter fence, south walk and marked junction. Removed the false north sidewalk, added the timber fence and poles, and marked the short approach with yellow lines and a bicycle boulevard stencil.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "network.js",
+    "approaches.js",
+    "school-fields.js"
+  ],
+  "nextReview": "Compare a south-facing view across the field corner with the pole beside the first two street trees to check the fence setback."
+}

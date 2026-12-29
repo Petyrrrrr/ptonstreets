@@ -1,0 +1,82 @@
+{
+  "id": "paul-x-02",
+  "name": "Paul Robeson Place on the slip from Bayard Lane",
+  "label": "Bayard slip",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -461.423,
+        -330.5372
+      ],
+      [
+        -436.4577,
+        -330.746
+      ]
+    ]
+  ],
+  "radius": 5.84,
+  "pose": [
+    -448.744,
+    -331.807,
+    -1.570796,
+    0.05236
+  ],
+  "marker": [
+    -448.7335,
+    -330.6433
+  ],
+  "offset": [
+    -35,
+    22
+  ],
+  "scope": "The southern slip between the narrow end of the grass splitter and the timber fence. The October 2019 view is supported by the adjoining June 2026 view of the merge.",
+  "remaining": "The yield face is partly hidden in the newer view. The crossing paint and placement of the fence in the older view may have changed.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Yield sign seen from the signal approach",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eFv-XotIc-hJA8maWfY7JA&heading=94&pitch=3&fov=86"
+    },
+    {
+      "label": "Grass and walkway across the splitter",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eFv-XotIc-hJA8maWfY7JA&heading=274&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -448.744,
+        -331.807,
+        -1.570796,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fMJfp_Wt1y9KzuOrE4ZFqw&heading=70&pitch=3&fov=86",
+      "observation": "A red and white yield sign stands on the right shoulder beside a wooden fence and yellow wire guards. The white porch and dormers of the stone house rise behind them. The lane feeds the main double-yellow road.",
+      "date": "Oct 2019"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -448.744,
+        -331.807,
+        1.570796,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fMJfp_Wt1y9KzuOrE4ZFqw&heading=250&pitch=3&fov=86",
+      "observation": "The short crossing reaches a grassy island with a narrow paved path to a second crossing. A timber fence gives way to a low stone wall on the left. A control cabinet stands near the signal.",
+      "date": "Oct 2019"
+    }
+  ],
+  "changes": "Added the triangular yield sign beside the timber fence and the grass at the splitter. Kept the mapped crossing between the island and the south edge.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Confirm the current crossing bar count and the length of the grass island looking west from the slip."
+}

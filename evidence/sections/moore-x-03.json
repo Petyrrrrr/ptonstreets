@@ -1,0 +1,105 @@
+{
+  "id": "moore-x-03",
+  "name": "Moore Street from Spruce to Hamilton Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        480.443,
+        -205.193
+      ],
+      [
+        479.96,
+        -213.71
+      ],
+      [
+        479.54,
+        -221
+      ],
+      [
+        478.03,
+        -247.3
+      ],
+      [
+        477.13,
+        -262.92
+      ],
+      [
+        477.08,
+        -263.78
+      ],
+      [
+        474.22,
+        -296.07
+      ],
+      [
+        474.299,
+        -296.411
+      ]
+    ]
+  ],
+  "radius": 6.33,
+  "pose": [
+    475.739,
+    -241.745,
+    0.05235987755982988,
+    0.06981317007977318
+  ],
+  "marker": [
+    475.739,
+    -241.745
+  ],
+  "offset": [
+    -80,
+    -12
+  ],
+  "label": "Hamilton stop",
+  "scope": "The approach past Spruce Street up to the near zebra where Wiggins Street becomes Hamilton Avenue.",
+  "remaining": "Both close approaches date to December 2021. The porch steps, solar panel and utility branches on the west are unresolved. This pair does not establish recent paint condition.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "From 60 Moore, the yellow lines end at a half-width white stop bar. STOP faces the camera beside the near zebra. A tilted solar panel hangs from a pole on the left.",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xXSeik0fofZR_qqtM6ur3A&heading=335&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        475.739,
+        -241.745,
+        0.05235987755982988,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Hfs_SRoRTQjAuXRKh694lQ&heading=337&pitch=4&fov=90",
+      "observation": "A pale porch with white rails faces a brick frontage. A short yellow pair leads to the near crossing and the red stop sign on the right. Bare branches overlap the overhead cables.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        475.739,
+        -241.745,
+        3.193952531149623,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Hfs_SRoRTQjAuXRKh694lQ&heading=157&pitch=4&fov=90",
+      "observation": "A white picket fence stands on the left near the street names and the back of a diamond sign. Low brickwork and a larger reddish building line the right in strong backlight.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added the northbound stop and its white bar at Hamilton. A short yellow pair ends at that line and two strips of through paint no longer cut across the junction. East-side wires continue past Spruce.",
+  "files": [
+    "moore-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "east-hamilton.js"
+  ],
+  "nextReview": "Check a newer northbound view at 60 for the stop setback and the angle of the panel across from it."
+}

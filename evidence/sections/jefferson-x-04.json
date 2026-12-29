@@ -1,0 +1,96 @@
+{
+  "id": "jefferson-x-04",
+  "name": "Jefferson Road across Franklin Avenue",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        377.847,
+        -656.085
+      ],
+      [
+        379.37,
+        -707.62
+      ],
+      [
+        379.58,
+        -714.65
+      ],
+      [
+        379.79,
+        -720.33
+      ],
+      [
+        382.039,
+        -782.015
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    380.088,
+    -700.216,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    380.088,
+    -700.216
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Franklin",
+  "scope": "The four striped crossings and the constricted north approach. A second camera at 111 looks back toward the school warning and two object markers.",
+  "remaining": "Curb ramp slopes, drain sizes and the hedge at the west corner are visually unresolved. The wood pole in the model is offset from its apparent place in the photo.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Both narrowing markers north of Franklin",
+      "date": "Jun 2023",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g_Eb7q34Uaw5ubpXE5sC9Q&heading=162&pitch=0&fov=74"
+    },
+    {
+      "label": "North to the school sign from 86",
+      "date": "Jun 2016",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AwyTYGEUPl16IxRaIK82VA&heading=340&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        380.088,
+        -700.216,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6rXArYWFhykYwfY9LkIx6g&heading=342&pitch=2&fov=82",
+      "observation": "A red hydrant and clipped hedge frame the left. Green street blades and a textured corner ramp are on the right. Broad white bars run across the road and both side mouths.",
+      "date": "Oct 2019"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        380.088,
+        -700.216,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6rXArYWFhykYwfY9LkIx6g&heading=162&pitch=2&fov=82",
+      "observation": "The clear roadway runs between white houses in deep tree shade. Utility poles and overhead lines follow the left, with a sign partly hidden under the branches.",
+      "date": "Oct 2019"
+    }
+  ],
+  "changes": "Kept all four existing crosswalks and the corner blades. Added the north approach narrowing, the two southbound object markers and the fluorescent school warning visible in the June 2023 reverse view.",
+  "files": [
+    "jefferson-review.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Compare the position of the west-side wooden pole with the ramp and school warning from across Franklin."
+}

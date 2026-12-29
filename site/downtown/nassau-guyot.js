@@ -89,6 +89,11 @@ function contes(g){
  wall(0,1.599,.207,.971,1.313,0x455453,'lite');
  wall(0,.686,.212,.966,.753,0x61312b);
  box(.493,1.51,.228,.046,.36,.114,0xb5a372,'brass');
+ // Classic lantern sconces flanking Conte's vestibule door.
+ for(const s of [-1,1]){
+   box(s*.72,2.18,.21,.11,.24,.13,iron);
+   wall(s*.72,2.22,.28,.06,.14,0xffe4ad)
+ }
  const edge=3.013;
  for(const s of [-1,1]){
    const u=s*edge;
@@ -196,9 +201,12 @@ function tigerGarage(g){
  box(0,7.212,-9.975,w+.066,.184,4.309,ground);
  box(0,5.084,-14.061,w+.116,.187,4.258,ground);
  wall(0,.076,.012,w,.816,0x9e9d96);
+ box(0,4.88,.06,w+.12,.14,.18,cream);
  for(const u of [-5.041,-3.357,-.994,.097,2.841,4.611]){
    wall(u,5.242,.029,1.079,1.923,0x867d73);
-   light(u,5.298,1.018,1.848,2,.064)
+   light(u,5.298,1.018,1.848,2,.064);
+   box(u,5.19,.08,1.22,.1,.18,cream);
+   box(u,7.17,.06,1.22,.12,.15,0xc6b9a2)
  }
  // Main rolling door with four vertical lights and a round clock above.
  const d=-.631;
@@ -236,6 +244,11 @@ function tigerGarage(g){
  for(let i=0;i<4;i++)wall(bay,3.461+i*.092,.121,3.011,.073,0xb0aca2);
  wall(bay,4.167,.103,2.513,.533,0xe4ad71);
  g.text('Tiger Garage',bay,4.214,.138,2.266,.432,0x48372f,'700 94px Georgia');
+ for(const s of [-1,1]){
+   box(bay+s*.78,4.78,.28,.04,.04,.38,iron);
+   g.pole(bay+s*.78,4.66,.44,.11,.09,iron,.03,8);
+   g.pole(bay+s*.78,4.63,.44,.065,.028,0xffe4ad,.065,6)
+ }
  g.landmarks.tigerNorth=xyz(-w/2,8.569,.053);
  g.landmarks.tigerSouth=xyz(w/2,8.569,.053);
  g.landmarks.tigerGarage=xyz(bay,4.414,.138);
@@ -274,9 +287,20 @@ function communications(g){
  box(0,4.431,-19.953,12.032,.142,8.383,0xb0ab9e);
 
  wall(0,.084,.043,w,.499,0xa4947f);
- for(const u of [-4.92,-.591,1.253,4.067])light(u,4.823,1.092,1.887,3);
+ box(0,7.14,.08,w+.22,.16,.24,cream);
+ for(const u of [-4.92,-.591,1.253,4.067]){
+   light(u,4.823,1.092,1.887,3);
+   box(u,4.75,.09,1.24,.1,.18,cream);
+   box(u,6.73,.07,1.24,.12,.15,0xc6b497)
+ }
  wall(-5.031,0,.066,1.087,2.344,0x998568);
  wall(-5.031,.179,.082,.953,2.119,0x5c584f);
+ box(-4.72,1.06,.11,.045,.28,.06,0xc4a468,'brass');
+ for(const u of [-2.9,-1.1,.7]){
+   box(u,4.55,.24,.04,.04,.34,bronze);
+   g.pole(u,4.44,.38,.1,.08,bronze,.03,8);
+   g.pole(u,4.41,.38,.06,.025,0xffe4ad,.06,6)
+ }
 
  for(const [u,width,count,h] of [[-.392,2.788,3,2.694],[3.972,1.916,2,3.049]]){
    wall(u,.151,.072,width,h-.116,bronze);

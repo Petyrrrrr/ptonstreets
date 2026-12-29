@@ -1,0 +1,91 @@
+{
+  "id": "moran-x-01",
+  "name": "Moran Avenue beside the fence",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        623.027,
+        -82.779
+      ],
+      [
+        622.7,
+        -88.99
+      ],
+      [
+        622,
+        -104.06
+      ],
+      [
+        621.9,
+        -106.26
+      ],
+      [
+        619.305,
+        -166.227
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    620.587,
+    -122.947,
+    0.03490658503988659,
+    0.05235987755982988
+  ],
+  "marker": [
+    620.587,
+    -122.947
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Moran fence",
+  "scope": "The unpaved strip and fence across from the porch walk, looking toward the north end.",
+  "remaining": "Hydrant location and the extent of the paved parking access are estimated. More shrub cover may be needed.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The return from the second position on Moran Avenue",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=AP2LCai8eaXWPA5uBv38FQ&heading=158&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        620.587,
+        -122.947,
+        0.03490658503988659,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xr0DgEL6yOrDfNApOWMt6w&heading=338&pitch=3&fov=86",
+      "observation": "Green chain link and shrub growth directly by the left curb. Red hydrant between trees. Light porches and parallel parking with narrow walk only on right. No center line.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        620.587,
+        -122.947,
+        -3.106686068549907,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Xr0DgEL6yOrDfNApOWMt6w&heading=158&pitch=3&fov=86",
+      "observation": "Wood pole and covered fence ending on right at paved driveway and tree islands beyond. Pale siding and narrow pavement at left with cars parked along it.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Used grass along the west curb between the paved returns and added mesh, timber poles, wires and a red hydrant. Kept the opposite walk intact.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "network.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the south limit of the fence against the first paved entrance."
+}

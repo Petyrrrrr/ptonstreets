@@ -1,0 +1,97 @@
+{
+  "id": "avalon-x-02",
+  "name": "Avalon Walk under the apartment balconies",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        1241.77,
+        -931.714
+      ],
+      [
+        1258,
+        -937.8
+      ],
+      [
+        1296,
+        -954.2
+      ],
+      [
+        1326,
+        -966
+      ]
+    ],
+    [
+      [
+        1280.432,
+        -954.384
+      ],
+      [
+        1291.601,
+        -958.772
+      ]
+    ]
+  ],
+  "radius": 1.81,
+  "pose": [
+    1286.069,
+    -956.444,
+    -1.1693705988362006,
+    0.05235987755982988
+  ],
+  "marker": [
+    1286.069,
+    -956.444
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Apartments",
+  "scope": "Both sides of the path and the crossing from the neighboring drive, with the new south elevation in June 2026.",
+  "remaining": "The path surface is paler than the image. Its curb and width are estimates. Trees conceal part of the far edge.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The landscaped path before construction",
+      "date": "Jul 2018",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zXW5XFW1p6VSZdStmiMt9Q&heading=68&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        1286.069,
+        -956.444,
+        -1.1693705988362006,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-ij02gaKDv-61rkR4zOZ8Q&heading=47&pitch=3&fov=86",
+      "observation": "Timber poles and dark lanterns beside a dark curbside path on right. New apartments on left with dark recessed balconies and white, charcoal and orange cladding.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        1286.069,
+        -956.444,
+        1.9722220547535922,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-ij02gaKDv-61rkR4zOZ8Q&heading=227&pitch=3&fov=86",
+      "observation": "White zebra across road beyond the near driveway. Dark path beneath wire run beside green bank on left, pale footway and planted verge at new apartment fronts on right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Extended the poles along the walk, added a dark path light on a pale plinth and kept the newer orange and charcoal balcony fronts and crossing.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "east-shopping-center.js",
+    "east-avalon.js"
+  ],
+  "nextReview": "Check the lamp base relative to the sidewalk bend and the first curb opening."
+}

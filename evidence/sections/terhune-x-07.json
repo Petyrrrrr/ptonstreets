@@ -1,0 +1,86 @@
+{
+  "id": "terhune-x-07",
+  "name": "Terhune Road at Walnut Lane",
+  "label": "Walnut Lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        707.4512,
+        -1509.254
+      ],
+      [
+        754.87,
+        -1506.23
+      ],
+      [
+        808.2442,
+        -1502.791
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    760.001,
+    -1509.978,
+    -1.640609,
+    0.05236
+  ],
+  "marker": [
+    759.7393,
+    -1505.9163
+  ],
+  "offset": [
+    23,
+    44
+  ],
+  "scope": "The junction at 201, both corners of the west approach and the white fence east of Walnut. The older view at 210 helps place the speed sign seen from 201.",
+  "remaining": "The projected camera is close to the north curb. The fence ends and the extent of the short corner walks are approximate. Both the 2019 side view and the June 2026 zoom show the speed sign.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The speed sign beyond the white fence at 201",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OZyelcR6H_iEA8FuYEQpDQ&heading=86&pitch=0&fov=19"
+    },
+    {
+      "label": "Speed sign and curb from 210",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ecFiuIb9dgDlezQNeBljTg&heading=85&pitch=0&fov=44"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        760.001,
+        -1509.978,
+        -1.640609,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OZyelcR6H_iEA8FuYEQpDQ&heading=74&pitch=3&fov=86",
+      "observation": "A bus stop marker stands at the left curb near a low white garage. Beyond the junction a long white fence and large trees line the right lawn.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        760.001,
+        -1509.978,
+        1.500983,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OZyelcR6H_iEA8FuYEQpDQ&heading=254&pitch=3&fov=86",
+      "observation": "A red hydrant stands on the right corner in front of the back of a stop sign. Overhead wires follow the pole across Walnut Lane. A short sidewalk ends near a sign on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Opened the yellow pair at Walnut, added the northwest hydrant and carried the grass verge around the drive openings. Added the white panel fence, overhead line and 25 mph sign. Kept the mapped side-road stops and bus poles.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check where the short walk on the southwest corner meets the first driveway."
+}

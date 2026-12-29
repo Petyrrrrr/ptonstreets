@@ -1,0 +1,84 @@
+{
+  "id": "state-x-09",
+  "name": "State Road above Cherry Hill Road",
+  "label": "Cherry Hill N",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        90.002,
+        -1513.578
+      ],
+      [
+        130.11,
+        -1578.59
+      ]
+    ],
+    [
+      [
+        130.11,
+        -1578.59
+      ],
+      [
+        155.865,
+        -1620.992
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    115.721,
+    -1562.91,
+    -0.558505,
+    0.05236
+  ],
+  "marker": [
+    119.137,
+    -1560.803
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "Opposite approach to the signals, between the wooded west edge and the first offices.",
+  "remaining": "The lane taper uses the observed road sequence. Utility lines and exact office materials, setbacks and glazing remain unresolved.",
+  "photos": [],
+  "panoramas": [],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        115.721,
+        -1562.91,
+        -0.558505,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-Ox6qABDHyh0sTxomsT0ow&heading=12&pitch=3&fov=86",
+      "observation": "Wires run along the western woods. Yellow diagonals mark the island. On the right are a brick base, a pale upper band set farther back and a white flat-roofed office block.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        115.721,
+        -1562.91,
+        2.583087,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-Ox6qABDHyh0sTxomsT0ow&heading=192&pitch=3&fov=86",
+      "observation": "The ONLY lane turns left toward the lights. A low white building with dark windows and a deep roof lies on the left.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added a tapered yellow island and a southbound left-turn pocket with white arrow and ONLY lettering. Changed the low store and upper office block to pale finishes. Retained the exposed brick base below a pale projecting band on the intervening frontage.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Verify the white office building and setback above the brickwork from a camera farther up the east frontage."
+}

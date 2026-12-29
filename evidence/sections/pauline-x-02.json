@@ -1,0 +1,99 @@
+{
+  "id": "pauline-x-02",
+  "name": "Pauline Drive between Albert Way and Witherspoon Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        100.25,
+        -864.5
+      ],
+      [
+        94.34,
+        -864.66
+      ],
+      [
+        36.41,
+        -866.35
+      ],
+      [
+        34.04,
+        -866.42
+      ],
+      [
+        27.17,
+        -866.45
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    69.678,
+    -864.581,
+    1.53588974175501,
+    0.06981317007977318
+  ],
+  "marker": [
+    69.678,
+    -864.581
+  ],
+  "offset": [
+    -8,
+    53
+  ],
+  "label": "Pauline west",
+  "scope": "The separate westbound arm from the three-way junction at Albert Way to Witherspoon.",
+  "remaining": "The light position and arrow spacing are estimates. The tower and entry details, utility cabinets, restaurant lettering and planting remain incomplete.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking east from the end of the western arm shows red crossing bands and concrete steps up to a tan tower with a blue parking sign.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hLOVja3V6EL6UP7m3xbRTQ&heading=72&pitch=2&fov=82"
+    },
+    {
+      "label": "Both arrows sit beyond the timber light pole on the way to Witherspoon. A narrow lawn separates the left walk from the curb in front of a pale retaining wall.",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ergBMf3jTDb-agcDeIgCg&heading=252&pitch=-8&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        69.678,
+        -864.581,
+        1.53588974175501,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ergBMf3jTDb-agcDeIgCg&heading=252&pitch=4&fov=90",
+      "observation": "Opposing arrows mark the lane near the Witherspoon end. A timber light standard and utility cabinet stand by the left walk in front of brick apartments. The dark storefront across the road has a warm horizontal band and outdoor tables.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        69.678,
+        -864.581,
+        4.677482395344803,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ergBMf3jTDb-agcDeIgCg&heading=72&pitch=4&fov=90",
+      "observation": "The garage and dark stair tower face the end of the street. A lawn strip and white signs border the right curb while lamps and hedges follow the outdoor seating opposite.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the opposing arrows toward Witherspoon, timber light standard and near curb drain. Kept the existing restaurant terrace and apartment footprint. The Witherspoon stop has a plain metal back.",
+  "files": [
+    "side-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "approaches.js",
+    "network.js",
+    "nassau-henry.js",
+    "nassau-avalon.js"
+  ],
+  "nextReview": "Compare the eastern restaurant doorway and the height of its lettering to the terrace rail from the Albert Way corner."
+}

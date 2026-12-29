@@ -1,0 +1,99 @@
+{
+  "id": "jefferson-x-07",
+  "name": "Jefferson Road at the school path bend",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        391.232,
+        -1051.857
+      ],
+      [
+        392.63,
+        -1095.81
+      ],
+      [
+        394.5,
+        -1108.89
+      ],
+      [
+        396.89,
+        -1115.62
+      ],
+      [
+        400.68,
+        -1124.9
+      ],
+      [
+        405.48,
+        -1134.25
+      ],
+      [
+        421.358,
+        -1159.864
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    394.575,
+    -1105.911,
+    -0.22689280275926285,
+    0.03490658503988659
+  ],
+  "marker": [
+    394.575,
+    -1105.911
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "School bend",
+  "scope": "The school crossing and the unpainted bend beyond the straight tree avenue. A second view at 200 separates the three chevrons from the nearer children sign.",
+  "remaining": "The crossing setback and sign spacing are visual estimates. The east model walk is too continuous beyond the trail and the masonry and canopy stay generic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "200 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zPxK3gNFrlwmeBwsfp6eJA&heading=6&pitch=0&fov=76"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        394.575,
+        -1105.911,
+        -0.22689280275926285,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rNlwHnVBs0TO4A3NiosuRg&heading=353&pitch=2&fov=82",
+      "observation": "Seven white bars lead to a wooded path on the right. A children sign and three yellow chevrons on the left trace the right bend. The west concrete walk continues.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        394.575,
+        -1105.911,
+        2.9146998508305306,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rNlwHnVBs0TO4A3NiosuRg&heading=173&pitch=2&fov=82",
+      "observation": "The straight has walks on both sides, a red hydrant and a 25 sign on the right. The road has no center stripe. The orange construction panel may be temporary.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The model curved without a marked crossing or warnings. Added the seven bars, school sign and three right arrows, then the speed panel and hydrant behind them.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Resolve where the east walk gives way to groundcover north of the trail from a path-side view."
+}

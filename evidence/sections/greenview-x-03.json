@@ -1,0 +1,104 @@
+{
+  "id": "greenview-x-03",
+  "name": "Greenview Avenue at the short return",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        192.64,
+        -453.468
+      ],
+      [
+        222.29,
+        -460.83
+      ],
+      [
+        250.19,
+        -466.67
+      ],
+      [
+        253.17,
+        -465.76
+      ],
+      [
+        255.62,
+        -463.91
+      ],
+      [
+        257.14,
+        -460.79
+      ],
+      [
+        259.46,
+        -439.72
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    242.077,
+    -464.357,
+    -1.3962634015954636,
+    0.05235987755982988
+  ],
+  "marker": [
+    242.077,
+    -464.357
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Garage bend",
+  "scope": "The north curb beside iron pickets and trees, garage access and final turn toward Humbert.",
+  "remaining": "Garage doors, stoops and the pale green house retain simplified shapes. The hoop looks movable.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Stop post against the weathered pointed boards",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aJF7A6huVzbXW2Q0k-645A&heading=282&pitch=2&fov=84"
+    },
+    {
+      "label": "Steps, porches and overhead lines on the short return",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s40qZ6PaF0PKff1XQSlvpA&heading=164&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        242.077,
+        -464.357,
+        -1.3962634015954636,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=J-fwYHETrskB7KiNXudJWw&heading=60&pitch=3&fov=86",
+      "observation": "Pavement curves sharply right in front of a green-sided house and small stoop. Dark iron fence and tall evergreens stop at the left drive. Mobile hoop and vehicles appear incidental.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        242.077,
+        -464.357,
+        1.7453292519943295,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=J-fwYHETrskB7KiNXudJWw&heading=240&pitch=3&fov=86",
+      "observation": "Repeated pale garage doors below dwellings on left, narrow concrete path across their drives. Black pickets and dense greenery on the right immediately behind the curb. Weathered timber farther along.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Continued iron pickets toward the last bend, added a screen of shrubs and returned the strip beside the fence to grass.",
+  "files": [
+    "greenview-review.js",
+    "network.js",
+    "nassau-cemetery.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check the pale garage door spacing against the trees across the street."
+}

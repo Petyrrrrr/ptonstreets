@@ -1,0 +1,116 @@
+{
+  "id": "jefferson-x-15",
+  "name": "Jefferson Road from Laurel Road to the State Road island",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        459.515,
+        -1926.649
+      ],
+      [
+        440.63,
+        -1936.49
+      ],
+      [
+        435.73,
+        -1939.98
+      ],
+      [
+        430.52,
+        -1944.74
+      ],
+      [
+        425.22,
+        -1953.52
+      ],
+      [
+        424.81,
+        -1954.39
+      ],
+      [
+        409.93,
+        -1986.1
+      ],
+      [
+        401.5,
+        -1996.73
+      ],
+      [
+        390.99,
+        -2004.52
+      ],
+      [
+        382.23,
+        -2010.28
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    427.656,
+    -1954.06,
+    0.5235987755982988,
+    0.03490658503988659
+  ],
+  "marker": [
+    427.656,
+    -1954.06
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Laurel island",
+  "scope": "The Laurel crossing and the final approach to US 206. A closer position at 549 resolves the island, turn restriction, stop and location of the street blades. A reverse highway view confirms the island from the side.",
+  "remaining": "The island taper and its height are visual estimates. The model preserves the through walking surface. The timber fence, avenue of small trees, final drains and far side foliage remain simplified.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "549 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VypIHEnLMBvICAmbgudoeQ&heading=286&pitch=-3&fov=74"
+    },
+    {
+      "label": "124 State Rd • island from the highway",
+      "date": "Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mDNHMiqz7qhnk1R-P5e5ig&heading=170&pitch=0&fov=22"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northwest",
+      "pose": [
+        427.656,
+        -1954.06,
+        0.5235987755982988,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g8pM-jTQjwEh0o1Q_gJlDw&heading=310&pitch=2&fov=82",
+      "observation": "The road bends toward State under trees, with a plank fence at right and lawn with small trunks at left. The yellow pair leads toward a light island and the stop.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southeast",
+      "pose": [
+        427.656,
+        -1954.06,
+        -2.6179938779914944,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=g8pM-jTQjwEh0o1Q_gJlDw&heading=130&pitch=2&fov=82",
+      "observation": "Two striped crossings meet at a fluorescent warning sign. The incoming right arm has a stop bar, and an oblique shows the 25 sign beyond the bars. Wires run above the junction.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the two leg crossings and their sign and speed board. Ended the double yellow at the State approach island, modeled the concrete refuge and added the no-left-turn and keep-right panels, stop post and bar.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Measure the island nose width against the stop bar from a view without a truck, including the drainage inlet by the right curb."
+}

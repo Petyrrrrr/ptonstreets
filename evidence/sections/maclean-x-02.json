@@ -1,0 +1,82 @@
+{
+  "id": "maclean-x-02",
+  "name": "Maclean Street by the narrow evergreens",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -93.184,
+        -569.01
+      ],
+      [
+        -98.33,
+        -569.19
+      ],
+      [
+        -162.231,
+        -571.972
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -126.154,
+    -571.047,
+    1.53588974175501,
+    0.05235987755982988
+  ],
+  "marker": [
+    -126.154,
+    -571.047
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Maclean gate",
+  "scope": "Trees, metal gate and wires between close porch fronts near the western end.",
+  "remaining": "The wall behind the bench, the accessible space and the red cladding remain schematic. Gate length is estimated.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The approach from the first position on Maclean Street",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CGSx374ED7kt-CdrNE0dPA&heading=252&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        -126.154,
+        -571.047,
+        1.53588974175501,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r3j_OfUet0_f9XzqBd4xhA&heading=252&pitch=3&fov=86",
+      "observation": "Red cladding with black fence and upright evergreens to left above the accessible bay. Parallel spaces on left and a timber pole by the narrow walk and porches on right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        -126.154,
+        -571.047,
+        -1.605702911834783,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r3j_OfUet0_f9XzqBd4xhA&heading=72&pitch=3&fov=86",
+      "observation": "Brick porch plinth on left beside large tree. Bench and thin vertical cabinet against brick boundary wall behind street parking on right. Lamp arm on pole.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Placed a short black fence, a row of narrow evergreens and the continuation of the overhead line.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Measure the gate opening and the separation between the cabinet and bench."
+}

@@ -69,7 +69,11 @@ function esther(g){
   for(let i=-5;i<=5;i++){
    const u=i*3.836,door=(i+6)%3===(s<0?1:2);
    if(door){
-    entry(u,.794,.034,false,iron,true);steps(u,.794,.262,1.891,4)
+    entry(u,.794,.034,false,iron,true);steps(u,.794,.262,1.891,4);
+    for(const k of [-1,1]){
+     box(u+k*.86,.794+1.82,.10,.14,.28,.12,iron);
+     wall(u+k*.86,.794+1.855,.165,.085,.19,0xffe4b3)
+    }
    }
    for(const y of [1.341,4.733,8.078]){
     if(y<2&&door)continue;
@@ -133,6 +137,8 @@ function opening({box,quad,xyz},w,r,spring,rise,top,depth){
   quad(p(a,0,.143),p(b,0,.143),p(b,.244,.143),p(a,.244,.143),i%2?stone:ivory);
   quad(p(a,0,.143),p(b,0,.143),p(b,0,-.005),p(a,0,-.005),ash)
  }
+ box(0,face-.04,.16,.38,.46,.22,ivory);
+ box(0,face+.40,.175,.46,.085,.25,stone)
 }
 
 function wing(g,u,f){
@@ -142,6 +148,10 @@ function wing(g,u,f){
  box(u,.064,f+.069,w,.641,.22,ash,'masonry',1.831);
  box(u,.687,f+.156,w,.096,.263,stone);
  entry(u,.802,f+.045,false,iron,true);
+ for(const k of [-1,1]){
+  box(u+k*.86,.802+1.82,f+.11,.14,.28,.12,iron);
+  wall(u+k*.86,.802+1.855,f+.175,.085,.19,0xffe4b3)
+ }
  steps(u,.802,f+.312,2.082,4);
  for(let y of [4.04,7.434]){
   for(let k of [-1,0,1])win(u+k*1.015,y,f+.055,.93,2.303);
@@ -227,6 +237,10 @@ function mews(g){
  at(x,z,PI-.029);
  const width=9.144,depth=7.093,top=8.662;
  opening(g,width,3.438,4.592,1.958,top,depth);
+ for(const zc of [-1.6,-3.55,-5.5]){
+  box(0,6.44,zc,.26,.09,.26,iron);
+  box(0,6.39,zc,.20,.05,.20,0xfff0cc)
+ }
  crown(g,0,top,.018,width);
  rail(0,top+.087,.043,width-.165,.979);
  // The daylight opening looks through to the raised promenade.

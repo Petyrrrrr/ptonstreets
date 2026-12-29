@@ -1,0 +1,82 @@
+{
+  "id": "paul-x-01",
+  "name": "Paul Robeson Place at the main Bayard signal",
+  "label": "Bayard signal",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -463.479,
+        -348.0819
+      ],
+      [
+        -434.8034,
+        -335.5591
+      ]
+    ]
+  ],
+  "radius": 5.84,
+  "pose": [
+    -451.039,
+    -340.03,
+    -1.989675,
+    0.05236
+  ],
+  "marker": [
+    -450.0763,
+    -342.2289
+  ],
+  "offset": [
+    37,
+    -22
+  ],
+  "scope": "The signal-controlled northern branch beside the triangular splitter and the YMCA lawn.",
+  "remaining": "The worn paint width, stagger and covered portion of the island are estimates. Temporary lawn placards are omitted.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Branch, island and crossing from the slip",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fMJfp_Wt1y9KzuOrE4ZFqw&heading=250&pitch=3&fov=86"
+    },
+    {
+      "label": "Merge and timber verge from the slip",
+      "date": "Oct 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fMJfp_Wt1y9KzuOrE4ZFqw&heading=70&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -451.039,
+        -340.03,
+        -1.989675,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eFv-XotIc-hJA8maWfY7JA&heading=94&pitch=3&fov=86",
+      "observation": "A left-turn symbol in the opposing lane and solid white divider end before the curving pair of yellow lines. A low concrete wall borders the grass on the left. A yield sign, yellow guy guards and tall timber fence stand on the right under a stone house with dormers.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -451.039,
+        -340.03,
+        1.151917,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=eFv-XotIc-hJA8maWfY7JA&heading=274&pitch=3&fov=86",
+      "observation": "A grassy splitter and a concrete path are on the left before the Bayard signal. A white turn arrow and staggered stop lines face a worn zebra. Black utility cables cross the view under the signal arms.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the staggered stop bars, white divider and left-turn arrows on the westbound approach. Put grass on the interior of the splitter, keeping its path open.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Compare the stagger of the two bars to the west zebra from an overhead or curbside position."
+}

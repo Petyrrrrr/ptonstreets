@@ -1,0 +1,99 @@
+{
+  "id": "terhune-x-10",
+  "name": "Terhune Road at the North Harrison signals",
+  "label": "Harrison",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        991.8435,
+        -1494.3526
+      ],
+      [
+        994.76,
+        -1494.57
+      ],
+      [
+        1021.47,
+        -1497.51
+      ],
+      [
+        1032.34,
+        -1498.86
+      ],
+      [
+        1040.33,
+        -1499.77
+      ],
+      [
+        1053.94,
+        -1501.32
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    1028.383,
+    -1502.401,
+    -1.448623,
+    0.05236
+  ],
+  "marker": [
+    1028.8764,
+    -1498.4298
+  ],
+  "offset": [
+    -18,
+    -44
+  ],
+  "scope": "The west approaches at 252 and 351 up to the two signalized carriageways. The eastward view includes the apartment corner outside the end of the walk.",
+  "remaining": "The sign is aligned to the modeled curb. Exact walk width, hedge height and driveway edges are approximate. Trees partly hide the speed-limit number at 351. The adjacent Harrison record describes the wider junction.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Approach and reverse of the sign from 252",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xZTf_KAtOCEcWvb7ZokgaA&heading=65&pitch=1&fov=80"
+    },
+    {
+      "label": "The apartment corner from North Harrison",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=341df1iTnNphK8v1pvmBaA&heading=104&pitch=9&fov=85"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        1028.383,
+        -1502.401,
+        -1.448623,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VzQMVD7jUxq5kEnpGOeBbw&heading=63&pitch=3&fov=86",
+      "observation": "Signal arms and broad zebra crossings span the two carriageways. Across North Harrison the apartments have four levels and ochre-edged balconies. A lawn and parking lot open to the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        1028.383,
+        -1502.401,
+        1.692969,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=VzQMVD7jUxq5kEnpGOeBbw&heading=243&pitch=3&fov=86",
+      "observation": "A narrow concrete walk follows the right hedge beneath a 25 mph sign. On the left, a broad driveway and open lawn meet the curb without a continuous sidewalk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Used the two June positions to place the westbound 25 mph sign at the curb beside the north sidewalk. Added the clipped hedge, continued the grass on the south between driveway cuts and ended the yellow before the crossing. Kept the Harrison traffic lights and apartment model.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js",
+    "harrison-terhune.js"
+  ],
+  "nextReview": "Check the stop bar setback and the crossing width from the westbound side of the signal."
+}

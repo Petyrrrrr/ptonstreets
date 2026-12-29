@@ -1,6 +1,7 @@
 // The east side of Bayard changes from three-storey Merwick flats to
 // two-storey townhouses and screened porches across Oak Lane. Stanworth
 // opened after the 2015 height survey. See evidence/bayard-lane.md.
+import {merwick} from './bayard-merwick.js';
 import {northStanworth} from './north-stanworth.js';
 import {bayardGatehouse} from './bayard-gatehouse.js';
 import {oakCorner,oakLane as oakStreet,stanworthGlass} from './oak-lane.js';
@@ -31,133 +32,6 @@ function railFence(h,from,to,depth,dark=false){
  const count=Math.ceil(w/2.739);
  for(let i=0;i<=count;i++)box(w*(i/count-.5),.059,0,.128,1.248,.147,dark?0x614f43:0x897668);
  for(let y of [.429,1.022])box(0,y,.066,w,.139,.097,dark?0x795f49:0xbca686);
- h.at()
-}
-
-function merwick(h,frontage){
- const {box,wall,roof,boards}=h;
- const {set,block,lateral,window,column,rail,door,stoop,hedge}=
-  frontage(h,-468,-488.143,-1.403);
- const top=9.667,base=1.116;
- // The returning wing has its own transverse ridge. Two parallel crests
- // run down the long wing, with a shallow valley between them.
- // The north eave descends to the lower Oak Lane return. The west
- // end still has three floors. A long ridge sits over the two pergolas.
- block(-12.001,2.198,11.991,25.056,7.556,white,boards,1.362,base);
- const a=-17.995,b=-6.006,peak=-10.264,H=13.612;
- const {quad,xyz,rake}=h;
- const slope=(side,y)=>{
-  const u=side<peak?side-.241:side+.241;
-  quad(xyz(u,y,2.499),xyz(peak,H,2.499),xyz(peak,H,-23.112),xyz(u,y,-23.112),
-   slate,h.slates,4.285,12.043);
-  rake(u,y,peak,H,2.506,.217,trim)
- };
- slope(a,7.557);
- slope(b,top);
- for(const f of [2.198,-22.858]){
-  const t=(u,y)=>xyz(u,y,f),w=1.362;
-  quad(t(a,7.556),t(b,7.556),t(b,top),t(peak,H),white,boards,1,1,1,
-   [0,0,(b-a)/w,0,(b-a)/w,(top-7.556)/w,(peak-a)/w,(H-7.556)/w])
- }
- quad(xyz(b,7.556,2.198),xyz(b,7.556,-22.858),xyz(b,top,-22.858),xyz(b,top,2.198),
-  white,boards,18.39,(top-7.556)/1.362);
- box(a-.13,7.433,-10.333,.285,.172,25.581,trim);
- box(b+.126,top-.131,-10.333,.285,.172,25.581,trim);
- block(.398,.098,12.821,19.421,top-.027,white,boards,1.362,base);
- block(10.834,1.106,8.09,21.296,top,white,boards,1.362,base);
- block(17.438,.351,5.133,14.803,top-.033,white,boards,1.362,base);
- lateral(7.03,1.128,26.154,11.643,top,13.516,white);
- lateral(4.432,-9.558,20.931,10.639,top,12.737,white);
- const ys=[1.521,4.485,7.457];
- for(const [u,f,n,w] of [[-12.001,2.198,4,11.847],[.388,.098,5,12.818],
-  [10.834,1.106,3,7.836],[17.438,.351,2,4.941]]){
-  for(let j=0;j<n;j++){
-   const a=u+w*((j+.5)/n-.5);
-   for(let y of ys){
-    if(y===ys[0]&&Math.abs(a)<1.317)continue;
-    // The third level tapers into the slope above the Oak Lane eave.
-    if(u< -10&&!j&&y===ys[2])window(a+.624,7.711,1.057,1.047,f);
-    else window(a,y,1.143,1.63,f,black)
-   }
-  }
-  for(const s of [-1,1])wall(u+s*(w/2-.117),base,f+.032,.143,(u< -10&&s<0?7.556:top)-base,trim)
- }
- for(let k of [-1,1])window(-11.418+k*.816,10.107,.911,1.289,2.201);
- set(20.029,-7.047,PI/2);
- for(let y of ys)for(let j=-2;j<=2;j++)window(j*2.96,y,1.133,1.642,0,black);
- // The Oak elevation is lower, with pairs of French doors beneath the
- // white trellises. Three roof projections show in the 1 m returns.
- set(-18.021,-10.343,-PI/2);
- for(const u of [-10.647,-7.19,-4.891,-1.726,1.726,4.891,7.19,10.647]){
-  window(u,4.424,1.283,1.771);
-  if(Math.abs(u)<3||Math.abs(u)>9)window(u,1.181,1.247,1.925)
- }
- for(const s of [-1,1])for(const side of [-1,1]){
-  const u=6.038*s+side*.664;
-  box(u,.198,.078,1.29,2.606,.151,trim);
-  wall(u,.446,.164,1.136,2.234,0xe8e4dc,'Robeson sash');
-  box(u-side*.491,1.126,.193,.041,.291,.046,black)
- }
- for(const u of [-5.197,0,5.197]){
-  const central=!u,w=central?3.539:2.948,top=central?11.646:11.433;
-  const crest=central?12.991:12.561,front=-1.38;
-  box(u,8.432,front-2.311,w,top-8.432,4.622,white,boards,1.362);
-  const cap=xyz(u,crest,front+.013);
-  quad(xyz(u-w/2,top,front+.013),xyz(u+w/2,top,front+.013),cap,cap,white,boards,1,1,.97,
-   [0,0,w/1.362,0,w/2.724,(crest-top)/1.362,w/2.724,(crest-top)/1.362]);
-  for(const s of [-1,1]){
-   const x=u+s*(w/2+.149);
-   quad(xyz(x,top,front+.263),xyz(u,crest,front+.263),
-    xyz(u,crest,-7.691),xyz(x,top,-7.691),slate,h.slates,1.142,2.957);
-   rake(x,top,u,crest,front+.276,.158,trim);
-   window(u+s*.617,9.481,1.016,1.626,front)
-  }
- }
- set();
- for(const [u,f,w,n] of [[-12,-22.864,11.68,4],[.391,-19.344,12.819,5],
-  [10.831,-20.226,7.913,3],[17.398,-14.477,4.891,2]]){
-  set(u,f,PI);
-  for(let y of ys)for(let j=0;j<n;j++){
-   const a=w*((j+.5)/n-.5);
-   if(u< -10&&j===n-1&&y===ys[2])window(a-.576,7.711,1.057,1.047);
-   else window(a,y,1.131,1.608)
-  }
- }
- set();
- const u=.388;
- door(u,base,.116,1.413,2.322,black);
- box(u,.033,1.202,4.599,base-.034,2.21,0xa38d73,'masonry',1.712);
- box(u,3.987,1.272,4.878,.219,2.418,trim);
- roof(u,1.267,4.844,2.428,4.205,.571,slate);
- for(let k of [-1,1]){
-  column(u+k*2.058,2.138,base,4.009,.163);
-  rail(u+k*1.752,2.199,base,.836);
-  hedge(u+k*5.644,2.06,4.927,.768,.836)
- }
- stoop(u,2.307,2.682,base,5,12.721);
- for(const [i,w,f] of [[-12.161,9.282,3.303],[10.414,6.574,2.221],[17.764,3.219,1.707]]){
-  hedge(i,f,w,.656,.814)
- }
- // A white trellis on the Oak side and the old oak beyond the rail
- // screen the north return. Short lines of 3.1 m returns lie against
- // the wall in 2015. The spacing of rafters is an estimate.
- set(-18.021,-10.343,-PI/2);
- for(const u of [-6.038,6.038]){
-  h.floor(u,.168,1.424,4.833,2.947,0xc8baa2,'concrete',2.671,1.652);
-  for(const s of [-1,1])box(u+s*2.095,.151,2.624,.211,2.715,.214,trim);
-  for(const f of [.237,2.622])box(u,2.766,f,4.669,.208,.245,trim);
-  for(let j=-4;j<=4;j++)box(u+j*.543,2.951,1.431,.124,.197,3.074,trim);
-  h.privet(u,0,3.667,5.207,.923,1.028)
- }
- // Return the fascia from the middle wing to the leading gable.
- set();
- box(.398,9.394,.312,12.811,.269,.581,trim);
- box(17.459,9.345,.771,5.134,.298,.982,trim);
- h.tree(-482.83,-511.112,20.887,1.169);
- h.trunks.push([-482.83,-511.112,.376]);
- // Leave a gap in the rails opposite the entrance walk.
- railFence(h,-518.497,-487.456,9.155,true);
- railFence(h,-483.814,-452.141,9.155,true);
  h.at()
 }
 
@@ -248,13 +122,116 @@ function oakLane(h,frontage){
  at()
 }
 
+// The gable closest to Westcott on the southern row has an open north
+// side under its long roof pitch. Its front door is at the opposite end.
+// These coordinates share the frame of the footway and fence to the north.
+function highPorch(h,frontage){
+ const {box,quad,xyz,wall}=h;
+ const {set,block,window}=frontage(h,-497.973,-651.094,-1.38);
+ const left=9.206,right=18.667,front=4.942,back=-3.717;
+ const floor=1.479,low=4.446,high=6.195,peak=10.083,ridge=14.817;
+ const cream=0xf4eddc,umber=0x57493c;
+ // The front ends in a recessed door. Keep the side porch open below
+ // the low eave rather than filling the outline with a solid wall.
+ block(15.346,3.941,6.642,3.941-back,low,cream,h.boards,1.347,floor);
+ box(14.108,floor,4.427,4.168,low-floor,1.03,cream,h.boards,1.347);
+ box(13.936,-.102,.614,9.462,floor+.102,8.664,0xb9ab97,'masonry',1.667);
+ box(13.941,floor-.074,.62,9.574,.108,8.753,trim);
+ box(13.936,low-.179,.616,9.462,.183,8.666,trim);
+ const mix=(a,b,k)=>a+k*(b-a);
+ for(const f of [front,back]){
+  const p=(u,y)=>xyz(u,y,f);
+  // Common board spacing across the two triangular fields.
+  const cladding=(a,b,l,r)=>{
+   const w=(b-a)/1.347;
+   quad(p(a,low),p(b,low),p(b,r),p(a,l),cream,h.boards,1,1,.94,
+    [0,0,w,0,w,(r-low)/1.347,0,(l-low)/1.347])
+  };
+  cladding(left,ridge,low,peak);cladding(ridge,right,peak,high)
+ }
+ box(right-.052,low-.04,.615,.104,high-low+.049,8.653,cream,h.boards,1.347);
+ for(const [e,y] of [[left-.243,low-.225],[right+.244,high-.242]]){
+  const p=(u,t,f)=>xyz(u,t,f);
+  quad(p(e,y,back-.317),p(ridge,peak,back-.317),p(ridge,peak,front+.321),
+   p(e,y,front+.321),0x625850,h.slates,hypot(ridge-e,peak-y)/2.113,4.367);
+  h.rake(e,y,ridge,peak,front+.319,.209,umber);
+  box(e,y-.171,.611,.135,.191,9.348,trim)
+ }
+ for(const u of [14.061,15.059])for(const y of [1.906,5.098]){
+  wall(u,y-.117,front+.029,1.029,1.927,umber);
+  stanworthGlass(h,u,y,front+.049,.878,1.677);
+  wall(u,y+.772,front+.061,.88,.063,umber)
+ }
+ for(const y of [1.791,5.001])box(14.56,y,front+.075,2.193,.084,.159,umber);
+ stanSash(h,17.139,5.051,front,.936,1.449,2);
+ box(14.535,1.572,front+.043,.507,.102,.051,0x4c4c43);
+ box(17.249,floor,4,1.318,2.571,.154,trim);
+ wall(17.249,floor+.038,4.091,1.112,2.343,umber);
+ stanworthGlass(h,17.249,2.54,4.114,.776,1.043);
+ wall(17.249,2.54,4.126,.041,1.043,black);
+ wall(17.249,3.053,4.126,.79,.043,black);
+ for(const u of [16.284,18.372])box(u,floor,4.783,.191,low-floor,.191,trim);
+ for(let j=0;j<5;j++){
+  const f=mix(-3.531,4.768,j/4);
+  box(9.391,floor,f,.193,low-floor,.193,trim)
+ }
+ set(12.025,.528,-PI/2);
+ for(let i=-1;i<=1;i++)stanSash(h,i*2.297,1.903,0,1.156,1.714,2);
+ set(15.375,back,PI);
+ for(let i=-1;i<=1;i++)for(let y of [1.917,5.048])window(i*1.987,y,1.004,1.507);
+ set();
+
+ // Cap each stair and join the sloping rails to the end posts.
+ function stair(u,f,run,w,tone,rail,material){
+  const near=1.513,far=.156,n=8;
+  for(let i=0;i<n;i++){
+   const top=mix(near,far,(i+1)/(n+1));
+   box(u,-.11,f+run*(i+.5)/n,w,top+.11,run/n+.003,tone,material,1.422)
+  }
+  for(const sign of [-1,1]){
+   const x=u+sign*(w/2-.042);
+   for(let i=0;i<=16;i++){
+    const z=f+i*run/16,t=mix(near,far,i/16)+.093;
+    const b=mix(near,far,(Math.floor(i/2)+1)/(n+1));
+    const size=i%8?.028:.067;
+    box(x,b-.086,z,size,t+.816-b+.086,size,rail)
+   }
+   const q=(i,j,k)=>xyz(x+i*.036,mix(near,far,k)+.884+j*.036,f+run*k);
+   for(const a of [-1,1]){
+    quad(q(a,-1,0),q(a,-1,1),q(a,1,1),q(a,1,0),rail);
+    quad(q(-1,a,0),q(-1,a,1),q(1,a,1),q(1,a,0),rail)
+   }
+  }
+ }
+ const door=17.269;
+ box(door,-.11,5.478,1.824,1.622,1.136,0xcfbfa6,'concrete',1.463);
+ stair(door,6.043,2.789,1.503,0xb7a998,black,'concrete');
+ h.floor(door,.151,10.361,1.382,3.093,0xddd2b9,'concrete',.89,1.771);
+ set(left,3.581,-PI/2);
+ stair(0,0,2.462,1.351,0xbb905f,0x76563c,'base');
+ set();
+ // The rails continue across the lawn. Leave the gap at the stair foot.
+ for(const [a,b,n,start] of [[8.09,16.303,3,1],[18.225,21.907,2,0]]){
+  for(let i=start;i<=n;i++)box(mix(a,b,i/n),-.108,9.106,.13,1.308,.14,0x67513e);
+  for(const y of [.405,.963])box((a+b)/2,y,9.166,b-a,.127,.093,0x87715a)
+ }
+ // Half-hidden behind the fence, the two groups grow on the raised bank.
+ for(const [u,y] of [[10.21,1.496],[10.987,1.623],[12.081,1.281],[12.889,1.347]]){
+  box(u,.258,5.443,.078,y-.258,.084,0x624931);
+  const [x,,z]=xyz(u,0,5.443);
+  h.plant(x,z,y,.731,0x76904d,7)
+ }
+ h.at()
+}
+
 function southStanworth(h,frontage){
+ highPorch(h,frontage);
  const {box,roof,xyz,tree,trunks,at}=h;
  const {block,set,lateral,gable,column,door,stoop,rail,window,hedge}=
   frontage(h,-497.14,-627.897,-1.375);
  const entry=.718;
- // The outer two rows project either side of paired dark doors.
- for(const [u,f,w,d,t,tint] of [[-8.998,1.337,9.458,8.676,6.886,white],
+ // The central pair and the lower gable farther south.
+ for(const [u,f,w,d,t,tint] of [
   [.987,-1.205,12.657,8.691,6.821,warm],[11.706,1.46,10.178,8.236,6.931,white]]){
   block(u,f,w,d,t,tint,h.boards,1.373,entry);
   if(f>0)gable(u,f,w,d,t,t+2.652,tint);
@@ -282,7 +259,9 @@ function southStanworth(h,frontage){
     const a=u+i*.976;
     door(a,entry,f,1.127,2.176,black);
     box(a,.033,f+.496,1.826,entry-.033,1.002,0xbeb5a5);
-    stoop(a,f+.995,1.677,entry,3,8.257+a*.014)
+    stoop(a,f+.995,1.677,entry,3,8.257+a*.014);
+    // Meet the sidewalk above the sloped lawn. Keep the bed between them.
+    h.floor(a,.15,7.019,1.372,2.631,0xcdc3ae,'concrete',1.72,1.444)
    }
    box(u,3.413,f+.546,3.993,.207,1.199,trim);
    roof(u,f+.546,3.947,1.213,3.62,.467,slate)
@@ -290,15 +269,14 @@ function southStanworth(h,frontage){
   set(u,f-d,PI);
   for(let i=0;i<3;i++)for(const y of [1.469,4.45])window((i-1)*w*.311,y,1.13,1.557)
  }
- for(const [u,d,k] of [[-13.739,-3.043,-1],[16.82,-2.651,1]]){
-  set(u,d,k*PI/2);
-  for(let i=-1;i<=1;i++)for(let y of [1.389,4.468])stanSash(h,i*2.471,y,0,1.161,1.579,2)
- }
+ set(16.82,-2.651,PI/2);
+ for(let i=-1;i<=1;i++)for(let y of [1.389,4.468])stanSash(h,i*2.471,y,0,1.161,1.579,2)
  // The six young trees stand between the individual approaches.
  set();
- const locations=[-12.569,-6.599,-2.485,4.312,8.939,15.343].map((u,i)=>xyz(u,0,5.271+.481*(i%2)));
+ const locations=[[-8.094,7.443],[-2.485,5.271],[1.052,6.297],[4.312,5.752],
+  [8.939,5.271],[15.343,5.752]].map(([u,f])=>xyz(u,0,f));
  for(const [i,[x,,z]] of locations.entries()){
-  const H=5.096+.435*(i%3);
+  const H=i===0?7.481:i===2?8.127:5.096+.435*(i%3);
   tree(x,z,H,.818);trunks.push([x,z,H*.018])
  }
  at()
@@ -307,7 +285,7 @@ function southStanworth(h,frontage){
 function northWing(h,frontage){
  const {box}=h;
  const face=frontage(h,-497.973,-651.094,-1.38);
- const {set,block,lateral,gable,window,door,ends}=face;
+ const {set,block,lateral,gable,window,ends}=face;
  // Follow the mapped elbows of the rear wings. The shorter roofs and
  // return elevations are inferred from the adjoining townhouse type.
  for(const [u,f,w,d] of [[-4.826,-6.236,8.632,23.693],[4.902,-29.891,19.372,7.909],
@@ -320,65 +298,125 @@ function northWing(h,frontage){
   set(u,f-d,PI);
   for(let i=-1;i<=1;i++)for(let y of [1.377,4.417])window(i*w*.287,y,1.087,1.671)
  }
- // Viewed from 110 Bayard, the end gable is blank behind a pale
- // timber screen. The taller pair of doorways stands to its right.
- const yellow=0xf7ebc8,plinth=1.464,eave=7.629;
- block(-.087,-1.323,9.364,5.331,eave,yellow,h.boards,1.32,plinth);
- gable(-.087,1.166,9.364,7.824,eave,11.503,yellow);
+ // The two screens follow different elbows of way 1020038625.
+ // The taller paired entrance beyond the trees belongs to the next row.
+ const cream=0xf3ecda,stain=0x705747;
+ const center=-.096,width=9.334,eave=6.328;
+ block(center,.006,width,6.675,eave,cream,h.boards,1.343,.427);
+ gable(center,.006,width,6.675,eave,9.183,cream,h.boards,0x615a58);
  for(const s of [-1,1]){
-  set(-.087+4.704*s,-3.89,s*PI/2);
-  for(const y of [2.046,5.169])for(const k of [-1,1])stanSash(h,k*1.282,y,0,1.113,1.596,2)
+  const u=center+s*3.021;
+  h.wall(u,4.007,.046,1.183,2.015,stain);
+  stanworthGlass(h,u,4.137,.071,.941,1.736);
+  h.wall(u,4.931,.087,.959,.064,stain);
+  h.wall(u,4.946,.089,.036,.953,stain);
+  box(u,5.995,.091,1.337,.089,.201,stain);
+  box(u,3.977,.083,1.244,.093,.179,stain)
+ }
+ for(const s of [-1,1]){
+  set(center+width*s/2,-3.351,s*PI/2);
+  // The lower north return, seen from the court path, is mostly blank.
+  for(const y of s<0?[4.104]:[1.056,4.104]){
+   for(const k of [-1,1])stanSash(h,k*1.293,y,0,1.017,1.638,2)
+  }
  }
  set();
- // The upper floor projects in front of two grey doors and the porch.
- box(-.087,4.393,-.102,9.364,eave-4.392,2.535,yellow,h.boards,1.32);
- box(-.087,7.422,1.181,9.592,.208,.331,trim);
- box(-.087,4.369,1.071,9.468,.201,.426,trim);
- box(-.087,.063,-.028,9.347,plinth-.063,2.617,0xb09e88,'masonry',1.66);
- box(-.087,plinth-.048,.001,9.561,.075,2.746,trim);
- for(let k of [-1,1]){
-  door(-.087+k*.919,plinth+.015,-1.309,1.111,2.173,0x737e84);
-  stanSash(h,-.087+k*3.057,1.987,-1.307,1.227,1.794,1);
-  for(let i of [1.172,3.071])stanSash(h,-.087+k*i,5.106,1.17,1.197,1.639,1);
-  for(let i of [1.547,4.329]){
-   box(-.087+k*i,plinth,1.018,.181,2.956,.181,trim);
-   box(-.087+k*i,plinth,1.018,.241,.521,.229,trim)
-  }
-  face.rail(-.087+k*2.945,1.006,plinth+.032,2.838);
-  box(-.087+k*1.598,.094,2.377,.214,1.417,2.281,0xbaa890,'masonry',1.619);
-  box(-.087+k*1.598,1.483,2.377,.278,.093,2.368,trim)
+ // One dark entry and a low standing-seam roof wrapping the south corner.
+ const copper=0xb38d79,post=0xf3f0e3;
+ box(2.975,.333,.037,1.443,2.59,.172,trim);
+ h.wall(2.975,.397,.142,1.16,2.407,0x403632);
+ stanworthGlass(h,2.975,.643,.161,.912,1.963);
+ h.wall(2.975,1.372,.177,.951,.073,stain);
+ box(3.759,1.559,.141,.086,.199,.059,stain);
+ box(3.724,-.097,.738,3.79,.475,1.616,0xc7baa7,'concrete',1.4);
+ box(3.724,.356,.759,3.89,.075,1.674,trim);
+ box(3.722,2.915,.631,4.04,.205,1.943,post);
+ for(const [u,f] of [[1.964,1.339],[3.862,1.339],[5.451,1.339],[5.451,-.133]]){
+  box(u,.402,f,.207,2.534,.207,post);
+  for(const y of [.424,2.775])box(u,y,f,.281,.161,.281,trim)
  }
- const band=(u,y,f)=>h.xyz(u-.087,y,f),apron=3.447,edge=11.664;
- for(let i=0;i<7;i++){
-  const cap=plinth-(i+1)*.142;
-  box(-.087,.032,1.309+(i+.5)*.306,3.014,cap-.032,.311,0xe1d6c2,'concrete',1.564)
+ h.roof(3.722,.631,4.04,1.943,3.119,.551,copper);
+ for(let j=-3;j<=3;j++){
+  const x=3.722+j*.462;
+  const seam=(side,f,y)=>h.xyz(x+side*.018,y,f);
+  h.quad(seam(-1,1.81,3.129),seam(1,1.81,3.129),
+   seam(1,.631,3.684),seam(-1,.631,3.684),0x846357)
  }
- for(const [a,b,t,key] of [[-13.931,-1.326,0xb9c782,'grass'],
-  [-1.326,1.326,0xe0d6c5,'concrete'],[1.326,5.017,0xb9c782,'grass']]){
-  const path=key==='concrete',y=path?.355:.341;
-  h.quad(band(a,.129,edge),band(b,.129,edge),
-   band(b,y,apron),band(a,y,apron),t,key,(b-a)/3.817,2.38);
-  if(!path)h.quad(band(a,y,apron),band(b,y,apron),band(b,y,-.116),band(a,y,-.116),
-   t,key,(b-a)/3.817,.945)
- }
- // Return three privacy panels to the end of the porch.
- for(let i=0;i<4;i++){
-  const u=-4.766-i*1.518;
-  box(u,.192,1.131,.147,2.099,.142,0xa78868);
-  if(i<3){
-   box(u-.76,.373,1.123,1.466,1.824,.083,0xd9b58f,h.boards,1.681);
-   for(let j=1;j<9;j++)h.wall(u-j*.169,.381,1.179,.011,1.819,0x9b7b59)
-  }
- }
- const saplings=[-13.656,-9.177,-4.442,2.998,7.475].map((u,i)=>band(u,0,8.512+i%2*.249));
- for(const [i,[x,,z]] of saplings.entries()){
-  const height=5.227+.284*(i%4);
-  h.tree(x,z,height,.787);
-  h.trunks.push([x,z,height*.018])
- }
- railFence(h,-641.275,-647.379,9.102);
- railFence(h,-650.401,-666.434,9.102);
+ westcottLawn(h,face);
  h.at()
+}
+
+// Return the rails to the mapped footway. Its streamed concrete patch
+// is at +.019. The darker skin follows that centerline to the rear fork.
+// No added walk polygon or new entrance into the private courtyard.
+function westcottLawn(h,face){
+ const {box,quad,xyz}=h;
+ const path=f=>-19.39+.0144*f;
+ const turf=0xc7d098;
+ const edge=u=>11.696+.00862*u;
+ const point=(u,f,y)=>xyz(u,y,f);
+ const surface=(a,b,f,g,top,bottom)=>{
+  quad(point(a,f,top),point(b,f,top),point(b,g,bottom),point(a,g,bottom),
+   turf,'grass',(b-a)/4.638,(f-g)/4.638)
+ };
+ // Feather the low rise into the front edge of the existing sidewalk.
+ for(const [a,b] of [[-28.56,-17.42],[-17.42,8.187]]){
+  quad(point(a,edge(a)+.021,.139),point(b,edge(b)+.021,.139),
+   point(b,8.3,.091),point(a,8.3,.091),turf,'grass',(b-a)/4.638,.79);
+  surface(a,b,8.3,4.094,.091,.078);
+  surface(a,b,4.094,-6.46,.078,.067);
+  surface(a,b,-6.46,-10.11,.067,-.084)
+ }
+ // A low swale wraps the steps. The hill is tallest against the porch,
+ // tapering out before the three paths so the walks remain exposed.
+ const rise=[[8.187,0],[10.218,.71],[15.363,.75],[16.487,0],[18.074,0],
+  [19.222,.402],[21.681,.326],[22.119,0],[26.024,0],[27.137,.349],[30.24,0]];
+ for(let j=1;j<rise.length;j++){
+  const left=rise[j-1],right=rise[j];
+  const levels=[[11.877,.134,0],[8.3,.091,.218],[5.074,.079,1],[4.094,.078,0],[-1.54,-.09,0]];
+  const corner=([u,extra],[v,y,gain])=>point(u,v,y+gain*extra);
+  for(let k=1;k<levels.length;k++){
+   const f=levels[k-1],g=levels[k];
+   quad(corner(left,f),corner(right,f),corner(right,g),corner(left,g),
+    turf,'grass',(right[0]-left[0])/4.638,(f[0]-g[0])/4.638)
+  }
+ }
+ // The paired approaches share a planting strip between the paths.
+ h.floor(23.963,.129,9.842,.453,2.393,0x755948,'grass',.372,1.887);
+ for(const [f,g,y,t] of [[11.574,8.3,.149,.111],[8.3,4.094,.111,.096],
+  [4.094,-6.46,.096,.089],[-6.46,-10.11,.089,.066],[-10.11,-43.77,.066,.06]]){
+  const v=(s,d,h)=>point(path(d)+s*.671,d,h);
+  quad(v(-1,f,y),v(1,f,y),v(1,g,t),v(-1,g,t),0x93918c,'asphalt',.284,(f-g)/4.714)
+ }
+ // Each pair of privacy panels has a center post, three rails and
+ // alternating pickets on opposite faces. Stagger both runs in depth.
+ for(const [a,b,f] of [[-13.192,-9.082,-6.193],[-8.821,-4.726,.049]]){
+  const span=(b-a)/2;
+  for(let j=0;j<3;j++){
+   const u=a+span*j;
+   box(u,-.104,f,.123,2.261,.141,0xb58858);
+   box(u,2.148,f,.151,.057,.163,0xe0b47c)
+  }
+  for(const y of [.344,1.169,1.911])box((a+b)/2,y,f,b-a,.115,.076,0x9d7649);
+  for(let j=0;j<2;j++)for(let i=0;i<21;i++){
+   const u=a+span*j+.152+i*(span-.304)/20;
+   const front=i%2===0;
+   box(u,.169,f+(front?.059:-.059),.141,1.917,.046,front?0xd3a369:0xad8151)
+  }
+ }
+ const dark=0x67513e,rail=0x87715a;
+ for(const [a,b,n] of [[-28.019,-20.392,3],[-17.843,8.09,9]]){
+  for(let j=0;j<=n;j++)box(a+j*(b-a)/n,-.094,9.106,.131,1.294,.143,dark);
+  for(const y of [.405,.963])box((a+b)/2,y,9.166,b-a,.127,.093,rail)
+ }
+ const trees=[[-30.268,9.594,6.431],[-21.948,10.251,6.642],[-12.023,10.627,7.123],
+  [-3.748,10.809,5.827],[5.856,10.711,7.714]];
+ for(const [u,f,height] of trees){
+  const [x,,z]=xyz(u,0,f);
+  h.tree(x,z,height,.712);
+  h.trunks.push([x,z,height*.018]);
+  face.set()
+ }
 }
 
 function southCrossing({at,xyz,quad,floor}){
@@ -397,6 +435,10 @@ function southCrossing({at,xyz,quad,floor}){
 
 export function bayardStanworth(h,frontage){
  merwick(h,frontage);
+ // Separate breaks opposite the central pergola and the southern path.
+ railFence(h,-518.497,-487.456,9.155,true);
+ railFence(h,-483.814,-460.227,9.155,true);
+ railFence(h,-457.644,-452.141,9.155,true);
  oakLane(h,frontage);
  southStanworth(h,frontage);
  northWing(h,frontage);

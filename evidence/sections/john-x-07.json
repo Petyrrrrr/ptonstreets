@@ -1,0 +1,86 @@
+{
+  "id": "john-x-07",
+  "name": "John Street from Birch to the court bend",
+  "label": "North of Birch",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -164.7618,
+        -905.4465
+      ],
+      [
+        -164,
+        -967.21
+      ],
+      [
+        -163.76,
+        -981.17
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -164.088,
+    -946.528,
+    -0.017453,
+    0.05236
+  ],
+  "marker": [
+    -164.2551,
+    -946.5304
+  ],
+  "offset": [
+    -23,
+    39
+  ],
+  "scope": "North of Birch to the start of the bend. December 2021 views establish the entry restrictions. The June view around the corner shows the court and shed.",
+  "remaining": "The entry signs are based on December 2021. The lower building, current service yard fence and temporary screening are unresolved. No parked truck was inferred as a permanent landmark.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Paired restrictions and yard at 353",
+      "date": "Dec 2021",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xnqtDA7m4sYozgq_z5LG2w&heading=351&pitch=0&fov=88"
+    },
+    {
+      "label": "Courts and shed from east of the bend",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DsgdnRWbCOpoVzMMy_YTUQ&heading=249&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -164.088,
+        -946.528,
+        -0.017453,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Wyhp9O1XZW88LAfCft7nzQ&heading=341&pitch=3&fov=86",
+      "observation": "Fenced courts and a broad drive appear on the left. Two Do Not Enter signs mark the bend ahead. A low beige structure stands beside the service yard on the right.",
+      "date": "Dec 2021"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -164.088,
+        -946.528,
+        3.124139,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Wyhp9O1XZW88LAfCft7nzQ&heading=161&pitch=3&fov=86",
+      "observation": "Short double yellow lines lead back to the Birch crossing. A dark clipped hedge and light pickets run along the west side. Screened chain link follows the east edge.",
+      "date": "Dec 2021"
+    }
+  ],
+  "changes": "Added the yellow stub north of Birch, west-side planting, wire spans, paved yard edge and the paired restrictions near the bend.",
+  "files": [
+    "john-review.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Check whether the two entry signs still bracket the curve from the south approach."
+}

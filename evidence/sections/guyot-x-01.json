@@ -1,0 +1,145 @@
+{
+  "id": "guyot-x-01",
+  "name": "Guyot Avenue between Witherspoon and Carnahan Place",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        37.2,
+        -1133.65
+      ],
+      [
+        43.3,
+        -1133.44
+      ]
+    ],
+    [
+      [
+        43.3,
+        -1133.44
+      ],
+      [
+        46.26,
+        -1133.34
+      ]
+    ],
+    [
+      [
+        46.26,
+        -1133.34
+      ],
+      [
+        103.87,
+        -1131.43
+      ]
+    ],
+    [
+      [
+        103.87,
+        -1131.43
+      ],
+      [
+        134.68,
+        -1130.49
+      ]
+    ],
+    [
+      [
+        134.68,
+        -1130.49
+      ],
+      [
+        146.02,
+        -1130.17
+      ]
+    ],
+    [
+      [
+        146.02,
+        -1130.17
+      ],
+      [
+        153.85,
+        -1130.08
+      ]
+    ],
+    [
+      [
+        153.85,
+        -1130.08
+      ],
+      [
+        160.47,
+        -1130.01
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    90.3333,
+    -1130.5511,
+    -1.605702911834783,
+    0.03490658503988659
+  ],
+  "marker": [
+    90.3333,
+    -1130.5511
+  ],
+  "offset": [
+    0,
+    -53
+  ],
+  "label": "Carnahan bend",
+  "scope": "The separate west arm by Conte’s parking lot and the corner walk, seen from 2 Guyot.",
+  "remaining": "The parking lot depth, fences, sign and hydrant offsets are estimates. The back of the brick house and the changing number of parked buses remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Two crossings and the split rail from 27 Guyot",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=LIN8xfx3QWheIukqw0ebuA&heading=73&pitch=0&fov=86"
+    },
+    {
+      "label": "View west across Witherspoon to the access drive from 2 Guyot",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uaC2cgvDhLciii2wrb-vtg&heading=252&pitch=1&fov=80"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        90.3333,
+        -1130.5511,
+        -1.605702911834783,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_Q8_Gf2bmbVveDpwgZs2oA&heading=72&pitch=2&fov=82",
+      "observation": "A concrete walk follows the left curb past the parking entrance, hedge and school buses. At right a grass verge and tall board fence back the yellow right-angle arrow and 10 MPH plaque. White bars cross the bend.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        90.3333,
+        -1130.5511,
+        1.53588974175501,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_Q8_Gf2bmbVveDpwgZs2oA&heading=252&pitch=2&fov=82",
+      "observation": "Red brick and a white garage door face the timber pole and grass verge on the left. A bicycle and BLVD marking lead back to the short yellow pair. Parked cars occupy the north curb beside the walk. A stop and a zebra precede Witherspoon.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Retained the existing Conte’s building, stop and north walk. Changed the south walk to lawn and added the warning plate, fence, wires, driveway apron, approach paint and the crossing on each side of the bend. Eight bars across Guyot are visible from number 27.",
+  "files": [
+    "school-review.js",
+    "road-markings.js",
+    "network.js",
+    "approaches.js",
+    "nassau-guyot.js"
+  ],
+  "nextReview": "Measure the opening of the parking entrance against a south-facing view from the bus lot and the rail at Carnahan."
+}

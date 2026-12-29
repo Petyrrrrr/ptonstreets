@@ -66,8 +66,8 @@
     -35
   ],
   "label": "Library",
-  "scope": "The June views cover the library corner, the plaza entrance and the southward approach on Witherspoon. A separate view toward the library shows two green sign panels and an open metal frame around the roof. A view from near 68 Witherspoon shows the pier spacing, entrance, poster and two young trees.",
-  "remaining": "The canopy dimensions, paving grid, signs, pergola and furniture are approximations. The glass and reading room displays are original illustrations. The approach views do not establish the internal parking layout or every plaza-facing entrance.",
+  "scope": "Two June 2026 views along Witherspoon cover the library entrance and the approach to the plaza. The view from 68 fixes the pier rhythm. From 57 and 54 the glazed corner turns to a brick wall above the café walk. The two pale green signs and the open roof screen can be seen together.",
+  "remaining": "The entrance lighting, café door bays, tablet, banner, corner glazing, pergola, ground pattern and furniture remain visual estimates. The paving edge and hedge are adjusted for the walking route. Scenery inside the windows and the patterns on the gateway and banner are original illustrations. Views from Witherspoon do not resolve the full east end of the café walk or every restaurant entrance.",
   "photos": [],
   "pair": [
     {
@@ -80,7 +80,7 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=340&pitch=3&fov=90&pano=MWuK1s7nK-d0aEkij2J3GA",
-      "observation": "On the right, two floors of tall windows sit between round red brick piers. A metal belt separates them from the lighter third floor. A glass corner, canopy and number 65 mark the entrance.",
+      "observation": "The round brick piers rise above the glass canopy to a broad metal band, then continue up to the cornice. The entrance under a pale green sign has paired dark doors and the number 65. A lamp stands beside the poster.",
       "date": "Jun 2026"
     },
     {
@@ -93,11 +93,11 @@
       ],
       "horizontalFov": 90,
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=160&pitch=3&fov=90&pano=MWuK1s7nK-d0aEkij2J3GA",
-      "observation": "The southward view opens toward Hinds Plaza. Benches line the parking side to the right. A striped crossing lies near the square. The angled view across the street resolves the plaza paving and planted edge more clearly.",
+      "observation": "A striped crossing leads from the bench and parking rail on the right to a gray sidewalk by Hinds Plaza. Young curb trees stand in planted openings beside the clipped hedge. The oblique view back shows the brick return beyond the glass corner.",
       "date": "Jun 2026"
     }
   ],
-  "changes": "Built a taller glass corner with a narrow eased edge between two entrance canopies, red brick piers and an upper metal frame. Added angled paving joints, cutouts for trees, a low hedge with rails, a pergola and restaurant terraces. Both passages from Spring connect to the plaza. Adjusted the spacing of piers on Witherspoon, the entrance width and the two young trees. Dark glazing now shows stair rails and narrow bands of light. Extended the masonry apron to the two recessed restaurant doors on Hinds Plaza.",
+  "changes": "Kept the measured pier positions and the two doors at number 65. The model has a light on each side of the number. Removed a third globe that covered both digits at the threshold. Extended the cylindrical brick piers to the upper belt and lowered the glass roof screen. Replaced the repeated glass bays along the plaza with a brick return, punched windows and recessed openings. The sign for Jammin’ Community Café projects beside the banner. A continuous pale walkway to Sylvia Beach Way replaces three stray canopy peaks and the sill at the former glass return. Added planted curb cuts, a street lamp, the hedge and patterned metalwork at the plaza entry. Gave the two restaurant trees pavement openings and collisions. The restaurant awnings, tables, pergola, benches and two walks to Spring remain in place.",
   "files": [
     "nassau-central.js",
     "nassau-window-atlas.js",
@@ -120,7 +120,17 @@
       "label": "From 68 Witherspoon · piers and library doors",
       "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=6&fov=90&pano=5nnDIBUo-6UTYWrsw-kX3A",
       "date": "Jun 2026"
+    },
+    {
+      "label": "From 54 Witherspoon · crossing, tree openings and library return",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=54&pitch=6&fov=90&pano=kiCMIex_vKIKwLaERGWrqg",
+      "date": "Jun 2026"
+    },
+    {
+      "label": "From 57 Witherspoon · café aisle and plaza entrance",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=82&pitch=2&fov=55&pano=MWuK1s7nK-d0aEkij2J3GA",
+      "date": "Jun 2026"
     }
   ],
-  "nextReview": "Check the setback between the benches and the pergola from the southeast side of Hinds Plaza, then compare the east end of the canopy with the next brick pier."
+  "nextReview": "From the Sylvia Beach Way end, locate the last café door in relation to the projecting restaurant bay and the next change in paving."
 }

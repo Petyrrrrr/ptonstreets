@@ -1,0 +1,83 @@
+{
+  "id": "walnut-x-01",
+  "name": "Walnut Lane between Hamilton and Hawthorne",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        715.545,
+        -381.738
+      ],
+      [
+        715.7,
+        -384.64
+      ],
+      [
+        717.046,
+        -457.54
+      ]
+    ]
+  ],
+  "radius": 7.12,
+  "pose": [
+    713.599,
+    -422.522,
+    -0.017453292519943295,
+    0.05235987755982988
+  ],
+  "marker": [
+    713.599,
+    -422.522
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "School lawn",
+  "scope": "The contrasting paths along the narrow wooded edge and high school lawn, with a short painted approach to Hamilton.",
+  "remaining": "Screening by mature trees varies with the season. The exact boundary between grass and the school walk has not been measured.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Looking past the school sign back to Hamilton",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=C93cE5fRF8uk1FIdjseRuw&heading=165&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        713.599,
+        -422.522,
+        -0.017453292519943295,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d6FbEc92_JLMweL9pNq8ug&heading=341&pitch=3&fov=86",
+      "observation": "Dense, shaded left path. Wide bright right walk set behind turf with a school pentagon over AHEAD, 25 plate, poles, a large lawn and brick school. Zebra ahead.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        713.599,
+        -422.522,
+        3.12413936106985,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=d6FbEc92_JLMweL9pNq8ug&heading=161&pitch=3&fov=86",
+      "observation": "Short double yellow ending before white crossing stripes near Hamilton. Large trees and wires above wide path and grass on the left. Right hedge and driveway.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the school warning over an AHEAD panel, the 25 sign and a short double yellow approaching Hamilton. Kept the existing school and crossing layout.",
+  "files": [
+    "walnut-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the setback of the school warning from the nearest tree and the width of the path beyond it."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "jefferson-x-10",
+  "name": "Jefferson Road approaching Terhune from the south",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        460.207,
+        -1385.983
+      ],
+      [
+        463.6,
+        -1482.51
+      ],
+      [
+        463.893,
+        -1490.918
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    462.476,
+    -1442.743,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    462.476,
+    -1442.743
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Twin warnings",
+  "scope": "The portion between the northern Valley warning and the near Terhune approach. At 310 the paired yellow signs fill opposite sides of the frame.",
+  "remaining": "The new traffic pattern notice may be temporary. Its text is legible but it has been omitted. Exact speed-control offsets, garden details and mature crowns remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "310 Jefferson Rd",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=c_rMhfjskpT5VlEuoDSxQA&heading=342&pitch=0&fov=74"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        462.476,
+        -1442.743,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rkbVYLovjINshx4OWrux3g&heading=342&pitch=2&fov=82",
+      "observation": "Two opposed verges carry identical yellow warning diamonds. STOP sits on the pavement before AHEAD. A taller yellow traffic-pattern notice stands closer on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        462.476,
+        -1442.743,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rkbVYLovjINshx4OWrux3g&heading=162&pitch=2&fov=82",
+      "observation": "Wires cross above the left walk. Two clipped shrubs stand in a deep grass strip. A dark panel back and a narrow parking post line the other side.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "The road was blank between the two junctions. Added paired octagon warnings with supplementary text and two pavement words oriented for the northbound approach.",
+  "files": [
+    "jefferson-north.js",
+    "roadside.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate the west shrub pair relative to the sidewalk and check whether the traffic-pattern notice is still present."
+}

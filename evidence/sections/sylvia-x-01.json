@@ -1,0 +1,91 @@
+{
+  "id": "sylvia-x-01",
+  "name": "Sylvia Beach Way at the library loading bay",
+  "label": "Library lane",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        55.361,
+        -263.7446
+      ],
+      [
+        55.9,
+        -223.49
+      ],
+      [
+        56.72,
+        -222.37
+      ],
+      [
+        58.614,
+        -220.9726
+      ]
+    ]
+  ],
+  "radius": 2.26,
+  "pose": [
+    56.852,
+    -241.722,
+    -3.124139,
+    0.05236
+  ],
+  "marker": [
+    55.6561,
+    -241.7066
+  ],
+  "offset": [
+    37,
+    -22
+  ],
+  "scope": "The western branch from Wiggins to the turn at the loading entrance. The pavement passes between the brick library and the fenced utility site.",
+  "remaining": "The setback of the hedges and the stop post are visual estimates. The temporary delivery truck obscures the loading doors.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Entrance and loading turn from the garage",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=nTxzEq1deM6_hQfWKEfbBA&heading=250&pitch=3&fov=86"
+    },
+    {
+      "label": "Library corner glazing from Wiggins",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=120&pitch=14&fov=90&pano=9aalAoh2zRim2y1nDxE8qw"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "South",
+      "pose": [
+        56.852,
+        -241.722,
+        -3.124139,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kcfYWj63t5pBHIqRJYOLcw&heading=159&pitch=3&fov=86",
+      "observation": "The lane narrows beside the library’s brick return on the right. Dark round lights flank the ground windows and a delivery truck stands by a canopy. An evergreen screen and a no-parking sign lead to a stop sign on the left. A parking structure and its glazed stair tower rise beyond.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "North",
+      "pose": [
+        56.852,
+        -241.722,
+        0.017453,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kcfYWj63t5pBHIqRJYOLcw&heading=339&pitch=3&fov=86",
+      "observation": "A clipped low hedge follows the library on the left, broken by a service door. The corner glazing overlooks the cemetery across Wiggins. A taller hedge, gray poles and curved black fence tips line the right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added the clipped hedge at the library, the taller screen opposite it, pale poles, parking restriction and stop at the bend.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js",
+    "nassau-civic.js"
+  ],
+  "nextReview": "Check the depth of the library canopy and locate the loading doors from an unobstructed position farther south."
+}

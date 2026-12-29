@@ -99,7 +99,23 @@ export function makeWalk(solids,trunks,network,walks=[]){
    }
   }
  }
- return {allowed,areas,scan}
+ // A camera may cross the walk boundary. Use only solid obstructions,
+ // excluding signs and other narrow objects a rider can look past.
+ function cameraClear(x,z){
+  const bin=bins.get(id(cell(x),cell(z)));
+  if(!bin)return true;
+  for(const [l,n,r,s] of bin.walls){
+   if(x>l-.12&&x<r+.12&&z>n-.12&&z<s+.12)return false
+  }
+  for(const [a,b,r,t=0] of bin.objects){
+   const dx=x-a,dz=z-b;
+   if(r===1.27){
+    if(abs(dx*Math.cos(t)-dz*Math.sin(t))<1.1&&abs(dx*Math.sin(t)+dz*Math.cos(t))<2.36)return false
+   }else if(r>.24&&dx*dx+dz*dz<(r+.12)**2)return false
+  }
+  return true
+ }
+ return {allowed,areas,scan,cameraClear}
 }
 
 // Intersect a click ray with the same slopes, steps and kerbs the camera

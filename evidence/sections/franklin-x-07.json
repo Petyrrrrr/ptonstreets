@@ -1,0 +1,109 @@
+{
+  "id": "franklin-x-07",
+  "name": "Franklin Avenue at the school parking drive",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        954.8,
+        -675.492
+      ],
+      [
+        953.75,
+        -675.88
+      ],
+      [
+        952.34,
+        -676.8
+      ],
+      [
+        950.98,
+        -677.87
+      ],
+      [
+        950.1,
+        -678.99
+      ],
+      [
+        949.73,
+        -681.66
+      ],
+      [
+        939.34,
+        -764.941
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    944.591,
+    -722.856,
+    -3.01941960595019,
+    0.05235987755982988
+  ],
+  "marker": [
+    944.591,
+    -722.856
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "School drive",
+  "scope": "The pair of curves beside the school lot, residential fences and the drive mouth. The model camera is 2.2 m nearer the centerline than the transformed panorama position to clear a parked vehicle.",
+  "remaining": "Parking, the gate positions and drive slopes are approximate. The many one-way signs inside the lot need a separate survey.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "White lattice gate, short stair and transition to wood",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WzINwqN-sOyGWVSZjI2-Wg&heading=31&pitch=2&fov=84"
+    },
+    {
+      "label": "Stacked chevrons and school drive mouth",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=rcgQMX__0rirg0AfEEwvAA&heading=190&pitch=2&fov=84"
+    },
+    {
+      "label": "Return chevrons, stop signs inside the lot and wood fence at turn",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tap6VYMe1s6gt-SJDPvw4w&heading=255&pitch=2&fov=84"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Southeast",
+      "pose": [
+        944.591,
+        -722.856,
+        -3.01941960595019,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fmwjHeQaaDWo_ny6Bw1KXw&heading=153&pitch=3&fov=86",
+      "observation": "Tan gable and shed behind red-brown pickets on the left. Left-turn chevrons ahead. School parking behind thin grass, trees and a setback walk on right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Northwest",
+      "pose": [
+        944.591,
+        -722.856,
+        0.12217304763960307,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fmwjHeQaaDWo_ny6Bw1KXw&heading=333&pitch=3&fov=86",
+      "observation": "Weathered boards continuing toward white fence, small shed, lawn and blacktop driveway to right. Backs of warning and regulation signs on the left where path follows curve, near a wood pole.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added weathered board and red-brown picket runs, leaving a driveway opening. Two stacked-chevron boards mark the turn past the school entrance.",
+  "files": [
+    "franklin-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the gap between the two stacked chevron boards against a head-on view from the parking entrance."
+}

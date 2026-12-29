@@ -1,0 +1,139 @@
+{
+  "id": "terhune-x-01",
+  "name": "Terhune Road at the Mount Lucas fork",
+  "label": "Mount Lucas",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        90.33,
+        -1414.77
+      ],
+      [
+        97.36,
+        -1413.74
+      ],
+      [
+        102.87,
+        -1414.5
+      ],
+      [
+        112.36,
+        -1416.27
+      ],
+      [
+        121.81,
+        -1419.61
+      ]
+    ],
+    [
+      [
+        121.81,
+        -1419.61
+      ],
+      [
+        138.21,
+        -1424.75
+      ],
+      [
+        152.83,
+        -1430.69
+      ],
+      [
+        167.38,
+        -1438.04
+      ],
+      [
+        175.7382,
+        -1443.0245
+      ]
+    ],
+    [
+      [
+        121.81,
+        -1419.61
+      ],
+      [
+        111.4,
+        -1420.34
+      ],
+      [
+        104.46,
+        -1422.23
+      ],
+      [
+        101.46,
+        -1423.53
+      ],
+      [
+        95,
+        -1425.82
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    123.534,
+    -1423.393,
+    -1.27409,
+    0.05236
+  ],
+  "marker": [
+    124.4598,
+    -1420.4405
+  ],
+  "offset": [
+    23,
+    44
+  ],
+  "scope": "The two one-way arms, the island nose and the climb past 27. The view from Mount Lucas places the two crossings.",
+  "remaining": "The two lane widths, transverse spacing and sign offsets are visual estimates. The corner lot and yellow house are generic. The mapped arms are broad near the island.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Five bars and the split arrow at 27",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=96PLWK9chE7v8_VObJAIxg&heading=228&pitch=-15&fov=64"
+    },
+    {
+      "label": "Terhune crossings and island",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Z9S9JpliHRFOLPECKAWK3A&heading=105&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        123.534,
+        -1423.393,
+        -1.27409,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=96PLWK9chE7v8_VObJAIxg&heading=53&pitch=3&fov=86",
+      "observation": "The double yellow climbs around a left bend. A timber fence, narrow sidewalk and utility wires follow the bank on the left. A pale yellow gable with dark shutters faces the lawn on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        123.534,
+        -1423.393,
+        1.867502,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=96PLWK9chE7v8_VObJAIxg&heading=233&pitch=3&fov=86",
+      "observation": "Two yellow lines part before a concrete island with a striped marker. A fork arrow and twin stops face the crossing. The rescue building stands opposite and a stone wall follows the right walk.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Filled the bare approach to the fork with the diverging yellow edges, five transverse bars, a split arrow, fork sign, striped nose marker and a second stop. The island, crossing bars and rescue building are from the Mount Lucas review. Added timber fencing behind the north walk and overhead wires.",
+  "files": [
+    "terhune-review.js",
+    "road-markings.js",
+    "lucas-south.js"
+  ],
+  "nextReview": "Check the downhill distance between the five white bars and the nearer edge of the island from the sidewalk."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "harris-x-05",
+  "name": "North end of the Harris Road path by the playing field",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        278.24,
+        -1144.8
+      ],
+      [
+        281.2753,
+        -1239
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    278.512,
+    -1174.601,
+    -0.03490658503988659,
+    0.03490658503988659
+  ],
+  "marker": [
+    278.512,
+    -1174.601
+  ],
+  "offset": [
+    -88,
+    0
+  ],
+  "label": "Harris path N",
+  "scope": "The narrow street and the field edge at 115 Harris. The two road ends have independent review limits.",
+  "remaining": "The gravel profile, marker artwork and fence spacing are estimates. The garage door, private drives and vegetation behind the fence still lack close side views.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Other end of the path from 88 Harris",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Cl11KASfoIX2k63YbNyErA&heading=342&pitch=2&fov=82"
+    },
+    {
+      "label": "Field fence, school and sapling from 135 Harris",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Z1VwLOlcS0gK8Hn61JDlRw&heading=268&pitch=1&fov=90"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        278.512,
+        -1174.601,
+        -0.03490658503988659,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mOxvaSOb5KdKMs9iaOOM7g&heading=342&pitch=2&fov=82",
+      "observation": "There is a gravel margin on the left and a low chain-link fence behind grass and a young tree. The field opens out to the school. A pale house, wood garage door, drive, mailbox and overhead lines are on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        278.512,
+        -1174.601,
+        3.106686068549907,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=mOxvaSOb5KdKMs9iaOOM7g&heading=162&pitch=2&fov=82",
+      "observation": "A narrow dark path continues straight into the trees. On its right are a yellow reflector diamond and a small green bicycle plate. The gravel and field fence finish on this side. A mailbox leans by a drive opposite.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Narrowed the visible asphalt with grass and gravel shoulders. Extended the field mesh, planted verge saplings and added a marker, mailbox and drive returns. The path between the two arms stays outside the walk and the station segments.",
+  "files": [
+    "harris-review.js",
+    "road-markings.js",
+    "network.js",
+    "east-parks.js"
+  ],
+  "nextReview": "Check where the field fence terminates against the south end of the gravel shoulder and the path marker."
+}

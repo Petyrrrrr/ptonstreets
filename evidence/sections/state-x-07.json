@@ -1,0 +1,119 @@
+{
+  "id": "state-x-07",
+  "name": "State Road at Valley Road and the creek",
+  "label": "Valley creek",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -44.95,
+        -1330.607
+      ],
+      [
+        -38.59,
+        -1335.21
+      ]
+    ],
+    [
+      [
+        -38.59,
+        -1335.21
+      ],
+      [
+        -27.9,
+        -1343.79
+      ]
+    ],
+    [
+      [
+        -27.9,
+        -1343.79
+      ],
+      [
+        -14.45,
+        -1356.24
+      ]
+    ],
+    [
+      [
+        -14.45,
+        -1356.24
+      ],
+      [
+        9.02,
+        -1386.23
+      ]
+    ],
+    [
+      [
+        9.02,
+        -1386.23
+      ],
+      [
+        25.617,
+        -1410.05
+      ]
+    ]
+  ],
+  "radius": 7.56,
+  "pose": [
+    -15.973,
+    -1360.046,
+    -0.663225,
+    0.05236
+  ],
+  "marker": [
+    -13.181,
+    -1357.861
+  ],
+  "offset": [
+    38,
+    18
+  ],
+  "scope": "The Valley Road mouth, creek bridge and approach to the civic building.",
+  "remaining": "Tree cover obscures the ditch, foundations and ends of the rail. The brick wall lettering, the stop sign and the upper civic windows need closer views. Kept the existing civic buildings and grade.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Truss panels along the path · Jul 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CxssBQu-goWlvgeJCH-fOA&heading=252&pitch=-5&fov=80"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        -15.973,
+        -1360.046,
+        -0.663225,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CxssBQu-goWlvgeJCH-fOA&heading=18&pitch=3&fov=86",
+      "observation": "A short metal rail follows the path on the left. A stop sign guards the drive on the right. Pale horizontal bands and a taller gray inset break up the upper windows of a brick civic building.",
+      "date": "Jul 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        -15.973,
+        -1360.046,
+        2.478368,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CxssBQu-goWlvgeJCH-fOA&heading=198&pitch=3&fov=86",
+      "observation": "The wooded creek is behind a silver rail on the right, with a timber truss footbridge farther back. A low brick wall with lettering faces the police parking approach on the left.",
+      "date": "Jul 2026"
+    }
+  ],
+  "changes": "Added the low guardrail, concrete headwall and brown X-braced pedestrian bridge. The bridge follows a five-metre stretch of the existing park path beyond the walk. Its location uses the side view of the truss, with the path as a depth reference.",
+  "files": [
+    "state-review.js",
+    "road-markings.js",
+    "roadside.js",
+    "network.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Check the lettering on the brick wall and the position of the stop sign from the Valley Road side."
+}

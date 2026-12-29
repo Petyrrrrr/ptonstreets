@@ -1,0 +1,82 @@
+{
+  "id": "humbert-x-02",
+  "name": "Humbert Street at the mailbox pair",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        266.989,
+        -368.724
+      ],
+      [
+        264.83,
+        -388.47
+      ],
+      [
+        259.46,
+        -439.72
+      ]
+    ]
+  ],
+  "radius": 4.25,
+  "pose": [
+    261.089,
+    -404.055,
+    0.10471975511965977,
+    0.05235987755982988
+  ],
+  "marker": [
+    261.089,
+    -404.055
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "Humbert steps",
+  "scope": "White stair fronts and the red hydrant beyond the tall wooden fence.",
+  "remaining": "The mailbox and hydrant offsets are estimates. The modern white and blue facades and their stairs are schematic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "The approach from the first position on Humbert Street",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Paa60T73AqoYybgSgd5HPA&heading=334&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "North",
+      "pose": [
+        261.089,
+        -404.055,
+        0.10471975511965977,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=92eNe0U12KKInu4mRWR8Yg&heading=334&pitch=3&fov=86",
+      "observation": "White stair rail and low planter on left. Wood pole stands at edge of walk to right under a dense run of wires. Curbside parking on the right by trees.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "South",
+      "pose": [
+        261.089,
+        -404.055,
+        -3.036872898470133,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=92eNe0U12KKInu4mRWR8Yg&heading=154&pitch=3&fov=86",
+      "observation": "Wooden fence and red hydrant along left walk between utility poles. Square black porch rails and black mailboxes in front of white modern homes to right.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added two mailbox posts, the wooden fence, hydrant and overhead wires. Kept the center of the street clear.",
+  "files": [
+    "residential-review.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the distance from the hydrant to the last panel of the fence."
+}

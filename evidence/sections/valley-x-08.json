@@ -1,0 +1,89 @@
+{
+  "id": "valley-x-08",
+  "name": "Valley Road on the approach to Ewing Street",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        845,
+        -1297.6603
+      ],
+      [
+        960.32,
+        -1290.89
+      ]
+    ],
+    [
+      [
+        960.32,
+        -1290.89
+      ],
+      [
+        966.2,
+        -1290.65
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    909.988,
+    -1295.179,
+    -1.6231562043547263,
+    0.03490658503988659
+  ],
+  "marker": [
+    909.988,
+    -1295.179
+  ],
+  "offset": [
+    0,
+    51
+  ],
+  "label": "Ewing bike lane",
+  "scope": "The eastern bicycle lanes and western Ewing crossing as seen from 220 Valley.",
+  "remaining": "The cycle dash pitch and sign placement are estimates. The brick rail, garage recesses and garden details remain unresolved.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "West zebra and dashed bicycle lanes crossing Ewing from 246 Valley",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ZC5360EjPH7iH2OqpY3S2Q&heading=73&pitch=1&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        909.988,
+        -1295.179,
+        -1.6231562043547263,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HSkS8Orxj6LptjpkWGkWZA&heading=73&pitch=2&fov=82",
+      "observation": "A bicycle symbol and straight arrow sit in the right margin. A yellow crossroad sign and a pedestrian arrow precede the striped crossing. Wires pass a house with two cream garage doors on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        909.988,
+        -1295.179,
+        1.5184364492350666,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=HSkS8Orxj6LptjpkWGkWZA&heading=253&pitch=2&fov=82",
+      "observation": "A green railing on brickwork runs between capped posts at a garden on the left. Driveways cut through both paved walks. Utility wires, two white margins and paired yellow lines continue west.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Marked the bicycle symbol, warning signs and striped west approach. Added dashed bicycle lanes across the Ewing junction. Kept the Ewing stop signs and excluded the temporary corner construction.",
+  "files": [
+    "valley-review.js",
+    "road-markings.js",
+    "approaches.js",
+    "ewing-street.js"
+  ],
+  "nextReview": "Measure the brick rail length between driveway cuts from a side view toward the south walk."
+}

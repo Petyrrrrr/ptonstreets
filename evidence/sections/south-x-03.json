@@ -1,0 +1,105 @@
+{
+  "id": "south-x-03",
+  "name": "South Stanworth Drive at the eastern pedestrian crossing",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -343.546,
+        -631.155
+      ],
+      [
+        -322.18,
+        -631.96
+      ],
+      [
+        -299.12,
+        -629.71
+      ],
+      [
+        -280.23,
+        -628.01
+      ],
+      [
+        -267.37,
+        -626.86
+      ],
+      [
+        -258.89,
+        -627.36
+      ],
+      [
+        -252.15,
+        -628.73
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    -293.961,
+    -629.131,
+    -1.6580627893946132,
+    0.05235987755982988
+  ],
+  "marker": [
+    -293.961,
+    -629.131
+  ],
+  "offset": [
+    12,
+    -19
+  ],
+  "label": "East crossing",
+  "scope": "The crossing and warning signs between the lane and the garage bend.",
+  "remaining": "The bar count, placement and far sign face are visual estimates. The cycle shelter and the fronts of the private buildings remain schematic.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Bar, zebra crossing, planted lawn and parking rows",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zKI5EkgocRyBBnTH4-_Wyg&heading=95&pitch=2&fov=84"
+    },
+    {
+      "label": "Looking back toward the bend and garage fronts",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=9Zq3o-7_Q6J03nhDDkIWzA&heading=177&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "East",
+      "pose": [
+        -293.961,
+        -629.131,
+        -1.6580627893946132,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5oZB8vv0zXsdfix2D1thLQ&heading=75&pitch=3&fov=86",
+      "observation": "White zebra across street with yellow pedestrian diamond on right and small diagonal black arrow on yellow below. Sign back opposite. Black lamp on left, right steps with black rails and upright evergreens.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "West",
+      "pose": [
+        -293.961,
+        -629.131,
+        1.4835298641951802,
+        0.05235987755982988
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5oZB8vv0zXsdfix2D1thLQ&heading=255&pitch=3&fov=86",
+      "observation": "Open gabled pavilion with bicycles on left across sloping lawn. Head-in marked parking to right transitions to parallel further toward stop and shelter.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Added six white crossing bars and two directional pedestrian warnings. Kept the center of the bend unmarked.",
+  "files": [
+    "south-review.js",
+    "road-markings.js",
+    "stanworth-fronts.js",
+    "stanworth-review.js",
+    "bayard-stanworth.js"
+  ],
+  "nextReview": "Confirm the distance from the crossing to the garage corner and identify the reverse sign face."
+}

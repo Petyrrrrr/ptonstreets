@@ -1,0 +1,89 @@
+{
+  "id": "chambers-x-01",
+  "name": "Chambers Street turn from Paul Robeson Place",
+  "label": "Chambers turn",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        -230.1964,
+        -323.0149
+      ],
+      [
+        -228.24,
+        -320.52
+      ],
+      [
+        -225.45,
+        -314.88
+      ],
+      [
+        -224.31,
+        -311.55
+      ],
+      [
+        -223.8054,
+        -308.9821
+      ]
+    ]
+  ],
+  "radius": 2.075,
+  "pose": [
+    -226.873,
+    -317.428,
+    -2.687807,
+    0.05236
+  ],
+  "marker": [
+    -226.7415,
+    -317.4908
+  ],
+  "offset": [
+    -37,
+    26
+  ],
+  "scope": "The short curved arm between the planted splitter and the wooden fence, as named by the street index. The camera labels this arm Paul Robeson Place.",
+  "remaining": "The older reverse view resolves the approach but has limited detail. The planting and sign position may have changed.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Signal and fence on Paul Robeson Place",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Suryu0B4yO-1k9AKfXuUbQ&heading=274&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Southeast",
+      "pose": [
+        -226.873,
+        -317.428,
+        -2.687807,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=59wW8czwQWgP4I4tEFsX1g&heading=134&pitch=3&fov=86",
+      "observation": "A yield triangle stands by low shrubs on the left. The timber fence on the right ends beside a white house. A streetlight and white crossing lead past the rounded brick corner.",
+      "date": "Oct 2019"
+    },
+    {
+      "dir": "Northwest",
+      "pose": [
+        -226.873,
+        -317.428,
+        0.453786,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=59wW8czwQWgP4I4tEFsX1g&heading=314&pitch=3&fov=86",
+      "observation": "Looking back up the short branch, a dark fence runs along the left and a vehicle partly masks the crossing road. Dense trees stand across the junction.",
+      "date": "Oct 2019"
+    }
+  ],
+  "changes": "Checked the turn against the signal approach and the opposite side of the island. Added the yield triangle facing the short branch.",
+  "files": [
+    "short-turns.js",
+    "road-markings.js"
+  ],
+  "nextReview": "Recheck the yield post and planted splitter in a newer view from inside the branch."
+}

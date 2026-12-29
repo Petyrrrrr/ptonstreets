@@ -1,0 +1,91 @@
+{
+  "id": "witherspoon-x-01",
+  "name": "Witherspoon Lane at the stone posts",
+  "label": "Lane gates",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        27.3802,
+        -649.2367
+      ],
+      [
+        29.74,
+        -649.27
+      ],
+      [
+        50.88,
+        -650.68
+      ],
+      [
+        112.1454,
+        -655.4782
+      ]
+    ]
+  ],
+  "radius": 2.33,
+  "pose": [
+    73.983,
+    -653.296,
+    -1.48353,
+    0.05236
+  ],
+  "marker": [
+    74.0471,
+    -652.4944
+  ],
+  "offset": [
+    -34,
+    -22
+  ],
+  "scope": "The approach from Witherspoon Street to the gate and the row of yellow homes, ending before the last corner house.",
+  "remaining": "The gate positions and hedge height are estimates. The porch rhythm and the outside stairs near Witherspoon remain approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Gate and screen looking out from 24",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=3QB-1Bu_E5gUKpxb38OaTA&heading=245&pitch=3&fov=86"
+    },
+    {
+      "label": "Lane entrance from Lytle Street",
+      "date": "Sep 2019",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&heading=70&pitch=5&fov=90&pano=EVI9NkHYkTFWO7HKPR3jDw"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Northeast",
+      "pose": [
+        73.983,
+        -653.296,
+        -1.48353,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=izxKxpiEZuZYQKT_9QWTnA&heading=65&pitch=3&fov=86",
+      "observation": "Two short stone gateposts stand either side of the narrow asphalt lane. Yellow houses line the left behind small porch roofs and a continuous pale walk. Dense hedge and black railings come right up to the asphalt on the right.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Southwest",
+      "pose": [
+        73.983,
+        -653.296,
+        1.658063,
+        0.05236
+      ],
+      "horizontalFov": 86,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=izxKxpiEZuZYQKT_9QWTnA&heading=245&pitch=3&fov=86",
+      "observation": "A timber rail follows the right lot, then a separate white fence and a brick wall. Paired black exterior stairs climb the white rear elevation on the left beyond a low gable. Overhead wires run towards the Witherspoon crossing.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Changed the red row to yellow siding and removed the dark shutters. Added the stone gateposts, tall evergreen screen, concrete edge and two separate short rail fences at the parking lot.",
+  "files": [
+    "downtown-lanes.js",
+    "road-markings.js",
+    "neighborhood.js"
+  ],
+  "nextReview": "Locate each separate small porch and verify the rear stair landings at the commercial end."
+}

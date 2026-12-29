@@ -1,0 +1,84 @@
+{
+  "id": "cherry-hill-x-01",
+  "name": "Cherry Hill Road between Mount Lucas and State",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        116.71304263912502,
+        -1487.8486679153532
+      ],
+      [
+        96.08,
+        -1503.6
+      ],
+      [
+        93.84590479328277,
+        -1505.309849039076
+      ]
+    ]
+  ],
+  "radius": 6.425,
+  "pose": [
+    106.55,
+    -1491.282,
+    0.9250245035569946,
+    0.06981317007977318
+  ],
+  "marker": [
+    106.55,
+    -1491.282
+  ],
+  "offset": [
+    -8,
+    -53
+  ],
+  "label": "Cherry Hill",
+  "scope": "The short signal approach from the edge of the Mount Lucas review to State Road.",
+  "remaining": "The yield plaque and the stepped stop bar are not resolved. The camera lies south of the mapped centerline in the return lane.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Three lanes toward the signals",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=llyWC_qfbYLxoNHgxsdUMw&heading=244&pitch=3&fov=86"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "West",
+      "pose": [
+        106.55,
+        -1491.282,
+        0.9250245035569946,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W7TO4TmMqDb9D426k5Jwmw&heading=287&pitch=4&fov=90",
+      "observation": "A pale walk leads to the crossing on the left. A left arrow, stepped stop bar and ladder crossing precede the signals. The road rises through trees beyond the intersection.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "East",
+      "pose": [
+        106.55,
+        -1491.282,
+        4.066617157146788,
+        0.06981317007977318
+      ],
+      "horizontalFov": 90,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=W7TO4TmMqDb9D426k5Jwmw&heading=107&pitch=4&fov=90",
+      "observation": "The YIELD sign carries an EXCEPT RIGHT TURN plaque. White diagonals bound the junction. A yellow two-way arrow stands beneath a pale fence opposite.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Verified the existing left and right arrows, separated lanes, two-way sign and marked junction from the connector itself. Retained the earlier Mount Lucas geometry.",
+  "files": [
+    "road-markings.js",
+    "approaches.js",
+    "network.js",
+    "lucas-south.js",
+    "state-review.js"
+  ],
+  "nextReview": "Check the stagger of the stop bar and the yield sign setback from the corner curb."
+}

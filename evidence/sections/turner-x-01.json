@@ -1,0 +1,159 @@
+{
+  "id": "turner-x-01",
+  "name": "Turner Court at Terhune Road",
+  "level": "partial",
+  "segments": [
+    [
+      [
+        229.59,
+        -1482.69
+      ],
+      [
+        234.2,
+        -1476.9
+      ]
+    ],
+    [
+      [
+        234.2,
+        -1476.9
+      ],
+      [
+        236.5,
+        -1473.96
+      ]
+    ],
+    [
+      [
+        236.5,
+        -1473.96
+      ],
+      [
+        247.86,
+        -1458.96
+      ]
+    ],
+    [
+      [
+        247.86,
+        -1458.96
+      ],
+      [
+        256.42,
+        -1452.17
+      ]
+    ],
+    [
+      [
+        256.42,
+        -1452.17
+      ],
+      [
+        265.32,
+        -1447.03
+      ]
+    ],
+    [
+      [
+        265.32,
+        -1447.03
+      ],
+      [
+        272.95,
+        -1443.23
+      ]
+    ],
+    [
+      [
+        272.95,
+        -1443.23
+      ],
+      [
+        281.09,
+        -1440.82
+      ]
+    ],
+    [
+      [
+        281.09,
+        -1440.82
+      ],
+      [
+        282.8964856878917,
+        -1440.508661785253
+      ]
+    ]
+  ],
+  "radius": 5.3,
+  "pose": [
+    244.6256,
+    -1461.5914,
+    -2.4958208303518914,
+    0.03490658503988659
+  ],
+  "marker": [
+    244.6256,
+    -1461.5914
+  ],
+  "offset": [
+    0,
+    -53
+  ],
+  "label": "Turner bend",
+  "scope": "The mouth and bend seen from 3 Turner, with a second position near the stop and an earlier survey from Terhune.",
+  "remaining": "The worn paint is represented with a darker tint. The sidewalk width and pole setbacks use the existing curb as a reference. Garage details beyond the bend are approximate.",
+  "photos": [],
+  "panoramas": [
+    {
+      "label": "Closer look at the line of eleven bars and street blades",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DKbarjFjFHyqMBF5MkxCaQ&heading=303&pitch=-5&fov=82"
+    },
+    {
+      "label": "Terhune survey of the Turner mouth and warning diamond",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=YXcW6S5TnJLaKCpxMna6Hw&heading=32&pitch=3&fov=86"
+    },
+    {
+      "label": "Transformer beyond the bend from 24 Turner",
+      "date": "Jun 2026",
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=0x85-O7yCVaVWj6ILazA7g&heading=255&pitch=2&fov=82"
+    }
+  ],
+  "pair": [
+    {
+      "dir": "Southeast",
+      "pose": [
+        244.6256,
+        -1461.5914,
+        -2.4958208303518914,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_UJarozPpmBruOXLUgogmA&heading=123&pitch=2&fov=82",
+      "observation": "The only walk is on the right behind a grass strip. Wires follow the timber poles past a clipped hedge and a white gabled garage with a small high window. Open lawn slopes toward the unstriped road on the left.",
+      "date": "Jun 2026"
+    },
+    {
+      "dir": "Northwest",
+      "pose": [
+        244.6256,
+        -1461.5914,
+        0.6457718232379019,
+        0.03490658503988659
+      ],
+      "horizontalFov": 82,
+      "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_UJarozPpmBruOXLUgogmA&heading=303&pitch=2&fov=82",
+      "observation": "The walk curves left toward Terhune past a small tree. A stop on a green post stands at right, with a short white stop line. Five worn and six brighter bars cross the mouth. Across the street a pale two-story has dark shutters and a garage door with a row of dark panes.",
+      "date": "Jun 2026"
+    }
+  ],
+  "changes": "Kept the corner ramp, mapped stop and existing Terhune treatment. Replaced the six evenly bright bars with eleven at the same crossing, corrected the left verge to lawn and added the wire line, sapling and drive returns.",
+  "files": [
+    "courts-review.js",
+    "network.js",
+    "road-markings.js",
+    "approaches.js"
+  ],
+  "nextReview": "Check the utility lead crossing Terhune against the two poles in front of the opposite driveway."
+}

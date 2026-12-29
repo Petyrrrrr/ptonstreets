@@ -75,6 +75,16 @@ function tavern(g){
  text('LA MEXICANA',.073,3.586,.297,3.398,.427,red);
  text('GROCERY & PARTY',.073,3.316,.297,3.419,.317,red);
  for(const [y,c] of [[3.149,red],[3.235,green]])wall(.073,y,.299,3.1,.041,c);
+ // Gooseneck lamps illuminating the Moneybag and La Mexicana sign boards.
+ for(const u of [-4.25,-2.55,-.95,1.08]){
+   box(u,4.08,.36,.045,.045,.46,iron);
+   g.pole(u,3.93,.56,.13,.11,iron,.035,8);
+   g.pole(u,3.89,.56,.08,.03,0xffe4ad,.08,6)
+ }
+ // Central iron handrail on the shared 3-step entrance.
+ g.pole(0,.26,.74,.024,.88,iron,.024,6);
+ g.pole(0,.74,.14,.024,.88,iron,.024,6);
+ g.quad(g.xyz(0,1.11,.74),g.xyz(0,1.59,.14),g.xyz(0,1.64,.14),g.xyz(0,1.16,.74),iron);
  g.addShop('Moneybag','148 Witherspoon St',-5.017,-1.612,.885);
  g.addShop('La Mexicana Grocery','150 Witherspoon St',-1.481,4.744,.892);
  const [u,,v]=g.xyz(-w/2,0,-d/2);
@@ -193,6 +203,18 @@ function studio(g){
  }
  entry(0,1.988,3.011,0x515353,{doors:2,flare:.136,z:-.188});
  box(0,2.962,-.097,w-.424,.784,.427,0x403635);
+ g.text('STUDIO ONE60',0,3.19,.135,4.1,.34,white,'600 94px Arial');
+ for(const u of [-2.4,0,2.4]){
+   box(u,3.72,.32,.045,.045,.44,iron);
+   g.pole(u,3.57,.52,.13,.1,iron,.035,8);
+   g.pole(u,3.53,.52,.08,.03,0xffe4ad,.08,6)
+ }
+ // Flanking dark salon planters recessed near the front piers.
+ for(const s of [-1,1]){
+   box(s*1.12,.06,.02,.38,.52,.36,dark);
+   const [px,,pz]=g.xyz(s*1.12,0,.02);
+   g.plant(px,pz,.72,.26,0x5d7c44,5)
+ }
  box(0,h-.184,-.137,w+.047,.185,.882,0x504643);
  solid(-w/2,w/2,.123,-.719);
  g.addShop('Studio ONE60','160 Witherspoon St',-3.803,3.803,.079);
@@ -269,6 +291,10 @@ function hunan(g){
  g.picture(0,.497,.148,1.071,1.888,0xc1c6bc,'restaurant',0,.64);
  box(.456,.964,.211,.053,.573,.082,0xa79568);
  wall(0,2.508,.137,1.109,.491,0x4e5852,'lite');
+ for(const s of [-1,1]){
+   box(s*.82,1.96,.12,.12,.26,.14,dark);
+   wall(s*.82,2.0,.20,.07,.16,0xffe4ad)
+ }
  const fabric=0x396a49;
  g.awning(0,6.494,2.774,fabric,{reach:1.074,rise:.931,valance:.407});
  text('HUNAN RESTAURANT',-.187,2.813,1.102,4.868,.318,white,'600 96px Arial');
