@@ -920,15 +920,29 @@ function plazaThreshold(g){
  // Continuous pale paving from the corner doors to Sylvia Beach Way.
  // The brickwork starts south of that aisle. Leave the existing walk
  // rectangles underneath to keep both Spring Street connections.
- floor(29.568,.154,-200.277,39.152,6.262,0xe1d9c8,'concrete',18.42,3.06);
- floor(29.568,.156,-197.158,39.152,.287,0xe9dfca,'concrete',16,.12);
- for(let i=0;i<11;i++)
-   floor(15.956+i*3.026,.157,-199.694,.017,4.741,0x9c9180);
  // Follow the east curb as it drifts almost three metres between
  // the crossing and Wiggins. Use the same units as the west walk.
  const edges=[[-161.773,8.74,14.224],[-177.78,9.07,14.224],
    [-186.65,9.09,14.224],[-203.064,9.742,15.35],[-209.32,9.986,16.41],
    [-229.17,10.77,17.48],[-257.824,11.92,19.14]];
+ // Stop the aisle and its edging at the back of the gray sidewalk.
+ const back=z=>{
+   const i=edges.findIndex(([v])=>v<=z),[n,,b]=edges[i],[s,,a]=edges[i-1];
+   return a+(b-a)*(z-s)/(n-s)
+ };
+ const aisle=(south,north,y,color,du,dv)=>{
+   const bends=edges.map(([z])=>z).filter(z=>z<south&&z>north);
+   const cuts=[south,...bends,north],end=49.144;
+   for(let i=1;i<cuts.length;i++){
+     const s=cuts[i-1],n=cuts[i];
+     const p=[[back(s),y,s],[end,y,s],[end,y,n],[back(n),y,n]];
+     quad(...p,color,'concrete',1,1,1,p.flatMap(([x,,z])=>[(x-9.992)/du,(south-z)/dv]))
+   }
+ };
+ aisle(-197.146,-203.408,.154,0xe1d9c8,2.1255,2.0464);
+ aisle(-197.0145,-197.3015,.156,0xe9dfca,2.447,2.3917);
+ for(let i=0;i<11;i++)
+   floor(15.956+i*3.026,.157,-199.694,.017,4.741,0x9c9180);
  for(let i=1;i<edges.length;i++){
    const [z,a,b]=edges[i-1],[v,c,d]=edges[i];
    const p=[[a,.155,z],[b,.155,z],[d,.155,v],[c,.155,v]];

@@ -392,6 +392,37 @@ export function checkCentral(T,landmarks,height){
 // The market's level datum also applied to a shifted return and roof
 // unit over Vandeventer. Check the actual pre-relief vertices here.
 // The mapped L and its canopy fit inside the same small envelope.
+// Pale edging from the library aisle used to cross the gray setts to the
+// curb. Compare the top of each paving layer over the public sidewalk.
+export function checkPlazaPaving(scene){
+ const samples=[];
+ for(const z of [-196.9,-197.1,-197.158,-197.22,-198.4,-200.3,-202.9,-203.3])
+   for(let x=10.3;x<14.8;x+=.4)samples.push({x,z,setts:-Infinity,concrete:-Infinity});
+ for(const {name,geometry} of scene.children){
+   const layer={'Witherspoon setts':'setts',concrete:'concrete'}[name];
+   if(!layer)continue;
+   const p=geometry.attributes.position.array,ix=geometry.index.array;
+   for(let i=0;i<ix.length;i+=3){
+     const [a,b,c]=[3*ix[i],3*ix[i+1],3*ix[i+2]];
+     if(Math.min(p[a],p[b],p[c])>14.8||Math.max(p[a],p[b],p[c])<10.3||
+        Math.min(p[a+2],p[b+2],p[c+2])>-196.9||Math.max(p[a+2],p[b+2],p[c+2])<-203.3)continue;
+     const ux=p[b]-p[a],uz=p[b+2]-p[a+2],vx=p[c]-p[a],vz=p[c+2]-p[a+2],area=ux*vz-uz*vx;
+     if(Math.abs(area)<1e-6)continue;
+     for(const q of samples){
+       const dx=q.x-p[a],dz=q.z-p[a+2],s=(dx*vz-dz*vx)/area,t=(ux*dz-uz*dx)/area;
+       if(s<0||t<0||s+t>1)continue;
+       const y=p[a+1]+s*(p[b+1]-p[a+1])+t*(p[c+1]-p[a+1]);
+       // Ignore the canopy and roof slabs above the walk.
+       if(y<p[a+1]+.5&&y<1)q[layer]=Math.max(q[layer],y)
+     }
+   }
+ }
+ for(const {x,z,setts,concrete} of samples){
+   assert.ok(Number.isFinite(setts),'Missing sidewalk setts by the library at '+[x,z]);
+   assert.ok(setts-concrete>.002,'Plaza paving crosses the library sidewalk at '+[x,z])
+ }
+}
+
 export function checkMarketRoof(scene){
  const targets=[
    ['service roof','base',93.56,20.105,-104.34],

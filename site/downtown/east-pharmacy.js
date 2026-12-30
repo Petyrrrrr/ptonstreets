@@ -83,7 +83,7 @@ function entrance(h,e,sc,threshold){
  box(-3.9,3.76,.27,20.5,.21,.61,steel);
  for(const x of [-14,6.2])box(x,-.64,.18,.18,4.45,.42,steel);
  e.display(-10.29,threshold,.17,7.23,3.77-threshold,steel,[0,1],5,.21);
- e.display(3.29,threshold,.17,5.58,3.77-threshold,steel,1,4,.21);
+ e.display(3.29,threshold,.17,5.58,3.77-threshold,steel,[1,0],4,.21);
  box(-.57,-.64,.23,2,4.42,.53,wood);
  for(let i=-4;i<=4;i++)box(-.57+i*.21,-.5,.502,.014,4.26,.025,0x896949);
  const door=-4.13;
